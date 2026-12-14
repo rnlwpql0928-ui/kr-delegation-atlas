@@ -8,6 +8,10 @@ use crate::model::{
     format_usize, ArticleDetail, AtlasData, CandidateRecord, DecisionTable, DomainMeta, ExamScope,
     MunicipalDot, NumericChain, StatuteCard,
 };
+use crate::plates::{
+    delegation_tiers_narrow_svg, hbar_panels_svg, honesty_counts, honesty_ledger_svg,
+    lean_library_stats, DelegationTier, HBarPanel, HBarRow, PlateError, PlateWidth,
+};
 use crate::sha256;
 
 const TOKENS_CSS: &str = include_str!("../assets/tokens.css");
@@ -16,7 +20,7 @@ const APP_JS: &str = include_str!("../assets/app.js");
 
 const MAX_STOPS_PER_COL: usize = 24;
 
-pub fn render_all_files(data: &AtlasData) -> BTreeMap<String, String> {
+pub fn render_all_files(data: &AtlasData) -> Result<BTreeMap<String, String>, PlateError> {
     let mut files = BTreeMap::new();
 
     files.insert("assets/tokens.css".to_string(), TOKENS_CSS.to_string());
@@ -52,10 +56,10 @@ pub fn render_all_files(data: &AtlasData) -> BTreeMap<String, String> {
         render_agent_card_json(),
     );
 
-    files.insert("index.html".to_string(), render_index_html(data));
+    files.insert("index.html".to_string(), render_index_html(data)?);
     files.insert("chains.html".to_string(), render_chains_html(data));
     files.insert("candidates.html".to_string(), render_candidates_html(data));
-    files.insert("lean.html".to_string(), render_lean_html(data));
+    files.insert("lean.html".to_string(), render_lean_html(data)?);
 
     for dom in &data.domains {
         let path = format!("domains/{}/index.html", dom.slug);
@@ -65,7 +69,42 @@ pub fn render_all_files(data: &AtlasData) -> BTreeMap<String, String> {
     let build_json = render_build_json(data, &files);
     files.insert("data/build.json".to_string(), build_json);
 
-    files
+    Ok(files)
+}
+
+/// One plate figure: eyebrow + caption + KPI strip, then every SVG variant
+/// (CSS shows the wide one on desktop and the narrow one on phones).
+fn plate_figure(
+    eyebrow: &str,
+    caption_id: &str,
+    caption: &str,
+    kpis: &[(String, &str)],
+    svgs: &[String],
+) -> String {
+    let mut out = String::with_capacity(svgs.iter().map(String::len).sum::<usize>() + 1_024);
+    out.push_str(&format!(
+        "<figure class=\"s1-plate\" aria-labelledby=\"{id}\">\n<div class=\"s1-plate-head\"><div><span class=\"eyebrow\">{eyebrow}</span><figcaption id=\"{id}\">{caption}</figcaption></div>",
+        id = escape_html(caption_id),
+        eyebrow = escape_html(eyebrow),
+        caption = escape_html(caption),
+    ));
+    if !kpis.is_empty() {
+        out.push_str("<div class=\"s1-plate-kpis\">");
+        for (value, label) in kpis {
+            out.push_str(&format!(
+                "<span><strong class=\"num\">{}</strong> {}</span>",
+                escape_html(value),
+                escape_html(label)
+            ));
+        }
+        out.push_str("</div>");
+    }
+    out.push_str("</div>\n");
+    for svg in svgs {
+        out.push_str(svg);
+    }
+    out.push_str("</figure>\n");
+    out
 }
 
 fn render_robots_txt() -> String {
@@ -309,7 +348,7 @@ fn render_llms_txt(data: &AtlasData) -> String {
     out
 }
 
-fn render_index_html(data: &AtlasData) -> String {
+fn render_index_html(data: &AtlasData) -> Result<String, PlateError> {
     let total_statutes = data.statutes.iter().filter(|s| !s.is_stub).count();
     let total_values: usize = data.chains.iter().map(|c| c.dots.len()).sum();
     let total_outside: usize = data.chains.iter().map(|c| c.outside_count).sum();
@@ -339,7 +378,7 @@ fn render_index_html(data: &AtlasData) -> String {
         escape_html(SITE_DESC)
     ));
     body.push_str(&render_s1_delegation_map_svg(data));
-    body.push_str(&render_domain_bars_svg(data));
+    body.push_str(&render_domain_bars_svg(data)?);
 
     body.push_str(&format!(
         "<div class=\"summary-band\" aria-label=\"전체 집계 요약\">\n\
@@ -386,7 +425,7 @@ fn render_index_html(data: &AtlasData) -> String {
     ));
 
     body.push_str("<section class=\"controls-panel\" aria-label=\"분야 및 시험 범위 필터\">\n");
-    body.push_str("<div class=\"control-row\">\n<span class=\"control-label\">1층 · 분야 고르기</span>\n<div class=\"filter-group\" role=\"group\" aria-label=\"분야 필터\">\n");
+    body.push_str("<div class=\"control-row\">\n<span class=\"control-label\">분야</span>\n<div class=\"filter-group\" role=\"group\" aria-label=\"분야 필터\">\n");
     body.push_str("<button class=\"btn\" type=\"button\" data-filter-domain=\"all\" aria-pressed=\"true\">전체</button>\n");
     for d in &data.domains {
         body.push_str(&format!(
@@ -395,9 +434,9 @@ fn render_index_html(data: &AtlasData) -> String {
             escape_html(&d.label)
         ));
     }
-    body.push_str("</div>\n<span id=\"filter-status\" class=\"muted\" data-active-domain=\"all\">전체 분야 표시 중</span>\n</div>\n");
+    body.push_str("</div>\n<span id=\"filter-status\" class=\"control-status muted\" data-active-domain=\"all\">전체 분야 표시 중</span>\n</div>\n");
 
-    body.push_str("<div class=\"control-row\">\n<span class=\"control-label\">시험 범위 겹쳐 보기</span>\n<div class=\"filter-group\" role=\"group\" aria-label=\"국가자격 시험 범위 필터\">\n");
+    body.push_str("<div class=\"control-row\">\n<span class=\"control-label\">시험 범위</span>\n<div class=\"filter-group\" role=\"group\" aria-label=\"국가자격 시험 범위 필터\">\n");
     body.push_str("<button class=\"btn btn--exam\" type=\"button\" data-exam-id=\"none\" aria-pressed=\"true\">시험 범위 끄기</button>\n");
     for ex in &data.exams {
         let lim_joined = ex.limitations.join(" | ");
@@ -414,9 +453,9 @@ fn render_index_html(data: &AtlasData) -> String {
     }
     body.push_str("</div>\n</div>\n");
 
-    body.push_str("<div id=\"exam-banner\" class=\"exam-banner\" data-active=\"false\" data-exam=\"none\" aria-live=\"polite\">\n<p>시험 범위 겹쳐 보기 꺼짐 · 위 시험 단추를 누르면 공고 원문 범위 법령에 테두리(◆ 시험 범위)와 한정 문구가 표시됩니다.</p>\n</div>\n");
+    body.push_str("<div id=\"exam-banner\" class=\"exam-banner\" data-active=\"false\" data-exam=\"none\" aria-live=\"polite\">\n<p>시험 범위 겹쳐 보기 꺼짐 · 위 시험 단추를 누르면 공고 원문 범위 법령에 테두리가 표시됩니다.</p>\n</div>\n");
 
-    body.push_str("<ul class=\"legend\" aria-label=\"표시 범례\">\n\
+    body.push_str("<details class=\"legend-details\">\n<summary>표시 범례 9종 · ◆ 시험 · ● 범위 안 · ▲ 후보 · ○ 미확인 · λ 증명</summary>\n<ul class=\"legend\" aria-label=\"표시 범례\">\n\
 <li><span class=\"legend-box legend-box--exam\" aria-hidden=\"true\"></span>◆ 시험 범위 법령 (공고 단위 준수)</li>\n\
 <li><span class=\"legend-box legend-box--range\" aria-hidden=\"true\"></span>상위 법령 숫자 범위 [a, b]</li>\n\
 <li><span class=\"legend-dot legend-dot--in\" aria-hidden=\"true\"></span>● 범위 안 (Lean 커널 확인)</li>\n\
@@ -426,7 +465,7 @@ fn render_index_html(data: &AtlasData) -> String {
 <li><span class=\"badge badge--machine\">기계</span> 기계 검사</li>\n\
 <li><span class=\"badge badge--read\">읽기</span> 모델 읽기</li>\n\
 <li><span class=\"badge badge--human-no\">사람 미확인</span> 원문 직접 확인 0건</li>\n\
-</ul>\n");
+</ul>\n</details>\n");
     body.push_str("</section>\n");
 
     body.push_str("<section class=\"section-block\" aria-labelledby=\"sec-domains\">\n");
@@ -482,7 +521,7 @@ fn render_index_html(data: &AtlasData) -> String {
     }
     body.push_str("</div>\n</section>\n");
 
-    render_page(
+    Ok(render_page(
         &PageShell {
             title: SITE_NAME,
             description: SITE_DESC,
@@ -492,7 +531,7 @@ fn render_index_html(data: &AtlasData) -> String {
             body_html: &body,
         },
         data,
-    )
+    ))
 }
 
 fn render_2d_map(data: &AtlasData, filter_domain: Option<&str>, rel_prefix: &str) -> String {
@@ -547,8 +586,10 @@ fn render_2d_map(data: &AtlasData, filter_domain: Option<&str>, rel_prefix: &str
             format_usize(total)
         ));
 
-        for (idx, card) in cards.iter().take(cap).enumerate() {
-            out.push_str(&render_statute_card(card, data, idx < 3 && !card.is_stub));
+        // Every card starts closed: the column reads as a ledger of laws, and
+        // article stops open on demand (Round 2 · subtract before adding).
+        for card in cards.iter().take(cap) {
+            out.push_str(&render_statute_card(card, data));
         }
 
         if total > cap {
@@ -685,7 +726,7 @@ fn render_2d_map(data: &AtlasData, filter_domain: Option<&str>, rel_prefix: &str
                         .trim_start_matches("한정 있음 :")
                         .trim();
                     format!(
-                        "<span class=\"badge badge--exam\">한정 있음: {}</span>",
+                        "<p class=\"stub-limit\"><span class=\"stub-limit-key\">한정 있음:</span> {}</p>\n",
                         escape_html(&truncate_chars(clean, 48))
                     )
                 })
@@ -705,8 +746,8 @@ fn render_2d_map(data: &AtlasData, filter_domain: Option<&str>, rel_prefix: &str
             out.push_str(&format!(
                 "<div class=\"card card--stub\" data-domain=\"{}\" data-exams=\"{}\">\n\
 <span class=\"card-name\">{}</span>\n\
-<div class=\"card-badges\"><span class=\"badge badge--stub\">아직 싣지 않은 법령</span>{lim_html}</div>\n\
-{src_html}\n\
+<div class=\"card-badges\"><span class=\"badge badge--stub\">아직 싣지 않은 법령</span></div>\n\
+{lim_html}{src_html}\n\
 </div>\n",
                 escape_html(&c.domain),
                 escape_html(&exams_csv),
@@ -726,7 +767,7 @@ fn render_2d_map(data: &AtlasData, filter_domain: Option<&str>, rel_prefix: &str
     out
 }
 
-fn render_statute_card(card: &StatuteCard, data: &AtlasData, default_open: bool) -> String {
+fn render_statute_card(card: &StatuteCard, data: &AtlasData) -> String {
     let exams_csv = card.exam_ids.iter().cloned().collect::<Vec<_>>().join(",");
     if card.is_stub {
         return format!(
@@ -744,7 +785,6 @@ fn render_statute_card(card: &StatuteCard, data: &AtlasData, default_open: bool)
         );
     }
 
-    let open_attr = if default_open { " open" } else { "" };
     let mut badges = format!(
         "<span class=\"badge badge--tier\">{}</span>",
         escape_html(&card.kind_label)
@@ -791,7 +831,7 @@ fn render_statute_card(card: &StatuteCard, data: &AtlasData, default_open: bool)
     }
 
     format!(
-        "<details class=\"card\" data-domain=\"{}\" data-exams=\"{}\" data-doc-id=\"{}\"{open_attr}>\n\
+        "<details class=\"card\" data-domain=\"{}\" data-exams=\"{}\" data-doc-id=\"{}\">\n\
 <summary class=\"card-sum\">\n\
 <div class=\"card-top\"><span class=\"card-name\">{}</span></div>\n\
 <div class=\"card-badges\">{badges}</div>\n\
@@ -1296,13 +1336,13 @@ fn render_candidate_card(c: &CandidateRecord) -> String {
 {lean_html}\n\
 </header>\n\
 <p>{}</p>\n\
-<div class=\"cand-meta\">\n\
-<span>분야: {}</span>\n\
-<span>법령: {}</span>\n\
-<span>시행일: {}</span>\n\
-<span>아는 방법: {}</span>\n\
-<span>노드 ID: <code>{}</code></span>\n\
-</div>\n\
+<dl class=\"cand-meta\">\n\
+<div><dt>분야</dt><dd>{}</dd></div>\n\
+<div><dt>법령</dt><dd>{}</dd></div>\n\
+<div><dt>시행일</dt><dd>{}</dd></div>\n\
+<div><dt>아는 방법</dt><dd>{}</dd></div>\n\
+<div class=\"cand-meta-wide\"><dt>노드 ID</dt><dd><code>{}</code></dd></div>\n\
+</dl>\n\
 <blockquote class=\"quote\">{}<cite class=\"mono-wrap\">출처 파일: {} · 원문 SHA-256: {}</cite></blockquote>\n\
 {secondary_html}\
 </article>\n",
@@ -1543,7 +1583,7 @@ pub fn render_decision_table(dt: &DecisionTable) -> String {
             (None, true) => "-".to_string(),
         };
         out.push_str(&format!(
-            "<td><span class=\"badge {st_cls}\">{}</span> <span class=\"badge {}\">{}</span> <span class=\"badge badge--human-no\">{hc}</span></td><td><code>{}</code></td></tr>\n",
+            "<td><span class=\"badge {st_cls}\">{}</span> <span class=\"badge {}\">{}</span> <span class=\"badge badge--human-no\">{hc}</span></td><td><code class=\"code-id\">{}</code></td></tr>\n",
             escape_html(&row.status),
             row.method.css_class(),
             row.method.badge_text(),
@@ -1588,7 +1628,7 @@ fn render_chains_html(data: &AtlasData) -> String {
             String::new()
         };
         body.push_str(&format!(
-            "<tr{row_id}><td><code>{}</code></td><td>{}<br><code class=\"muted\">{}</code></td><td><span class=\"badge badge--range\">{}</span></td><td class=\"num\">{}</td><td class=\"num\">{}</td><td><code>{}</code></td></tr>\n",
+            "<tr{row_id}><td><code class=\"code-id\">{}</code></td><td>{}<br><code class=\"code-id muted\">{}</code></td><td><span class=\"badge badge--range\">{}</span></td><td class=\"num\">{}</td><td class=\"num\">{}</td><td><code class=\"code-id\">{}</code></td></tr>\n",
             escape_html(&ch.chain_id),
             escape_html(&ch.upper_law_name),
             escape_html(&ch.upper_node_id),
@@ -1643,6 +1683,7 @@ fn render_candidates_html(data: &AtlasData) -> String {
 <header class=\"page-head\"><h1>{title}</h1><p class=\"lead\">{}</p></header>\n",
         escape_html(&desc)
     ));
+    body.push_str(&render_candidate_honesty_plate(data));
 
     body.push_str("<section class=\"controls-panel\" aria-label=\"후보 필터\">\n\
 <div class=\"control-row\"><span class=\"control-label\">분야 필터</span><div class=\"filter-group\">\n\
@@ -1686,7 +1727,7 @@ fn render_candidates_html(data: &AtlasData) -> String {
     )
 }
 
-fn render_lean_html(data: &AtlasData) -> String {
+fn render_lean_html(data: &AtlasData) -> Result<String, PlateError> {
     let total_theorems: usize = data.lean_modules.iter().map(|m| m.theorems.len()).sum();
     let total_forb: usize = data.lean_modules.iter().map(|m| m.forbidden_hits).sum();
     let title = "Lean 4.35 증명 및 음성 대조 · kr-delegation-atlas";
@@ -1704,6 +1745,7 @@ fn render_lean_html(data: &AtlasData) -> String {
 <header class=\"page-head\"><h1>{title}</h1><p class=\"lead\">{}</p></header>\n",
         escape_html(&desc)
     ));
+    body.push_str(&render_lean_library_plate(data)?);
 
     body.push_str("<section class=\"section-block\" aria-labelledby=\"lean-verif\">\n<div class=\"section-head\"><h2 id=\"lean-verif\">트랙별 이중 빌드 · 공리 · 항진 방지 음성 대조</h2></div>\n");
     for v in &data.verifications {
@@ -1728,7 +1770,7 @@ fn render_lean_html(data: &AtlasData) -> String {
             body.push_str("<div class=\"table-wrap\"><table class=\"table\"><thead><tr><th>음성 대조 ID</th><th>대상</th><th>주입 변이</th><th>커널 반박</th></tr></thead><tbody>\n");
             for nc in &v.neg_controls {
                 body.push_str(&format!(
-                    "<tr><td><code>{}</code></td><td><code>{}</code></td><td>{}</td><td><span class=\"badge badge--lean\">{}</span> {}</td></tr>\n",
+                    "<tr><td><code class=\"code-id\">{}</code></td><td><code class=\"code-id\">{}</code></td><td>{}</td><td><span class=\"badge badge--lean\">{}</span> {}</td></tr>\n",
                     escape_html(&nc.id),
                     escape_html(&nc.target),
                     escape_html(&nc.mutation),
@@ -1747,20 +1789,21 @@ fn render_lean_html(data: &AtlasData) -> String {
         format_usize(data.lean_modules.len())
     ));
     for m in &data.lean_modules {
-        let th_sample = m
-            .theorems
-            .iter()
-            .take(3)
-            .cloned()
-            .collect::<Vec<_>>()
-            .join(", ");
+        // One representative theorem per row keeps the ledger to one line;
+        // the rest are counted, and every name stays in the cell title.
+        let th_sample = match m.theorems.split_first() {
+            None => "-".to_string(),
+            Some((first, [])) => first.clone(),
+            Some((first, rest)) => format!("{first} 외 {}", format_usize(rest.len())),
+        };
         body.push_str(&format!(
-            "<tr><td><span class=\"badge badge--tier\">{}</span></td><td><code>{}</code></td><td><code>{}</code></td><td class=\"num\">{}</td><td class=\"num\">{}</td><td><code>{}</code></td></tr>\n",
+            "<tr><td><span class=\"badge badge--tier\">{}</span></td><td><code class=\"code-id\">{}</code></td><td><code class=\"code-id\">{}</code></td><td class=\"num\">{}</td><td class=\"num\">{}</td><td title=\"{}\"><code class=\"code-id\">{}</code></td></tr>\n",
             escape_html(&m.package),
             escape_html(&m.module_name),
             escape_html(&m.rel_path),
             m.theorems.len(),
             m.forbidden_hits,
+            escape_html(&m.theorems.join(", ")),
             escape_html(&th_sample),
         ));
     }
@@ -1770,7 +1813,7 @@ fn render_lean_html(data: &AtlasData) -> String {
         body.push_str(&render_decision_table(dt));
     }
 
-    render_page(
+    Ok(render_page(
         &PageShell {
             title,
             description: &desc,
@@ -1780,7 +1823,7 @@ fn render_lean_html(data: &AtlasData) -> String {
             body_html: &body,
         },
         data,
-    )
+    ))
 }
 
 fn render_map_json(data: &AtlasData) -> String {
@@ -2244,14 +2287,14 @@ fn render_public_law_6_section(data: &AtlasData) -> String {
             };
             cards_html.push_str(&format!(
                 "<article class=\"card public-law-card\" data-public-law-status=\"loaded\">\n\
-<div class=\"card-top\"><span class=\"card-name\">{}. {}</span></div>\n\
-<div class=\"card-badges\"><span class=\"badge badge--range\">수록 완료</span><span class=\"badge badge--tier\">{}</span>{lean_badge}<span class=\"badge badge--exam\">한정 있음: {}</span></div>\n\
+<div class=\"plaw-head\"><span class=\"plaw-no\">{:02}</span><span class=\"badge badge--range\">● 수록 완료</span></div>\n\
+<span class=\"card-name\">{}</span>\n\
+<div class=\"card-badges\"><span class=\"badge badge--tier\">{}</span>{lean_badge}</div>\n\
 <a class=\"stub-link\" href=\"{}\">{} 분야 지도에서 보기</a>\n\
 </article>\n",
                 idx + 1,
                 escape_html(law_name),
                 escape_html(domain_korean_label(&first.domain)),
-                escape_html(lim_text),
                 escape_html(&dom_href),
                 escape_html(domain_korean_label(&first.domain)),
             ));
@@ -2269,14 +2312,13 @@ fn render_public_law_6_section(data: &AtlasData) -> String {
                 .unwrap_or_default();
             cards_html.push_str(&format!(
                 "<article class=\"card card--stub public-law-card\" data-public-law-status=\"stub\">\n\
-<div class=\"card-top\"><span class=\"card-name\">{}. {}</span></div>\n\
-<div class=\"card-badges\"><span class=\"badge badge--stub\">아직 싣지 않은 법령</span><span class=\"badge badge--exam\">한정 있음: {}</span></div>\n\
+<div class=\"plaw-head\"><span class=\"plaw-no\">{:02}</span><span class=\"badge badge--stub\">○ 아직 싣지 않은 법령</span></div>\n\
+<span class=\"card-name\">{}</span>\n\
 <p class=\"muted\">본 저장소에 아직 수록·증명하지 않은 시험 범위 법률입니다.</p>\n\
-<div><a class=\"stub-link\" href=\"{}\" target=\"_blank\" rel=\"noopener noreferrer\">출처: 한국산업인력공단(큐넷) 공고 제2026-117호</a>{decree_link}</div>\n\
+<p class=\"plaw-src\"><a class=\"stub-link\" href=\"{}\" target=\"_blank\" rel=\"noopener noreferrer\">출처: 한국산업인력공단(큐넷) 공고 제2026-117호</a>{decree_link}</p>\n\
 </article>\n",
                 idx + 1,
                 escape_html(law_name),
-                escape_html(lim_text),
                 escape_html(qnet_url),
             ));
         }
@@ -2359,71 +2401,68 @@ fn render_s1_delegation_map_svg(data: &AtlasData) -> String {
         format_usize(total_values),
         format_usize(total_theorems),
     ));
-    svg.push_str("<svg class=\"s1-svg\" viewBox=\"0 0 1120 296\" role=\"img\" aria-label=\"법률, 대통령령, 시행규칙·별표, 자치법규, Lean 4 검증 5단계 위임 아키텍처 지도\">\n");
+    svg.push_str("<svg class=\"s1-svg s1-svg--wide\" viewBox=\"0 0 1120 296\" role=\"img\" aria-label=\"법률, 대통령령, 시행규칙·별표, 자치법규, Lean 4 검증 5단계 위임 아키텍처 지도\">\n");
     svg.push_str("<defs><linearGradient id=\"pro-s1-grad\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0%\" stop-color=\"#FFFFFF\"/><stop offset=\"100%\" stop-color=\"#EAE7DF\"/></linearGradient></defs>\n");
     svg.push_str("<rect x=\"0\" y=\"0\" width=\"1120\" height=\"296\" fill=\"#F8F7F3\"/>\n");
     svg.push_str("<path d=\"M120,264 C440,258 720,204 975,46\" fill=\"none\" stroke=\"#3B71A8\" stroke-width=\"1.6\" opacity=\"0.85\"/>\n");
     svg.push_str("<path d=\"M280,264 C560,256 800,198 1045,62\" fill=\"none\" stroke=\"#1A3D6B\" stroke-width=\"1.9\" opacity=\"0.92\"/>\n");
 
-    let tracks = [
-        (
-            28,
-            26,
-            "01 · ACT · 법률",
-            format!(
+    let tiers = [
+        DelegationTier {
+            pill: "01 · ACT · 법률".to_string(),
+            metric: format!(
                 "{}개 중앙 법령 · {}개 분야",
                 format_usize(total_statutes),
                 data.domains.len()
             ),
-            "세무·관세·건축·소방·주택·산안·환경·자치",
-        ),
-        (
-            152,
-            76,
-            "02 · DECREE · 대통령령",
-            format!(
+            desc: "세무·관세·건축·소방·주택·산안·환경·자치".to_string(),
+        },
+        DelegationTier {
+            pill: "02 · DECREE · 대통령령".to_string(),
+            metric: format!(
                 "{}개 자치위임 사슬 · L5 경계 {}건",
                 format_usize(data.ordinance_groups.len()),
                 format_usize(data.chains.len())
             ),
-            "상위 법령이 부여한 [하한, 상한] 숫자 범위",
-        ),
-        (
-            286,
-            126,
-            "03 · RULE · 별표 결정표",
-            format!(
+            desc: "상위 법령이 부여한 [하한, 상한] 숫자 범위".to_string(),
+        },
+        DelegationTier {
+            pill: "03 · RULE · 별표 결정표".to_string(),
+            metric: format!(
                 "별표 결정표 {}건 · {}셀 구조화",
                 format_usize(total_tables),
                 format_usize(total_cells)
             ),
-            "건축 용도·소방시설·중개보수·환경 기준표",
-        ),
-        (
-            420,
-            176,
-            "04 · MUNICIPAL · 자치법규",
-            format!(
+            desc: "건축 용도·소방시설·중개보수·환경 기준표".to_string(),
+        },
+        DelegationTier {
+            pill: "04 · MUNICIPAL · 자치법규".to_string(),
+            metric: format!(
                 "지자체 추출 수치 {}건 · 기관코드 {}곳",
                 format_usize(total_values),
                 format_usize(data.lg_codes.len())
             ),
-            "범위 안·밖 판정 및 원문 SHA-256 근거 보존",
-        ),
-        (
-            554,
-            226,
-            "05 · LEAN 4.35 KERNEL",
-            format!(
+            desc: "범위 안·밖 판정 및 원문 SHA-256 근거 보존".to_string(),
+        },
+        DelegationTier {
+            pill: "05 · LEAN 4.35 KERNEL".to_string(),
+            metric: format!(
                 "{}모듈 · {}정리 · Mathlib 미사용",
                 format_usize(data.lean_modules.len()),
                 format_usize(total_theorems)
             ),
-            "표준 공리 검증 · 항진 방지 음성 대조 반박",
-        ),
+            desc: "표준 공리 검증 · 항진 방지 음성 대조 반박".to_string(),
+        },
     ];
+    // S-1 staircase: each tier steps right and down on the wide plate.
+    let steps = [(28, 26), (152, 76), (286, 126), (420, 176), (554, 226)];
 
-    for (x, y, pill, metric, desc) in tracks {
+    for (tier, (x, y)) in tiers.iter().zip(steps) {
+        let (pill, metric, desc) = (
+            escape_html(&tier.pill),
+            tier.metric.as_str(),
+            escape_html(&tier.desc),
+        );
         svg.push_str(&format!(
             "<rect x=\"{x}\" y=\"{y}\" width=\"198\" height=\"28\" rx=\"2\" fill=\"url(#pro-s1-grad)\" stroke=\"#14161A\" stroke-width=\"1\"/>\n"
         ));
@@ -2446,7 +2485,7 @@ fn render_s1_delegation_map_svg(data: &AtlasData) -> String {
             "<text x=\"{}\" y=\"{}\" font-family=\"var(--font-sans)\" font-size=\"12\" font-weight=\"700\" fill=\"#14161A\" stroke=\"#F8F7F3\" stroke-width=\"4\" paint-order=\"stroke\">{}</text>\n",
             lx + 12,
             y + 10,
-            escape_html(&metric)
+            escape_html(metric)
         ));
         svg.push_str(&format!(
             "<text x=\"{}\" y=\"{}\" font-family=\"var(--font-sans)\" font-size=\"10.5\" fill=\"#5D6470\" stroke=\"#F8F7F3\" stroke-width=\"3.5\" paint-order=\"stroke\">{desc}</text>\n",
@@ -2457,19 +2496,109 @@ fn render_s1_delegation_map_svg(data: &AtlasData) -> String {
 
     svg.push_str("<line x1=\"28\" y1=\"270\" x2=\"1090\" y2=\"270\" stroke=\"#14161A\" stroke-width=\"1\"/>\n");
     svg.push_str("<text x=\"28\" y=\"286\" font-family=\"var(--font-mono)\" font-size=\"10\" fill=\"#5D6470\">STATUTORY PRINCIPLE → DELEGATED RANGE → MUNICIPAL VALUES → LEAN 4.35 KERNEL PROOF</text>\n");
-    svg.push_str("</svg>\n</figure>\n");
+    svg.push_str("</svg>\n");
+    svg.push_str(&delegation_tiers_narrow_svg(&tiers));
+    svg.push_str("</figure>\n");
     svg
 }
 
+fn short_domain_label(slug: &str) -> &'static str {
+    match slug {
+        "tax" => "세무",
+        "customs" => "관세",
+        "building" => "건축",
+        "fire" => "소방",
+        "housing" => "주택",
+        "osh" => "산안",
+        "envfood" => "환경",
+        "local" => "자치",
+        _ => "기타",
+    }
+}
+
+/// PLATE 03 (lean.html): seven Lean libraries side by side — modules,
+/// theorems and forbidden-token hits on one shared library column.
+fn render_lean_library_plate(data: &AtlasData) -> Result<String, PlateError> {
+    let stats = lean_library_stats(&data.lean_modules);
+    if stats.is_empty() {
+        return Ok(String::new());
+    }
+    let panels = [
+        HBarPanel {
+            title: "MODULES · 모듈".to_string(),
+            color: "#2F6A71",
+        },
+        HBarPanel {
+            title: "THEOREMS · 정리".to_string(),
+            color: "#1A3D6B",
+        },
+        HBarPanel {
+            title: "FORBIDDEN · 금지 토큰".to_string(),
+            color: "#C9462D",
+        },
+    ];
+    let rows: Vec<HBarRow> = stats
+        .iter()
+        .map(|s| HBarRow {
+            label: s.library.clone(),
+            note: s.package.clone(),
+            values: vec![s.modules, s.theorems, s.forbidden],
+        })
+        .collect();
+    let aria = format!(
+        "Lean 라이브러리 {}개별 모듈 수, 정리 수, 금지 토큰 수 가로 막대 도표",
+        stats.len()
+    );
+    let wide = hbar_panels_svg("lean-libraries", &aria, &panels, &rows, PlateWidth::Wide)?;
+    let narrow = hbar_panels_svg("lean-libraries", &aria, &panels, &rows, PlateWidth::Narrow)?;
+    let modules: usize = stats.iter().map(|s| s.modules).sum();
+    let theorems: usize = stats.iter().map(|s| s.theorems).sum();
+    let forbidden: usize = stats.iter().map(|s| s.forbidden).sum();
+    Ok(plate_figure(
+        &format!(
+            "PLATE 03 · {}-LIBRARY LEAN 4.35 FORMALIZATION LEDGER",
+            stats.len()
+        ),
+        "pro-plate-lean",
+        "Lean 라이브러리별 모듈·정리 분포와 금지 토큰(sorry·admit·axiom 등) 검사 결과",
+        &[
+            (format_usize(stats.len()), "라이브러리"),
+            (format_usize(modules), "모듈"),
+            (format_usize(theorems), "정리"),
+            (format_usize(forbidden), "금지 토큰"),
+        ],
+        &[wide, narrow],
+    ))
+}
+
+/// PLATE 04 (candidates.html): Ref 2 stippled honesty ledger.
+fn render_candidate_honesty_plate(data: &AtlasData) -> String {
+    let counts = honesty_counts(&data.candidates);
+    plate_figure(
+        "PLATE 04 · REVIEW-LAYER HONESTY LEDGER",
+        "pro-plate-honesty",
+        "불일치 후보 전체 중 모델 표본 검수와 사람 확인을 같은 축척으로 분리한 점묘 막대",
+        &[
+            (format_usize(counts.total), "전체 후보"),
+            (format_usize(counts.model), "모델 표본 검수"),
+            (format_usize(counts.human), "사람 확인"),
+        ],
+        &[
+            honesty_ledger_svg(&counts, PlateWidth::Wide),
+            honesty_ledger_svg(&counts, PlateWidth::Narrow),
+        ],
+    )
+}
+
 /// Plate 02 (Ref 1 Swiss Multi-Panel Bar Chart): 8-Domain Distribution across Statutes, Chains, Lean Theorems.
-fn render_domain_bars_svg(data: &AtlasData) -> String {
+fn render_domain_bars_svg(data: &AtlasData) -> Result<String, PlateError> {
     if data.domains.is_empty() {
-        return String::new();
+        return Ok(String::new());
     }
     let mut svg = String::with_capacity(8_000);
     svg.push_str("<figure class=\"s1-plate\" aria-labelledby=\"pro-plate-bars\">\n");
     svg.push_str("<div class=\"s1-plate-head\"><div><span class=\"eyebrow\">PLATE 02 · 8-DOMAIN SWISS MULTI-PANEL LEDGER</span><figcaption id=\"pro-plate-bars\">8개 전문 분야별 수록 법령 · Lean 4.35 정리 · 불일치 후보 분포</figcaption></div></div>\n");
-    svg.push_str("<svg class=\"s1-svg\" viewBox=\"0 0 1120 356\" role=\"img\" aria-label=\"8개 분야별 법령, 위임 사슬, Lean 정리 다중 패널 막대 차트\">\n");
+    svg.push_str("<svg class=\"s1-svg s1-svg--wide\" viewBox=\"0 0 1120 356\" role=\"img\" aria-label=\"8개 분야별 법령, 위임 사슬, Lean 정리 다중 패널 막대 차트\">\n");
     svg.push_str("<rect x=\"0\" y=\"0\" width=\"1120\" height=\"356\" fill=\"#F4F3EF\"/>\n");
     svg.push_str(
         "<line x1=\"28\" y1=\"16\" x2=\"1092\" y2=\"16\" stroke=\"#22252A\" stroke-width=\"1\"/>\n",
@@ -2479,19 +2608,7 @@ fn render_domain_bars_svg(data: &AtlasData) -> String {
         "<line x1=\"28\" y1=\"42\" x2=\"1092\" y2=\"42\" stroke=\"#D2D0C8\" stroke-width=\"1\"/>\n",
     );
 
-    let short_lbl = |slug: &str| -> &'static str {
-        match slug {
-            "tax" => "세무",
-            "customs" => "관세",
-            "building" => "건축",
-            "fire" => "소방",
-            "housing" => "주택",
-            "osh" => "산안",
-            "envfood" => "환경",
-            "local" => "자치",
-            _ => "기타",
-        }
-    };
+    let short_lbl = short_domain_label;
 
     let stat_items: Vec<(&str, usize)> = data
         .domains
@@ -2548,7 +2665,8 @@ fn render_domain_bars_svg(data: &AtlasData) -> String {
             px + pw / 2.0
         ));
 
-        let max_v = items.iter().map(|(_, v)| *v).max().unwrap_or(1).max(1);
+        let raw_max = items.iter().map(|(_, v)| *v).max().unwrap_or(0);
+        let max_v = raw_max.max(1);
         let min_v = items.iter().map(|(_, v)| *v).min().unwrap_or(0);
         svg.push_str(&format!(
             "<line x1=\"{px:.1}\" y1=\"90\" x2=\"{:.1}\" y2=\"90\" stroke=\"#26282C\" stroke-width=\"1\"/>\n",
@@ -2557,7 +2675,7 @@ fn render_domain_bars_svg(data: &AtlasData) -> String {
         svg.push_str(&format!(
             "<text x=\"{:.1}\" y=\"109\" text-anchor=\"middle\" font-family=\"var(--font-mono)\" font-size=\"11\" font-weight=\"600\" fill=\"#14161A\">MAX {}  <tspan fill=\"{color}\">━━</tspan>  MIN {}</text>\n",
             px + pw / 2.0,
-            short_svg_num(max_v),
+            short_svg_num(raw_max),
             short_svg_num(min_v)
         ));
 
@@ -2619,8 +2737,41 @@ fn render_domain_bars_svg(data: &AtlasData) -> String {
         }
     }
     svg.push_str("<text x=\"28\" y=\"342\" font-family=\"var(--font-mono)\" font-size=\"10\" fill=\"#5D6470\">SOURCE: kr-delegation-atlas data/build.json · CANDIDATES ARE REVIEW QUEUES ONLY (HUMAN CHECK SEPARATED)</text>\n");
-    svg.push_str("</svg>\n</figure>\n");
-    svg
+    svg.push_str("</svg>\n");
+
+    // Phone variant: the same three measures as horizontal small multiples.
+    let narrow_panels = [
+        HBarPanel {
+            title: "STATUTES · 중앙 법령".to_string(),
+            color: "#2F6A71",
+        },
+        HBarPanel {
+            title: "LEAN 4 · 커널 정리".to_string(),
+            color: "#1A3D6B",
+        },
+        HBarPanel {
+            title: "CANDIDATES · 검토 후보".to_string(),
+            color: "#C9462D",
+        },
+    ];
+    let narrow_rows: Vec<HBarRow> = data
+        .domains
+        .iter()
+        .map(|d| HBarRow {
+            label: short_domain_label(&d.slug).to_string(),
+            note: String::new(),
+            values: vec![d.statute_count, d.lean_theorem_count, d.candidate_count],
+        })
+        .collect();
+    svg.push_str(&hbar_panels_svg(
+        "domain-ledger",
+        "8개 분야별 법령, Lean 정리, 검토 후보 가로 막대 도표 (세로 배치)",
+        &narrow_panels,
+        &narrow_rows,
+        PlateWidth::Narrow,
+    )?);
+    svg.push_str("</figure>\n");
+    Ok(svg)
 }
 
 fn render_agent_manifest_json(data: &AtlasData) -> String {

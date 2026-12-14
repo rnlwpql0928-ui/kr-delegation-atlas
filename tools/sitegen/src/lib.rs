@@ -6,6 +6,7 @@ pub mod ids;
 pub mod ingest;
 pub mod json;
 pub mod model;
+pub mod plates;
 pub mod render;
 pub mod sha256;
 
@@ -42,7 +43,7 @@ pub fn build_site(root: &Path, out_dir: &Path) -> Result<BuildReceipt, String> {
     let mut data = ingest::ingest_repo(root)?;
     data.tracked_source_refs_verified = sha_report.verified_tracked_refs;
     data.untracked_upstream_refs_recorded = sha_report.untracked_upstream_refs;
-    let files = render::render_all_files(&data);
+    let files = render::render_all_files(&data).map_err(|e| format!("plate render failed: {e}"))?;
     if let Err(errs) = verify_generated_files(&files) {
         return Err(format!(
             "generated site failed internal gates:\n{}",
@@ -102,7 +103,7 @@ pub fn check_site(root: &Path, out_dir: &Path) -> Result<BuildReceipt, String> {
     let mut data = ingest::ingest_repo(root)?;
     data.tracked_source_refs_verified = sha_report.verified_tracked_refs;
     data.untracked_upstream_refs_recorded = sha_report.untracked_upstream_refs;
-    let files = render::render_all_files(&data);
+    let files = render::render_all_files(&data).map_err(|e| format!("plate render failed: {e}"))?;
     if let Err(errs) = verify_generated_files(&files) {
         return Err(format!(
             "generated site failed internal gates:\n{}",

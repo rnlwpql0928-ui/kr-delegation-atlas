@@ -171,7 +171,7 @@ pub fn render_page(shell: &PageShell<'_>, data: &AtlasData) -> String {
 <a class=\"skip-link\" href=\"#main\">본문으로 건너뛰기</a>\n\
 <header class=\"site-header\">\n\
 <div class=\"header-inner\">\n\
-<a class=\"site-title\" href=\"{p}index.html\"><span class=\"brand-mark\" aria-hidden=\"true\"></span><span>{site_name}</span><span class=\"brand-ver\">2.0</span></a>\n\
+<a class=\"site-title\" href=\"{p}index.html\"><svg class=\"brand-mark\" width=\"14\" height=\"14\" viewBox=\"0 0 14 14\" aria-hidden=\"true\" focusable=\"false\"><rect x=\"4\" y=\"4\" width=\"10\" height=\"10\" fill=\"#1A3D6B\"/><rect x=\"0\" y=\"0\" width=\"10\" height=\"10\" fill=\"#2F6A71\"/></svg><span>{site_name}</span><span class=\"brand-ver\">2.0</span></a>\n\
 <nav class=\"site-nav\" aria-label=\"주 메뉴\">{nav_links}</nav>\n\
 </div>\n\
 <nav class=\"domain-strip\" aria-label=\"8개 분야 빠른 이동\"><div class=\"domain-strip-inner\"><span class=\"domain-strip-label\">DOMAINS</span>{domain_links}</div></nav>\n\

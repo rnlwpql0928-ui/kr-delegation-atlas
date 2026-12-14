@@ -73,13 +73,8 @@ code, pre, kbd { font-family: var(--font-mono); font-size: var(--fs-2); }
   font-size: var(--fs-4); font-weight: var(--fw-bold); letter-spacing: -0.02em;
   white-space: nowrap;
 }
-.brand-mark {
-  width: 10px; height: 10px;
-  background: var(--c-range);
-  box-shadow: 4px 4px 0 var(--c-accent);
-  display: inline-block;
-  margin-right: var(--sp-1);
-}
+/* 브랜드 표식은 14px SVG: 잉크가 헤더 글줄(--page-pad)에서 시작한다. */
+.brand-mark { flex: none; display: block; margin-right: 2px; }
 .brand-ver {
   padding: 1px 6px;
   border: var(--st-1) solid var(--c-line-strong);
@@ -91,25 +86,30 @@ code, pre, kbd { font-family: var(--font-mono); font-size: var(--fs-2); }
   display: flex; align-items: center; gap: var(--sp-1);
   overflow-x: auto; max-width: 100%;
 }
+/* 모든 메뉴 항목은 같은 1px 투명 테두리 상자: 활성 밑줄은 inset 그림자라
+   글자 중심을 밀지 않는다(헤더 한 줄 중심선 유지). */
 .site-nav a {
   padding: 5px 10px;
   color: var(--c-ink-2); text-decoration: none;
+  border: var(--st-1) solid transparent;
   border-radius: var(--r-2);
-  font-size: var(--fs-2); font-weight: var(--fw-med);
+  font-size: var(--fs-2); font-weight: var(--fw-med); line-height: 20px;
   white-space: nowrap;
-  border-bottom: 2px solid transparent;
 }
 .site-nav a:hover { background: var(--c-surface-2); color: var(--c-ink); }
 .site-nav a[aria-current="page"] {
   background: var(--c-accent-soft);
   color: var(--c-accent);
   font-weight: var(--fw-bold);
-  border-bottom-color: var(--c-accent);
+  box-shadow: inset 0 -2px 0 var(--c-accent);
   border-bottom-left-radius: 0; border-bottom-right-radius: 0;
+}
+.site-nav a[aria-current="page"]:focus-visible {
+  box-shadow: inset 0 -2px 0 var(--c-accent), var(--focus-ring);
 }
 .site-nav a.nav-ext {
   font-family: var(--font-mono); font-size: var(--fs-1);
-  color: var(--c-ink-3); border: var(--st-1) solid var(--c-line);
+  color: var(--c-ink-3); border-color: var(--c-line);
 }
 .site-nav a.nav-ext:hover { color: var(--c-accent); border-color: var(--c-accent); background: var(--c-surface); }
 
@@ -204,6 +204,11 @@ main { display: block; }
 .s1-plate-kpis { display: flex; flex-wrap: wrap; gap: var(--sp-3); font-size: var(--fs-1); color: var(--c-ink-2); }
 .s1-plate-kpis strong { color: var(--c-accent); font-size: var(--fs-3); margin-right: 2px; }
 .s1-svg { display: block; width: 100%; height: auto; }
+.s1-svg .pm { font-family: var(--font-mono); }
+.s1-svg .ps { font-family: var(--font-sans); }
+/* 도표는 넓은 판(1120)과 좁은 판(360)을 함께 싣고 하나만 보인다:
+   휴대폰에서 1120 판을 390px로 줄여 4px 글자가 되는 일을 막는다. */
+.s1-svg--narrow { display: none; }
 
 /* ---------- 배지·버튼 ---------- */
 .badge {
@@ -287,16 +292,35 @@ main { display: block; }
 .summary dd { order: 1; margin: 0; font-family: var(--font-display); font-size: var(--fs-5); font-weight: var(--fw-bold); font-variant-numeric: tabular-nums; line-height: var(--lh-tight); }
 
 /* ---------- 제어 막대 ---------- */
+/* 제어 막대: 이름 열 | 단추 열 | 상태 열 3단 격자. 이름·안내·범례는 한 글줄
+   (패널 안쪽 --sp-4 + 1px), 단추 상자는 둘째 열의 상자줄 하나에 선다. */
 .controls-panel {
-  display: flex; flex-direction: column; gap: var(--sp-3);
-  padding: var(--sp-4);
+  display: flex; flex-direction: column; gap: var(--sp-2);
+  padding: var(--sp-3) var(--sp-4);
   background: var(--c-surface);
   border: var(--st-1) solid var(--c-line);
   border-radius: var(--r-2);
 }
-.control-row { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2); }
-.control-label { font-family: var(--font-mono); font-size: var(--fs-1); font-weight: 600; color: var(--c-ink-2); min-width: 132px; }
+.control-row {
+  display: grid; grid-template-columns: 72px minmax(0, 1fr) auto;
+  align-items: start; gap: var(--sp-2) var(--sp-3);
+}
+.control-label {
+  font-family: var(--font-mono); font-size: var(--fs-1); font-weight: 600; color: var(--c-ink-2);
+  line-height: 20px; padding-top: 6px; white-space: nowrap;
+}
+.control-status { justify-self: end; font-size: var(--fs-1); line-height: 20px; padding-top: 6px; white-space: nowrap; }
 .filter-group { display: flex; flex-wrap: wrap; gap: var(--sp-1); }
+.controls-panel .btn { line-height: 20px; }
+.legend-details { font-size: var(--fs-1); color: var(--c-ink-2); }
+.legend-details > summary {
+  cursor: pointer; list-style: none;
+  font-family: var(--font-mono); font-size: var(--fs-0); letter-spacing: 0.04em; color: var(--c-ink-3);
+}
+.legend-details > summary::-webkit-details-marker { display: none; }
+.legend-details > summary::before { content: "+ "; }
+.legend-details[open] > summary::before { content: "− "; }
+.legend-details[open] > summary { margin-bottom: var(--sp-2); }
 
 .exam-banner {
   padding: var(--sp-3);
@@ -307,9 +331,10 @@ main { display: block; }
   color: var(--c-ink); font-size: var(--fs-2);
   display: flex; flex-direction: column; gap: var(--sp-1);
 }
+/* 꺼진 상태는 상자 없이 한 줄 안내만 남긴다(빼고 나서 더하기). */
 .exam-banner[data-active="false"] {
-  border-color: var(--c-line); border-left-color: var(--c-exam);
-  background: var(--c-surface-sunk);
+  padding: 0; border: 0; background: none;
+  color: var(--c-ink-3); font-size: var(--fs-1);
 }
 .exam-banner-head { display: flex; flex-wrap: wrap; align-items: center; gap: var(--sp-2); }
 .exam-limit { color: var(--c-exam); font-weight: var(--fw-bold); }
@@ -337,11 +362,12 @@ main { display: block; }
   border-top: 2px solid var(--c-ink);
   border-radius: var(--r-2);
 }
-.domain-card-head { display: flex; align-items: baseline; justify-content: space-between; gap: var(--sp-2); }
-.domain-card-stats { display: flex; flex-wrap: wrap; gap: var(--sp-1) var(--sp-3); font-size: var(--fs-1); color: var(--c-ink-2); margin: 0; }
-.domain-card-stats div { display: inline-flex; gap: var(--sp-1); }
+.domain-card-head { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-2); }
+/* 분야 카드 수치: 이름 왼쪽 · 값 오른쪽 장부 행. 8장 카드가 같은 두 줄을 공유한다. */
+.domain-card-stats { display: flex; flex-direction: column; font-size: var(--fs-1); color: var(--c-ink-2); margin: 0; border-top: var(--st-1) solid var(--c-line); }
+.domain-card-stats div { display: flex; justify-content: space-between; gap: var(--sp-2); padding: 3px 0; border-bottom: var(--st-1) solid var(--c-line); }
 .domain-card-stats dt { color: var(--c-ink-3); }
-.domain-card-stats dd { margin: 0; font-weight: var(--fw-bold); font-variant-numeric: tabular-nums; }
+.domain-card-stats dd { margin: 0; font-weight: var(--fw-bold); font-variant-numeric: tabular-nums; text-align: right; }
 .domain-card-exams { font-size: var(--fs-1); color: var(--c-ink-2); }
 
 /* ---------- 2D 고정 열 지도 (2층) ---------- */
@@ -360,9 +386,10 @@ main { display: block; }
 .col { width: var(--col-w); display: flex; flex-direction: column; gap: var(--sp-3); }
 .col--outside { width: var(--col-w-stub); padding-left: var(--sp-3); border-left: var(--st-2) dashed var(--c-line-strong); }
 .col--empty { width: var(--col-w-empty); }
+/* 열 머리 글자는 카드 글줄(--sp-3 + 1px 테두리)에 맞춘다. */
 .col-head {
   position: sticky; top: 0; z-index: 3;
-  padding: var(--sp-2) 0;
+  padding: var(--sp-2) var(--sp-3);
   background: var(--c-bg);
   border-bottom: var(--st-2) solid var(--c-ink);
   font-size: var(--fs-4);
@@ -387,19 +414,30 @@ main { display: block; }
 .card-sum { display: flex; flex-direction: column; gap: var(--sp-1); padding: var(--sp-3); cursor: pointer; list-style: none; border-radius: var(--r-2); }
 .card-sum::-webkit-details-marker { display: none; }
 .card-sum:hover { background: var(--c-surface-sunk); }
-.card-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: var(--sp-1) var(--sp-2); }
+.card-top { display: flex; justify-content: space-between; align-items: flex-start; gap: var(--sp-2); }
 .card-name { font-weight: var(--fw-bold); line-height: var(--lh-tight); font-size: var(--fs-3); word-break: keep-all; min-width: 0; }
+/* 접힌 카드 표식: 가상 요소라 글줄 계산에 끼지 않는다. */
+.card-sum .card-top::after { content: "+"; flex: none; font-family: var(--font-mono); font-size: var(--fs-2); line-height: var(--lh-tight); color: var(--c-ink-3); }
+.card[open] > .card-sum .card-top::after { content: "−"; color: var(--c-accent); }
 .card-badges { display: flex; flex-wrap: wrap; gap: var(--sp-1); }
 .card .badge { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
-.card-facts { display: flex; flex-wrap: wrap; gap: 0 var(--sp-3); margin: 0; color: var(--c-ink-2); font-size: var(--fs-1); }
-.card-facts > div { display: inline-flex; gap: var(--sp-1); }
-.card-facts dt { color: var(--c-ink-3); }
-.card-facts dd { margin: 0; font-variant-numeric: tabular-nums; }
+/* 카드 사실 4칸 격자: 시행·조·별표·사슬이 열마다 같은 x에서 시작한다. */
+.card-facts {
+  display: grid; grid-template-columns: 1.8fr 1fr 1fr 1fr; gap: 0 var(--sp-2);
+  margin: 0; padding-top: var(--sp-1);
+  border-top: var(--st-1) solid var(--c-line);
+  color: var(--c-ink-2); font-size: var(--fs-1);
+}
+.card-facts > div { display: flex; flex-direction: column; min-width: 0; }
+.card-facts dt { color: var(--c-ink-3); font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.04em; }
+.card-facts dd { margin: 0; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .card-body { padding: var(--sp-2) var(--sp-3) var(--sp-3); display: flex; flex-direction: column; gap: var(--sp-2); border-top: var(--st-1) solid var(--c-line); }
 
-.stop-list { display: flex; flex-wrap: wrap; gap: var(--sp-1); }
+/* 조문 정류장: 한 줄에 하나, 카드 상자줄 양끝을 채우는 목록. */
+.stop-list { display: grid; grid-template-columns: minmax(0, 1fr); gap: var(--sp-1); }
 .stop-btn {
-  display: inline-flex; align-items: center; gap: var(--sp-1);
+  display: flex; align-items: center; gap: var(--sp-1);
+  width: 100%; text-align: left;
   padding: var(--sp-1) var(--sp-2);
   border: var(--st-1) solid var(--c-line-strong);
   border-radius: var(--r-1);
@@ -412,6 +450,8 @@ main { display: block; }
 .stop-btn[data-selected="true"] { background: var(--c-ink); color: var(--c-surface); border-color: var(--c-ink); }
 
 .byeol-sub { padding: var(--sp-1) var(--sp-2); background: var(--c-surface-2); border-left: var(--st-3) solid var(--c-range); border-radius: var(--r-1); font-size: var(--fs-1); color: var(--c-ink-2); }
+.stub-limit { font-size: var(--fs-1); color: var(--c-ink-2); line-height: 1.5; }
+.stub-limit-key { color: var(--c-exam); font-weight: var(--fw-bold); }
 .col-more-note { padding: var(--sp-2) var(--sp-3); background: var(--c-surface-2); border: var(--st-1) dashed var(--c-line-strong); border-radius: var(--r-2); font-size: var(--fs-2); color: var(--c-ink-2); }
 
 /* ---------- 3층 조문·숫자 사슬 띠 & 4층 Lean 증명 ---------- */
@@ -463,13 +503,15 @@ main { display: block; }
 .strip-marker--in { color: var(--c-range); }
 .strip-marker--out { color: var(--c-review); font-weight: var(--fw-bold); }
 .strip-marker--unverified { color: var(--c-unverified); }
+/* 자치단체 수치 단추: 같은 폭 칸의 격자라 줄 끝이 띠 상자 오른쪽 선에 닿는다. */
 .strip-dots, .dot-pills {
-  display: flex; flex-wrap: wrap; align-items: center; gap: 5px;
+  display: grid; grid-template-columns: repeat(auto-fill, minmax(176px, 1fr)); align-items: center; gap: 4px;
   padding-top: var(--sp-1);
   max-height: 120px; overflow-y: auto;
 }
 .dot-btn {
-  display: inline-flex; align-items: center; gap: 4px;
+  display: flex; align-items: center; gap: 4px;
+  min-width: 0; text-align: left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
   padding: 2px 8px;
   border: var(--st-1) solid var(--c-line-strong);
   border-radius: var(--r-1);
@@ -503,8 +545,16 @@ main { display: block; }
 }
 .cand-card[hidden] { display: none; }
 .cand-head { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; min-width: 0; }
-.cand-head .badge { white-space: normal; overflow-wrap: anywhere; word-break: break-word; text-align: left; }
-.cand-meta { display: flex; flex-wrap: wrap; gap: var(--sp-1) var(--sp-4); font-size: var(--fs-1); color: var(--c-ink-2); min-width: 0; }
+.cand-head .badge { min-width: 0; white-space: normal; overflow-wrap: anywhere; word-break: break-all; text-align: left; }
+/* 후보 메타: 이름(위)·값(아래) 칸 격자. 노드 ID 칸이 남은 폭을 모두 쓴다. */
+.cand-meta {
+  display: grid; grid-template-columns: repeat(4, max-content) minmax(0, 1fr);
+  gap: var(--sp-1) var(--sp-5); margin: 0;
+  font-size: var(--fs-1); color: var(--c-ink-2); min-width: 0;
+}
+.cand-meta > div { display: flex; flex-direction: column; min-width: 0; }
+.cand-meta dt { color: var(--c-ink-3); font-family: var(--font-mono); font-size: 10px; letter-spacing: 0.04em; }
+.cand-meta dd { margin: 0; min-width: 0; }
 .cand-meta code { overflow-wrap: anywhere; word-break: break-all; }
 
 .table-wrap { overflow-x: auto; max-width: 100%; border: var(--st-1) solid var(--c-line); border-radius: var(--r-2); background: var(--c-surface); }
@@ -512,23 +562,61 @@ main { display: block; }
 .table th, .table td { padding: var(--sp-2) var(--sp-3); border-bottom: var(--st-1) solid var(--c-line); text-align: left; vertical-align: top; }
 .table th { color: var(--c-ink-2); font-weight: var(--fw-bold); background: var(--c-surface-2); font-size: var(--fs-1); }
 .table td.num, .table th.num { text-align: right; font-variant-numeric: tabular-nums; }
+/* 식별자(사슬 ID·노드 ID·Lean 모듈·SHA)는 한 줄: 표가 한 줄 장부로 읽히고,
+   좁은 화면에서는 .table-wrap 안에서만 가로로 밀린다. */
+.table code.code-id { white-space: nowrap; }
 
 .code-block { margin: 0; padding: var(--sp-3); background: var(--c-surface-sunk); border: var(--st-1) solid var(--c-line); border-radius: var(--r-2); font-family: var(--font-mono); font-size: var(--fs-1); overflow-x: auto; white-space: pre-wrap; word-break: break-word; }
 .section-block { display: flex; flex-direction: column; gap: var(--sp-3); min-width: 0; }
-.section-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: var(--sp-2); border-bottom: var(--st-1) solid var(--c-line); padding-bottom: var(--sp-2); }
+.section-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--sp-2); border-bottom: var(--st-1) solid var(--c-line); padding-bottom: var(--sp-2); }
 .kv { display: grid; grid-template-columns: max-content 1fr; gap: var(--sp-1) var(--sp-4); margin: 0; font-size: var(--fs-2); }
 .kv dt { color: var(--c-ink-3); }
 .kv dd { margin: 0; }
 .inline-list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--sp-1); }
 .stub-link { font-size: var(--fs-1); color: var(--c-accent); text-decoration: underline; word-break: keep-all; }
-.public-law-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: var(--sp-3); }
-.public-law-card { padding: var(--sp-3); display: flex; flex-direction: column; gap: var(--sp-2); }
+/* 부동산공법 6/6: 수록 4법은 실선 장부 카드, 미수록 2법은 청사진 점선 카드.
+   데스크톱에서 여섯 칸이 한 줄 띠로 선다. */
+.public-law-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: var(--sp-3); }
+@media (min-width: 1240px) { .public-law-grid { grid-template-columns: repeat(6, minmax(0, 1fr)); } }
+.public-law-card {
+  padding: var(--sp-3); display: flex; flex-direction: column; gap: var(--sp-2);
+  border-top: var(--st-4) solid var(--c-range);
+}
+.public-law-card.card--stub {
+  padding: var(--sp-3);
+  border: var(--st-2) dashed var(--c-accent-2);
+  background-color: #f5f8fb;
+  background-image:
+    linear-gradient(rgba(59, 113, 168, 0.09) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(59, 113, 168, 0.09) 1px, transparent 1px);
+  background-size: 12px 12px;
+}
+.plaw-head { display: flex; align-items: center; justify-content: space-between; gap: var(--sp-2); }
+.plaw-no { font-family: var(--font-mono); font-size: var(--fs-5); font-weight: 600; line-height: 1; color: var(--c-ink); font-variant-numeric: tabular-nums; }
+.card--stub .plaw-no { color: var(--c-accent-2); }
+.public-law-card .card-name { font-size: var(--fs-4); }
+.public-law-card > .stub-link, .plaw-src { margin-top: auto; font-size: var(--fs-1); }
 
 @media (max-width: 720px) {
   .header-inner { flex-direction: column; align-items: flex-start; gap: var(--sp-2); }
-  .control-label { min-width: 0; width: 100%; }
+  /* 가로로 밀리는 메뉴는 오른쪽 끝을 흐려 더 있음을 알린다. */
+  .site-nav, .domain-strip-inner {
+    -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent);
+    mask-image: linear-gradient(to right, #000 calc(100% - 28px), transparent);
+    padding-right: 28px;
+  }
+  .site-nav { width: 100%; }
+  .control-row { grid-template-columns: minmax(0, 1fr); gap: var(--sp-1); }
+  .control-label, .control-status { padding-top: 0; }
+  .control-status { justify-self: start; }
   .kv { grid-template-columns: 1fr; }
   .summary { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .summary dd { font-size: var(--fs-4); }
   .cand-card { padding: var(--sp-3); }
+  .cand-meta { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--sp-1) var(--sp-3); }
+  .cand-meta-wide { grid-column: 1 / -1; }
+  .s1-svg--wide { display: none; }
+  .s1-svg--narrow { display: block; }
+  .s1-plate-head { padding: var(--sp-3); }
+  .s1-plate-kpis { gap: var(--sp-1) var(--sp-3); }
 }

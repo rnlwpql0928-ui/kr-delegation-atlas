@@ -1128,9 +1128,9 @@
       "sha256": "e760e78da8e5c5cf14c62280e10d7b27afe9b9f4bb84b0114d7478943959c1ad"
     },
     {
-      "bytes": 26865,
+      "bytes": 32483,
       "path": "assets/components.css",
-      "sha256": "c4efde6fb8423c1ae6dc5a4fa1bba0f8ea43c657043e64e837f8bc509f5b2505"
+      "sha256": "b29d27d6a30d8133de2f084a46d9d1c6b82b50810aeae33b18c432c7ee4b0bf3"
     },
     {
       "bytes": 3312,
@@ -1138,14 +1138,14 @@
       "sha256": "b63c474d6160be5a8a98ca9c0ecb1fe52c1f12219ba283820c05b7efbb6cc511"
     },
     {
-      "bytes": 268214,
+      "bytes": 290997,
       "path": "candidates.html",
-      "sha256": "7a34329d64e8ff8e8b005bcdc5f9c97a8533c821de9ae1c05029bd499c9b0514"
+      "sha256": "e3f3e70677875ec3b2b196b7a47f737d80fe78f8aa6a30c41140bab7185cf76e"
     },
     {
-      "bytes": 254970,
+      "bytes": 258503,
       "path": "chains.html",
-      "sha256": "bcf644a87cc985f167be6a0461a84ad3cb74effaf95e4ad07bd36f2da0b96f53"
+      "sha256": "a558edebb4392caf0a531c606fbf9bd3ebf6c70d28b9b98397f4f7d3ead47286"
     },
     {
       "bytes": 1658930,
@@ -1153,54 +1153,54 @@
       "sha256": "52bc0c3f9c4be1a51caa1a90103a3c301b08be6df640178e42a56c6a46616634"
     },
     {
-      "bytes": 113212,
+      "bytes": 114200,
       "path": "domains/building/index.html",
-      "sha256": "a16966131b6ad2548158bb31cfe1da89e27fde32e672629c00f8fc09da6e76f9"
+      "sha256": "40441789557ed90321e4946f07b341fe63fe54da8a699d583afd6798bdfbf16d"
     },
     {
-      "bytes": 117479,
+      "bytes": 120337,
       "path": "domains/customs/index.html",
-      "sha256": "99b167f6ce9ef78b1b371e8f27451d024730d5b2cccf80cd013ee581d324144c"
+      "sha256": "801eeeb8651b3a9843218faadb3248236603e275012a1bc35c9ce5184af3d819"
     },
     {
-      "bytes": 114399,
+      "bytes": 116579,
       "path": "domains/envfood/index.html",
-      "sha256": "6ec3e3736a41fd826b9c501e794a6534c0ace503daf7ecf858d58b25f5b530d2"
+      "sha256": "48327bebe6c4aa930413ca0003b4299e8b69670141b141468ba9c3fa137ae667"
     },
     {
-      "bytes": 127546,
+      "bytes": 130263,
       "path": "domains/fire/index.html",
-      "sha256": "f821ca2cb16ccd99e671d969f9ba9f88e671b8140400f42ba69ba313293302d7"
+      "sha256": "83bf1a25370ddbf7abe92bac5786746c919edab8ed800d619d39226f875df954"
     },
     {
-      "bytes": 200414,
+      "bytes": 205172,
       "path": "domains/housing/index.html",
-      "sha256": "bc23c1a69d2fdaec2ba2ea3a941736299ce43c950b4c62192194b6b6c75d6217"
+      "sha256": "8bdc058467176ae587de03bca16b15852409bd096b06fe05ce59ea4467ede5f3"
     },
     {
-      "bytes": 206310,
+      "bytes": 213239,
       "path": "domains/local/index.html",
-      "sha256": "8dbf00bc324abca6d82afb425cc43c126c42ad1c902ca2e1e3a5cb3713f9b24c"
+      "sha256": "3b211c2335b5c41a7dd4d6b772ee555150da8b2c29b3ba4be68115b8484816d5"
     },
     {
-      "bytes": 81713,
+      "bytes": 82498,
       "path": "domains/osh/index.html",
-      "sha256": "873c8ec1f3dc3fdf36641463a6e15705071f2f1a7f6f17e033691b93b705f110"
+      "sha256": "dbb6355c12f000d8f64380f21c189103fe1c055c6b42241bc2dbdb5989c75fd3"
     },
     {
-      "bytes": 242563,
+      "bytes": 248591,
       "path": "domains/tax/index.html",
-      "sha256": "7c2ac1f22bac1b899e774e424c2365f65b1b8ba559e12efef463dcddf14fe15d"
+      "sha256": "d94b225b0689ee3a7182e7e000aa93d8982b0489a54926b94cd4fdcfcbc673c2"
     },
     {
-      "bytes": 227884,
+      "bytes": 242164,
       "path": "index.html",
-      "sha256": "302a75c0ec06ce50b33a8822003f0af2b4a66696ae200333c36808266448f9bd"
+      "sha256": "ea1f44e9115847ba27624d7a192772ede08b0ed56ed1fc51efafed370a33fb5e"
     },
     {
-      "bytes": 178880,
+      "bytes": 260757,
       "path": "lean.html",
-      "sha256": "da462b104cc68e60c87e7d32add99ef39566614d95095c64c920f9259e0feef0"
+      "sha256": "57ce3456c3387210f44b2a6e840c3658ea55c63a84fcd539b4a6e44a8ddb00ab"
     },
     {
       "bytes": 29089,
