@@ -7,17 +7,27 @@
 <meta name="description" content="건축 분야 법령 15건, 위임 사슬 293건, 불일치 후보 4건(사람 확인 0건), Lean 정리 140건의 2D 학습 지도입니다.">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <link rel="icon" href="data:,">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
 <link rel="stylesheet" href="../../assets/tokens.css">
 <link rel="stylesheet" href="../../assets/components.css">
 <link rel="describedby" type="text/markdown" href="../../llms.txt">
+<link rel="alternate" type="text/markdown" title="Full AI Agent Index" href="../../llms-full.txt">
+<link rel="alternate" type="application/json" title="Agent API Manifest" href="../../api/v1/manifest.json">
 </head>
 <body data-page="domain" data-map-json="../../data/map.json">
 <a class="skip-link" href="#main">본문으로 건너뛰기</a>
 <header class="site-header">
-<a class="site-title" href="../../index.html">kr-delegation-atlas 법령 학습 지도</a>
-<nav class="site-nav" aria-label="주 메뉴"><a href="../../index.html">2D 학습 지도</a><a href="../../chains.html">숫자 사슬 띠</a><a href="../../candidates.html">불일치 후보</a><a href="../../lean.html">Lean 증명</a><a href="../../domains/tax/index.html">세무</a><a href="../../domains/customs/index.html">관세</a><a href="../../domains/building/index.html" aria-current="page">건축</a><a href="../../domains/fire/index.html">소방</a><a href="../../domains/housing/index.html">주택·부동산</a><a href="../../domains/osh/index.html">산업안전</a><a href="../../domains/envfood/index.html">환경·식품·중대재해</a><a href="../../domains/local/index.html">기초 · 자치법규</a></nav>
+<div class="header-inner">
+<a class="site-title" href="../../index.html"><span class="brand-mark" aria-hidden="true"></span><span>kr-delegation-atlas 법령 학습 지도</span><span class="brand-ver">2.0</span></a>
+<nav class="site-nav" aria-label="주 메뉴"><a href="../../index.html">2D 학습 지도</a><a href="../../chains.html">숫자 사슬 띠</a><a href="../../candidates.html">불일치 후보</a><a href="../../lean.html">Lean 증명</a><a class="nav-ext" href="../../api/v1/manifest.json">Agent API</a><a class="nav-ext" href="https://rnlwpql0928-ui.github.io/kr-law-atlas/" target="_blank" rel="noopener">통합 법령 지도 ↗</a></nav>
+</div>
+<nav class="domain-strip" aria-label="8개 분야 빠른 이동"><div class="domain-strip-inner"><span class="domain-strip-label">DOMAINS</span><a href="../../domains/tax/index.html">세무</a><a href="../../domains/customs/index.html">관세</a><a href="../../domains/building/index.html" aria-current="page">건축</a><a href="../../domains/fire/index.html">소방</a><a href="../../domains/housing/index.html">주택·부동산</a><a href="../../domains/osh/index.html">산업안전</a><a href="../../domains/envfood/index.html">환경·식품·중대재해</a><a href="../../domains/local/index.html">기초 · 자치법규</a></div></nav>
 </header>
-<p class="notice">학습·참고용 실험이며 법률 자문이 아닙니다 · 효력은 관보와 국가법령정보센터 원문에 따릅니다 · 이 화면은 조문·경로·근거와 불일치 후보만 표시합니다 · 출처: 국가법령정보센터 · 큐넷</p>
+<p class="notice"><span class="notice-inner">학습·참고용 실험이며 법률 자문이 아닙니다 · 효력은 관보와 국가법령정보센터 원문에 따릅니다 · 이 화면은 조문·경로·근거와 불일치 후보만 표시합니다 · 출처: 국가법령정보센터 · 큐넷</span></p>
 <main id="main" class="page">
 <nav class="crumbs" aria-label="현재 위치"><a href="../../index.html">2D 학습 지도</a><span aria-hidden="true">/</span><span>건축</span></nav>
 <header class="page-head">
@@ -992,12 +1002,18 @@ LawProLocal.Gen.Range.C_001814_9_2.inside_p9_ok</pre>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"#site","@type":"WebSite","description":"상위법 숫자 범위와 전국 지자체 조례 수치(우선 수집 1,466 / 계획 3,499건 기준)의 Lean 4 커널 증명 대조, 별표 결정표 실행화, 국가자격 시험 범위 연계 2D 학습 지도입니다.","name":"kr-delegation-atlas 법령 학습 지도"},{"@id":"#dataset","@type":"Dataset","description":"상위법 숫자 범위와 전국 지자체 조례 수치(우선 수집 1,466 / 계획 3,499건 기준)의 Lean 4 커널 증명 대조, 별표 결정표 실행화, 국가자격 시험 범위 연계 2D 학습 지도입니다.","isPartOf":{"@id":"#site"},"license":"https://creativecommons.org/publicdomain/zero/1.0/","name":"kr-delegation-atlas 법령 학습 지도"},{"@id":"#code","@type":"SoftwareSourceCode","isPartOf":{"@id":"#site"},"license":"https://opensource.org/license/mit","name":"kr-delegation-atlas","programmingLanguage":"Rust"},{"@id":"#page","@type":"WebPage","about":{"@id":"#dataset"},"description":"건축 분야 법령 15건, 위임 사슬 293건, 불일치 후보 4건(사람 확인 0건), Lean 정리 140건의 2D 학습 지도입니다.","isPartOf":{"@id":"#site"},"name":"건축 학습 지도 · kr-delegation-atlas"}]}</script>
 </main>
 <footer class="site-footer">
+<div class="footer-inner">
 <span>kr-delegation-atlas 법령 학습 지도</span>
 <span>상위법 숫자 범위와 전국 지자체 조례 수치(우선 수집 1,466 / 계획 3,499건 기준)의 Lean 4 커널 증명 대조, 별표 결정표 실행화, 국가자격 시험 범위 연계 2D 학습 지도입니다.</span>
 <span>출처 <a href="https://www.law.go.kr">국가법령정보센터</a> · <a href="https://www.q-net.or.kr">큐넷</a></span>
 <span>자료·증명·문서 <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> · Rust 코드 <a href="https://opensource.org/license/mit">MIT</a></span>
 <a href="../../llms.txt">llms.txt</a>
+<a href="../../llms-full.txt">llms-full.txt</a>
+<a href="../../openapi.json">openapi.json</a>
+<a href="../../.well-known/agent-card.json">agent-card</a>
+<a href="../../api/v1/manifest.json">manifest.json</a>
 <a href="../../data/build.json">build.json</a>
+</div>
 </footer>
 <script defer src="../../assets/app.js"></script>
 </body>

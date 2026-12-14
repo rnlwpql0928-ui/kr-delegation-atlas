@@ -28,7 +28,29 @@ pub fn render_all_files(data: &AtlasData) -> BTreeMap<String, String> {
     files.insert(".nojekyll".to_string(), String::new());
     files.insert("robots.txt".to_string(), render_robots_txt());
     files.insert("llms.txt".to_string(), render_llms_txt(data));
+    files.insert("llms-full.txt".to_string(), render_llms_full_txt(data));
     files.insert("data/map.json".to_string(), render_map_json(data));
+    files.insert(
+        "api/v1/manifest.json".to_string(),
+        render_agent_manifest_json(data),
+    );
+    files.insert(
+        "api/v1/search-index.json".to_string(),
+        render_agent_search_index_json(data),
+    );
+    files.insert(
+        "api/v1/graph.json".to_string(),
+        render_agent_graph_json(data),
+    );
+    files.insert(
+        "api/v1/faults.json".to_string(),
+        render_agent_faults_json(data),
+    );
+    files.insert("openapi.json".to_string(), render_openapi_json());
+    files.insert(
+        ".well-known/agent-card.json".to_string(),
+        render_agent_card_json(),
+    );
 
     files.insert("index.html".to_string(), render_index_html(data));
     files.insert("chains.html".to_string(), render_chains_html(data));
@@ -269,6 +291,16 @@ fn render_llms_txt(data: &AtlasData) -> String {
         }
     }
 
+    out.push_str("\n## AI Agent Discovery API\n\n");
+    out.push_str("- [Agent Manifest JSON](api/v1/manifest.json)\n");
+    out.push_str("- [Unified Search Index JSON](api/v1/search-index.json)\n");
+    out.push_str("- [5-Tier Delegation Graph JSON](api/v1/graph.json)\n");
+    out.push_str("- [Lean & Candidate Audit JSON](api/v1/faults.json)\n");
+    out.push_str("- [OpenAPI 3.1 Spec](openapi.json)\n");
+    out.push_str("- [A2A Agent Card](.well-known/agent-card.json)\n");
+    out.push_str("- [Full AI Agent Markdown Index](llms-full.txt)\n");
+    out.push_str("- Sister Unified Atlas: https://rnlwpql0928-ui.github.io/kr-law-atlas/\n");
+
     out.push_str("\n## 라이선스 및 출처 원칙\n\n");
     out.push_str("- 코드 라이선스: MIT (`LICENSE-MIT`, https://opensource.org/license/mit)\n");
     out.push_str("- Lean 4 증명·데이터·문서 라이선스: CC0 1.0 Universal (`LICENSE-CC0-1.0`, https://creativecommons.org/publicdomain/zero/1.0/) · 대한민국 공개 법령 원문(저작권법 제7조) 기반, 제3자 저작 표준·수험서 원문 비수록\n");
@@ -299,12 +331,15 @@ fn render_index_html(data: &AtlasData) -> String {
 
     body.push_str(&format!(
         "<header class=\"page-head\">\n\
+<span class=\"eyebrow\">SWISS DELEGATION WORKSPACE · 8 DOMAINS · LEAN 4.35</span>\n\
 <h1>{}</h1>\n\
 <p class=\"lead\">{}</p>\n\
 </header>\n",
         escape_html(SITE_NAME),
         escape_html(SITE_DESC)
     ));
+    body.push_str(&render_s1_delegation_map_svg(data));
+    body.push_str(&render_domain_bars_svg(data));
 
     body.push_str(&format!(
         "<div class=\"summary-band\" aria-label=\"전체 집계 요약\">\n\
@@ -1546,9 +1581,14 @@ fn render_chains_html(data: &AtlasData) -> String {
         "<section class=\"section-block\" aria-labelledby=\"chains-all\">\n<div class=\"section-head\"><h2 id=\"chains-all\">전체 L5 숫자 범위 경계표 ({}건)</h2></div>\n<div class=\"table-wrap\"><table class=\"table\"><thead><tr><th>사슬 ID</th><th>상위 법령 노드</th><th>허용 범위 [a, b]</th><th class=\"num\">범위 안</th><th class=\"num\">범위 밖 후보</th><th>Lean 모듈</th></tr></thead><tbody>\n",
         format_usize(data.chains.len())
     ));
-    for ch in &data.chains {
+    for (idx, ch) in data.chains.iter().enumerate() {
+        let row_id = if idx >= 12 {
+            format!(" id=\"strip-{}\"", escape_html(&ch.chain_id))
+        } else {
+            String::new()
+        };
         body.push_str(&format!(
-            "<tr><td><code>{}</code></td><td>{}<br><code class=\"muted\">{}</code></td><td><span class=\"badge badge--range\">{}</span></td><td class=\"num\">{}</td><td class=\"num\">{}</td><td><code>{}</code></td></tr>\n",
+            "<tr{row_id}><td><code>{}</code></td><td>{}<br><code class=\"muted\">{}</code></td><td><span class=\"badge badge--range\">{}</span></td><td class=\"num\">{}</td><td class=\"num\">{}</td><td><code>{}</code></td></tr>\n",
             escape_html(&ch.chain_id),
             escape_html(&ch.upper_law_name),
             escape_html(&ch.upper_node_id),
@@ -2287,6 +2327,757 @@ fn truncate_chars(s: &str, max_chars: usize) -> String {
     }
     if chars.next().is_some() {
         out.push('…');
+    }
+    out
+}
+
+fn short_svg_num(n: usize) -> String {
+    if n >= 10_000 {
+        format!("{:.1}K", n as f64 / 1_000.0)
+    } else {
+        format_usize(n)
+    }
+}
+
+/// Plate 01 (Ref 3 SpaceX S-1 Milestones): Always-drawn 5-tier delegation architecture SVG.
+fn render_s1_delegation_map_svg(data: &AtlasData) -> String {
+    let total_statutes = data.statutes.iter().filter(|s| !s.is_stub).count();
+    let total_values: usize = data.chains.iter().map(|c| c.dots.len()).sum();
+    let total_theorems: usize = data.lean_modules.iter().map(|m| m.theorems.len()).sum();
+    let total_tables = data.decision_tables.len();
+    let total_cells: usize = data
+        .decision_tables
+        .iter()
+        .map(|t| t.rows.len() * t.headers.len().max(1))
+        .sum();
+    let mut svg = String::with_capacity(6_000);
+    svg.push_str("<figure class=\"s1-plate\" aria-labelledby=\"pro-plate-map\">\n");
+    svg.push_str(&format!(
+        "<div class=\"s1-plate-head\"><div><span class=\"eyebrow\">PLATE 01 · 5-TIER STATUTORY DELEGATION ARCHITECTURE</span><figcaption id=\"pro-plate-map\">법률에서 시행령·별표·지자체 조례 수치·Lean 4.35 커널 검증까지 이어지는 위임 사슬 지도</figcaption></div><div class=\"s1-plate-kpis\"><span><strong class=\"num\">{}</strong> 중앙 법령</span><span><strong class=\"num\">{}</strong> L5 경계</span><span><strong class=\"num\">{}</strong> 지자체 수치</span><span><strong class=\"num\">{}</strong> Lean 정리</span></div></div>\n",
+        format_usize(total_statutes),
+        format_usize(data.chains.len()),
+        format_usize(total_values),
+        format_usize(total_theorems),
+    ));
+    svg.push_str("<svg class=\"s1-svg\" viewBox=\"0 0 1120 296\" role=\"img\" aria-label=\"법률, 대통령령, 시행규칙·별표, 자치법규, Lean 4 검증 5단계 위임 아키텍처 지도\">\n");
+    svg.push_str("<defs><linearGradient id=\"pro-s1-grad\" x1=\"0\" y1=\"0\" x2=\"1\" y2=\"0\"><stop offset=\"0%\" stop-color=\"#FFFFFF\"/><stop offset=\"100%\" stop-color=\"#EAE7DF\"/></linearGradient></defs>\n");
+    svg.push_str("<rect x=\"0\" y=\"0\" width=\"1120\" height=\"296\" fill=\"#F8F7F3\"/>\n");
+    svg.push_str("<path d=\"M120,264 C440,258 720,204 975,46\" fill=\"none\" stroke=\"#3B71A8\" stroke-width=\"1.6\" opacity=\"0.85\"/>\n");
+    svg.push_str("<path d=\"M280,264 C560,256 800,198 1045,62\" fill=\"none\" stroke=\"#1A3D6B\" stroke-width=\"1.9\" opacity=\"0.92\"/>\n");
+
+    let tracks = [
+        (
+            28,
+            26,
+            "01 · ACT · 법률",
+            format!(
+                "{}개 중앙 법령 · {}개 분야",
+                format_usize(total_statutes),
+                data.domains.len()
+            ),
+            "세무·관세·건축·소방·주택·산안·환경·자치",
+        ),
+        (
+            152,
+            76,
+            "02 · DECREE · 대통령령",
+            format!(
+                "{}개 자치위임 사슬 · L5 경계 {}건",
+                format_usize(data.ordinance_groups.len()),
+                format_usize(data.chains.len())
+            ),
+            "상위 법령이 부여한 [하한, 상한] 숫자 범위",
+        ),
+        (
+            286,
+            126,
+            "03 · RULE · 별표 결정표",
+            format!(
+                "별표 결정표 {}건 · {}셀 구조화",
+                format_usize(total_tables),
+                format_usize(total_cells)
+            ),
+            "건축 용도·소방시설·중개보수·환경 기준표",
+        ),
+        (
+            420,
+            176,
+            "04 · MUNICIPAL · 자치법규",
+            format!(
+                "지자체 추출 수치 {}건 · 기관코드 {}곳",
+                format_usize(total_values),
+                format_usize(data.lg_codes.len())
+            ),
+            "범위 안·밖 판정 및 원문 SHA-256 근거 보존",
+        ),
+        (
+            554,
+            226,
+            "05 · LEAN 4.35 KERNEL",
+            format!(
+                "{}모듈 · {}정리 · Mathlib 미사용",
+                format_usize(data.lean_modules.len()),
+                format_usize(total_theorems)
+            ),
+            "표준 공리 검증 · 항진 방지 음성 대조 반박",
+        ),
+    ];
+
+    for (x, y, pill, metric, desc) in tracks {
+        svg.push_str(&format!(
+            "<rect x=\"{x}\" y=\"{y}\" width=\"198\" height=\"28\" rx=\"2\" fill=\"url(#pro-s1-grad)\" stroke=\"#14161A\" stroke-width=\"1\"/>\n"
+        ));
+        svg.push_str(&format!(
+            "<text x=\"{}\" y=\"{}\" font-family=\"var(--font-mono)\" font-size=\"10\" font-weight=\"600\" fill=\"#14161A\" letter-spacing=\"0.05em\">{pill}</text>\n",
+            x + 10,
+            y + 18
+        ));
+        let lx = x + 208;
+        svg.push_str(&format!(
+            "<line x1=\"{lx}\" y1=\"{}\" x2=\"1090\" y2=\"{}\" stroke=\"#A8A49A\" stroke-width=\"1\"/>\n",
+            y + 14,
+            y + 14
+        ));
+        svg.push_str(&format!(
+            "<circle cx=\"{lx}\" cy=\"{}\" r=\"3.5\" fill=\"#1A3D6B\"/>\n",
+            y + 14
+        ));
+        svg.push_str(&format!(
+            "<text x=\"{}\" y=\"{}\" font-family=\"var(--font-sans)\" font-size=\"12\" font-weight=\"700\" fill=\"#14161A\" stroke=\"#F8F7F3\" stroke-width=\"4\" paint-order=\"stroke\">{}</text>\n",
+            lx + 12,
+            y + 10,
+            escape_html(&metric)
+        ));
+        svg.push_str(&format!(
+            "<text x=\"{}\" y=\"{}\" font-family=\"var(--font-sans)\" font-size=\"10.5\" fill=\"#5D6470\" stroke=\"#F8F7F3\" stroke-width=\"3.5\" paint-order=\"stroke\">{desc}</text>\n",
+            lx + 12,
+            y + 26
+        ));
+    }
+
+    svg.push_str("<line x1=\"28\" y1=\"270\" x2=\"1090\" y2=\"270\" stroke=\"#14161A\" stroke-width=\"1\"/>\n");
+    svg.push_str("<text x=\"28\" y=\"286\" font-family=\"var(--font-mono)\" font-size=\"10\" fill=\"#5D6470\">STATUTORY PRINCIPLE → DELEGATED RANGE → MUNICIPAL VALUES → LEAN 4.35 KERNEL PROOF</text>\n");
+    svg.push_str("</svg>\n</figure>\n");
+    svg
+}
+
+/// Plate 02 (Ref 1 Swiss Multi-Panel Bar Chart): 8-Domain Distribution across Statutes, Chains, Lean Theorems.
+fn render_domain_bars_svg(data: &AtlasData) -> String {
+    if data.domains.is_empty() {
+        return String::new();
+    }
+    let mut svg = String::with_capacity(8_000);
+    svg.push_str("<figure class=\"s1-plate\" aria-labelledby=\"pro-plate-bars\">\n");
+    svg.push_str("<div class=\"s1-plate-head\"><div><span class=\"eyebrow\">PLATE 02 · 8-DOMAIN SWISS MULTI-PANEL LEDGER</span><figcaption id=\"pro-plate-bars\">8개 전문 분야별 수록 법령 · Lean 4.35 정리 · 불일치 후보 분포</figcaption></div></div>\n");
+    svg.push_str("<svg class=\"s1-svg\" viewBox=\"0 0 1120 356\" role=\"img\" aria-label=\"8개 분야별 법령, 위임 사슬, Lean 정리 다중 패널 막대 차트\">\n");
+    svg.push_str("<rect x=\"0\" y=\"0\" width=\"1120\" height=\"356\" fill=\"#F4F3EF\"/>\n");
+    svg.push_str(
+        "<line x1=\"28\" y1=\"16\" x2=\"1092\" y2=\"16\" stroke=\"#22252A\" stroke-width=\"1\"/>\n",
+    );
+    svg.push_str("<text x=\"28\" y=\"33\" font-family=\"var(--font-mono)\" font-size=\"11\" font-weight=\"600\" fill=\"#22252A\" letter-spacing=\"0.08em\">DELEGATION COVERAGE &amp; FORMALIZATION BY DOMAIN</text>\n");
+    svg.push_str(
+        "<line x1=\"28\" y1=\"42\" x2=\"1092\" y2=\"42\" stroke=\"#D2D0C8\" stroke-width=\"1\"/>\n",
+    );
+
+    let short_lbl = |slug: &str| -> &'static str {
+        match slug {
+            "tax" => "세무",
+            "customs" => "관세",
+            "building" => "건축",
+            "fire" => "소방",
+            "housing" => "주택",
+            "osh" => "산안",
+            "envfood" => "환경",
+            "local" => "자치",
+            _ => "기타",
+        }
+    };
+
+    let stat_items: Vec<(&str, usize)> = data
+        .domains
+        .iter()
+        .map(|d| (short_lbl(&d.slug), d.statute_count))
+        .collect();
+    let lean_items: Vec<(&str, usize)> = data
+        .domains
+        .iter()
+        .map(|d| (short_lbl(&d.slug), d.lean_theorem_count))
+        .collect();
+    let cand_items: Vec<(&str, usize)> = data
+        .domains
+        .iter()
+        .map(|d| (short_lbl(&d.slug), d.candidate_count))
+        .collect();
+
+    let panels = [
+        (
+            52.0_f64,
+            314.0_f64,
+            "STATUTES · 중앙 법령",
+            "#2F6A71",
+            stat_items,
+        ),
+        (
+            410.0_f64,
+            314.0_f64,
+            "LEAN 4 · 커널 정리",
+            "#1A3D6B",
+            lean_items,
+        ),
+        (
+            768.0_f64,
+            314.0_f64,
+            "CANDIDATES · 검토 후보",
+            "#C9462D",
+            cand_items,
+        ),
+    ];
+
+    let plot_top = 138.0_f64;
+    let plot_h = 150.0_f64;
+    let plot_bot = plot_top + plot_h;
+
+    for (px, pw, header, color, items) in panels {
+        let pill_w = 196.0;
+        let pill_x = px + (pw - pill_w) / 2.0;
+        svg.push_str(&format!(
+            "<rect x=\"{pill_x:.1}\" y=\"56\" width=\"{pill_w:.1}\" height=\"24\" rx=\"3\" fill=\"#26282C\"/>\n"
+        ));
+        svg.push_str(&format!(
+            "<text x=\"{:.1}\" y=\"72\" text-anchor=\"middle\" font-family=\"var(--font-mono)\" font-size=\"10.5\" font-weight=\"600\" fill=\"#FFFFFF\" letter-spacing=\"0.05em\">{header}</text>\n",
+            px + pw / 2.0
+        ));
+
+        let max_v = items.iter().map(|(_, v)| *v).max().unwrap_or(1).max(1);
+        let min_v = items.iter().map(|(_, v)| *v).min().unwrap_or(0);
+        svg.push_str(&format!(
+            "<line x1=\"{px:.1}\" y1=\"90\" x2=\"{:.1}\" y2=\"90\" stroke=\"#26282C\" stroke-width=\"1\"/>\n",
+            px + pw
+        ));
+        svg.push_str(&format!(
+            "<text x=\"{:.1}\" y=\"109\" text-anchor=\"middle\" font-family=\"var(--font-mono)\" font-size=\"11\" font-weight=\"600\" fill=\"#14161A\">MAX {}  <tspan fill=\"{color}\">━━</tspan>  MIN {}</text>\n",
+            px + pw / 2.0,
+            short_svg_num(max_v),
+            short_svg_num(min_v)
+        ));
+
+        for step in 0..=3 {
+            let y = plot_bot - (plot_h * (step as f64 / 3.0));
+            let sw = if step == 0 || step == 3 { "1.1" } else { "0.6" };
+            let st = if step == 0 || step == 3 {
+                "#3A3D42"
+            } else {
+                "#CECDC6"
+            };
+            svg.push_str(&format!(
+                "<line x1=\"{px:.1}\" y1=\"{y:.1}\" x2=\"{:.1}\" y2=\"{y:.1}\" stroke=\"{st}\" stroke-width=\"{sw}\"/>\n",
+                px + pw
+            ));
+            let tick_val = (max_v * step) / 3;
+            svg.push_str(&format!(
+                "<text x=\"{:.1}\" y=\"{:.1}\" text-anchor=\"end\" font-family=\"var(--font-mono)\" font-size=\"9.5\" fill=\"#5D6470\">{}</text>\n",
+                px - 6.0,
+                y + 3.0,
+                short_svg_num(tick_val)
+            ));
+        }
+
+        let n = items.len().max(1);
+        let slot_w = pw / n as f64;
+        for (i, (label, val)) in items.iter().enumerate() {
+            let sx = px + i as f64 * slot_w;
+            if *val == max_v {
+                svg.push_str(&format!(
+                    "<rect x=\"{:.1}\" y=\"{plot_top:.1}\" width=\"{:.1}\" height=\"{plot_h:.1}\" fill=\"#E3E1D9\" opacity=\"0.72\"/>\n",
+                    sx + 1.5,
+                    slot_w - 3.0
+                ));
+            }
+            let h = if *val == 0 {
+                0.0
+            } else {
+                ((*val as f64 / max_v as f64) * plot_h).max(3.0)
+            };
+            let bw = (slot_w - 10.0).clamp(12.0, 28.0);
+            let bx = sx + (slot_w - bw) / 2.0;
+            let by = plot_bot - h;
+            svg.push_str(&format!(
+                "<rect x=\"{bx:.1}\" y=\"{by:.1}\" width=\"{bw:.1}\" height=\"{h:.1}\" fill=\"{color}\"/>\n"
+            ));
+            svg.push_str(&format!(
+                "<text x=\"{:.1}\" y=\"{:.1}\" text-anchor=\"middle\" font-family=\"var(--font-mono)\" font-size=\"9.5\" font-weight=\"700\" fill=\"#14161A\">{}</text>\n",
+                sx + slot_w / 2.0,
+                by - 5.0,
+                short_svg_num(*val)
+            ));
+            svg.push_str(&format!(
+                "<text x=\"{:.1}\" y=\"{:.1}\" text-anchor=\"middle\" font-family=\"var(--font-sans)\" font-size=\"10.5\" font-weight=\"600\" fill=\"#26282C\">{}</text>\n",
+                sx + slot_w / 2.0,
+                plot_bot + 18.0,
+                escape_html(label)
+            ));
+        }
+    }
+    svg.push_str("<text x=\"28\" y=\"342\" font-family=\"var(--font-mono)\" font-size=\"10\" fill=\"#5D6470\">SOURCE: kr-delegation-atlas data/build.json · CANDIDATES ARE REVIEW QUEUES ONLY (HUMAN CHECK SEPARATED)</text>\n");
+    svg.push_str("</svg>\n</figure>\n");
+    svg
+}
+
+fn render_agent_manifest_json(data: &AtlasData) -> String {
+    let base = "https://rnlwpql0928-ui.github.io/kr-delegation-atlas";
+    let total_statutes = data.statutes.iter().filter(|s| !s.is_stub).count();
+    let total_values: usize = data.chains.iter().map(|c| c.dots.len()).sum();
+    let total_theorems: usize = data.lean_modules.iter().map(|m| m.theorems.len()).sum();
+    let total_human: usize = data.candidates.iter().filter(|c| c.human_checked).count();
+    let total_model: usize = data.candidates.iter().filter(|c| c.model_reviewed).count();
+
+    let mut counts = BTreeMap::new();
+    counts.insert("domains".into(), Json::Num(data.domains.len().to_string()));
+    counts.insert("statutes".into(), Json::Num(total_statutes.to_string()));
+    counts.insert("exams".into(), Json::Num(data.exams.len().to_string()));
+    counts.insert(
+        "ordinance_chains".into(),
+        Json::Num(data.ordinance_groups.len().to_string()),
+    );
+    counts.insert(
+        "numeric_bounds_l5".into(),
+        Json::Num(data.chains.len().to_string()),
+    );
+    counts.insert(
+        "municipal_values".into(),
+        Json::Num(total_values.to_string()),
+    );
+    counts.insert(
+        "lean_modules".into(),
+        Json::Num(data.lean_modules.len().to_string()),
+    );
+    counts.insert(
+        "lean_theorems".into(),
+        Json::Num(total_theorems.to_string()),
+    );
+    counts.insert(
+        "candidates".into(),
+        Json::Num(data.candidates.len().to_string()),
+    );
+    counts.insert(
+        "candidates_human_checked".into(),
+        Json::Num(total_human.to_string()),
+    );
+    counts.insert(
+        "candidates_model_reviewed".into(),
+        Json::Num(total_model.to_string()),
+    );
+
+    let mut endpoints = BTreeMap::new();
+    endpoints.insert("llms_txt".into(), Json::Str(format!("{base}/llms.txt")));
+    endpoints.insert(
+        "llms_full_txt".into(),
+        Json::Str(format!("{base}/llms-full.txt")),
+    );
+    endpoints.insert("openapi".into(), Json::Str(format!("{base}/openapi.json")));
+    endpoints.insert(
+        "agent_card".into(),
+        Json::Str(format!("{base}/.well-known/agent-card.json")),
+    );
+    endpoints.insert(
+        "search_index".into(),
+        Json::Str(format!("{base}/api/v1/search-index.json")),
+    );
+    endpoints.insert(
+        "graph".into(),
+        Json::Str(format!("{base}/api/v1/graph.json")),
+    );
+    endpoints.insert(
+        "faults".into(),
+        Json::Str(format!("{base}/api/v1/faults.json")),
+    );
+    endpoints.insert(
+        "map_json".into(),
+        Json::Str(format!("{base}/data/map.json")),
+    );
+    endpoints.insert(
+        "build_provenance".into(),
+        Json::Str(format!("{base}/data/build.json")),
+    );
+
+    let mut neutrality = BTreeMap::new();
+    neutrality.insert("legal_advice".into(), Json::Bool(false));
+    neutrality.insert(
+        "review_candidates_are_not_verdicts".into(),
+        Json::Bool(true),
+    );
+    neutrality.insert("human_checked_distinguished".into(), Json::Bool(true));
+
+    let mut root = BTreeMap::new();
+    root.insert(
+        "schema".into(),
+        Json::Str("kr-delegation-atlas.agent-manifest.v1".into()),
+    );
+    root.insert("name".into(), Json::Str(SITE_NAME.into()));
+    root.insert("description".into(), Json::Str(SITE_DESC.into()));
+    root.insert("base_url".into(), Json::Str(base.into()));
+    root.insert(
+        "repository".into(),
+        Json::Str("https://github.com/rnlwpql0928-ui/kr-delegation-atlas".into()),
+    );
+    root.insert(
+        "sister_unified_atlas".into(),
+        Json::Str("https://rnlwpql0928-ui.github.io/kr-law-atlas/".into()),
+    );
+    root.insert(
+        "lean_toolchain".into(),
+        Json::Str(data.lean_toolchain.clone()),
+    );
+    root.insert("neutrality_policy".into(), Json::Obj(neutrality));
+    root.insert("counts".into(), Json::Obj(counts));
+    root.insert("endpoints".into(), Json::Obj(endpoints));
+    let mut s = Json::Obj(root).to_compact_string();
+    s.push('\n');
+    s
+}
+
+fn render_agent_search_index_json(data: &AtlasData) -> String {
+    let mut items = Vec::new();
+    for d in &data.domains {
+        let mut o = BTreeMap::new();
+        o.insert("id".into(), Json::Str(format!("domain-{}", d.slug)));
+        o.insert("kind".into(), Json::Str("domain".into()));
+        o.insert("title".into(), Json::Str(d.label.clone()));
+        o.insert("summary".into(), Json::Str(d.description.clone()));
+        o.insert(
+            "url".into(),
+            Json::Str(format!("domains/{}/index.html", d.slug)),
+        );
+        o.insert("statutes".into(), Json::Num(d.statute_count.to_string()));
+        o.insert("chains".into(), Json::Num(d.chain_count.to_string()));
+        o.insert(
+            "lean_theorems".into(),
+            Json::Num(d.lean_theorem_count.to_string()),
+        );
+        o.insert(
+            "candidates".into(),
+            Json::Num(d.candidate_count.to_string()),
+        );
+        items.push(Json::Obj(o));
+    }
+    for ex in &data.exams {
+        let mut o = BTreeMap::new();
+        o.insert("id".into(), Json::Str(format!("exam-{}", ex.exam_id)));
+        o.insert("kind".into(), Json::Str("exam".into()));
+        o.insert("title".into(), Json::Str(ex.exam_name.clone()));
+        o.insert("domain".into(), Json::Str(ex.domain.clone()));
+        o.insert("scope_unit".into(), Json::Str(ex.scope_unit.clone()));
+        o.insert(
+            "url".into(),
+            Json::Str(format!("domains/{}/index.html", ex.domain)),
+        );
+        items.push(Json::Obj(o));
+    }
+    for ch in &data.chains {
+        let mut o = BTreeMap::new();
+        o.insert("id".into(), Json::Str(format!("chain-{}", ch.chain_id)));
+        o.insert("kind".into(), Json::Str("numeric_chain".into()));
+        o.insert("domain".into(), Json::Str(ch.domain.clone()));
+        o.insert(
+            "title".into(),
+            Json::Str(format!("{} {}", ch.upper_law_name, ch.key_label)),
+        );
+        o.insert("bound".into(), Json::Str(ch.op.label(&ch.unit)));
+        o.insert("dots_total".into(), Json::Num(ch.dots.len().to_string()));
+        o.insert(
+            "outside_count".into(),
+            Json::Num(ch.outside_count.to_string()),
+        );
+        o.insert(
+            "url".into(),
+            Json::Str(format!("chains.html#strip-{}", ch.chain_id)),
+        );
+        items.push(Json::Obj(o));
+    }
+    let mut root = BTreeMap::new();
+    root.insert(
+        "schema".into(),
+        Json::Str("kr-delegation-atlas.agent-search-index.v1".into()),
+    );
+    root.insert("total_items".into(), Json::Num(items.len().to_string()));
+    root.insert("items".into(), Json::Arr(items));
+    let mut s = Json::Obj(root).to_compact_string();
+    s.push('\n');
+    s
+}
+
+fn render_agent_graph_json(data: &AtlasData) -> String {
+    let nodes: Vec<Json> = data
+        .domains
+        .iter()
+        .map(|d| {
+            let mut o = BTreeMap::new();
+            o.insert("id".into(), Json::Str(format!("domain-{}", d.slug)));
+            o.insert("label".into(), Json::Str(d.label.clone()));
+            o.insert("statutes".into(), Json::Num(d.statute_count.to_string()));
+            o.insert("chains".into(), Json::Num(d.chain_count.to_string()));
+            o.insert(
+                "lean_theorems".into(),
+                Json::Num(d.lean_theorem_count.to_string()),
+            );
+            o.insert(
+                "url".into(),
+                Json::Str(format!("domains/{}/index.html", d.slug)),
+            );
+            Json::Obj(o)
+        })
+        .collect();
+    let mut root = BTreeMap::new();
+    root.insert(
+        "schema".into(),
+        Json::Str("kr-delegation-atlas.agent-graph.v1".into()),
+    );
+    root.insert(
+        "tiers".into(),
+        Json::Arr(vec![
+            Json::Str("act".into()),
+            Json::Str("decree".into()),
+            Json::Str("rule_byeolpyo".into()),
+            Json::Str("ordinance".into()),
+            Json::Str("lean4_kernel".into()),
+        ]),
+    );
+    let mut edges: Vec<Json> = vec![
+        ("act", "decree", "delegates_to"),
+        ("decree", "rule_byeolpyo", "specifies_table"),
+        ("rule_byeolpyo", "ordinance", "delegates_numeric_bound"),
+        ("ordinance", "lean4_kernel", "verified_by"),
+    ]
+    .into_iter()
+    .map(|(f, t, k)| {
+        let mut e = BTreeMap::new();
+        e.insert("from".into(), Json::Str(f.into()));
+        e.insert("to".into(), Json::Str(t.into()));
+        e.insert("kind".into(), Json::Str(k.into()));
+        Json::Obj(e)
+    })
+    .collect();
+    for d in &data.domains {
+        let mut e = BTreeMap::new();
+        e.insert("from".into(), Json::Str(format!("domain-{}", d.slug)));
+        e.insert("to".into(), Json::Str("lean4_kernel".into()));
+        e.insert("kind".into(), Json::Str("formalized_in".into()));
+        edges.push(Json::Obj(e));
+    }
+    root.insert("domains".into(), Json::Arr(nodes));
+    root.insert("edges".into(), Json::Arr(edges));
+    let mut s = Json::Obj(root).to_compact_string();
+    s.push('\n');
+    s
+}
+
+fn render_agent_faults_json(data: &AtlasData) -> String {
+    let total_human: usize = data.candidates.iter().filter(|c| c.human_checked).count();
+    let total_model: usize = data.candidates.iter().filter(|c| c.model_reviewed).count();
+    let verifs: Vec<Json> = data
+        .verifications
+        .iter()
+        .map(|v| {
+            let mut o = BTreeMap::new();
+            o.insert("track".into(), Json::Str(v.track.clone()));
+            o.insert("toolchain".into(), Json::Str(v.lean_toolchain.clone()));
+            o.insert(
+                "neg_controls_passed".into(),
+                Json::Num(v.neg_controls_passed.to_string()),
+            );
+            o.insert(
+                "neg_controls_total".into(),
+                Json::Num(v.neg_controls_total.to_string()),
+            );
+            o.insert(
+                "axioms_standard_only".into(),
+                Json::Bool(v.axioms_standard_only),
+            );
+            o.insert(
+                "double_build_match".into(),
+                Json::Bool(v.double_build_match),
+            );
+            Json::Obj(o)
+        })
+        .collect();
+    let mut root = BTreeMap::new();
+    root.insert(
+        "schema".into(),
+        Json::Str("kr-delegation-atlas.agent-faults.v1".into()),
+    );
+    root.insert(
+        "neutrality".into(),
+        Json::Str("Review candidates only; not legal advice. human_checked and model_reviewed are strictly separated.".into()),
+    );
+    root.insert(
+        "candidates_total".into(),
+        Json::Num(data.candidates.len().to_string()),
+    );
+    root.insert("human_checked".into(), Json::Num(total_human.to_string()));
+    root.insert("model_reviewed".into(), Json::Num(total_model.to_string()));
+    root.insert("verifications".into(), Json::Arr(verifs));
+    let mut s = Json::Obj(root).to_compact_string();
+    s.push('\n');
+    s
+}
+
+fn render_openapi_json() -> String {
+    let base = "https://rnlwpql0928-ui.github.io/kr-delegation-atlas";
+    let mut info = BTreeMap::new();
+    info.insert(
+        "title".into(),
+        Json::Str("kr-delegation-atlas Static Agent API".into()),
+    );
+    info.insert("version".into(), Json::Str("1.0.0".into()));
+    info.insert(
+        "description".into(),
+        Json::Str("Read-only static JSON API for Korean 8-domain statutory delegation chains, L5 numeric bounds, HWP decision tables, 17 qualification exam scopes, and Lean 4.35 proofs.".into()),
+    );
+    let mut srv = BTreeMap::new();
+    srv.insert("url".into(), Json::Str(base.into()));
+
+    let mk_op = |op_id: &str, summary: &str| -> Json {
+        let mut r200 = BTreeMap::new();
+        r200.insert("description".into(), Json::Str("OK".into()));
+        let mut resp = BTreeMap::new();
+        resp.insert("200".into(), Json::Obj(r200));
+        let mut get = BTreeMap::new();
+        get.insert("operationId".into(), Json::Str(op_id.into()));
+        get.insert("summary".into(), Json::Str(summary.into()));
+        get.insert("responses".into(), Json::Obj(resp));
+        let mut path = BTreeMap::new();
+        path.insert("get".into(), Json::Obj(get));
+        Json::Obj(path)
+    };
+    let mut paths = BTreeMap::new();
+    paths.insert(
+        "/api/v1/manifest.json".into(),
+        mk_op(
+            "getManifest",
+            "Atlas counts, provenance, and endpoint directory",
+        ),
+    );
+    paths.insert(
+        "/api/v1/search-index.json".into(),
+        mk_op(
+            "getSearchIndex",
+            "Flat entity index for 8 domains, 17 exams, and L5 numeric bounds",
+        ),
+    );
+    paths.insert(
+        "/api/v1/graph.json".into(),
+        mk_op(
+            "getDelegationGraph",
+            "5-tier statutory delegation hierarchy graph",
+        ),
+    );
+    paths.insert(
+        "/api/v1/faults.json".into(),
+        mk_op(
+            "getFaultsSummary",
+            "Lean verification tracks and human/model review candidate split",
+        ),
+    );
+    paths.insert(
+        "/data/map.json".into(),
+        mk_op(
+            "getFullMapJson",
+            "Complete article quotes, numeric strip dots, and Lean modules",
+        ),
+    );
+
+    let mut root = BTreeMap::new();
+    root.insert("openapi".into(), Json::Str("3.1.0".into()));
+    root.insert("info".into(), Json::Obj(info));
+    root.insert("servers".into(), Json::Arr(vec![Json::Obj(srv)]));
+    root.insert("paths".into(), Json::Obj(paths));
+    let mut s = Json::Obj(root).to_compact_string();
+    s.push('\n');
+    s
+}
+
+fn render_agent_card_json() -> String {
+    let base = "https://rnlwpql0928-ui.github.io/kr-delegation-atlas";
+    let mut auth = BTreeMap::new();
+    auth.insert("type".into(), Json::Str("none".into()));
+    let mut caps = BTreeMap::new();
+    caps.insert("static_json_api".into(), Json::Bool(true));
+    caps.insert("non_js_html_visible".into(), Json::Bool(true));
+    caps.insert("lean4_kernel_verified".into(), Json::Bool(true));
+    caps.insert("neutrality_enforced".into(), Json::Bool(true));
+
+    let mut sister = BTreeMap::new();
+    sister.insert("name".into(), Json::Str("kr-law-atlas".into()));
+    sister.insert(
+        "url".into(),
+        Json::Str(
+            "https://rnlwpql0928-ui.github.io/kr-law-atlas/.well-known/agent-card.json".into(),
+        ),
+    );
+
+    let mut root = BTreeMap::new();
+    root.insert("schema".into(), Json::Str("agent-card.v1".into()));
+    root.insert("name".into(), Json::Str("kr-delegation-atlas".into()));
+    root.insert("display_name".into(), Json::Str(SITE_NAME.into()));
+    root.insert("url".into(), Json::Str(base.into()));
+    root.insert(
+        "documentation_url".into(),
+        Json::Str(format!("{base}/llms.txt")),
+    );
+    root.insert(
+        "openapi_url".into(),
+        Json::Str(format!("{base}/openapi.json")),
+    );
+    root.insert(
+        "manifest_url".into(),
+        Json::Str(format!("{base}/api/v1/manifest.json")),
+    );
+    root.insert("authentication".into(), Json::Obj(auth));
+    root.insert("capabilities".into(), Json::Obj(caps));
+    root.insert("sister_agents".into(), Json::Arr(vec![Json::Obj(sister)]));
+    let mut s = Json::Obj(root).to_compact_string();
+    s.push('\n');
+    s
+}
+
+fn render_llms_full_txt(data: &AtlasData) -> String {
+    let base = "https://rnlwpql0928-ui.github.io/kr-delegation-atlas";
+    let mut out = format!(
+        "# {SITE_NAME} — Full AI Agent Index\n\n> {SITE_DESC}\n> Base URL: {base}\n> Agent API: `{base}/api/v1/manifest.json` | OpenAPI: `{base}/openapi.json` | Agent Card: `{base}/.well-known/agent-card.json`\n> Unified Sister Atlas: https://rnlwpql0928-ui.github.io/kr-law-atlas/\n\n"
+    );
+    out.push_str("## 1. 8 Domains\n\n");
+    for d in &data.domains {
+        out.push_str(&format!(
+            "- **{}** (`{}`): {}법령 · {}위임사슬 · {} Lean 정리 · {}후보(사람 확인 {}) — `{base}/domains/{}/index.html`\n",
+            d.label,
+            d.slug,
+            format_usize(d.statute_count),
+            format_usize(d.chain_count),
+            format_usize(d.lean_theorem_count),
+            format_usize(d.candidate_count),
+            format_usize(d.human_checked_count),
+            d.slug
+        ));
+    }
+    out.push_str("\n## 2. Qualification Exam & Study Scopes\n\n");
+    for ex in &data.exams {
+        out.push_str(&format!(
+            "- **{}** (`{}` / {}): {} — `{base}/domains/{}/index.html`\n",
+            ex.exam_name, ex.domain, ex.scope_unit, ex.notice_title, ex.domain
+        ));
+    }
+    out.push_str("\n## 3. L5 Numeric Delegation Bounds\n\n");
+    for ch in &data.chains {
+        out.push_str(&format!(
+            "- **{} {}** (`{}`): 범위 `{}` · 지자체 {}건(범위 밖 {}건) — `{base}/chains.html#strip-{}`\n",
+            ch.upper_law_name,
+            ch.key_label,
+            ch.chain_id,
+            ch.op.label(&ch.unit),
+            ch.dots.len(),
+            ch.outside_count,
+            ch.chain_id
+        ));
     }
     out
 }

@@ -7,22 +7,195 @@
 <meta name="description" content="상위법 숫자 범위와 전국 지자체 조례 수치(우선 수집 1,466 / 계획 3,499건 기준)의 Lean 4 커널 증명 대조, 별표 결정표 실행화, 국가자격 시험 범위 연계 2D 학습 지도입니다.">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
 <link rel="icon" href="data:,">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap">
 <link rel="stylesheet" href="assets/tokens.css">
 <link rel="stylesheet" href="assets/components.css">
 <link rel="describedby" type="text/markdown" href="llms.txt">
+<link rel="alternate" type="text/markdown" title="Full AI Agent Index" href="llms-full.txt">
+<link rel="alternate" type="application/json" title="Agent API Manifest" href="api/v1/manifest.json">
 </head>
 <body data-page="map" data-map-json="data/map.json">
 <a class="skip-link" href="#main">본문으로 건너뛰기</a>
 <header class="site-header">
-<a class="site-title" href="index.html">kr-delegation-atlas 법령 학습 지도</a>
-<nav class="site-nav" aria-label="주 메뉴"><a href="index.html" aria-current="page">2D 학습 지도</a><a href="chains.html">숫자 사슬 띠</a><a href="candidates.html">불일치 후보</a><a href="lean.html">Lean 증명</a><a href="domains/tax/index.html">세무</a><a href="domains/customs/index.html">관세</a><a href="domains/building/index.html">건축</a><a href="domains/fire/index.html">소방</a><a href="domains/housing/index.html">주택·부동산</a><a href="domains/osh/index.html">산업안전</a><a href="domains/envfood/index.html">환경·식품·중대재해</a><a href="domains/local/index.html">기초 · 자치법규</a></nav>
+<div class="header-inner">
+<a class="site-title" href="index.html"><span class="brand-mark" aria-hidden="true"></span><span>kr-delegation-atlas 법령 학습 지도</span><span class="brand-ver">2.0</span></a>
+<nav class="site-nav" aria-label="주 메뉴"><a href="index.html" aria-current="page">2D 학습 지도</a><a href="chains.html">숫자 사슬 띠</a><a href="candidates.html">불일치 후보</a><a href="lean.html">Lean 증명</a><a class="nav-ext" href="api/v1/manifest.json">Agent API</a><a class="nav-ext" href="https://rnlwpql0928-ui.github.io/kr-law-atlas/" target="_blank" rel="noopener">통합 법령 지도 ↗</a></nav>
+</div>
+<nav class="domain-strip" aria-label="8개 분야 빠른 이동"><div class="domain-strip-inner"><span class="domain-strip-label">DOMAINS</span><a href="domains/tax/index.html">세무</a><a href="domains/customs/index.html">관세</a><a href="domains/building/index.html">건축</a><a href="domains/fire/index.html">소방</a><a href="domains/housing/index.html">주택·부동산</a><a href="domains/osh/index.html">산업안전</a><a href="domains/envfood/index.html">환경·식품·중대재해</a><a href="domains/local/index.html">기초 · 자치법규</a></div></nav>
 </header>
-<p class="notice">학습·참고용 실험이며 법률 자문이 아닙니다 · 효력은 관보와 국가법령정보센터 원문에 따릅니다 · 이 화면은 조문·경로·근거와 불일치 후보만 표시합니다 · 출처: 국가법령정보센터 · 큐넷</p>
+<p class="notice"><span class="notice-inner">학습·참고용 실험이며 법률 자문이 아닙니다 · 효력은 관보와 국가법령정보센터 원문에 따릅니다 · 이 화면은 조문·경로·근거와 불일치 후보만 표시합니다 · 출처: 국가법령정보센터 · 큐넷</span></p>
 <main id="main" class="page">
 <header class="page-head">
+<span class="eyebrow">SWISS DELEGATION WORKSPACE · 8 DOMAINS · LEAN 4.35</span>
 <h1>kr-delegation-atlas 법령 학습 지도</h1>
 <p class="lead">상위법 숫자 범위와 전국 지자체 조례 수치(우선 수집 1,466 / 계획 3,499건 기준)의 Lean 4 커널 증명 대조, 별표 결정표 실행화, 국가자격 시험 범위 연계 2D 학습 지도입니다.</p>
 </header>
+<figure class="s1-plate" aria-labelledby="pro-plate-map">
+<div class="s1-plate-head"><div><span class="eyebrow">PLATE 01 · 5-TIER STATUTORY DELEGATION ARCHITECTURE</span><figcaption id="pro-plate-map">법률에서 시행령·별표·지자체 조례 수치·Lean 4.35 커널 검증까지 이어지는 위임 사슬 지도</figcaption></div><div class="s1-plate-kpis"><span><strong class="num">165</strong> 중앙 법령</span><span><strong class="num">84</strong> L5 경계</span><span><strong class="num">6,009</strong> 지자체 수치</span><span><strong class="num">1,389</strong> Lean 정리</span></div></div>
+<svg class="s1-svg" viewBox="0 0 1120 296" role="img" aria-label="법률, 대통령령, 시행규칙·별표, 자치법규, Lean 4 검증 5단계 위임 아키텍처 지도">
+<defs><linearGradient id="pro-s1-grad" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#FFFFFF"/><stop offset="100%" stop-color="#EAE7DF"/></linearGradient></defs>
+<rect x="0" y="0" width="1120" height="296" fill="#F8F7F3"/>
+<path d="M120,264 C440,258 720,204 975,46" fill="none" stroke="#3B71A8" stroke-width="1.6" opacity="0.85"/>
+<path d="M280,264 C560,256 800,198 1045,62" fill="none" stroke="#1A3D6B" stroke-width="1.9" opacity="0.92"/>
+<rect x="28" y="26" width="198" height="28" rx="2" fill="url(#pro-s1-grad)" stroke="#14161A" stroke-width="1"/>
+<text x="38" y="44" font-family="var(--font-mono)" font-size="10" font-weight="600" fill="#14161A" letter-spacing="0.05em">01 · ACT · 법률</text>
+<line x1="236" y1="40" x2="1090" y2="40" stroke="#A8A49A" stroke-width="1"/>
+<circle cx="236" cy="40" r="3.5" fill="#1A3D6B"/>
+<text x="248" y="36" font-family="var(--font-sans)" font-size="12" font-weight="700" fill="#14161A" stroke="#F8F7F3" stroke-width="4" paint-order="stroke">165개 중앙 법령 · 8개 분야</text>
+<text x="248" y="52" font-family="var(--font-sans)" font-size="10.5" fill="#5D6470" stroke="#F8F7F3" stroke-width="3.5" paint-order="stroke">세무·관세·건축·소방·주택·산안·환경·자치</text>
+<rect x="152" y="76" width="198" height="28" rx="2" fill="url(#pro-s1-grad)" stroke="#14161A" stroke-width="1"/>
+<text x="162" y="94" font-family="var(--font-mono)" font-size="10" font-weight="600" fill="#14161A" letter-spacing="0.05em">02 · DECREE · 대통령령</text>
+<line x1="360" y1="90" x2="1090" y2="90" stroke="#A8A49A" stroke-width="1"/>
+<circle cx="360" cy="90" r="3.5" fill="#1A3D6B"/>
+<text x="372" y="86" font-family="var(--font-sans)" font-size="12" font-weight="700" fill="#14161A" stroke="#F8F7F3" stroke-width="4" paint-order="stroke">514개 자치위임 사슬 · L5 경계 84건</text>
+<text x="372" y="102" font-family="var(--font-sans)" font-size="10.5" fill="#5D6470" stroke="#F8F7F3" stroke-width="3.5" paint-order="stroke">상위 법령이 부여한 [하한, 상한] 숫자 범위</text>
+<rect x="286" y="126" width="198" height="28" rx="2" fill="url(#pro-s1-grad)" stroke="#14161A" stroke-width="1"/>
+<text x="296" y="144" font-family="var(--font-mono)" font-size="10" font-weight="600" fill="#14161A" letter-spacing="0.05em">03 · RULE · 별표 결정표</text>
+<line x1="494" y1="140" x2="1090" y2="140" stroke="#A8A49A" stroke-width="1"/>
+<circle cx="494" cy="140" r="3.5" fill="#1A3D6B"/>
+<text x="506" y="136" font-family="var(--font-sans)" font-size="12" font-weight="700" fill="#14161A" stroke="#F8F7F3" stroke-width="4" paint-order="stroke">별표 결정표 6건 · 633셀 구조화</text>
+<text x="506" y="152" font-family="var(--font-sans)" font-size="10.5" fill="#5D6470" stroke="#F8F7F3" stroke-width="3.5" paint-order="stroke">건축 용도·소방시설·중개보수·환경 기준표</text>
+<rect x="420" y="176" width="198" height="28" rx="2" fill="url(#pro-s1-grad)" stroke="#14161A" stroke-width="1"/>
+<text x="430" y="194" font-family="var(--font-mono)" font-size="10" font-weight="600" fill="#14161A" letter-spacing="0.05em">04 · MUNICIPAL · 자치법규</text>
+<line x1="628" y1="190" x2="1090" y2="190" stroke="#A8A49A" stroke-width="1"/>
+<circle cx="628" cy="190" r="3.5" fill="#1A3D6B"/>
+<text x="640" y="186" font-family="var(--font-sans)" font-size="12" font-weight="700" fill="#14161A" stroke="#F8F7F3" stroke-width="4" paint-order="stroke">지자체 추출 수치 6,009건 · 기관코드 248곳</text>
+<text x="640" y="202" font-family="var(--font-sans)" font-size="10.5" fill="#5D6470" stroke="#F8F7F3" stroke-width="3.5" paint-order="stroke">범위 안·밖 판정 및 원문 SHA-256 근거 보존</text>
+<rect x="554" y="226" width="198" height="28" rx="2" fill="url(#pro-s1-grad)" stroke="#14161A" stroke-width="1"/>
+<text x="564" y="244" font-family="var(--font-mono)" font-size="10" font-weight="600" fill="#14161A" letter-spacing="0.05em">05 · LEAN 4.35 KERNEL</text>
+<line x1="762" y1="240" x2="1090" y2="240" stroke="#A8A49A" stroke-width="1"/>
+<circle cx="762" cy="240" r="3.5" fill="#1A3D6B"/>
+<text x="774" y="236" font-family="var(--font-sans)" font-size="12" font-weight="700" fill="#14161A" stroke="#F8F7F3" stroke-width="4" paint-order="stroke">165모듈 · 1,389정리 · Mathlib 미사용</text>
+<text x="774" y="252" font-family="var(--font-sans)" font-size="10.5" fill="#5D6470" stroke="#F8F7F3" stroke-width="3.5" paint-order="stroke">표준 공리 검증 · 항진 방지 음성 대조 반박</text>
+<line x1="28" y1="270" x2="1090" y2="270" stroke="#14161A" stroke-width="1"/>
+<text x="28" y="286" font-family="var(--font-mono)" font-size="10" fill="#5D6470">STATUTORY PRINCIPLE → DELEGATED RANGE → MUNICIPAL VALUES → LEAN 4.35 KERNEL PROOF</text>
+</svg>
+</figure>
+<figure class="s1-plate" aria-labelledby="pro-plate-bars">
+<div class="s1-plate-head"><div><span class="eyebrow">PLATE 02 · 8-DOMAIN SWISS MULTI-PANEL LEDGER</span><figcaption id="pro-plate-bars">8개 전문 분야별 수록 법령 · Lean 4.35 정리 · 불일치 후보 분포</figcaption></div></div>
+<svg class="s1-svg" viewBox="0 0 1120 356" role="img" aria-label="8개 분야별 법령, 위임 사슬, Lean 정리 다중 패널 막대 차트">
+<rect x="0" y="0" width="1120" height="356" fill="#F4F3EF"/>
+<line x1="28" y1="16" x2="1092" y2="16" stroke="#22252A" stroke-width="1"/>
+<text x="28" y="33" font-family="var(--font-mono)" font-size="11" font-weight="600" fill="#22252A" letter-spacing="0.08em">DELEGATION COVERAGE &amp; FORMALIZATION BY DOMAIN</text>
+<line x1="28" y1="42" x2="1092" y2="42" stroke="#D2D0C8" stroke-width="1"/>
+<rect x="111.0" y="56" width="196.0" height="24" rx="3" fill="#26282C"/>
+<text x="209.0" y="72" text-anchor="middle" font-family="var(--font-mono)" font-size="10.5" font-weight="600" fill="#FFFFFF" letter-spacing="0.05em">STATUTES · 중앙 법령</text>
+<line x1="52.0" y1="90" x2="366.0" y2="90" stroke="#26282C" stroke-width="1"/>
+<text x="209.0" y="109" text-anchor="middle" font-family="var(--font-mono)" font-size="11" font-weight="600" fill="#14161A">MAX 64  <tspan fill="#2F6A71">━━</tspan>  MIN 0</text>
+<line x1="52.0" y1="288.0" x2="366.0" y2="288.0" stroke="#3A3D42" stroke-width="1.1"/>
+<text x="46.0" y="291.0" text-anchor="end" font-family="var(--font-mono)" font-size="9.5" fill="#5D6470">0</text>
+<line x1="52.0" y1="238.0" x2="366.0" y2="238.0" stroke="#CECDC6" stroke-width="0.6"/>
+<text x="46.0" y="241.0" text-anchor="end" font-family="var(--font-mono)" font-size="9.5" fill="#5D6470">21</text>
+<line x1="52.0" y1="188.0" x2="366.0" y2="188.0" stroke="#CECDC6" stroke-width="0.6"/>
+<text x="46.0" y="191.0" text-anchor="end" font-family="var(--font-mono)" font-size="9.5" fill="#5D6470">42</text>
+<line x1="52.0" y1="138.0" x2="366.0" y2="138.0" stroke="#3A3D42" stroke-width="1.1"/>
+<text x="46.0" y="141.0" text-anchor="end" font-family="var(--font-mono)" font-size="9.5" fill="#5D6470">64</text>
+<rect x="53.5" y="138.0" width="36.2" height="150.0" fill="#E3E1D9" opacity="0.72"/>
+<rect x="57.6" y="138.0" width="28.0" height="150.0" fill="#2F6A71"/>
+<text x="71.6" y="133.0" text-anchor="middle" font-family="var(--font-mono)" font-size="9.5" font-weight="700" fill="#14161A">64</text>
+<text x="71.6" y="306.0" text-anchor="middle" font-family="var(--font-sans)" font-size="10.5" font-weight="600" fill="#26282C">세무</text>
+<rect x="96.9" y="259.9" width="28.0" height="28.1" fill="#2F6A71"/>
+<text x="110.9" y="254.9" text-anchor="middle" font-family="var(--font-mono)" font-size="9.5" font-weight="700" fill="#14161A">12</text>
+<text x="110.9" y="306.0" text-anchor="middle" font-family="var(--font-sans)" font-size="10.5" font-weight="600" fill="#26282C">관세</text>
+<rect x="136.1" y="252.8" width="28.0" height="35.2" fill="#2F6A71"/>
+<text x="150.1" y="247.8" text-anchor="middle" font-family="var(--font-mono)" font-size="9.5" font-weight="700" fill="#14161A">15</text>
+<text x="150.1" y="306.0" text-anchor="middle" font-family="var(--font-sans)" font-size="10.5" font-weight="600" fill="#26282C">건축</text>
+<rect x="175.4" y="236.4" width="28.0" height="51.6" fill="#2F6A71"/>
+<text x="189.4" y="231.4" text-anchor="middle" font-family="var(--font-mono)" font-size="9.5" font-weight="700" fill="#14161A">22</text>
+<text x="189.4" y="306.0" text-anchor="middle" font-family="var(--font-sans)" font-size="10.5" font-weight="600" fill="#26282C">소방</text>
+<rect x="214.6" y="203.6" width="28.0" height="84.4" fill="#2F6A71"/>
+<text x="228.6" y="198.6" text-anchor="middle" font-family="var(--font-mono)" font-size="9.5" font-weight="700" fill="#14161A">36</text>
+<text x="228.6" y="306.0" text-anchor="middle" font-family="var(--font-sans)" font-size="10.5" font-weight="600" fill="#26282C">주택</text>
+<rect x="253.9" y="276.3" width="28.0" height="11.7" fill="#2F6A71"/>
+<text x="267.9" y="271.3" text-anchor="middle" font-family="var(--font-mono)" font-size="9.5" font-weight="700" fill="#14161A">5</text>
+<text x="267.9" y="306.0" text-anchor="middle" font-family="var(--font-sans)" font-size="10.5" font-weight="600" fill="#26282C">산안</text>
+<rect x="293.1" y="262.2" width="28.0" height="25.8" fill="#2F6A71"/>
+<text x="307.1" y="257.2" text-anchor="middle" font-family="var(--font-mono)" font-size="9.5" font-weight="700" fill="#14161A">11</text>
+<text x="307.1" y="306.0" text-anchor="middle" font-family="var(--font-sans)" font-size="10.5" font-weight="600" fill="#26282C">환경</text>
+<rect x="332.4" y="288.0" width="28.0" height="0.0" fill="#2F6A71"/>
+<text x="346.4" y="283.0" text-anchor="middle" font-family="var(--font-mono)" font-size="9.5" font-weight="700" fill="#14161A">0</text>
+<text x="346.4" y="306.0" text-anchor="middle" font-family="var(--font-sans)" font-size="10.5" font-weight="600" fill="#26282C">자치</text>
+<rect x="469.0" y="56" width="196.0" height="24" rx="3" fill="#26282C"/>
+<text x="567.0" y="72" text-anchor="middle" font-family="var(--font-mono)" font-size="10.5" font-weight="600" fill="#FFFFFF" letter-spacing="0.05em">LEAN 4 · 커널 정리</text>
+<line x1="410.0" y1="90" x2="724.0" y2="90" stroke="#26282C" stroke-width="1"/>
+<text x="567.0" y="109" text-anchor="middle" font-family="var(--font-mono)" font-size="11" font-weight="600" fill="#14161A">MAX 800  <tspan fill="#1A3D6B">━━</tspan>  MIN 10</text>
+<line x1="410.0" y1="288.0" x2="724.0" y2="288.0" stroke="#3A3D42" stroke-width="1.1"/>
+<text x="404.0" y="291.0" text-anchor="end" font-family="var(--font-mono)" font-size="9.5" fill="#5D6470">0</text>
+<line x1="410.0" y1="238.0" x2="724.0" y2="238.0" stroke="#CECDC6" stroke-width="0.6"/>
+<text x="404.0" y="241.0" text-anchor="end" font-family="var(--font-mono)" font-size="9.5" fill="#5D6470">266</text>
+<line x1="410.0" y1="188.0" x2="724.0" y2="188.0" stroke="#CECDC6" stroke-width="0.6"/>
+<text x="404.0" y="191.0" text-anchor="end" font-family="var(--font-mono)" font-size="9.5" fill="#5D6470">533</text>
+<line x1="410.0" y1="138.0" x2="724.0" y2="138.0" stroke="#3A3D42" stroke-width="1.1"/>
+<text x="404.0" y="141.0" text-anchor="end" font-family="var(--font-mono)" font-size="9.5" fill="#5D6470">800</text>
+<rect x="415.6" y="265.5" width="28.0" height="22.5" fill="#1A3D6B"/>
+<text x="429.6" y="260.5" text-anchor="middle" font-family="var(--font-mono)" font-size="9.5" font-weight="700" fill="#14161A">120</text>
+<text x="429.6" y="306.0" text-anchor="middle" font-family="var(--font-sans)" font-size="10.5" font-weight="600" fill="#26282C">세무</text>
+<rect x="454.9" y="285.0" width="28.0" height="3.0" fill="#1A3D6B"/>
+<text x="468.9" y="280.0" text-anchor="middle" font-family="var(--font-mono)" font-size="9.5" font-weight="700" fill="#14161A">10</text>
+<text x="468.9" y="306.0" text-anchor="middle" font-family="var(--font-sans)" font-size="10.5" font-weight="600" fill="#26282C">관세</text>
+<rect x="494.1" y="261.8" width="28.0" height="26.2" fill="#1A3D6B"/>
+<text x="508.1" y="256.8" text-anchor="middle" font-family="var(--font-mono)" font-size="9.5" font-weight="700" fill="#14161A">140</text>
+<text x="508.1" y="306.0" text-anchor="middle" font-family="var(--font-sans)" font-size="10.5" font-weight="600" fill="#26282C">건축</text>
+<rect x="533.4" y="282.2" width="28.0" height="5.8" fill="#1A3D6B"/>
+<text x="547.4" y="277.2" text-anchor="middle" font-family="var(--font-mono)" font-size="9.5" font-weight="700" fill="#14161A">31</text>
+<text x="547.4" y="306.0" text-anchor="middle" font-family="var(--font-sans)" font-size="10.5" font-weight="600" fill="#26282C">소방</text>
+<rect x="572.6" y="268.5" width="28.0" height="19.5" fill="#1A3D6B"/>
+<text x="586.6" y="263.5" text-anchor="middle" font-family="var(--font-mono)" font-size="9.5" font-weight="700" fill="#14161A">104</text>
+<text x="586.6" y="306.0" text-anchor="middle" font-family="var(--font-sans)" font-size="10.5" font-weight="600" fill="#26282C">주택</text>
+<rect x="611.9" y="271.3" width="28.0" height="16.7" fill="#1A3D6B"/>
+<text x="625.9" y="266.3" text-anchor="middle" font-family="var(--font-mono)" font-size="9.5" font-weight="700" fill="#14161A">89</text>
+<text x="625.9" y="306.0" text-anchor="middle" font-family="var(--font-sans)" font-size="10.5" font-weight="600" fill="#26282C">산안</text>
+<rect x="651.1" y="270.2" width="28.0" height="17.8" fill="#1A3D6B"/>
+<text x="665.1" y="265.2" text-anchor="middle" font-family="var(--font-mono)" font-size="9.5" font-weight="700" fill="#14161A">95</text>
+<text x="665.1" y="306.0" text-anchor="middle" font-family="var(--font-sans)" font-size="10.5" font-weight="600" fill="#26282C">환경</text>
+<rect x="686.2" y="138.0" width="36.2" height="150.0" fill="#E3E1D9" opacity="0.72"/>
+<rect x="690.4" y="138.0" width="28.0" height="150.0" fill="#1A3D6B"/>
+<text x="704.4" y="133.0" text-anchor="middle" font-family="var(--font-mono)" font-size="9.5" font-weight="700" fill="#14161A">800</text>
+<text x="704.4" y="306.0" text-anchor="middle" font-family="var(--font-sans)" font-size="10.5" font-weight="600" fill="#26282C">자치</text>
+<rect x="827.0" y="56" width="196.0" height="24" rx="3" fill="#26282C"/>
+<text x="925.0" y="72" text-anchor="middle" font-family="var(--font-mono)" font-size="10.5" font-weight="600" fill="#FFFFFF" letter-spacing="0.05em">CANDIDATES · 검토 후보</text>
+<line x1="768.0" y1="90" x2="1082.0" y2="90" stroke="#26282C" stroke-width="1"/>
+<text x="925.0" y="109" text-anchor="middle" font-family="var(--font-mono)" font-size="11" font-weight="600" fill="#14161A">MAX 642  <tspan fill="#C9462D">━━</tspan>  MIN 4</text>
+<line x1="768.0" y1="288.0" x2="1082.0" y2="288.0" stroke="#3A3D42" stroke-width="1.1"/>
+<text x="762.0" y="291.0" text-anchor="end" font-family="var(--font-mono)" font-size="9.5" fill="#5D6470">0</text>
+<line x1="768.0" y1="238.0" x2="1082.0" y2="238.0" stroke="#CECDC6" stroke-width="0.6"/>
+<text x="762.0" y="241.0" text-anchor="end" font-family="var(--font-mono)" font-size="9.5" fill="#5D6470">214</text>
+<line x1="768.0" y1="188.0" x2="1082.0" y2="188.0" stroke="#CECDC6" stroke-width="0.6"/>
+<text x="762.0" y="191.0" text-anchor="end" font-family="var(--font-mono)" font-size="9.5" fill="#5D6470">428</text>
+<line x1="768.0" y1="138.0" x2="1082.0" y2="138.0" stroke="#3A3D42" stroke-width="1.1"/>
+<text x="762.0" y="141.0" text-anchor="end" font-family="var(--font-mono)" font-size="9.5" fill="#5D6470">642</text>
+<rect x="773.6" y="147.6" width="28.0" height="140.4" fill="#C9462D"/>
+<text x="787.6" y="142.6" text-anchor="middle" font-family="var(--font-mono)" font-size="9.5" font-weight="700" fill="#14161A">601</text>
+<text x="787.6" y="306.0" text-anchor="middle" font-family="var(--font-sans)" font-size="10.5" font-weight="600" fill="#26282C">세무</text>
+<rect x="812.9" y="281.0" width="28.0" height="7.0" fill="#C9462D"/>
+<text x="826.9" y="276.0" text-anchor="middle" font-family="var(--font-mono)" font-size="9.5" font-weight="700" fill="#14161A">30</text>
+<text x="826.9" y="306.0" text-anchor="middle" font-family="var(--font-sans)" font-size="10.5" font-weight="600" fill="#26282C">관세</text>
+<rect x="852.1" y="285.0" width="28.0" height="3.0" fill="#C9462D"/>
+<text x="866.1" y="280.0" text-anchor="middle" font-family="var(--font-mono)" font-size="9.5" font-weight="700" fill="#14161A">4</text>
+<text x="866.1" y="306.0" text-anchor="middle" font-family="var(--font-sans)" font-size="10.5" font-weight="600" fill="#26282C">건축</text>
+<rect x="891.4" y="282.6" width="28.0" height="5.4" fill="#C9462D"/>
+<text x="905.4" y="277.6" text-anchor="middle" font-family="var(--font-mono)" font-size="9.5" font-weight="700" fill="#14161A">23</text>
+<text x="905.4" y="306.0" text-anchor="middle" font-family="var(--font-sans)" font-size="10.5" font-weight="600" fill="#26282C">소방</text>
+<rect x="930.6" y="276.3" width="28.0" height="11.7" fill="#C9462D"/>
+<text x="944.6" y="271.3" text-anchor="middle" font-family="var(--font-mono)" font-size="9.5" font-weight="700" fill="#14161A">50</text>
+<text x="944.6" y="306.0" text-anchor="middle" font-family="var(--font-sans)" font-size="10.5" font-weight="600" fill="#26282C">주택</text>
+<rect x="969.9" y="285.0" width="28.0" height="3.0" fill="#C9462D"/>
+<text x="983.9" y="280.0" text-anchor="middle" font-family="var(--font-mono)" font-size="9.5" font-weight="700" fill="#14161A">7</text>
+<text x="983.9" y="306.0" text-anchor="middle" font-family="var(--font-sans)" font-size="10.5" font-weight="600" fill="#26282C">산안</text>
+<rect x="1009.1" y="285.0" width="28.0" height="3.0" fill="#C9462D"/>
+<text x="1023.1" y="280.0" text-anchor="middle" font-family="var(--font-mono)" font-size="9.5" font-weight="700" fill="#14161A">12</text>
+<text x="1023.1" y="306.0" text-anchor="middle" font-family="var(--font-sans)" font-size="10.5" font-weight="600" fill="#26282C">환경</text>
+<rect x="1044.2" y="138.0" width="36.2" height="150.0" fill="#E3E1D9" opacity="0.72"/>
+<rect x="1048.4" y="138.0" width="28.0" height="150.0" fill="#C9462D"/>
+<text x="1062.4" y="133.0" text-anchor="middle" font-family="var(--font-mono)" font-size="9.5" font-weight="700" fill="#14161A">642</text>
+<text x="1062.4" y="306.0" text-anchor="middle" font-family="var(--font-sans)" font-size="10.5" font-weight="600" fill="#26282C">자치</text>
+<text x="28" y="342" font-family="var(--font-mono)" font-size="10" fill="#5D6470">SOURCE: kr-delegation-atlas data/build.json · CANDIDATES ARE REVIEW QUEUES ONLY (HUMAN CHECK SEPARATED)</text>
+</svg>
+</figure>
 <div class="summary-band" aria-label="전체 집계 요약">
 <section class="summary-group" aria-labelledby="sum-scale">
 <h2 class="summary-title" id="sum-scale">1. 법령·분야 규모</h2>
@@ -2369,12 +2542,18 @@ LawProLocal.Gen.Range.C_001814_9_2.inside_p9_ok</pre>
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@id":"#site","@type":"WebSite","description":"상위법 숫자 범위와 전국 지자체 조례 수치(우선 수집 1,466 / 계획 3,499건 기준)의 Lean 4 커널 증명 대조, 별표 결정표 실행화, 국가자격 시험 범위 연계 2D 학습 지도입니다.","name":"kr-delegation-atlas 법령 학습 지도"},{"@id":"#dataset","@type":"Dataset","description":"상위법 숫자 범위와 전국 지자체 조례 수치(우선 수집 1,466 / 계획 3,499건 기준)의 Lean 4 커널 증명 대조, 별표 결정표 실행화, 국가자격 시험 범위 연계 2D 학습 지도입니다.","isPartOf":{"@id":"#site"},"license":"https://creativecommons.org/publicdomain/zero/1.0/","name":"kr-delegation-atlas 법령 학습 지도"},{"@id":"#code","@type":"SoftwareSourceCode","isPartOf":{"@id":"#site"},"license":"https://opensource.org/license/mit","name":"kr-delegation-atlas","programmingLanguage":"Rust"},{"@id":"#page","@type":"WebPage","about":{"@id":"#dataset"},"description":"상위법 숫자 범위와 전국 지자체 조례 수치(우선 수집 1,466 / 계획 3,499건 기준)의 Lean 4 커널 증명 대조, 별표 결정표 실행화, 국가자격 시험 범위 연계 2D 학습 지도입니다.","isPartOf":{"@id":"#site"},"name":"kr-delegation-atlas 법령 학습 지도"}]}</script>
 </main>
 <footer class="site-footer">
+<div class="footer-inner">
 <span>kr-delegation-atlas 법령 학습 지도</span>
 <span>상위법 숫자 범위와 전국 지자체 조례 수치(우선 수집 1,466 / 계획 3,499건 기준)의 Lean 4 커널 증명 대조, 별표 결정표 실행화, 국가자격 시험 범위 연계 2D 학습 지도입니다.</span>
 <span>출처 <a href="https://www.law.go.kr">국가법령정보센터</a> · <a href="https://www.q-net.or.kr">큐넷</a></span>
 <span>자료·증명·문서 <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a> · Rust 코드 <a href="https://opensource.org/license/mit">MIT</a></span>
 <a href="llms.txt">llms.txt</a>
+<a href="llms-full.txt">llms-full.txt</a>
+<a href="openapi.json">openapi.json</a>
+<a href=".well-known/agent-card.json">agent-card</a>
+<a href="api/v1/manifest.json">manifest.json</a>
 <a href="data/build.json">build.json</a>
+</div>
 </footer>
 <script defer src="assets/app.js"></script>
 </body>

@@ -1,0 +1,124 @@
+# kr-delegation-atlas 법령 학습 지도 — Full AI Agent Index
+
+> 상위법 숫자 범위와 전국 지자체 조례 수치(우선 수집 1,466 / 계획 3,499건 기준)의 Lean 4 커널 증명 대조, 별표 결정표 실행화, 국가자격 시험 범위 연계 2D 학습 지도입니다.
+> Base URL: https://rnlwpql0928-ui.github.io/kr-delegation-atlas
+> Agent API: `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/api/v1/manifest.json` | OpenAPI: `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/openapi.json` | Agent Card: `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/.well-known/agent-card.json`
+> Unified Sister Atlas: https://rnlwpql0928-ui.github.io/kr-law-atlas/
+
+## 1. 8 Domains
+
+- **세무** (`tax`): 64법령 · 97위임사슬 · 120 Lean 정리 · 601후보(사람 확인 0) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/tax/index.html`
+- **관세** (`customs`): 12법령 · 0위임사슬 · 10 Lean 정리 · 30후보(사람 확인 0) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/customs/index.html`
+- **건축** (`building`): 15법령 · 293위임사슬 · 140 Lean 정리 · 4후보(사람 확인 0) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/building/index.html`
+- **소방** (`fire`): 22법령 · 14위임사슬 · 31 Lean 정리 · 23후보(사람 확인 0) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/fire/index.html`
+- **주택·부동산** (`housing`): 36법령 · 110위임사슬 · 104 Lean 정리 · 50후보(사람 확인 0) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/housing/index.html`
+- **산업안전** (`osh`): 5법령 · 0위임사슬 · 89 Lean 정리 · 7후보(사람 확인 0) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/osh/index.html`
+- **환경·식품·중대재해** (`envfood`): 11법령 · 0위임사슬 · 95 Lean 정리 · 12후보(사람 확인 0) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/envfood/index.html`
+- **기초 · 자치법규** (`local`): 0법령 · 514위임사슬 · 800 Lean 정리 · 642후보(사람 확인 0) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/local/index.html`
+
+## 2. Qualification Exam & Study Scopes
+
+- **세무사 제1차** (`tax` / 법률 단위): 2026년도 제63회 세무사 자격시험 시행계획 공고(한국산업인력공단 공고 제2026-007호) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/tax/index.html`
+- **세무사 제2차** (`tax` / 법률 단위): 2026년도 제63회 세무사 자격시험 시행계획 공고(한국산업인력공단 공고 제2026-007호) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/tax/index.html`
+- **관세사 제1차** (`customs` / 법률 단위): 2026년도 제43회 관세사 국가자격시험 시행계획 공고(공고 제2025-215호) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/customs/index.html`
+- **관세사 제2차** (`customs` / 법률 단위): 2026년도 제43회 관세사 국가자격시험 시행계획 공고(공고 제2025-215호) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/customs/index.html`
+- **건축사 자격시험(2026년도 제2회)** (`building` / 필기 법규 과목 없음 (공고 원문 확인)): 국토교통부·대한건축사협회(국토교통부공고 제2026-803호) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/building/index.html`
+- **건축기사 필기(적용기간 2025.1.1.~2029.12.31.)** (`building` / 장 단위 (공고 출제기준 원문)): 한국산업인력공단(Q-net) 출제기준 — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/building/index.html`
+- **소방시설관리사 제1차 시험(2026년도 제26회)** (`fire` / 법률 단위): 한국산업인력공단(Q-net) 시행계획 공고; 근거 「소방시설 설치 및 관리에 관한 법률 시행령」 부칙(대통령령 제33004호) 제6조 — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/fire/index.html`
+- **소방설비기사(기계분야) 필기(적용기간 2026.01.01~2027.12.31)** (`fire` / 법률 단위): 한국산업인력공단(Q-net) 출제기준 — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/fire/index.html`
+- **공인중개사 자격시험 제1차·제2차 시험(「공인중개사법 시행령」 별표 1; 2026년도 제37회 한국산업인력공단 공고 제2026-117호)** (`housing` / 장 단위 (공고 출제기준 원문)): 국토교통부(「공인중개사법 시행령」 제6조·별표 1) · 한국산업인력공단(Q-Net, 공고 제2026-117호; 2025년 제36회 응시 1차 80,387명 · 2차 33,247명) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/housing/index.html`
+- **주택관리사보 자격시험 제2차 시험(「공동주택관리법 시행령」 별표 7)** (`housing` / 조·별표 및 법률 단위): 국토교통부(「공동주택관리법 시행령」 제74조제6항·별표 7) · 한국산업인력공단(Q-Net; 2025년 응시 1차 18,683명 · 2차 3,791명) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/housing/index.html`
+- **산업안전기사(국가기술자격 종목코드 1431; 「국가기술자격법 시행규칙」 별표 8 · Q-Net 2024~2026 출제기준)** (`osh` / 법률 단위): 고용노동부(「국가기술자격법 시행규칙」 별표 8) · 한국산업인력공단(Q-Net; 2025년 필기 응시 90,265명) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/osh/index.html`
+- **산업안전산업기사(국가기술자격 종목코드 2431; 「국가기술자격법 시행규칙」 별표 8 · Q-Net 2024~2026 출제기준)** (`osh` / 법률 단위): 고용노동부(「국가기술자격법 시행규칙」 별표 8) · 한국산업인력공단(Q-Net) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/osh/index.html`
+- **산업안전지도사 · 산업보건지도사 자격시험 제1차 필기시험(「산업안전보건법 시행령」 제103조제2항 · 별표 32)** (`osh` / 법률 단위): 고용노동부(「산업안전보건법 시행령」 별표 32) · 한국산업인력공단(Q-Net) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/osh/index.html`
+- **대기환경기사(국가기술자격 종목코드 1661; 「국가기술자격법 시행규칙」 별표 8 · Q-Net 공식 출제기준)** (`envfood` / 법률 단위): 기후에너지환경부 · 고용노동부(「국가기술자격법 시행규칙」 별표 8) · 한국산업인력공단(Q-Net; 2025년 필기 응시 9,589명) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/envfood/index.html`
+- **식품안전기사(구 식품기사, 국가기술자격 종목코드 1530; 「국가기술자격법 시행규칙」 별표 8 · Q-Net 공식 출제기준)** (`envfood` / 법률 단위): 식품의약품안전처 · 고용노동부(「국가기술자격법 시행규칙」 별표 8) · 한국산업인력공단(Q-Net; 2025년 필기 응시 9,130명) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/envfood/index.html`
+- **폐기물처리기사(국가기술자격 종목코드 1950; 「국가기술자격법 시행규칙」 별표 8 · Q-Net 공식 출제기준)** (`envfood` / 법률 단위): 기후에너지환경부 · 고용노동부(「국가기술자격법 시행규칙」 별표 8) · 한국산업인력공단(Q-Net; 2025년 필기 응시 2,685명) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/envfood/index.html`
+- **중대재해 처벌 등에 관한 법률 연계 참고 범위(산업안전보건법 · 공중이용시설·제조물 중대시민재해 교차 학습)** (`envfood` / 법률 단위): 고용노동부·법무부·기후에너지환경부 등 관계부처 공동(「중대재해 처벌 등에 관한 법률」 013993 · 시행령 014159) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/domains/envfood/index.html`
+
+## 3. L5 Numeric Delegation Bounds
+
+- **주차장법 parking_surcharge** (`001814_9_2`): 범위 `[0, 4배]` · 지자체 206건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-001814_9_2`
+- **국토의 계획 및 이용에 관한 법률 시행령 일반공업지역** (`009419_84_1_i12`): 범위 `[0, 70%]` · 지자체 145건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i12`
+- **국토의 계획 및 이용에 관한 법률 시행령 보전녹지지역** (`009419_84_1_i14`): 범위 `[0, 20%]` · 지자체 145건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i14`
+- **국토의 계획 및 이용에 관한 법률 시행령 자연녹지지역** (`009419_84_1_i16`): 범위 `[0, 20%]` · 지자체 145건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i16`
+- **국토의 계획 및 이용에 관한 법률 시행령 제1종일반주거지역** (`009419_84_1_i3`): 범위 `[0, 60%]` · 지자체 145건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i3`
+- **국토의 계획 및 이용에 관한 법률 시행령 제2종일반주거지역** (`009419_84_1_i4`): 범위 `[0, 60%]` · 지자체 145건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i4`
+- **국토의 계획 및 이용에 관한 법률 시행령 준주거지역** (`009419_84_1_i6`): 범위 `[0, 70%]` · 지자체 145건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i6`
+- **국토의 계획 및 이용에 관한 법률 시행령 일반상업지역** (`009419_84_1_i8`): 범위 `[0, 80%]` · 지자체 145건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i8`
+- **국토의 계획 및 이용에 관한 법률 시행령 준공업지역** (`009419_84_1_i13`): 범위 `[0, 70%]` · 지자체 144건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i13`
+- **국토의 계획 및 이용에 관한 법률 시행령 제3종일반주거지역** (`009419_84_1_i5`): 범위 `[0, 50%]` · 지자체 144건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i5`
+- **국토의 계획 및 이용에 관한 법률 시행령 제1종전용주거지역** (`009419_84_1_i1`): 범위 `[0, 50%]` · 지자체 143건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i1`
+- **국토의 계획 및 이용에 관한 법률 시행령 제2종전용주거지역** (`009419_84_1_i2`): 범위 `[0, 50%]` · 지자체 143건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i2`
+- **국토의 계획 및 이용에 관한 법률 시행령 중심상업지역** (`009419_84_1_i7`): 범위 `[0, 90%]` · 지자체 143건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i7`
+- **국토의 계획 및 이용에 관한 법률 시행령 근린상업지역** (`009419_84_1_i9`): 범위 `[0, 70%]` · 지자체 142건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i9`
+- **국토의 계획 및 이용에 관한 법률 시행령 유통상업지역** (`009419_84_1_i10`): 범위 `[0, 80%]` · 지자체 141건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i10`
+- **국토의 계획 및 이용에 관한 법률 시행령 전용공업지역** (`009419_84_1_i11`): 범위 `[0, 70%]` · 지자체 140건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i11`
+- **국토의 계획 및 이용에 관한 법률 시행령 생산녹지지역** (`009419_84_1_i15`): 범위 `[0, 20%]` · 지자체 140건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i15`
+- **국토의 계획 및 이용에 관한 법률 시행령 자연환경보전지역** (`009419_84_1_i21`): 범위 `[0, 20%]` · 지자체 129건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i21`
+- **국토의 계획 및 이용에 관한 법률 시행령 일반공업지역** (`009419_85_1_i12`): 범위 `[150%, 350%]` · 지자체 128건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_85_1_i12`
+- **국토의 계획 및 이용에 관한 법률 시행령 보전녹지지역** (`009419_85_1_i14`): 범위 `[50%, 80%]` · 지자체 128건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_85_1_i14`
+- **국토의 계획 및 이용에 관한 법률 시행령 자연녹지지역** (`009419_85_1_i16`): 범위 `[50%, 100%]` · 지자체 128건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_85_1_i16`
+- **국토의 계획 및 이용에 관한 법률 시행령 제2종일반주거지역** (`009419_85_1_i4`): 범위 `[100%, 250%]` · 지자체 128건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_85_1_i4`
+- **국토의 계획 및 이용에 관한 법률 시행령 일반상업지역** (`009419_85_1_i8`): 범위 `[200%, 1300%]` · 지자체 128건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_85_1_i8`
+- **국토의 계획 및 이용에 관한 법률 시행령 보전관리지역** (`009419_84_1_i17`): 범위 `[0, 20%]` · 지자체 127건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i17`
+- **국토의 계획 및 이용에 관한 법률 시행령 생산관리지역** (`009419_84_1_i18`): 범위 `[0, 20%]` · 지자체 127건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i18`
+- **국토의 계획 및 이용에 관한 법률 시행령 계획관리지역** (`009419_84_1_i19`): 범위 `[0, 40%]` · 지자체 127건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i19`
+- **국토의 계획 및 이용에 관한 법률 시행령 농림지역** (`009419_84_1_i20`): 범위 `[0, 20%]` · 지자체 127건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_84_1_i20`
+- **국토의 계획 및 이용에 관한 법률 시행령 준공업지역** (`009419_85_1_i13`): 범위 `[150%, 400%]` · 지자체 127건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_85_1_i13`
+- **국토의 계획 및 이용에 관한 법률 시행령 제1종일반주거지역** (`009419_85_1_i3`): 범위 `[100%, 200%]` · 지자체 127건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_85_1_i3`
+- **국토의 계획 및 이용에 관한 법률 시행령 제3종일반주거지역** (`009419_85_1_i5`): 범위 `[100%, 300%]` · 지자체 127건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_85_1_i5`
+- **국토의 계획 및 이용에 관한 법률 시행령 준주거지역** (`009419_85_1_i6`): 범위 `[200%, 500%]` · 지자체 127건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_85_1_i6`
+- **국토의 계획 및 이용에 관한 법률 시행령 제2종전용주거지역** (`009419_85_1_i2`): 범위 `[50%, 150%]` · 지자체 126건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_85_1_i2`
+- **국토의 계획 및 이용에 관한 법률 시행령 중심상업지역** (`009419_85_1_i7`): 범위 `[200%, 1500%]` · 지자체 126건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_85_1_i7`
+- **국토의 계획 및 이용에 관한 법률 시행령 근린상업지역** (`009419_85_1_i9`): 범위 `[200%, 900%]` · 지자체 126건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_85_1_i9`
+- **국토의 계획 및 이용에 관한 법률 시행령 제1종전용주거지역** (`009419_85_1_i1`): 범위 `[50%, 100%]` · 지자체 125건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_85_1_i1`
+- **국토의 계획 및 이용에 관한 법률 시행령 유통상업지역** (`009419_85_1_i10`): 범위 `[200%, 1100%]` · 지자체 125건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_85_1_i10`
+- **국토의 계획 및 이용에 관한 법률 시행령 전용공업지역** (`009419_85_1_i11`): 범위 `[150%, 300%]` · 지자체 124건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_85_1_i11`
+- **국토의 계획 및 이용에 관한 법률 시행령 생산녹지지역** (`009419_85_1_i15`): 범위 `[50%, 100%]` · 지자체 124건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_85_1_i15`
+- **국토의 계획 및 이용에 관한 법률 시행령 보전관리지역** (`009419_85_1_i17`): 범위 `[50%, 80%]` · 지자체 113건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_85_1_i17`
+- **국토의 계획 및 이용에 관한 법률 시행령 생산관리지역** (`009419_85_1_i18`): 범위 `[50%, 80%]` · 지자체 113건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_85_1_i18`
+- **국토의 계획 및 이용에 관한 법률 시행령 계획관리지역** (`009419_85_1_i19`): 범위 `[50%, 100%]` · 지자체 113건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_85_1_i19`
+- **국토의 계획 및 이용에 관한 법률 시행령 농림지역** (`009419_85_1_i20`): 범위 `[50%, 80%]` · 지자체 113건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_85_1_i20`
+- **국토의 계획 및 이용에 관한 법률 시행령 자연환경보전지역** (`009419_85_1_i21`): 범위 `[50%, 80%]` · 지자체 113건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009419_85_1_i21`
+- **위험물안전관리법 danger_ordin_fine** (`009502_39_6`): 범위 `[0, 200만원]` · 지자체 30건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-009502_39_6`
+- **지방세법 art81** (`001649_81_1_delta`): 범위 `[0, 50%]` · 지자체 21건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-001649_81_1_delta`
+- **공인중개사법 시행규칙 주택 중개보수 상한요율(매매ㆍ교환, 5천만원 미만)** (`007292_byl1_1_1_rate`): 범위 `[0, 1천분의 6 (0.6%)]` · 지자체 13건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-007292_byl1_1_1_rate`
+- **공인중개사법 시행규칙 주택 중개보수 상한요율(매매ㆍ교환, 5천만원 이상 2억원 미만)** (`007292_byl1_1_2_rate`): 범위 `[0, 1천분의 5 (0.5%)]` · 지자체 13건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-007292_byl1_1_2_rate`
+- **공인중개사법 시행규칙 주택 중개보수 상한요율(매매ㆍ교환, 2억원 이상 9억원 미만)** (`007292_byl1_1_3_rate`): 범위 `[0, 1천분의 4 (0.4%)]` · 지자체 13건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-007292_byl1_1_3_rate`
+- **공인중개사법 시행규칙 주택 중개보수 상한요율(매매ㆍ교환, 9억원 이상 12억원 미만)** (`007292_byl1_1_4_rate`): 범위 `[0, 1천분의 5 (0.5%)]` · 지자체 13건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-007292_byl1_1_4_rate`
+- **공인중개사법 시행규칙 주택 중개보수 상한요율(매매ㆍ교환, 12억원 이상 15억원 미만)** (`007292_byl1_1_5_rate`): 범위 `[0, 1천분의 6 (0.6%)]` · 지자체 13건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-007292_byl1_1_5_rate`
+- **공인중개사법 시행규칙 주택 중개보수 상한요율(매매ㆍ교환, 15억원 이상)** (`007292_byl1_1_6_rate`): 범위 `[0, 1천분의 7 (0.7%)]` · 지자체 13건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-007292_byl1_1_6_rate`
+- **공인중개사법 시행규칙 주택 중개보수 상한요율(임대차 등, 5천만원 미만)** (`007292_byl1_2_1_rate`): 범위 `[0, 1천분의 5 (0.5%)]` · 지자체 13건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-007292_byl1_2_1_rate`
+- **공인중개사법 시행규칙 주택 중개보수 상한요율(임대차 등, 5천만원 이상 1억원 미만)** (`007292_byl1_2_2_rate`): 범위 `[0, 1천분의 4 (0.4%)]` · 지자체 13건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-007292_byl1_2_2_rate`
+- **공인중개사법 시행규칙 주택 중개보수 상한요율(임대차 등, 1억원 이상 6억원 미만)** (`007292_byl1_2_3_rate`): 범위 `[0, 1천분의 3 (0.3%)]` · 지자체 13건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-007292_byl1_2_3_rate`
+- **공인중개사법 시행규칙 주택 중개보수 상한요율(임대차 등, 6억원 이상 12억원 미만)** (`007292_byl1_2_4_rate`): 범위 `[0, 1천분의 4 (0.4%)]` · 지자체 13건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-007292_byl1_2_4_rate`
+- **공인중개사법 시행규칙 주택 중개보수 상한요율(임대차 등, 12억원 이상 15억원 미만)** (`007292_byl1_2_5_rate`): 범위 `[0, 1천분의 5 (0.5%)]` · 지자체 13건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-007292_byl1_2_5_rate`
+- **공인중개사법 시행규칙 주택 중개보수 상한요율(임대차 등, 15억원 이상)** (`007292_byl1_2_6_rate`): 범위 `[0, 1천분의 6 (0.6%)]` · 지자체 13건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-007292_byl1_2_6_rate`
+- **공인중개사법 시행규칙 주택 중개보수 한도액(매매ㆍ교환, 5천만원 미만)** (`007292_byl1_1_1_cap`): 범위 `[0, 25만원]` · 지자체 12건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-007292_byl1_1_1_cap`
+- **공인중개사법 시행규칙 주택 중개보수 한도액(매매ㆍ교환, 5천만원 이상 2억원 미만)** (`007292_byl1_1_2_cap`): 범위 `[0, 80만원]` · 지자체 12건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-007292_byl1_1_2_cap`
+- **공인중개사법 시행규칙 주택 중개보수 한도액(임대차 등, 5천만원 미만)** (`007292_byl1_2_1_cap`): 범위 `[0, 20만원]` · 지자체 12건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-007292_byl1_2_1_cap`
+- **공인중개사법 시행규칙 주택 중개보수 한도액(임대차 등, 5천만원 이상 1억원 미만)** (`007292_byl1_2_2_cap`): 범위 `[0, 30만원]` · 지자체 12건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-007292_byl1_2_2_cap`
+- **지방세법 art81** (`001649_81_1_of`): 범위 `1배 ± 50% → [50%, 150%]` · 지자체 7건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-001649_81_1_of`
+- **지방세법 art146** (`001649_146_1_of`): 범위 `1배 ± 50% → [50%, 150%]` · 지자체 6건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-001649_146_1_of`
+- **지방세법 주민세_종업원분_pm50** (`001649_84_3_direct`): 범위 `1천분의 5 (0.5%) ± 50% → [250/100000, 750/100000]` · 지자체 6건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-001649_84_3_direct`
+- **지방세법 art111** (`001649_111_1_of`): 범위 `1배 ± 50% → [50%, 150%]` · 지자체 3건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-001649_111_1_of`
+- **지방세법 재산세_항공기_pm50** (`001649_111_aircraft`): 범위 `1천분의 3 (0.3%) ± 50% → [150/100000, 450/100000]` · 지자체 3건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-001649_111_aircraft`
+- **지방세법 재산세_분리농지_pm50** (`001649_111_farmland`): 범위 `7/10000 (0.07%) ± 50% → [350/1000000, 1050/1000000]` · 지자체 1건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-001649_111_farmland`
+- **지방세법 재산세_선박_pm50** (`001649_111_ship`): 범위 `1천분의 3 (0.3%) ± 50% → [150/100000, 450/100000]` · 지자체 1건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-001649_111_ship`
+- **지방세법 art103_20** (`001649_103_20_1_delta`): 범위 `[0, 50%]` · 지자체 0건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-001649_103_20_1_delta`
+- **지방세법 art103_20** (`001649_103_20_1_of`): 범위 `1배 ± 50% → [50%, 150%]` · 지자체 0건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-001649_103_20_1_of`
+- **지방세법 art103_3** (`001649_103_3_1_delta`): 범위 `[0, 50%]` · 지자체 0건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-001649_103_3_1_delta`
+- **지방세법 art103_3** (`001649_103_3_1_of`): 범위 `1배 ± 50% → [50%, 150%]` · 지자체 0건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-001649_103_3_1_of`
+- **지방세법 art111** (`001649_111_1_delta`): 범위 `[0, 50%]` · 지자체 0건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-001649_111_1_delta`
+- **지방세법 art146** (`001649_146_1_delta`): 범위 `[0, 50%]` · 지자체 0건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-001649_146_1_delta`
+- **지방세법 art14** (`001649_14_1_delta`): 범위 `[0, 50%]` · 지자체 0건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-001649_14_1_delta`
+- **지방세법 art14** (`001649_14_1_of`): 범위 `1배 ± 50% → [50%, 150%]` · 지자체 0건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-001649_14_1_of`
+- **지방세법 art151** (`001649_151_1_delta`): 범위 `[0, 50%]` · 지자체 0건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-001649_151_1_delta`
+- **지방세법 art151** (`001649_151_1_of`): 범위 `1배 ± 50% → [50%, 150%]` · 지자체 0건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-001649_151_1_of`
+- **지방세법 art28** (`001649_28_1_delta`): 범위 `[0, 50%]` · 지자체 0건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-001649_28_1_delta`
+- **지방세법 art28** (`001649_28_1_of`): 범위 `1배 ± 50% → [50%, 150%]` · 지자체 0건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-001649_28_1_of`
+- **지방세법 art84_3** (`001649_84_3_1_delta`): 범위 `[0, 50%]` · 지자체 0건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-001649_84_3_1_delta`
+- **지방세법 art84_3** (`001649_84_3_1_of`): 범위 `1배 ± 50% → [50%, 150%]` · 지자체 0건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-001649_84_3_1_of`
+- **지방세법 art92** (`001649_92_1_delta`): 범위 `[0, 50%]` · 지자체 0건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-001649_92_1_delta`
+- **지방세법 art92** (`001649_92_1_of`): 범위 `1배 ± 50% → [50%, 150%]` · 지자체 0건(범위 밖 0건) — `https://rnlwpql0928-ui.github.io/kr-delegation-atlas/chains.html#strip-001649_92_1_of`

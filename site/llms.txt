@@ -59,6 +59,17 @@
 - 수록 완료 (4법): 국토의 계획 및 이용에 관한 법률, 도시 및 주거환경정비법, 주택법, 건축법
 - 아직 싣지 않은 법령 (2법): 도시개발법, 농지법 (본 저장소 미수록 · 출처: 한국산업인력공단 큐넷 공고 제2026-117호 https://www.q-net.or.kr/crf005.do?id=crf00503s01&gSite=L&jmCd=9630)
 
+## AI Agent Discovery API
+
+- [Agent Manifest JSON](api/v1/manifest.json)
+- [Unified Search Index JSON](api/v1/search-index.json)
+- [5-Tier Delegation Graph JSON](api/v1/graph.json)
+- [Lean & Candidate Audit JSON](api/v1/faults.json)
+- [OpenAPI 3.1 Spec](openapi.json)
+- [A2A Agent Card](.well-known/agent-card.json)
+- [Full AI Agent Markdown Index](llms-full.txt)
+- Sister Unified Atlas: https://rnlwpql0928-ui.github.io/kr-law-atlas/
+
 ## 라이선스 및 출처 원칙
 
 - 코드 라이선스: MIT (`LICENSE-MIT`, https://opensource.org/license/mit)

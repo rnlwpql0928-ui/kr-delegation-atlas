@@ -123,6 +123,12 @@ pub fn render_page(shell: &PageShell<'_>, data: &AtlasData) -> String {
             escape_html(label)
         ));
     }
+    nav_links.push_str(&format!(
+        "<a class=\"nav-ext\" href=\"{p}api/v1/manifest.json\">Agent API</a>\
+<a class=\"nav-ext\" href=\"https://rnlwpql0928-ui.github.io/kr-law-atlas/\" target=\"_blank\" rel=\"noopener\">통합 법령 지도 ↗</a>"
+    ));
+
+    let mut domain_links = String::new();
     for d in &data.domains {
         let href = format!("{p}domains/{}/index.html", d.slug);
         let cur = if shell.active_nav == d.slug {
@@ -130,13 +136,19 @@ pub fn render_page(shell: &PageShell<'_>, data: &AtlasData) -> String {
         } else {
             ""
         };
-        nav_links.push_str(&format!(
+        domain_links.push_str(&format!(
             "<a href=\"{}\"{}>{}</a>",
             escape_html(&href),
             cur,
             escape_html(&d.label)
         ));
     }
+
+    let font_links = "<link rel=\"preconnect\" href=\"https://cdn.jsdelivr.net\" crossorigin>\n\
+<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">\n\
+<link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>\n\
+<link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css\">\n\
+<link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap\">";
 
     format!(
         "<!doctype html>\n\
@@ -148,28 +160,40 @@ pub fn render_page(shell: &PageShell<'_>, data: &AtlasData) -> String {
 <meta name=\"description\" content=\"{desc}\">\n\
 <meta name=\"robots\" content=\"index, follow, max-snippet:-1, max-image-preview:large\">\n\
 <link rel=\"icon\" href=\"data:,\">\n\
+{font_links}\n\
 <link rel=\"stylesheet\" href=\"{p}assets/tokens.css\">\n\
 <link rel=\"stylesheet\" href=\"{p}assets/components.css\">\n\
 <link rel=\"describedby\" type=\"text/markdown\" href=\"{p}llms.txt\">\n\
+<link rel=\"alternate\" type=\"text/markdown\" title=\"Full AI Agent Index\" href=\"{p}llms-full.txt\">\n\
+<link rel=\"alternate\" type=\"application/json\" title=\"Agent API Manifest\" href=\"{p}api/v1/manifest.json\">\n\
 </head>\n\
 <body data-page=\"{kind}\" data-map-json=\"{p}data/map.json\">\n\
 <a class=\"skip-link\" href=\"#main\">본문으로 건너뛰기</a>\n\
 <header class=\"site-header\">\n\
-<a class=\"site-title\" href=\"{p}index.html\">{site_name}</a>\n\
+<div class=\"header-inner\">\n\
+<a class=\"site-title\" href=\"{p}index.html\"><span class=\"brand-mark\" aria-hidden=\"true\"></span><span>{site_name}</span><span class=\"brand-ver\">2.0</span></a>\n\
 <nav class=\"site-nav\" aria-label=\"주 메뉴\">{nav_links}</nav>\n\
+</div>\n\
+<nav class=\"domain-strip\" aria-label=\"8개 분야 빠른 이동\"><div class=\"domain-strip-inner\"><span class=\"domain-strip-label\">DOMAINS</span>{domain_links}</div></nav>\n\
 </header>\n\
-<p class=\"notice\">{notice}</p>\n\
+<p class=\"notice\"><span class=\"notice-inner\">{notice}</span></p>\n\
 <main id=\"main\" class=\"page\">\n\
 {body}\n\
 <script type=\"application/ld+json\">{jsonld}</script>\n\
 </main>\n\
 <footer class=\"site-footer\">\n\
+<div class=\"footer-inner\">\n\
 <span>{site_name}</span>\n\
 <span>{site_desc}</span>\n\
 <span>출처 <a href=\"https://www.law.go.kr\">국가법령정보센터</a> · <a href=\"https://www.q-net.or.kr\">큐넷</a></span>\n\
 <span>자료·증명·문서 <a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0 1.0</a> · Rust 코드 <a href=\"https://opensource.org/license/mit\">MIT</a></span>\n\
 <a href=\"{p}llms.txt\">llms.txt</a>\n\
+<a href=\"{p}llms-full.txt\">llms-full.txt</a>\n\
+<a href=\"{p}openapi.json\">openapi.json</a>\n\
+<a href=\"{p}.well-known/agent-card.json\">agent-card</a>\n\
+<a href=\"{p}api/v1/manifest.json\">manifest.json</a>\n\
 <a href=\"{p}data/build.json\">build.json</a>\n\
+</div>\n\
 </footer>\n\
 <script defer src=\"{p}assets/app.js\"></script>\n\
 </body>\n\
@@ -181,8 +205,10 @@ pub fn render_page(shell: &PageShell<'_>, data: &AtlasData) -> String {
         site_name = escape_html(SITE_NAME),
         site_desc = escape_html(SITE_DESC),
         nav_links = nav_links,
+        domain_links = domain_links,
         notice = escape_html(NOTICE_BANNER),
         body = shell.body_html,
         jsonld = jsonld,
+        font_links = font_links,
     )
 }
