@@ -1,0 +1,398 @@
+{
+  "generated_by": "lawpro-ordin v2 (fixed central_map, note20u pc_1a26ff3a590_20868)",
+  "probed_pairs": 46,
+  "text_change_guard_applied": true,
+  "verified_pass_count": 7,
+  "excluded_alias_drop_count": 1,
+  "gate_target": ">= 5",
+  "gate_status": "PASS",
+  "pairs": [
+    {
+      "title": "예산군 주차장 설치 조례",
+      "lg_name": "충청남도 예산군",
+      "ordin_id": "2096895",
+      "old_seq": "1663233",
+      "old_doc_id": "KR:ordin:4610000:2096895:20211224",
+      "old_ef_yd": "20211224",
+      "old_path": "upstream/l6_regression/2032883_prev_1663233.html",
+      "old_sha256": "6d73ef635f3d77bbd83f084ca5c2f56214470fd259d91484d8694116d632a172",
+      "new_seq": "2032883",
+      "new_doc_id": "KR:ordin:4610000:2096895:20250430",
+      "new_ef_yd": "20250430",
+      "new_path": "upstream/ordin_seq/2032883/body.html",
+      "new_sha256": "b73216c8f01f65edc313c6b9b0daefaa32b249309681a07fb396875d743e12f5",
+      "rvs_path": "upstream/l6_regression/2032883_rvs.html",
+      "rvs_sha256": "95484a4c760dd0dde34a2646068dbbd4c1282397d4aabd893bce16fa2f1b101f",
+      "hst_path": "upstream/l6_regression/2032883_hst.html",
+      "hst_sha256": "e8fc85ae25d31b8ca575a40a1c616b9f2de21b5acaeaed9cd7d5ae30e94d96ad",
+      "rvs_reason": "예산군 주차장 설치 조례 [시행 2025. 4. 30.] [충청남도예산군조례 제3054호, 2025. 4. 30., 전부개정] 【제정·개정이유】 이 조례는「주차장법」, 같은 법 시행령 및 같은 법 시행규칙에 따라 지방자치단체의 조례로 정하도록 위임한 사항 및 그 시행에 필요한 사항과 관계법령의 개정에 따른 인용조항을 정비하고 주차장 수급 실태조사, 배려주차구역 설치 등의 규정을 신설하여조례의 실효성 제고에 이바지하고자 함",
+      "old_basis_fault_count": 1,
+      "new_basis_fault_count": 0,
+      "cleared_faults": [
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:4610000:2096895:20211224#13_3-0",
+          "to": "KR:act:001814:20260828#12_2-2",
+          "target_label": "주차장법 제12조의2제2항",
+          "evidence": "법 제12조의2제2항"
+        }
+      ],
+      "regression_pass": true,
+      "read_by": "machine+lean_kernel_target",
+      "human_verified": false,
+      "text_change_guard": {
+        "citation_text_removed_or_reduced": true,
+        "evidence_deltas": [
+          {
+            "evidence": "법 제12조의2제2항",
+            "key": "제12조의2제2항",
+            "ev_old": 1,
+            "ev_new": 0,
+            "key_old": 1,
+            "key_new": 0
+          }
+        ]
+      },
+      "model_verified": true
+    },
+    {
+      "title": "고성군 주차장 설치 및 관리 조례",
+      "lg_name": "강원특별자치도 고성군",
+      "ordin_id": "2029442",
+      "old_seq": "1754465",
+      "old_doc_id": "KR:ordin:4341000:2029442:20221209",
+      "old_ef_yd": "20221209",
+      "old_path": "upstream/l6_regression/2121231_prev_1754465.html",
+      "old_sha256": "e1426377fa9c0fb7fb58ae74eee7cc18076c47d28deaf5e882723b22d18260c7",
+      "new_seq": "2121231",
+      "new_doc_id": "KR:ordin:4341000:2029442:20260410",
+      "new_ef_yd": "20260410",
+      "new_path": "upstream/ordin_seq/2121231/body.html",
+      "new_sha256": "a0ed9cb7b9ff8379b51608218921492f92a9bac65b203867eae88d204b76338c",
+      "rvs_path": "upstream/l6_regression/2121231_rvs.html",
+      "rvs_sha256": "14b3dfd3c9ec3cc763d76361b84a761c32eba0ffc719e0f4269a1047e94f713e",
+      "hst_path": "upstream/l6_regression/2121231_hst.html",
+      "hst_sha256": "71839578ab16882659559380cf6fd49e71d3d312846b33f36d31865f4deab573",
+      "rvs_reason": "고성군 주차장 설치 및 관리 조례 [시행 2026. 4. 10.] [강원특별자치도고성군조례 제2845호, 2026. 4. 10., 전부개정] 【제정·개정이유】 고성군 주차장 설치 및 관리 조례의 부설주차장 설치 관련 규정을 강화하고 자구 수정 등 전반적인 사항을 전부 개정하고자 함",
+      "old_basis_fault_count": 1,
+      "new_basis_fault_count": 0,
+      "cleared_faults": [
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4341000:2029442:20221209#15-0",
+          "to": "KR:act:001814:20260828#12-6",
+          "target_label": "주차장법 제12조제6항",
+          "evidence": "제6항"
+        }
+      ],
+      "regression_pass": true,
+      "read_by": "machine+lean_kernel_target",
+      "human_verified": false,
+      "text_change_guard": {
+        "citation_text_removed_or_reduced": true,
+        "evidence_deltas": [
+          {
+            "evidence": "제6항",
+            "key": "제6항",
+            "ev_old": 3,
+            "ev_new": 2,
+            "key_old": 3,
+            "key_new": 2
+          }
+        ]
+      },
+      "model_verified": true
+    },
+    {
+      "title": "성남시 주차장 설치 및 관리 운영에 관한 조례",
+      "lg_name": "경기도 성남시",
+      "ordin_id": "2148519",
+      "old_seq": "2122295",
+      "old_doc_id": "KR:ordin:3780000:2148519:20260413",
+      "old_ef_yd": "20260413",
+      "old_path": "upstream/l6_regression/2170951_prev_2122295.html",
+      "old_sha256": "8dc625221948b4a40cfeb2907325eabab28c943be36ea27fedce83e6c6a6bbd7",
+      "new_seq": "2170951",
+      "new_doc_id": "KR:ordin:3780000:2148519:20260928",
+      "new_ef_yd": "20260928",
+      "new_path": "upstream/ordin_seq/2170951/body.html",
+      "new_sha256": "6614939925e570643bce86523abd9892a86f89fd8187d7e21bf85497745cc04e",
+      "rvs_path": "upstream/l6_regression/2170951_rvs.html",
+      "rvs_sha256": "e71245a2615a7506f147e728072dcea037a9e8951af1d445a9c5bdf6dffb005d",
+      "hst_path": "upstream/l6_regression/2170951_hst.html",
+      "hst_sha256": "20ef3315b14cfa129cc098e4c21ae93d7f942511c0e7d8b91271213f483acc61",
+      "rvs_reason": "성남시 주차장 설치 및 관리 운영에 관한 조례 [시행 2026. 9. 28.] [경기도성남시조례 제4416호, 2026. 9. 28., 일부개정] 【제정·개정이유】 ○ 상위법령 개정사항 반영, 공영주차장(모란시장 주변 노상주차장) 주차요금표 변경 및 장애인 주차요금 감면 확대를 위해 일부 개정하고자 함",
+      "old_basis_fault_count": 1,
+      "new_basis_fault_count": 0,
+      "cleared_faults": [
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:3780000:2148519:20260413#31-1",
+          "to": "KR:decree:004946:20260828#17-2",
+          "target_label": "주차장법 시행령 제17조제2항",
+          "evidence": "영 제17조제2항"
+        }
+      ],
+      "regression_pass": true,
+      "read_by": "machine+lean_kernel_target",
+      "human_verified": false,
+      "text_change_guard": {
+        "citation_text_removed_or_reduced": true,
+        "evidence_deltas": [
+          {
+            "evidence": "영 제17조제2항",
+            "key": "제17조제2항",
+            "ev_old": 1,
+            "ev_new": 0,
+            "key_old": 1,
+            "key_new": 0
+          }
+        ]
+      },
+      "model_verified": true
+    },
+    {
+      "title": "서울특별시 건축 조례",
+      "lg_name": "서울특별시",
+      "ordin_id": "2000120",
+      "old_seq": "2116749",
+      "old_doc_id": "KR:ordin:6110000:2000120:20260330",
+      "old_ef_yd": "20260330",
+      "old_path": "upstream/l6_regression/2171799_prev_2116749.html",
+      "old_sha256": "e365ab8574ff4aa65e8c9412fe95e49ee7f415b24c46293df908056f8992d7e2",
+      "new_seq": "2171799",
+      "new_doc_id": "KR:ordin:6110000:2000120:20261112",
+      "new_ef_yd": "20261112",
+      "new_path": "upstream/ordin_seq/2171799/body.html",
+      "new_sha256": "67160d5ac7d3dbf5988e4a7ec43266f0719ab9a8811103299184e076bea72178",
+      "rvs_path": "upstream/l6_regression/2171799_rvs.html",
+      "rvs_sha256": "79da3c9f81b49b176f3667c56b9f07d64ab4dd5934f1c7cb0a2ceac960661614",
+      "hst_path": "upstream/l6_regression/2171799_hst.html",
+      "hst_sha256": "9ed8d144161fb37bd03c3f0516548f7a224cf203609445f14b31c9da7f4db803",
+      "rvs_reason": "서울특별시 건축 조례 [시행 2026. 11. 12.] [서울특별시조례 제10170호, 2026. 10. 1., 일부개정] 【제정·개정문】 ⊙서울특별시조례 제10170호 서울특별시 건축 조례 일부개정조례 서울특별시의회에서 의결된 서울특별시 건축 조례 일부개정조례를 이에 공포한다. 서울특별시장 오세훈 (인) 2026년 10월 1일 서울특별시 건축 조례 일부를 다음과 같이 개정한다. 제35조제1항 각 호 외의 부분 중 \"영 제86조제1항\"을 \"법 제61조제1항\"으로 하고, 같은 항 제3호를 제4호로 하며, 같은 항에 제3호를 다음과 같이 신설하고, 같은 항 제4호(종전의",
+      "old_basis_fault_count": 1,
+      "new_basis_fault_count": 0,
+      "cleared_faults": [
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:6110000:2000120:20260330#35-1",
+          "to": "KR:decree:002118:20261112#86-1",
+          "target_label": "건축법 시행령 제86조제1항",
+          "evidence": "영 제86조제1항"
+        }
+      ],
+      "regression_pass": true,
+      "read_by": "machine+lean_kernel_target",
+      "human_verified": false,
+      "text_change_guard": {
+        "citation_text_removed_or_reduced": true,
+        "evidence_deltas": [
+          {
+            "evidence": "영 제86조제1항",
+            "key": "제86조제1항",
+            "ev_old": 1,
+            "ev_new": 0,
+            "key_old": 1,
+            "key_new": 0
+          }
+        ]
+      },
+      "model_verified": true
+    },
+    {
+      "title": "평택시 건축 조례",
+      "lg_name": "경기도 평택시",
+      "ordin_id": "2132579",
+      "old_seq": "2161129",
+      "old_doc_id": "KR:ordin:3910000:2132579:20260814",
+      "old_ef_yd": "20260814",
+      "old_path": "upstream/l6_regression/2186997_prev_2161129.html",
+      "old_sha256": "1eb74fa052a6038c52aef2cba0f6cc217c9f0a22b24a9f9cc502e6aff7cc7d01",
+      "new_seq": "2186997",
+      "new_doc_id": "KR:ordin:3910000:2132579:20261116",
+      "new_ef_yd": "20261116",
+      "new_path": "upstream/ordin_seq/2186997/body.html",
+      "new_sha256": "d034824c53aaf4fdadc0b51a73bc8b8e0e15474a0eb8c5d85a503b3865410f03",
+      "rvs_path": "upstream/l6_regression/2186997_rvs.html",
+      "rvs_sha256": "30d9e0a1c78d7bf241f4064ebf2f371c139a7d286fb24130a5ca72cb1c84157f",
+      "hst_path": "upstream/l6_regression/2186997_hst.html",
+      "hst_sha256": "58c2e60fba64cd9f017f9af866f5eb01fbd0b1097b9e546b7fbd84cc148137c1",
+      "rvs_reason": "평택시 건축 조례 [시행 2026. 11. 16.] [경기도평택시조례 제2689호, 2026. 11. 16., 일부개정] 【제정·개정이유】 「건축법」 개정에 따른 일조 등의 확보를 위한 건축물 높이 제한 완화사항을 반영하여 건축물의 이격거리 기준을 정비하고자 함.",
+      "old_basis_fault_count": 1,
+      "new_basis_fault_count": 0,
+      "cleared_faults": [
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:3910000:2132579:20260814#37-1",
+          "to": "KR:decree:002118:20261112#86-1",
+          "target_label": "건축법 시행령 제86조제1항",
+          "evidence": "영 제86조제1항"
+        }
+      ],
+      "regression_pass": true,
+      "read_by": "machine+lean_kernel_target",
+      "human_verified": false,
+      "text_change_guard": {
+        "citation_text_removed_or_reduced": true,
+        "evidence_deltas": [
+          {
+            "evidence": "영 제86조제1항",
+            "key": "제86조제1항",
+            "ev_old": 1,
+            "ev_new": 0,
+            "key_old": 1,
+            "key_new": 0
+          }
+        ]
+      },
+      "model_verified": true
+    },
+    {
+      "title": "과천시 건축 조례",
+      "lg_name": "경기도 과천시",
+      "ordin_id": "2031869",
+      "old_seq": "1927741",
+      "old_doc_id": "KR:ordin:3970000:2031869:20240503",
+      "old_ef_yd": "20240503",
+      "old_path": "upstream/l6_regression/2188371_prev_1927741.html",
+      "old_sha256": "e709cf4501fe8cefa74f05fab9fd55c5b4a2151c26419366c2bd6684daef1e9b",
+      "new_seq": "2188371",
+      "new_doc_id": "KR:ordin:3970000:2031869:20261119",
+      "new_ef_yd": "20261119",
+      "new_path": "upstream/ordin_seq/2188371/body.html",
+      "new_sha256": "a65fa3cf53aeaa28ef36753a5c0b4b1b0140f4eadbe7c7f4759a10dacc919ab9",
+      "rvs_path": "upstream/l6_regression/2188371_rvs.html",
+      "rvs_sha256": "4ceab90664168c8bdf23164fb98422604394ab0d6c67a6f9559f1fbe95054cb0",
+      "hst_path": "upstream/l6_regression/2188371_hst.html",
+      "hst_sha256": "39bfc9c06a4bba225fc95d0a906d1cb37c24c4f8a76b8a5635bbc4a56374424b",
+      "rvs_reason": "과천시 건축 조례 [시행 2026. 11. 19.] [경기도과천시조례 제2210호, 2026. 11. 19., 일부개정] 【제정·개정이유】 상위 법령 개정에 따라 「과천시 건축 조례」 일부 조문을 정비하고 물가상승 및 행정비용 증가에 따라 건축허가 수수료를 재산정하여 시민들에게 합리적인 서비스를 제공하고 우리 시 건축행정에 만전을 기하고자 이 조례를 개정함.",
+      "old_basis_fault_count": 1,
+      "new_basis_fault_count": 0,
+      "cleared_faults": [
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:3970000:2031869:20240503#31-1",
+          "to": "KR:decree:002118:20261112#86-1",
+          "target_label": "건축법 시행령 제86조제1항",
+          "evidence": "영 제86조제1항"
+        }
+      ],
+      "regression_pass": true,
+      "read_by": "machine+lean_kernel_target",
+      "human_verified": false,
+      "text_change_guard": {
+        "citation_text_removed_or_reduced": true,
+        "evidence_deltas": [
+          {
+            "evidence": "영 제86조제1항",
+            "key": "제86조제1항",
+            "ev_old": 1,
+            "ev_new": 0,
+            "key_old": 1,
+            "key_new": 0
+          }
+        ]
+      },
+      "model_verified": true
+    },
+    {
+      "title": "부산광역시 동구 주차장 설치 및 관리 조례",
+      "lg_name": "부산광역시 동구",
+      "ordin_id": "2061809",
+      "old_seq": "1914637",
+      "old_doc_id": "KR:ordin:3270000:2061809:20240320",
+      "old_ef_yd": "20240320",
+      "old_path": "upstream/l6_regression/2192611_prev_1914637.html",
+      "old_sha256": "8b28ea113cbd6c77277f0c9f3945f8279143f2c1124001748d0698f5932fd0af",
+      "new_seq": "2192611",
+      "new_doc_id": "KR:ordin:3270000:2061809:20261207",
+      "new_ef_yd": "20261207",
+      "new_path": "upstream/ordin_seq/2192611/body.html",
+      "new_sha256": "a5e073aae47ebfb8844e07bdff35ef77f59c01f15d270e2369e6c0a43651be45",
+      "rvs_path": "upstream/l6_regression/2192611_rvs.html",
+      "rvs_sha256": "a2cd9c79bea1ea932e2f4ae6e903eeb66fe840700189baff26eb2a206edfc2f3",
+      "hst_path": "upstream/l6_regression/2192611_hst.html",
+      "hst_sha256": "6fc27641d35e5ad188ccbd41f4a4b1363f972dce50e309e71e57519b52a7b864",
+      "rvs_reason": "부산광역시 동구 주차장 설치 및 관리 조례 [시행 2026. 12. 7.] [부산광역시동구조례 제1707호, 2026. 12. 7., 일부개정] 【제정·개정이유】 ◇ 개정이유 및 주요내용 시설관리공단이 설립됨에 따라 공단이 공영주차장 관리를 위탁받을 수 있도록 근거를 마련하고, 「주차장법」과 같은 법 시행령 및 관련 자치법규의 제ㆍ개정사항을 반영하여 인용 조문과 용어 등을 정비하고자 함. 1. 부산광역시 동구 시설관리공단의 공영주차장 관리위탁 근거를 마련함(제7조). 2. 관계 법령 및 자치법규의 제ㆍ개정사항을 반영하여 관련 조문 및 용어를 정비함 (제3조의2, 제1",
+      "old_basis_fault_count": 1,
+      "new_basis_fault_count": 0,
+      "cleared_faults": [
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:3270000:2061809:20240320#17-1",
+          "to": "KR:decree:004946:20260828#17-2",
+          "target_label": "주차장법 시행령 제17조제2항",
+          "evidence": "영 제17조제2항"
+        }
+      ],
+      "regression_pass": true,
+      "read_by": "machine+lean_kernel_target",
+      "human_verified": false,
+      "text_change_guard": {
+        "citation_text_removed_or_reduced": true,
+        "evidence_deltas": [
+          {
+            "evidence": "영 제17조제2항",
+            "key": "제17조제2항",
+            "ev_old": 1,
+            "ev_new": 0,
+            "key_old": 1,
+            "key_new": 0
+          }
+        ]
+      },
+      "model_verified": true
+    }
+  ],
+  "excluded_alias_drop_pairs": [
+    {
+      "title": "봉화군 주차장 조례",
+      "lg_name": "경상북도 봉화군",
+      "ordin_id": "2059553",
+      "old_seq": "2113331",
+      "old_doc_id": "KR:ordin:5240000:2059553:20260223",
+      "old_ef_yd": "20260223",
+      "old_path": "upstream/l6_regression/2188585_prev_2113331.html",
+      "old_sha256": "690c8928b3abf1ad80b6ae00c401805eb9a7b76d29f7803b90aebe97f032f8b5",
+      "new_seq": "2188585",
+      "new_doc_id": "KR:ordin:5240000:2059553:20261119",
+      "new_ef_yd": "20261119",
+      "new_path": "upstream/ordin_seq/2188585/body.html",
+      "new_sha256": "7d2935ca4a6eae19e02523df12b923ef107d14a99403f5932f5d1c6960561baf",
+      "rvs_path": "upstream/l6_regression/2188585_rvs.html",
+      "rvs_sha256": "fde8c01e4d8151195a0bbfd199b6f00a374280d8dc33e715d116592b95023208",
+      "hst_path": "upstream/l6_regression/2188585_hst.html",
+      "hst_sha256": "90a8285ed1d5f952bde60566c8e14f76f465eb87a0652d0e7b84e8c905615e1b",
+      "rvs_reason": "봉화군 주차장 조례 [시행 2026. 11. 19.] [경상북도봉화군조례 제3605호, 2026. 11. 19., 일부개정] 【제정·개정이유】 「주차장법」 등 관계 법령의 개정사항을 반영하고, 공영주차장의 관리 수탁에 따른 관리ㆍ감독에 관한 사항과 주차요금 및 감면기준을 명확히 하며, 노상ㆍ노외주차장의 장애인 전용주차구획 설치기준과 부설주차장의 설치대상 및 설치기준을 정비하고, 공영주차장의 무료 주차시간 및 주차요금 체계를 조정함으로써 주차장 운영의 효율성과 조례의 집행상 실효성을 확보하고자 한다.",
+      "old_basis_fault_count": 1,
+      "new_basis_fault_count": 0,
+      "cleared_faults": [
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:5240000:2059553:20260223#17-1",
+          "to": "KR:decree:004946:20260828#17-1",
+          "target_label": "주차장법 시행령 제17조제1항",
+          "evidence": "영 제17조제1항"
+        }
+      ],
+      "regression_pass": false,
+      "read_by": "machine+lean_kernel_target",
+      "human_verified": false,
+      "text_change_guard": {
+        "citation_text_removed_or_reduced": false,
+        "evidence_deltas": [
+          {
+            "evidence": "영 제17조제1항",
+            "key": "제17조제1항",
+            "ev_old": 1,
+            "ev_new": 1,
+            "key_old": 1,
+            "key_new": 1
+          }
+        ]
+      },
+      "model_verified": true,
+      "exclusion_reason": "Alias-drop artifact (Astra A1 / AD-02): raw text retained identical citation string; fault count dropped only because ordinance dropped statutory alias definition (routed to alias_not_defined)."
+    }
+  ]
+}

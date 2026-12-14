@@ -1,0 +1,15 @@
+[package]
+name = "taxcus-tables"
+version = "0.1.0"
+edition = "2021"
+license = "MIT OR Apache-2.0"
+description = "법제처 조문 응답에서 누진 세율표를 읽어 Lean 자료와 확인 정리를 만든다 (law-atlas-pro 세무·관세)"
+publish = false
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+
+[profile.release]
+opt-level = 2

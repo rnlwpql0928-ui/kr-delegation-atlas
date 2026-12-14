@@ -1,0 +1,247 @@
+{
+  "schema": "law-atlas-pro.envfood.summary.v1",
+  "domain": "envfood",
+  "name": "N3 환경·식품 핵심 3법 + 중대재해처벌법",
+  "generated_at": "2026-12-14",
+  "disclaimer": "학습·참고용 기계 분석 결과이며 법률 상담·법적 판단이 아니다. 모든 후보는 사람 확인 대기(human_checked=false) 상태이다.",
+  "e0_bundle": {
+    "families": 4,
+    "core_statutes": 11,
+    "articles_total": 1256,
+    "articles_live": 1096,
+    "articles_deleted": 160,
+    "byeolpyo_count": 161,
+    "hierarchy_ordin_unique_sum": 1609,
+    "hierarchy_admin_rule_step_sum": 216,
+    "bundle_json_sha256": "60ff1d89d5b72cde8a0150be4b354490aaced100e217a65a137be0d99c230251",
+    "hierarchy_json_sha256": "0548f8b1deba1a001273c02bde5eff40c895b820a3868166ae64ff4bfe88650e"
+  },
+  "e1_lean": {
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "workspace_path": "lean/envfood",
+    "common_dep": "../common",
+    "modules": 6,
+    "theorems_audited": 95,
+    "zero_axioms": 46,
+    "standard_axioms_only": 49,
+    "nonstandard_axioms": 0,
+    "oldlap_job_id": "pc_1a2731501c3_26668",
+    "olean_count": 6,
+    "double_build_match": true,
+    "olean_bundle_sha256": "e3d9a5f04c4359671fdf3b74673d8e0f53e593ad15a1d5631f14f77dd92f79cd",
+    "warnings": 0,
+    "forbidden_tokens": 0,
+    "antecedent_witnesses": 20,
+    "negative_controls_refuted": "15/15",
+    "dual_family_audit": {
+      "cos_pass1_job_id": "414d9d67-7a90-43b6-b497-06f752b51627",
+      "cos_pass2_job_id": "d6b87e37-67c8-42d1-870c-57e3baf96fb6",
+      "cos_pass3_job_id": "3f0c6d79-767d-4413-81c4-5fbdd7458f61",
+      "cos_pass4_signoff_job_id": "a7e9832e-cb40-44c8-b8dc-48f823e136f0",
+      "ais_pass1_job_id": "20261214011157-5ebb5b",
+      "ais_pass3_job_id": "20261214012644-5e27e0",
+      "final_code_p0": 0,
+      "gcp_vertex_calls": 0
+    },
+    "poteto_controls_sha256": "f811c0328caf958635da0fafab76e36d6038f1e2271b944be2c66037761cee25"
+  },
+  "e2_rust_detector": {
+    "crate": "tools/envfood (efscan)",
+    "forbid_unsafe": true,
+    "note20u_clean_ci_job_id": "pc_1a27314a396_11012",
+    "clean_clone_no_upstream_verified": true,
+    "scan_job_id": "pc_1a2728b33f2_50256",
+    "tests_passed": 22,
+    "unit_tests": 14,
+    "property_suites": 8,
+    "resolved_refs": 4133,
+    "unresolved_abbrev": 0,
+    "candidates_total": 12,
+    "by_kind": {
+      "deleted_target": 2,
+      "malformed_ref": 1,
+      "missing_target": 5,
+      "orphan_delegation": 4
+    },
+    "human_checked_true_count": 0,
+    "model_reviewed_true_count": 12,
+    "sample30_audit": {
+      "total": 30,
+      "cos_job_id": "08dbe9eb-429a-44d7-9d4d-d05702488c0b",
+      "ais_job_id": "20261214014818-e20d5c",
+      "cos_verdict": "PASS (TP=12, FP=0, TN=18, FN=0, UNCLEAR=0, FP=0.00%)",
+      "ais_verdict": "PASS (TP=12, FP=0, TN=18, FN=0, UNCLEAR=0, FP=0.00%)",
+      "active_fp_rate": 0.0,
+      "overall_fp_rate": 0.0,
+      "gcp_vertex_calls": 0
+    },
+    "audit_identity_receipt": {
+      "candidates_jsonl_sha256": "dcad5245362e8f5a335ded3b6b645ecc802e5667aba8fee9e97d6bbb6f1ddd91",
+      "sample30_jsonl_sha256": "21fb2bea0cbd76b12eb00b50df3d49b74ca81d719c0b196288d0dc605e1648b0",
+      "total_active_candidates": 12,
+      "matched_with_sample30_active": 12,
+      "mismatches": 0,
+      "all_12_match": true,
+      "matched_fields": [
+        "id",
+        "node_id",
+        "kind",
+        "source_sha256"
+      ],
+      "note": "최종 candidates.jsonl 12건과 COS+AIS 30표본 감사(sample30.jsonl, 0.00% FP) 활성 12건은 양쪽 파일에 공통 수록된 4개 필드(id/candidate_id, node_id, kind, source_sha256)에서 12/12 완전 일치함. target_node_id는 candidates.jsonl에만 수록됨. W3-AD-12에서 3건(EF-E2-001/003/006)의 200자 절삭 인용문만 원문 전체 절로 확장하고 target_node_id null 키를 균일화했으며 후보 집합·결함 실체는 불변.",
+      "items": [
+        {
+          "id": "EF-E2-001",
+          "sample_id": "S01",
+          "source_node_id": "KR:act:001773:20261210#74-1",
+          "target_node_id": "KR:act:001773:20261210#94-4-14",
+          "kind": "missing_target",
+          "source_sha256": "c7c862865222bebbaa9dcddf478f5c4145a90b38a79b6ab7a6601a89553f046e",
+          "agreed_verdict": "TP",
+          "identity_match": true
+        },
+        {
+          "id": "EF-E2-002",
+          "sample_id": "S02",
+          "source_node_id": "KR:rule:007038:20261210#12_4-1",
+          "target_node_id": "KR:decree:003302:20261210#1_8-2",
+          "kind": "missing_target",
+          "source_sha256": "b3223f8b930bf7610d20ebf006e96e069fdc235914fc14f613d9df8b40f6e8ea",
+          "agreed_verdict": "TP",
+          "identity_match": true
+        },
+        {
+          "id": "EF-E2-003",
+          "sample_id": "S03",
+          "source_node_id": "KR:rule:007038:20261210#12_4-2",
+          "target_node_id": "KR:decree:003302:20261210#1_8-2",
+          "kind": "missing_target",
+          "source_sha256": "b3223f8b930bf7610d20ebf006e96e069fdc235914fc14f613d9df8b40f6e8ea",
+          "agreed_verdict": "TP",
+          "identity_match": true
+        },
+        {
+          "id": "EF-E2-004",
+          "sample_id": "S04",
+          "source_node_id": "KR:rule:007038:20261210#12_4-3",
+          "target_node_id": "KR:decree:003302:20261210#1_8-3",
+          "kind": "missing_target",
+          "source_sha256": "b3223f8b930bf7610d20ebf006e96e069fdc235914fc14f613d9df8b40f6e8ea",
+          "agreed_verdict": "TP",
+          "identity_match": true
+        },
+        {
+          "id": "EF-E2-005",
+          "sample_id": "S05",
+          "source_node_id": "KR:rule:007038:20261210#133_2-1",
+          "target_node_id": "KR:act:001773:20261210#82-1-1_2",
+          "kind": "deleted_target",
+          "source_sha256": "b3223f8b930bf7610d20ebf006e96e069fdc235914fc14f613d9df8b40f6e8ea",
+          "agreed_verdict": "TP",
+          "identity_match": true
+        },
+        {
+          "id": "EF-E2-006",
+          "sample_id": "S06",
+          "source_node_id": "KR:rule:007634:20260901#41-4",
+          "target_node_id": "KR:decree:004097:20260818#21-8",
+          "kind": "missing_target",
+          "source_sha256": "c5aefed08fd7fb836e8e9c12ecb74c677364884e0f71532296919c5a1f5627ff",
+          "agreed_verdict": "TP",
+          "identity_match": true
+        },
+        {
+          "id": "EF-E2-007",
+          "sample_id": "S07",
+          "source_node_id": "KR:rule:007634:20260901#96_2-1",
+          "target_node_id": null,
+          "kind": "malformed_ref",
+          "source_sha256": "c5aefed08fd7fb836e8e9c12ecb74c677364884e0f71532296919c5a1f5627ff",
+          "agreed_verdict": "TP",
+          "identity_match": true
+        },
+        {
+          "id": "EF-E2-008",
+          "sample_id": "S08",
+          "source_node_id": "KR:rule:008567:20261210#19-0",
+          "target_node_id": "KR:act:001771:20261112#17-7",
+          "kind": "deleted_target",
+          "source_sha256": "01b86f8136e4cf7036bf2070bb486a651a779656feb541178099151a71a38dfa",
+          "agreed_verdict": "TP",
+          "identity_match": true
+        },
+        {
+          "id": "EF-E2-009",
+          "sample_id": "S09",
+          "source_node_id": "KR:act:001773:20261210#7_3-4",
+          "target_node_id": null,
+          "kind": "orphan_delegation",
+          "source_sha256": "c7c862865222bebbaa9dcddf478f5c4145a90b38a79b6ab7a6601a89553f046e",
+          "agreed_verdict": "TP",
+          "identity_match": true
+        },
+        {
+          "id": "EF-E2-010",
+          "sample_id": "S10",
+          "source_node_id": "KR:act:001773:20261210#75_2-2",
+          "target_node_id": null,
+          "kind": "orphan_delegation",
+          "source_sha256": "c7c862865222bebbaa9dcddf478f5c4145a90b38a79b6ab7a6601a89553f046e",
+          "agreed_verdict": "TP",
+          "identity_match": true
+        },
+        {
+          "id": "EF-E2-011",
+          "sample_id": "S11",
+          "source_node_id": "KR:act:001771:20261112#53-0",
+          "target_node_id": null,
+          "kind": "orphan_delegation",
+          "source_sha256": "2aa20759d94238d3ca9d8d45e331d5ac8834130f67b8d27cbe59b76b5edb9650",
+          "agreed_verdict": "TP",
+          "identity_match": true
+        },
+        {
+          "id": "EF-E2-012",
+          "sample_id": "S12",
+          "source_node_id": "KR:act:001771:20261112#17_5-2",
+          "target_node_id": null,
+          "kind": "orphan_delegation",
+          "source_sha256": "2aa20759d94238d3ca9d8d45e331d5ac8834130f67b8d27cbe59b76b5edb9650",
+          "agreed_verdict": "TP",
+          "identity_match": true
+        }
+      ],
+      "candidates_only_fields": [
+        "target_node_id"
+      ]
+    },
+    "scan_summary_json_sha256": "72e5d5f60ccc49300224fdd85cf817b0067f7be4b9135cd70d052ad6f9732de7",
+    "candidates_jsonl_sha256": "dcad5245362e8f5a335ded3b6b645ecc802e5667aba8fee9e97d6bbb6f1ddd91",
+    "candidates_csv_sha256": "44380b9ece5f047eec0e216dc84278811ed25f32802c647189a1a427053e1bcd",
+    "sample30_jsonl_sha256": "21fb2bea0cbd76b12eb00b50df3d49b74ca81d719c0b196288d0dc605e1648b0"
+  },
+  "e3_regression": {
+    "cases": 6,
+    "families_covered": [
+      "대기환경보전법",
+      "식품위생법",
+      "중대재해 처벌 등에 관한 법률",
+      "폐기물관리법"
+    ],
+    "arm_a_caught": 6,
+    "arm_b_cleared": 6,
+    "arm_c_nearmiss_fp": 0,
+    "text_change_guard_all_true": true,
+    "detector_run_job_id": "pc_1a2723a8e40_49364",
+    "regression_jsonl_sha256": "ef0df5fc3df58766fe006df3f7cd539094d30084f19822e4a9d44cfbed61476e"
+  },
+  "e4_study_and_upper_numbers": {
+    "upper_numbers_rows": 60,
+    "upper_numbers_verbatim_verified": true,
+    "upper_numbers_sha256": "2afb047b13e99a745e21fb4e98b36069a6ebb34734b4eae477e7e53909eba5bd",
+    "study_exams": 4,
+    "study_concepts": 8,
+    "study_edges": 6,
+    "study_json_sha256": "7f3b1ee74d95d7722d8a34e984d357cc95ef2ced866734252b08dcb6e9f2fecc"
+  }
+}

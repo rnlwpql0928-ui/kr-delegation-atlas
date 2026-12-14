@@ -1,0 +1,176 @@
+{
+  "schema": "law-atlas-pro.taxcus.poteto_controls.v1",
+  "domain": "taxcus",
+  "generated_at": "2026-12-14T02:28:00+09:00",
+  "lean_anti_vacuous_controls": {
+    "node": "oldlap",
+    "job_id": "pc_1a2706ed852_48072",
+    "lean_version": "4.35.0",
+    "build_job_id": "pc_1a2706ed852_48072",
+    "double_build_olean_sha256": "2044a4eeeb6a7650bb1764143467305f86256973c118a9ea2f07d80ba6a01985",
+    "repo_clean_after_controls": true,
+    "antecedent_hit_counts": {
+      "bracket_tables": 22,
+      "bracket_tables_min_rows": 2,
+      "bracket_rows_total": 93,
+      "bracket_adjacent_boundary_pairs": 71,
+      "cross_law_scaled_pairs": 4,
+      "customs_priority_tiers": 4,
+      "customs_priority_refs": 15,
+      "customs_statute_articles": 424,
+      "local_adjust_clauses": 13,
+      "local_adjust_std_rates": 9,
+      "local_adjust_std_amounts": 4,
+      "local_adjust_std_tables": 6,
+      "local_upper_numbers_exported": 202
+    },
+    "verdict_flip_check": {
+      "rc": 0,
+      "proved_false_theorems": [
+        "flip_gap: wf brokenGap = false",
+        "flip_overlap: oneSided brokenOverlap = false ∧ wf brokenOverlap = false",
+        "flip_cont: cont brokenCont = false",
+        "flip_scale: scaledEq 10 IncomeTax55.rows brokenLocalScale = false",
+        "flip_customs_dup: Customs.Priority.noDup brokenTiers.flatten = false",
+        "flip_customs_oob: Customs.Priority.in49_3 ⟨78, 0, 0⟩ = false",
+        "flip_local_hi: Local.withinRel ⟨5, 1000⟩ ⟨50, 100⟩ ⟨8, 1000⟩ = false",
+        "flip_local_lo: Local.withinRel ⟨5, 1000⟩ ⟨50, 100⟩ ⟨2, 1000⟩ = false",
+        "flip_local_zero_den: Local.withinRel ⟨5, 1000⟩ ⟨50, 100⟩ ⟨0, 0⟩ = false",
+        "flip_local_empty_rows: Local.rowsWithin ⟨50, 100⟩ [] [] = false"
+      ]
+    },
+    "kernel_rejection_controls": [
+      {
+        "id": "nc1_bracket_gap_rejected",
+        "mutation": "IncomeTax55 row 0 hi := some 13_000_000 (gap)",
+        "expected_rc_nonzero": true,
+        "actual_rc": 1,
+        "rejected": true,
+        "error_excerpt": "Tactic `decide` proved that the proposition wf brokenGap = true is false"
+      },
+      {
+        "id": "nc2_bracket_cont_rejected",
+        "mutation": "IncomeTax55 row 1 base := base + 10_000",
+        "expected_rc_nonzero": true,
+        "actual_rc": 1,
+        "rejected": true,
+        "error_excerpt": "Tactic `decide` proved that the proposition cont brokenCont = true is false"
+      },
+      {
+        "id": "nc3_scaled_pair_rejected",
+        "mutation": "LocalIncome92 row 0 rate.num := num + 1",
+        "expected_rc_nonzero": true,
+        "actual_rc": 1,
+        "rejected": true,
+        "error_excerpt": "Tactic `decide` proved that the proposition scaledEq 10 Tables.IncomeTax55.rows brokenLocal = true is false"
+      },
+      {
+        "id": "nc4_local_pm50_oob_rejected",
+        "mutation": "Local.withinRel std=5/1000 pm=50/100 ordin=8/1000 (+60% > +50%)",
+        "expected_rc_nonzero": true,
+        "actual_rc": 1,
+        "rejected": true,
+        "error_excerpt": "Tactic `decide` proved that the proposition TaxCus.Local.withinRel { num := 5, den := 1000 } { num := 50, den := 100 } { num := 8, den := 1000 } = true is false"
+      },
+      {
+        "id": "nc5_zero_den_rejected",
+        "mutation": "Local.withinRel std=5/1000 pm=50/100 ordin=0/0 (zero denominator)",
+        "expected_rc_nonzero": true,
+        "actual_rc": 1,
+        "rejected": true,
+        "error_excerpt": "Tactic `decide` proved that the proposition TaxCus.Local.withinRel { num := 5, den := 1000 } { num := 50, den := 100 } { num := 0, den := 0 } = true is false"
+      },
+      {
+        "id": "nc6_empty_rowsWithin_rejected",
+        "mutation": "Local.rowsWithin pm=50/100 [] [] (empty bracket lists)",
+        "expected_rc_nonzero": true,
+        "actual_rc": 1,
+        "rejected": true,
+        "error_excerpt": "Tactic `decide` proved that the proposition TaxCus.Local.rowsWithin { num := 50, den := 100 } [] [] = true is false"
+      }
+    ],
+    "single_field_mutation_oracle": {
+      "source": "results/taxcus/t1/mutate.json",
+      "tables_used": 22,
+      "caught": 278,
+      "trials": 278,
+      "missed": 0,
+      "by_kind": {
+        "anchor_plus_1e7": "67/67",
+        "base_plus_10000": "71/71",
+        "boundary_both_closed": "71/71",
+        "rate_num_plus_1": "69/69"
+      }
+    }
+  },
+  "rust_property_tests_and_controls": {
+    "crate": "tools/taxcus/scan",
+    "node": "note20u",
+    "job_id": "pc_1a2704b007d_24748",
+    "fmt_check_rc": 0,
+    "clippy_d_warnings_rc": 0,
+    "cargo_test_passed": 39,
+    "cargo_test_failed": 0,
+    "cargo_test_ignored": 0,
+    "tables_crate_job_id": "pc_1a26fd32044_31864",
+    "tables_cargo_test_passed": 25,
+    "seeded_property_suites": [
+      {
+        "test": "tests::prop_circled_numerals_1_to_80",
+        "seed": "0x2026_1214_0001",
+        "cases": 60,
+        "invariant": "Contiguous ①-⑳/㉑-㉟/㊱-㊿/<51>-<64> parse identically to 1..=N with 0 duplicateDesignation/designationGap; positive control drops random para -> designationGap >= 1; shrunk seed duplicate ㉑ -> duplicateDesignation == 1."
+      },
+      {
+        "test": "tests::prop_treaty_decimals_and_annex",
+        "seed": "0x2026_1214_0002",
+        "cases": 60,
+        "invariant": "Treaty decimal refs (제A.B조, 제A.B.C조, 제A.B조C제D항) & 부속서 prefixes produce 0 danglingRef/wrongLevel; positive control appends missing 제99조제H항 -> danglingRef == 1."
+      },
+      {
+        "test": "tests::prop_expired_ranges_past_participles_and_active_sunsets",
+        "seed": "0x2026_1214_0003",
+        "cases": 60,
+        "invariant": "Date ranges (...일부터 ...까지) and past-tense adnominal qualifiers (취득한/공급받은/공급한/체결된/신축된/양도한/가입한/출자한) produce 0 expired; positive control active sunset (...일까지 적용한다/신청한다/제출하여야 한다) -> expired == 1."
+      },
+      {
+        "test": "tests::prop_historical_parallel_and_exclusion_delegation",
+        "seed": "0x2026_1214_0004",
+        "cases": 50,
+        "invariant": "Historical statute cites with statute-no parenthetical + 같은 법/같은 조 -> 0 refToInactive (active deleted cite -> 1); parallel external-law 및 coordination -> 0 danglingRef (standalone bare -> 1); residual exclusion boilerplate (...으로 정하는 것을 제외하고) -> 0 delegationGap (active delegation -> 1)."
+      },
+      {
+        "test": "tests::ad06_prose_before_unclosed_img_and_formula_block_property",
+        "seed": "0xAD06_2026_1214",
+        "cases": 50,
+        "invariant": "Legal prose preceding inline/unclosed HTML `<img alt=...` (e.g., 관세법 시행령 제95조① 법 제74조) and subsequent paragraphs are scanned (0 false delegationGap); standalone `<img>...</img>` formula blocks remain excluded (0 leaked danglingRef)."
+      }
+    ],
+    "no_comments_and_hygiene_audit": {
+      "rust_todo_fixme_ignore_hits": 0,
+      "workaround_excuse_comments": 0,
+      "lean_forbidden_tokens": 0
+    }
+  },
+  "lauren_review_three_arm_replay": {
+    "binary": "taxcus-scan scan",
+    "job_id": "pc_1a2704b007d_24748",
+    "arm_a_pre_amendment_detected": "20/20",
+    "arm_b_amended_control_cleared": "20/20",
+    "arm_c_near_miss_controls": {
+      "cases": 3,
+      "all_rc_zero": true,
+      "false_positives": 0,
+      "items": [
+        "nm-01-historical-deleted (rc=0, fp=0)",
+        "nm-02-treaty-daterange-circled (rc=0, fp=0)",
+        "nm-03-parallel-ext-and-excl-deleg (rc=0, fp=0)"
+      ]
+    },
+    "evidence_files": [
+      "results/taxcus/t3/regression.jsonl",
+      "results/taxcus/t3/summary.json"
+    ]
+  },
+  "all_controls_pass": true
+}

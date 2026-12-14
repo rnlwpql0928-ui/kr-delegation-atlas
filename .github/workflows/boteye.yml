@@ -1,0 +1,29 @@
+name: boteye
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "site/**"
+      - ".github/workflows/boteye.yml"
+  pull_request:
+    paths:
+      - "site/**"
+      - ".github/workflows/boteye.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  boteye-gate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: wndi1130-dot/boteye/action@main
+        with:
+          target: site
+          expect: "kr-delegation-atlas"
+          min-bvr: "0.85"
+          max-script-ratio: "0.85"

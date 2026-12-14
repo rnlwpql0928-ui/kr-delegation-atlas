@@ -1,0 +1,20 @@
+[package]
+name = "sitegen"
+version = "0.1.0"
+edition = "2021"
+description = "Deterministic static 2D Learning Map generator for kr-delegation-atlas"
+publish = false
+
+[lib]
+name = "sitegen"
+path = "src/lib.rs"
+
+[[bin]]
+name = "sitegen"
+path = "src/main.rs"
+
+[dependencies]
+
+[profile.release]
+debug = false
+codegen-units = 4

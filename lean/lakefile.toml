@@ -1,0 +1,38 @@
+name = "KrDelegationAtlas"
+defaultTargets = [
+  "LawKr",
+  "TaxCus",
+  "BldFire",
+  "Housing",
+  "LawProLocal",
+  "Osh",
+  "EnvFood",
+]
+
+[[lean_lib]]
+name = "LawKr"
+srcDir = "common"
+
+[[lean_lib]]
+name = "TaxCus"
+srcDir = "taxcus"
+
+[[lean_lib]]
+name = "BldFire"
+srcDir = "bldfire"
+
+[[lean_lib]]
+name = "Housing"
+srcDir = "housing"
+
+[[lean_lib]]
+name = "LawProLocal"
+srcDir = "local"
+
+[[lean_lib]]
+name = "Osh"
+srcDir = "osh"
+
+[[lean_lib]]
+name = "EnvFood"
+srcDir = "envfood"

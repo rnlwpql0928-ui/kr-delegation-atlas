@@ -1,0 +1,9 @@
+name = "EnvFood"
+defaultTargets = ["EnvFood"]
+
+[[require]]
+name = "LawKr"
+path = "../common"
+
+[[lean_lib]]
+name = "EnvFood"

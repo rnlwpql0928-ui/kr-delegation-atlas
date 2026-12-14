@@ -1,0 +1,2027 @@
+{
+  "pairs": [
+    {
+      "a": "IncomeTax55",
+      "b": "LocalIncome92",
+      "first_bad": null,
+      "k": 10,
+      "read": true,
+      "scaled_eq": true,
+      "why": "소득세법 제55조제1항 세율표와 지방세법 제92조제1항 개인지방소득세 표준세율표: 경계가 같고 세율·누적액이 10분의 1인가"
+    },
+    {
+      "a": "CorpTax55_1",
+      "b": "LocalCorp103_20_1",
+      "first_bad": null,
+      "k": 10,
+      "read": true,
+      "scaled_eq": true,
+      "why": "법인세법 제55조제1항제1호와 지방세법 제103조의20제1항제1호: 경계가 같고 세율·누적액이 10분의 1인가"
+    },
+    {
+      "a": "CorpTax55_2",
+      "b": "LocalCorp103_20_2",
+      "first_bad": null,
+      "k": 10,
+      "read": true,
+      "scaled_eq": true,
+      "why": "법인세법 제55조제1항제2호와 지방세법 제103조의20제1항제2호: 경계가 같고 세율·누적액이 10분의 1인가"
+    },
+    {
+      "a": "CorpEntertain25",
+      "b": "IncomeEntertain35",
+      "first_bad": null,
+      "k": 1,
+      "read": true,
+      "scaled_eq": true,
+      "why": "법인세법 제25조제4항제2호와 소득세법 제35조제3항제2호 기업업무추진비 수입금액별 비율표: 같은 경계·같은 값인가"
+    }
+  ],
+  "schema": "law-atlas-pro.taxcus.t1.v1",
+  "tables": [
+    {
+      "article": "55",
+      "block_sha256": "ceaee658b04647a3f6b4cc05113d01dc7a755917a4c999b45ff758bad0af4b9a",
+      "checks": {
+        "anchors": true,
+        "cont": true,
+        "cont_bad": null,
+        "rates_mono": true,
+        "wf": true
+      },
+      "domain": "tax",
+      "ef_yd": "20260701",
+      "law_id": "001565",
+      "law_name": "소득세법",
+      "mst": "280405",
+      "name": "IncomeTax55",
+      "node": "KR:act:001565:20260701#55-1",
+      "path": "항/0/내용",
+      "read": true,
+      "rows": [
+        {
+          "anchor": 0,
+          "anchor_stated": false,
+          "base": 0,
+          "cond_text": "1,400만원 이하",
+          "hi": 14000000,
+          "hi_incl": true,
+          "lo": 0,
+          "lo_incl": true,
+          "rate": {
+            "den": 100,
+            "num": 6
+          },
+          "rate_text": "과세표준의 6퍼센트"
+        },
+        {
+          "anchor": 14000000,
+          "anchor_stated": true,
+          "base": 840000,
+          "cond_text": "1,400만원 초과 5,000만원 이하",
+          "hi": 50000000,
+          "hi_incl": true,
+          "lo": 14000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 100,
+            "num": 15
+          },
+          "rate_text": "84만원 + (1,400만원을 초과하는 금액의 15퍼센트)"
+        },
+        {
+          "anchor": 50000000,
+          "anchor_stated": true,
+          "base": 6240000,
+          "cond_text": "5,000만원 초과 8,800만원 이하",
+          "hi": 88000000,
+          "hi_incl": true,
+          "lo": 50000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 100,
+            "num": 24
+          },
+          "rate_text": "624만원 + (5,000만원을 초과하는 금액의 24퍼센트)"
+        },
+        {
+          "anchor": 88000000,
+          "anchor_stated": true,
+          "base": 15360000,
+          "cond_text": "8,800만원 초과 1억5천만원 이하",
+          "hi": 150000000,
+          "hi_incl": true,
+          "lo": 88000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 100,
+            "num": 35
+          },
+          "rate_text": "1,536만원 + (8,800만원을 초과하는 금액의 35퍼센트)"
+        },
+        {
+          "anchor": 150000000,
+          "anchor_stated": true,
+          "base": 37060000,
+          "cond_text": "1억5천만원 초과 3억원 이하",
+          "hi": 300000000,
+          "hi_incl": true,
+          "lo": 150000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 100,
+            "num": 38
+          },
+          "rate_text": "3,706만원 + (1억5천만원을 초과하는 금액의 38퍼센트)"
+        },
+        {
+          "anchor": 300000000,
+          "anchor_stated": true,
+          "base": 94060000,
+          "cond_text": "3억원 초과 5억원 이하",
+          "hi": 500000000,
+          "hi_incl": true,
+          "lo": 300000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 100,
+            "num": 40
+          },
+          "rate_text": "9,406만원 + (3억원을 초과하는 금액의 40퍼센트)"
+        },
+        {
+          "anchor": 500000000,
+          "anchor_stated": true,
+          "base": 174060000,
+          "cond_text": "5억원 초과 10억원 이하",
+          "hi": 1000000000,
+          "hi_incl": true,
+          "lo": 500000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 100,
+            "num": 42
+          },
+          "rate_text": "1억7,406만원 + (5억원을 초과하는 금액의 42퍼센트)"
+        },
+        {
+          "anchor": 1000000000,
+          "anchor_stated": true,
+          "base": 384060000,
+          "cond_text": "10억원 초과",
+          "hi": null,
+          "hi_incl": true,
+          "lo": 1000000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 100,
+            "num": 45
+          },
+          "rate_text": "3억8,406만원 + (10억원을 초과하는 금액의 45퍼센트)"
+        }
+      ],
+      "source_file": "src/lawgokr/015_art_소득세법_55.json",
+      "source_sha256": "bc1bc198dbb4e356c1132b8adf73177a8156f0e7ded1f0ffd955909b2b895696",
+      "table_index": 0,
+      "title": "소득세법 제55조제1항 종합소득 세율표"
+    },
+    {
+      "article": "55",
+      "block_sha256": "17ceec9c3404f86622e3c88528ea78654d8ea0101e0e127ee53b27d1eec482c8",
+      "checks": {
+        "anchors": true,
+        "cont": true,
+        "cont_bad": null,
+        "rates_mono": true,
+        "wf": true
+      },
+      "domain": "tax",
+      "ef_yd": "20260701",
+      "law_id": "001563",
+      "law_name": "법인세법",
+      "mst": "280349",
+      "name": "CorpTax55_1",
+      "node": "KR:act:001563:20260701#55-1-1",
+      "path": "항/0/호/0/내용",
+      "read": true,
+      "rows": [
+        {
+          "anchor": 0,
+          "anchor_stated": false,
+          "base": 0,
+          "cond_text": "2억원 이하",
+          "hi": 200000000,
+          "hi_incl": true,
+          "lo": 0,
+          "lo_incl": true,
+          "rate": {
+            "den": 100,
+            "num": 10
+          },
+          "rate_text": "과세표준의 100분의 10"
+        },
+        {
+          "anchor": 200000000,
+          "anchor_stated": true,
+          "base": 20000000,
+          "cond_text": "2억원 초과 200억원 이하",
+          "hi": 20000000000,
+          "hi_incl": true,
+          "lo": 200000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 100,
+            "num": 20
+          },
+          "rate_text": "2천만원 + (2억원을 초과하는 금액의 100분의 20)"
+        },
+        {
+          "anchor": 20000000000,
+          "anchor_stated": true,
+          "base": 3980000000,
+          "cond_text": "200억원 초과 3천억원 이하",
+          "hi": 300000000000,
+          "hi_incl": true,
+          "lo": 20000000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 100,
+            "num": 22
+          },
+          "rate_text": "39억8천만원 + (200억원을 초과하는 금액의 100분의 22)"
+        },
+        {
+          "anchor": 300000000000,
+          "anchor_stated": true,
+          "base": 65580000000,
+          "cond_text": "3천억원 초과",
+          "hi": null,
+          "hi_incl": true,
+          "lo": 300000000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 100,
+            "num": 25
+          },
+          "rate_text": "655억8천만원 + (3천억원을 초과하는 금액의 100분의 25)"
+        }
+      ],
+      "source_file": "src/lawgokr/016_art_법인세법_55.json",
+      "source_sha256": "14e2f7bbc39d9e0c3dd0ff6e442de5345ffc9195f5c290476983e786c3c90144",
+      "table_index": 0,
+      "title": "법인세법 제55조제1항제1호 내국법인 세율표"
+    },
+    {
+      "article": "55",
+      "block_sha256": "17ceec9c3404f86622e3c88528ea78654d8ea0101e0e127ee53b27d1eec482c8",
+      "checks": {
+        "anchors": true,
+        "cont": true,
+        "cont_bad": null,
+        "rates_mono": true,
+        "wf": true
+      },
+      "domain": "tax",
+      "ef_yd": "20260701",
+      "law_id": "001563",
+      "law_name": "법인세법",
+      "mst": "280349",
+      "name": "CorpTax55_2",
+      "node": "KR:act:001563:20260701#55-1-2",
+      "path": "항/0/호/1/내용",
+      "read": true,
+      "rows": [
+        {
+          "anchor": 0,
+          "anchor_stated": false,
+          "base": 0,
+          "cond_text": "200억원 이하",
+          "hi": 20000000000,
+          "hi_incl": true,
+          "lo": 0,
+          "lo_incl": true,
+          "rate": {
+            "den": 100,
+            "num": 20
+          },
+          "rate_text": "과세표준의 100분의 20"
+        },
+        {
+          "anchor": 20000000000,
+          "anchor_stated": true,
+          "base": 4000000000,
+          "cond_text": "200억원 초과 3천억원 이하",
+          "hi": 300000000000,
+          "hi_incl": true,
+          "lo": 20000000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 100,
+            "num": 22
+          },
+          "rate_text": "40억원 + (200억원을 초과하는 금액의 100분의 22)"
+        },
+        {
+          "anchor": 300000000000,
+          "anchor_stated": true,
+          "base": 65600000000,
+          "cond_text": "3천억원 초과",
+          "hi": null,
+          "hi_incl": true,
+          "lo": 300000000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 100,
+            "num": 25
+          },
+          "rate_text": "656억원 + (3천억원을 초과하는 금액의 100분의 25)"
+        }
+      ],
+      "source_file": "src/lawgokr/016_art_법인세법_55.json",
+      "source_sha256": "14e2f7bbc39d9e0c3dd0ff6e442de5345ffc9195f5c290476983e786c3c90144",
+      "table_index": 0,
+      "title": "법인세법 제55조제1항제2호 제60조의2제1항제1호 내국법인 세율표"
+    },
+    {
+      "article": "26",
+      "block_sha256": "3f6b091f24397cd985c40642ae1fcce6096b6702454632b0bf001405a4b4450e",
+      "checks": {
+        "anchors": true,
+        "cont": true,
+        "cont_bad": null,
+        "rates_mono": true,
+        "wf": true
+      },
+      "domain": "tax",
+      "ef_yd": "20260102",
+      "law_id": "001561",
+      "law_name": "상속세 및 증여세법",
+      "mst": "276123",
+      "name": "InheritTax26",
+      "node": "KR:act:001561:20260102#26-0",
+      "path": "본문",
+      "read": true,
+      "rows": [
+        {
+          "anchor": 0,
+          "anchor_stated": false,
+          "base": 0,
+          "cond_text": "1억원 이하",
+          "hi": 100000000,
+          "hi_incl": true,
+          "lo": 0,
+          "lo_incl": true,
+          "rate": {
+            "den": 100,
+            "num": 10
+          },
+          "rate_text": "과세표준의 100분의 10"
+        },
+        {
+          "anchor": 100000000,
+          "anchor_stated": true,
+          "base": 10000000,
+          "cond_text": "1억원 초과 5억원 이하",
+          "hi": 500000000,
+          "hi_incl": true,
+          "lo": 100000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 100,
+            "num": 20
+          },
+          "rate_text": "1천만원 + (1억원을 초과하는 금액의 100분의 20)"
+        },
+        {
+          "anchor": 500000000,
+          "anchor_stated": true,
+          "base": 90000000,
+          "cond_text": "5억원 초과 10억원 이하",
+          "hi": 1000000000,
+          "hi_incl": true,
+          "lo": 500000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 100,
+            "num": 30
+          },
+          "rate_text": "9천만원 + (5억원을 초과하는 금액의 100분의 30)"
+        },
+        {
+          "anchor": 1000000000,
+          "anchor_stated": true,
+          "base": 240000000,
+          "cond_text": "10억원 초과 30억원 이하",
+          "hi": 3000000000,
+          "hi_incl": true,
+          "lo": 1000000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 100,
+            "num": 40
+          },
+          "rate_text": "2억4천만원 + (10억원을 초과하는 금액의 100분의 40)"
+        },
+        {
+          "anchor": 3000000000,
+          "anchor_stated": true,
+          "base": 1040000000,
+          "cond_text": "30억원 초과",
+          "hi": null,
+          "hi_incl": true,
+          "lo": 3000000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 100,
+            "num": 50
+          },
+          "rate_text": "10억4천만원 + (30억원을 초과하는 금액의 100분의 50)"
+        }
+      ],
+      "source_file": "src/lawgokr/017_art_상증세법_26.json",
+      "source_sha256": "2f70b1eb0195ac68ae963889ab97ac2540548a323e61660da7fdc1afc1c5c719",
+      "table_index": 0,
+      "title": "상속세 및 증여세법 제26조 상속세 세율표"
+    },
+    {
+      "article": "9",
+      "block_sha256": "5d043be1d704443761dea0a4259c82cdfff981771233bc67587917c85a5208bb",
+      "checks": {
+        "anchors": true,
+        "cont": true,
+        "cont_bad": null,
+        "rates_mono": true,
+        "wf": true
+      },
+      "domain": "tax",
+      "ef_yd": "20260101",
+      "law_id": "009873",
+      "law_name": "종합부동산세법",
+      "mst": "280417",
+      "name": "CompRE9_1",
+      "node": "KR:act:009873:20260101#9-1-1",
+      "path": "항/0/호/0/내용",
+      "read": true,
+      "rows": [
+        {
+          "anchor": 0,
+          "anchor_stated": false,
+          "base": 0,
+          "cond_text": "3억원 이하",
+          "hi": 300000000,
+          "hi_incl": true,
+          "lo": 0,
+          "lo_incl": true,
+          "rate": {
+            "den": 1000,
+            "num": 5
+          },
+          "rate_text": "1천분의 5"
+        },
+        {
+          "anchor": 300000000,
+          "anchor_stated": true,
+          "base": 1500000,
+          "cond_text": "3억원 초과 6억원 이하",
+          "hi": 600000000,
+          "hi_incl": true,
+          "lo": 300000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 1000,
+            "num": 7
+          },
+          "rate_text": "150만원+(3억원을 초과하는 금액의 1천분의 7)"
+        },
+        {
+          "anchor": 600000000,
+          "anchor_stated": true,
+          "base": 3600000,
+          "cond_text": "6억원 초과 12억원 이하",
+          "hi": 1200000000,
+          "hi_incl": true,
+          "lo": 600000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 1000,
+            "num": 10
+          },
+          "rate_text": "360만원+(6억원을 초과하는 금액의 1천분의 10)"
+        },
+        {
+          "anchor": 1200000000,
+          "anchor_stated": true,
+          "base": 9600000,
+          "cond_text": "12억원 초과 25억원 이하",
+          "hi": 2500000000,
+          "hi_incl": true,
+          "lo": 1200000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 1000,
+            "num": 13
+          },
+          "rate_text": "960만원+(12억원을 초과하는 금액의 1천분의 13)"
+        },
+        {
+          "anchor": 2500000000,
+          "anchor_stated": true,
+          "base": 26500000,
+          "cond_text": "25억원 초과 50억원 이하",
+          "hi": 5000000000,
+          "hi_incl": true,
+          "lo": 2500000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 1000,
+            "num": 15
+          },
+          "rate_text": "2천650만원+(25억원을 초과하는 금액의 1천분의 15)"
+        },
+        {
+          "anchor": 5000000000,
+          "anchor_stated": true,
+          "base": 64000000,
+          "cond_text": "50억원 초과 94억원 이하",
+          "hi": 9400000000,
+          "hi_incl": true,
+          "lo": 5000000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 1000,
+            "num": 20
+          },
+          "rate_text": "6천400만원+(50억원을 초과하는 금액의 1천분의 20)"
+        },
+        {
+          "anchor": 9400000000,
+          "anchor_stated": true,
+          "base": 152000000,
+          "cond_text": "94억원 초과",
+          "hi": null,
+          "hi_incl": true,
+          "lo": 9400000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 1000,
+            "num": 27
+          },
+          "rate_text": "1억5천200만원+(94억원을 초과하는 금액의 1천분의 27)"
+        }
+      ],
+      "source_file": "src/lawgokr/018_art_종부세법_9.json",
+      "source_sha256": "d85461130e4350c4b1c1c07e6d25eacd6424c132aaa7ae7115340983f8b6f75c",
+      "table_index": 0,
+      "title": "종합부동산세법 제9조제1항제1호 2주택 이하 세율표"
+    },
+    {
+      "article": "9",
+      "block_sha256": "5d043be1d704443761dea0a4259c82cdfff981771233bc67587917c85a5208bb",
+      "checks": {
+        "anchors": true,
+        "cont": true,
+        "cont_bad": null,
+        "rates_mono": true,
+        "wf": true
+      },
+      "domain": "tax",
+      "ef_yd": "20260101",
+      "law_id": "009873",
+      "law_name": "종합부동산세법",
+      "mst": "280417",
+      "name": "CompRE9_2",
+      "node": "KR:act:009873:20260101#9-1-2",
+      "path": "항/0/호/1/내용",
+      "read": true,
+      "rows": [
+        {
+          "anchor": 0,
+          "anchor_stated": false,
+          "base": 0,
+          "cond_text": "3억원 이하",
+          "hi": 300000000,
+          "hi_incl": true,
+          "lo": 0,
+          "lo_incl": true,
+          "rate": {
+            "den": 1000,
+            "num": 5
+          },
+          "rate_text": "1천분의 5"
+        },
+        {
+          "anchor": 300000000,
+          "anchor_stated": true,
+          "base": 1500000,
+          "cond_text": "3억원 초과 6억원 이하",
+          "hi": 600000000,
+          "hi_incl": true,
+          "lo": 300000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 1000,
+            "num": 7
+          },
+          "rate_text": "150만원+(3억원을 초과하는 금액의 1천분의 7)"
+        },
+        {
+          "anchor": 600000000,
+          "anchor_stated": true,
+          "base": 3600000,
+          "cond_text": "6억원 초과 12억원 이하",
+          "hi": 1200000000,
+          "hi_incl": true,
+          "lo": 600000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 1000,
+            "num": 10
+          },
+          "rate_text": "360만원+(6억원을 초과하는 금액의 1천분의 10)"
+        },
+        {
+          "anchor": 1200000000,
+          "anchor_stated": true,
+          "base": 9600000,
+          "cond_text": "12억원 초과 25억원 이하",
+          "hi": 2500000000,
+          "hi_incl": true,
+          "lo": 1200000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 1000,
+            "num": 20
+          },
+          "rate_text": "960만원+(12억원을 초과하는 금액의 1천분의 20)"
+        },
+        {
+          "anchor": 2500000000,
+          "anchor_stated": true,
+          "base": 35600000,
+          "cond_text": "25억원 초과 50억원 이하",
+          "hi": 5000000000,
+          "hi_incl": true,
+          "lo": 2500000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 1000,
+            "num": 30
+          },
+          "rate_text": "3천560만원+(25억원을 초과하는 금액의 1천분의 30)"
+        },
+        {
+          "anchor": 5000000000,
+          "anchor_stated": true,
+          "base": 110600000,
+          "cond_text": "50억원 초과 94억원 이하",
+          "hi": 9400000000,
+          "hi_incl": true,
+          "lo": 5000000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 1000,
+            "num": 40
+          },
+          "rate_text": "1억1천60만원+(50억원을 초과하는 금액의 1천분의 40)"
+        },
+        {
+          "anchor": 9400000000,
+          "anchor_stated": true,
+          "base": 286600000,
+          "cond_text": "94억원 초과",
+          "hi": null,
+          "hi_incl": true,
+          "lo": 9400000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 1000,
+            "num": 50
+          },
+          "rate_text": "2억8천660만원+(94억원을 초과하는 금액의 1천분의 50)"
+        }
+      ],
+      "source_file": "src/lawgokr/018_art_종부세법_9.json",
+      "source_sha256": "d85461130e4350c4b1c1c07e6d25eacd6424c132aaa7ae7115340983f8b6f75c",
+      "table_index": 0,
+      "title": "종합부동산세법 제9조제1항제2호 3주택 이상 세율표"
+    },
+    {
+      "article": "14",
+      "block_sha256": "5f805512c2e36ba5c32d6357c4f1919cbb19f730d39ce0f69f54c705a1ef98a3",
+      "checks": {
+        "anchors": true,
+        "cont": true,
+        "cont_bad": null,
+        "rates_mono": true,
+        "wf": true
+      },
+      "domain": "tax",
+      "ef_yd": "20260101",
+      "law_id": "009873",
+      "law_name": "종합부동산세법",
+      "mst": "280417",
+      "name": "CompRE14_1",
+      "node": "KR:act:009873:20260101#14-1",
+      "path": "항/0/내용",
+      "read": true,
+      "rows": [
+        {
+          "anchor": 0,
+          "anchor_stated": false,
+          "base": 0,
+          "cond_text": "15억원 이하",
+          "hi": 1500000000,
+          "hi_incl": true,
+          "lo": 0,
+          "lo_incl": true,
+          "rate": {
+            "den": 1000,
+            "num": 10
+          },
+          "rate_text": "1천분의 10"
+        },
+        {
+          "anchor": 1500000000,
+          "anchor_stated": true,
+          "base": 15000000,
+          "cond_text": "15억원 초과 45억원 이하",
+          "hi": 4500000000,
+          "hi_incl": true,
+          "lo": 1500000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 1000,
+            "num": 20
+          },
+          "rate_text": "1천500만원+(15억원을 초과하는 금액의 1천분의 20)"
+        },
+        {
+          "anchor": 4500000000,
+          "anchor_stated": true,
+          "base": 75000000,
+          "cond_text": "45억원 초과",
+          "hi": null,
+          "hi_incl": true,
+          "lo": 4500000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 1000,
+            "num": 30
+          },
+          "rate_text": "7천500만원+(45억원을 초과하는 금액의 1천분의 30)"
+        }
+      ],
+      "source_file": "src/lawgokr/019_art_종부세법_14.json",
+      "source_sha256": "d4c7abe8748f7e1c7b58b659c38fe9008904a33d9d8eb6be9595b98a44f39982",
+      "table_index": 0,
+      "title": "종합부동산세법 제14조제1항 종합합산과세대상 토지 세율표"
+    },
+    {
+      "article": "14",
+      "block_sha256": "5f805512c2e36ba5c32d6357c4f1919cbb19f730d39ce0f69f54c705a1ef98a3",
+      "checks": {
+        "anchors": true,
+        "cont": true,
+        "cont_bad": null,
+        "rates_mono": true,
+        "wf": true
+      },
+      "domain": "tax",
+      "ef_yd": "20260101",
+      "law_id": "009873",
+      "law_name": "종합부동산세법",
+      "mst": "280417",
+      "name": "CompRE14_4",
+      "node": "KR:act:009873:20260101#14-4",
+      "path": "항/3/내용",
+      "read": true,
+      "rows": [
+        {
+          "anchor": 0,
+          "anchor_stated": false,
+          "base": 0,
+          "cond_text": "200억원 이하",
+          "hi": 20000000000,
+          "hi_incl": true,
+          "lo": 0,
+          "lo_incl": true,
+          "rate": {
+            "den": 1000,
+            "num": 5
+          },
+          "rate_text": "1천분의 5"
+        },
+        {
+          "anchor": 20000000000,
+          "anchor_stated": true,
+          "base": 100000000,
+          "cond_text": "200억원 초과 400억원 이하",
+          "hi": 40000000000,
+          "hi_incl": true,
+          "lo": 20000000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 1000,
+            "num": 6
+          },
+          "rate_text": "1억원+(200억원을 초과하는 금액의 1천분의 6)"
+        },
+        {
+          "anchor": 40000000000,
+          "anchor_stated": true,
+          "base": 220000000,
+          "cond_text": "400억원 초과",
+          "hi": null,
+          "hi_incl": true,
+          "lo": 40000000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 1000,
+            "num": 7
+          },
+          "rate_text": "2억2천만원+(400억원을 초과하는 금액의 1천분의 7)"
+        }
+      ],
+      "source_file": "src/lawgokr/019_art_종부세법_14.json",
+      "source_sha256": "d4c7abe8748f7e1c7b58b659c38fe9008904a33d9d8eb6be9595b98a44f39982",
+      "table_index": 0,
+      "title": "종합부동산세법 제14조제4항 별도합산과세대상 토지 세율표"
+    },
+    {
+      "article": "92",
+      "block_sha256": "a8f0d59e67f41a2d01f2db6124ea289f6e4e0335cda605d053f3450a87bafee6",
+      "checks": {
+        "anchors": true,
+        "cont": true,
+        "cont_bad": null,
+        "rates_mono": true,
+        "wf": true
+      },
+      "domain": "tax",
+      "ef_yd": "20260701",
+      "law_id": "001649",
+      "law_name": "지방세법",
+      "mst": "282559",
+      "name": "LocalIncome92",
+      "node": "KR:act:001649:20260701#92-1",
+      "path": "항/0/내용",
+      "read": true,
+      "rows": [
+        {
+          "anchor": 0,
+          "anchor_stated": false,
+          "base": 0,
+          "cond_text": "1천400만원 이하",
+          "hi": 14000000,
+          "hi_incl": true,
+          "lo": 0,
+          "lo_incl": true,
+          "rate": {
+            "den": 1000,
+            "num": 6
+          },
+          "rate_text": "과세표준의 1천분의 6"
+        },
+        {
+          "anchor": 14000000,
+          "anchor_stated": true,
+          "base": 84000,
+          "cond_text": "1천400만원 초과 5천만원 이하",
+          "hi": 50000000,
+          "hi_incl": true,
+          "lo": 14000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 1000,
+            "num": 15
+          },
+          "rate_text": "8만4천원 + (1천400만원을 초과하는 금액의 1천분의 15)"
+        },
+        {
+          "anchor": 50000000,
+          "anchor_stated": true,
+          "base": 624000,
+          "cond_text": "5천만원 초과 8천800만원 이하",
+          "hi": 88000000,
+          "hi_incl": true,
+          "lo": 50000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 1000,
+            "num": 24
+          },
+          "rate_text": "62만4천원 + (5천만원을 초과하는 금액의 1천분의 24)"
+        },
+        {
+          "anchor": 88000000,
+          "anchor_stated": true,
+          "base": 1536000,
+          "cond_text": "8천800만원 초과 1억5천만원 이하",
+          "hi": 150000000,
+          "hi_incl": true,
+          "lo": 88000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 1000,
+            "num": 35
+          },
+          "rate_text": "153만6천원 + (8천800만원을 초과하는 금액의 1천분의 35)"
+        },
+        {
+          "anchor": 150000000,
+          "anchor_stated": true,
+          "base": 3706000,
+          "cond_text": "1억5천만원 초과 3억원 이하",
+          "hi": 300000000,
+          "hi_incl": true,
+          "lo": 150000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 1000,
+            "num": 38
+          },
+          "rate_text": "370만6천원 + (1억5천만원을 초과하는 금액의 1천분의 38)"
+        },
+        {
+          "anchor": 300000000,
+          "anchor_stated": true,
+          "base": 9406000,
+          "cond_text": "3억원 초과 5억원 이하",
+          "hi": 500000000,
+          "hi_incl": true,
+          "lo": 300000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 1000,
+            "num": 40
+          },
+          "rate_text": "940만6천원 + (3억원을 초과하는 금액의 1천분의 40)"
+        },
+        {
+          "anchor": 500000000,
+          "anchor_stated": true,
+          "base": 17406000,
+          "cond_text": "5억원 초과 10억원 이하",
+          "hi": 1000000000,
+          "hi_incl": true,
+          "lo": 500000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 1000,
+            "num": 42
+          },
+          "rate_text": "1천740만6천원 + (5억원을 초과하는 금액의 1천분의 42)"
+        },
+        {
+          "anchor": 1000000000,
+          "anchor_stated": true,
+          "base": 38406000,
+          "cond_text": "10억원 초과",
+          "hi": null,
+          "hi_incl": true,
+          "lo": 1000000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 1000,
+            "num": 45
+          },
+          "rate_text": "3천840만6천원 + (10억원을 초과하는 금액의 1천분의 45)"
+        }
+      ],
+      "source_file": "src/lawgokr/020_art_지방세법_92.json",
+      "source_sha256": "e5e6d0675ebd1228ba7a4d26fe237c25dfef812ad6149a539fd579f00eaadc51",
+      "table_index": 0,
+      "title": "지방세법 제92조제1항 개인지방소득세 표준세율표"
+    },
+    {
+      "article": "103_20",
+      "block_sha256": "d36c4ab5901c6dfa338a8c021be1d78ecd9437d13455ed158f382773cf7547fb",
+      "checks": {
+        "anchors": true,
+        "cont": true,
+        "cont_bad": null,
+        "rates_mono": true,
+        "wf": true
+      },
+      "domain": "tax",
+      "ef_yd": "20260701",
+      "law_id": "001649",
+      "law_name": "지방세법",
+      "mst": "282559",
+      "name": "LocalCorp103_20_1",
+      "node": "KR:act:001649:20260701#103_20-1-1",
+      "path": "항/0/호/0/내용",
+      "read": true,
+      "rows": [
+        {
+          "anchor": 0,
+          "anchor_stated": false,
+          "base": 0,
+          "cond_text": "2억원 이하",
+          "hi": 200000000,
+          "hi_incl": true,
+          "lo": 0,
+          "lo_incl": true,
+          "rate": {
+            "den": 1000,
+            "num": 10
+          },
+          "rate_text": "과세표준의 1천분의 10"
+        },
+        {
+          "anchor": 200000000,
+          "anchor_stated": true,
+          "base": 2000000,
+          "cond_text": "2억원 초과 200억원 이하",
+          "hi": 20000000000,
+          "hi_incl": true,
+          "lo": 200000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 1000,
+            "num": 20
+          },
+          "rate_text": "200만원 + (2억원을 초과하는 금액의 1천분의 20)"
+        },
+        {
+          "anchor": 20000000000,
+          "anchor_stated": true,
+          "base": 398000000,
+          "cond_text": "200억원 초과 3천억원 이하",
+          "hi": 300000000000,
+          "hi_incl": true,
+          "lo": 20000000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 1000,
+            "num": 22
+          },
+          "rate_text": "3억9천800만원 + (200억원을 초과하는 금액의 1천분의 22)"
+        },
+        {
+          "anchor": 300000000000,
+          "anchor_stated": true,
+          "base": 6558000000,
+          "cond_text": "3천억원 초과",
+          "hi": null,
+          "hi_incl": true,
+          "lo": 300000000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 1000,
+            "num": 25
+          },
+          "rate_text": "65억5천800만원 + (3천억원을 초과하는 금액의 1천분의 25)"
+        }
+      ],
+      "source_file": "src/lawgokr/021_art_지방세법_103의20.json",
+      "source_sha256": "9e542042d46b7fc52b448edf4ee72bd65971263e19e8b663e993cf7bdcd86585",
+      "table_index": 0,
+      "title": "지방세법 제103조의20제1항제1호 법인지방소득세 표준세율표"
+    },
+    {
+      "article": "103_20",
+      "block_sha256": "d36c4ab5901c6dfa338a8c021be1d78ecd9437d13455ed158f382773cf7547fb",
+      "checks": {
+        "anchors": true,
+        "cont": true,
+        "cont_bad": null,
+        "rates_mono": true,
+        "wf": true
+      },
+      "domain": "tax",
+      "ef_yd": "20260701",
+      "law_id": "001649",
+      "law_name": "지방세법",
+      "mst": "282559",
+      "name": "LocalCorp103_20_2",
+      "node": "KR:act:001649:20260701#103_20-1-2",
+      "path": "항/0/호/1/내용",
+      "read": true,
+      "rows": [
+        {
+          "anchor": 0,
+          "anchor_stated": false,
+          "base": 0,
+          "cond_text": "200억원 이하",
+          "hi": 20000000000,
+          "hi_incl": true,
+          "lo": 0,
+          "lo_incl": true,
+          "rate": {
+            "den": 1000,
+            "num": 20
+          },
+          "rate_text": "과세표준의 1천분의 20"
+        },
+        {
+          "anchor": 20000000000,
+          "anchor_stated": true,
+          "base": 400000000,
+          "cond_text": "200억원 초과 3천억원 이하",
+          "hi": 300000000000,
+          "hi_incl": true,
+          "lo": 20000000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 1000,
+            "num": 22
+          },
+          "rate_text": "4억원 + (200억원을 초과하는 금액의 1천분의 22)"
+        },
+        {
+          "anchor": 300000000000,
+          "anchor_stated": true,
+          "base": 6560000000,
+          "cond_text": "3천억원 초과",
+          "hi": null,
+          "hi_incl": true,
+          "lo": 300000000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 1000,
+            "num": 25
+          },
+          "rate_text": "65억6천만원 + (3천억원을 초과하는 금액의 1천분의 25)"
+        }
+      ],
+      "source_file": "src/lawgokr/021_art_지방세법_103의20.json",
+      "source_sha256": "9e542042d46b7fc52b448edf4ee72bd65971263e19e8b663e993cf7bdcd86585",
+      "table_index": 0,
+      "title": "지방세법 제103조의20제1항제2호 법인지방소득세 표준세율표"
+    },
+    {
+      "article": "111",
+      "block_sha256": "d6f80a6c918f909ac8259b3bf1fcf67327e408342c5ca48eb2373c1b85c81d85",
+      "checks": {
+        "anchors": true,
+        "cont": true,
+        "cont_bad": null,
+        "rates_mono": true,
+        "wf": true
+      },
+      "domain": "tax",
+      "ef_yd": "20260701",
+      "law_id": "001649",
+      "law_name": "지방세법",
+      "mst": "282559",
+      "name": "PropTax111_LandGen",
+      "node": "KR:act:001649:20260701#111-1-1-1",
+      "path": "항/0/호/0/목/0/내용",
+      "read": true,
+      "rows": [
+        {
+          "anchor": 0,
+          "anchor_stated": false,
+          "base": 0,
+          "cond_text": "5,000만원 이하",
+          "hi": 50000000,
+          "hi_incl": true,
+          "lo": 0,
+          "lo_incl": true,
+          "rate": {
+            "den": 1000,
+            "num": 2
+          },
+          "rate_text": "1,000분의 2"
+        },
+        {
+          "anchor": 50000000,
+          "anchor_stated": true,
+          "base": 100000,
+          "cond_text": "5,000만원 초과 1억원 이하",
+          "hi": 100000000,
+          "hi_incl": true,
+          "lo": 50000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 1000,
+            "num": 3
+          },
+          "rate_text": "10만원＋5,000만원 초과금액의 1,000분의 3"
+        },
+        {
+          "anchor": 100000000,
+          "anchor_stated": true,
+          "base": 250000,
+          "cond_text": "1억원 초과",
+          "hi": null,
+          "hi_incl": true,
+          "lo": 100000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 1000,
+            "num": 5
+          },
+          "rate_text": "25만원＋1억원 초과금액의 1,000분의 5"
+        }
+      ],
+      "source_file": "src/lawgokr/022_art_지방세법_111.json",
+      "source_sha256": "561943faddea410976262689a2ad5c6dd9f334947810818a60f01b6e7a0c32d2",
+      "table_index": 0,
+      "title": "지방세법 제111조제1항제1호가목 종합합산과세대상 토지 재산세율표"
+    },
+    {
+      "article": "111",
+      "block_sha256": "d6f80a6c918f909ac8259b3bf1fcf67327e408342c5ca48eb2373c1b85c81d85",
+      "checks": {
+        "anchors": true,
+        "cont": true,
+        "cont_bad": null,
+        "rates_mono": true,
+        "wf": true
+      },
+      "domain": "tax",
+      "ef_yd": "20260701",
+      "law_id": "001649",
+      "law_name": "지방세법",
+      "mst": "282559",
+      "name": "PropTax111_LandSep",
+      "node": "KR:act:001649:20260701#111-1-1-2",
+      "path": "항/0/호/0/목/1/내용",
+      "read": true,
+      "rows": [
+        {
+          "anchor": 0,
+          "anchor_stated": false,
+          "base": 0,
+          "cond_text": "2억원 이하",
+          "hi": 200000000,
+          "hi_incl": true,
+          "lo": 0,
+          "lo_incl": true,
+          "rate": {
+            "den": 1000,
+            "num": 2
+          },
+          "rate_text": "1,000분의 2"
+        },
+        {
+          "anchor": 200000000,
+          "anchor_stated": true,
+          "base": 400000,
+          "cond_text": "2억원 초과 10억원 이하",
+          "hi": 1000000000,
+          "hi_incl": true,
+          "lo": 200000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 1000,
+            "num": 3
+          },
+          "rate_text": "40만원＋2억원 초과금액의 1,000분의 3"
+        },
+        {
+          "anchor": 1000000000,
+          "anchor_stated": true,
+          "base": 2800000,
+          "cond_text": "10억원 초과",
+          "hi": null,
+          "hi_incl": true,
+          "lo": 1000000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 1000,
+            "num": 4
+          },
+          "rate_text": "280만원＋10억원 초과금액의 1,000분의 4"
+        }
+      ],
+      "source_file": "src/lawgokr/022_art_지방세법_111.json",
+      "source_sha256": "561943faddea410976262689a2ad5c6dd9f334947810818a60f01b6e7a0c32d2",
+      "table_index": 0,
+      "title": "지방세법 제111조제1항제1호나목 별도합산과세대상 토지 재산세율표"
+    },
+    {
+      "article": "111",
+      "block_sha256": "d6f80a6c918f909ac8259b3bf1fcf67327e408342c5ca48eb2373c1b85c81d85",
+      "checks": {
+        "anchors": true,
+        "cont": true,
+        "cont_bad": null,
+        "rates_mono": true,
+        "wf": true
+      },
+      "domain": "tax",
+      "ef_yd": "20260701",
+      "law_id": "001649",
+      "law_name": "지방세법",
+      "mst": "282559",
+      "name": "PropTax111_House",
+      "node": "KR:act:001649:20260701#111-1-3-2",
+      "path": "항/0/호/2/목/1/내용",
+      "read": true,
+      "rows": [
+        {
+          "anchor": 0,
+          "anchor_stated": false,
+          "base": 0,
+          "cond_text": "6천만원 이하",
+          "hi": 60000000,
+          "hi_incl": true,
+          "lo": 0,
+          "lo_incl": true,
+          "rate": {
+            "den": 1000,
+            "num": 1
+          },
+          "rate_text": "1,000분의 1"
+        },
+        {
+          "anchor": 60000000,
+          "anchor_stated": true,
+          "base": 60000,
+          "cond_text": "6천만원 초과 1억5천만원 이하",
+          "hi": 150000000,
+          "hi_incl": true,
+          "lo": 60000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 10000,
+            "num": 15
+          },
+          "rate_text": "60,000원＋6천만원 초과금액의 1,000분의 1.5"
+        },
+        {
+          "anchor": 150000000,
+          "anchor_stated": true,
+          "base": 195000,
+          "cond_text": "1억5천만원 초과 3억원 이하",
+          "hi": 300000000,
+          "hi_incl": true,
+          "lo": 150000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 10000,
+            "num": 25
+          },
+          "rate_text": "195,000원＋1억5천만원 초과금액의 1,000분의 2.5"
+        },
+        {
+          "anchor": 300000000,
+          "anchor_stated": true,
+          "base": 570000,
+          "cond_text": "3억원 초과",
+          "hi": null,
+          "hi_incl": true,
+          "lo": 300000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 1000,
+            "num": 4
+          },
+          "rate_text": "570,000원＋3억원 초과금액의 1,000분의 4"
+        }
+      ],
+      "source_file": "src/lawgokr/022_art_지방세법_111.json",
+      "source_sha256": "561943faddea410976262689a2ad5c6dd9f334947810818a60f01b6e7a0c32d2",
+      "table_index": 0,
+      "title": "지방세법 제111조제1항제3호나목 주택 재산세율표"
+    },
+    {
+      "article": "47",
+      "block_sha256": "8a95db99881b1a5f992439b3a45b94b11ae233ff7104ced35a06eb9943dceb77",
+      "checks": {
+        "anchors": true,
+        "cont": true,
+        "cont_bad": null,
+        "rates_mono": false,
+        "wf": true
+      },
+      "domain": "tax",
+      "ef_yd": "20260701",
+      "law_id": "001565",
+      "law_name": "소득세법",
+      "mst": "280405",
+      "name": "EarnedDed47",
+      "node": "KR:act:001565:20260701#47-1",
+      "path": "항/0/내용",
+      "read": true,
+      "rows": [
+        {
+          "anchor": 0,
+          "anchor_stated": false,
+          "base": 0,
+          "cond_text": "500만원 이하",
+          "hi": 5000000,
+          "hi_incl": true,
+          "lo": 0,
+          "lo_incl": true,
+          "rate": {
+            "den": 100,
+            "num": 70
+          },
+          "rate_text": "총 급여액의 100분의 70"
+        },
+        {
+          "anchor": 5000000,
+          "anchor_stated": true,
+          "base": 3500000,
+          "cond_text": "500만원 초과 1천 500만원 이하",
+          "hi": 15000000,
+          "hi_incl": true,
+          "lo": 5000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 100,
+            "num": 40
+          },
+          "rate_text": "350만원＋(500만원을 초과하는 금액의 100분의 40)"
+        },
+        {
+          "anchor": 15000000,
+          "anchor_stated": true,
+          "base": 7500000,
+          "cond_text": "1천 500만원 초과 4천 500만원 이하",
+          "hi": 45000000,
+          "hi_incl": true,
+          "lo": 15000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 100,
+            "num": 15
+          },
+          "rate_text": "750만원＋(1천 500만원을 초과하는 금액의 100분의 15)"
+        },
+        {
+          "anchor": 45000000,
+          "anchor_stated": true,
+          "base": 12000000,
+          "cond_text": "4천 500만원 초과 1억원 이하",
+          "hi": 100000000,
+          "hi_incl": true,
+          "lo": 45000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 100,
+            "num": 5
+          },
+          "rate_text": "1천 200만원＋(4천 500만원을 초과하는 금액의 100분의 5)"
+        },
+        {
+          "anchor": 100000000,
+          "anchor_stated": true,
+          "base": 14750000,
+          "cond_text": "1억원 초과",
+          "hi": null,
+          "hi_incl": true,
+          "lo": 100000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 100,
+            "num": 2
+          },
+          "rate_text": "1천 475만원＋(1억원을 초과하는 금액의 100분의 2)"
+        }
+      ],
+      "source_file": "src/lawgokr/023_art_소득세법_47.json",
+      "source_sha256": "37c2b09104dc0c87dfc14caf75b141b646938ea1d8e94f569ba00aa8dda6056a",
+      "table_index": 0,
+      "title": "소득세법 제47조제1항 근로소득공제표"
+    },
+    {
+      "article": "25",
+      "block_sha256": "abd758db6811da4a7e79a04a36afa044ea3b5a0b9bcbe2f200ccd507f8a69681",
+      "checks": {
+        "anchors": true,
+        "cont": true,
+        "cont_bad": null,
+        "rates_mono": false,
+        "wf": true
+      },
+      "domain": "tax",
+      "ef_yd": "20260701",
+      "law_id": "001563",
+      "law_name": "법인세법",
+      "mst": "280349",
+      "name": "CorpEntertain25",
+      "node": "KR:act:001563:20260701#25-4-2",
+      "path": "항/3/호/1/내용",
+      "read": true,
+      "rows": [
+        {
+          "anchor": 0,
+          "anchor_stated": false,
+          "base": 0,
+          "cond_text": "가. 100억원 이하",
+          "hi": 10000000000,
+          "hi_incl": true,
+          "lo": 0,
+          "lo_incl": true,
+          "rate": {
+            "den": 1000,
+            "num": 3
+          },
+          "rate_text": "0.3퍼센트"
+        },
+        {
+          "anchor": 10000000000,
+          "anchor_stated": true,
+          "base": 30000000,
+          "cond_text": "나. 100억원 초과 500억원 이하",
+          "hi": 50000000000,
+          "hi_incl": true,
+          "lo": 10000000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 1000,
+            "num": 2
+          },
+          "rate_text": "3천만원 + (수입금액 － 100억원) × 0.2퍼센트"
+        },
+        {
+          "anchor": 50000000000,
+          "anchor_stated": true,
+          "base": 110000000,
+          "cond_text": "다. 500억원 초과",
+          "hi": null,
+          "hi_incl": true,
+          "lo": 50000000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 10000,
+            "num": 3
+          },
+          "rate_text": "1억1천만원 + (수입금액 － 500억원) × 0.03퍼센트"
+        }
+      ],
+      "source_file": "src/lawgokr/024_art_법인세법_25.json",
+      "source_sha256": "577da1040d4311a0ca9f1b90d31bc58aa251493d78f21656605e4f5739c57e6e",
+      "table_index": 0,
+      "title": "법인세법 제25조제4항제2호 기업업무추진비 수입금액별 한도 비율표"
+    },
+    {
+      "article": "35",
+      "block_sha256": "5c64e1b82d5e9aa3fd1980983224aaad831d8a1c6d1a1708a5f41d1479ae3fd6",
+      "checks": {
+        "anchors": true,
+        "cont": true,
+        "cont_bad": null,
+        "rates_mono": false,
+        "wf": true
+      },
+      "domain": "tax",
+      "ef_yd": "20260701",
+      "law_id": "001565",
+      "law_name": "소득세법",
+      "mst": "280405",
+      "name": "IncomeEntertain35",
+      "node": "KR:act:001565:20260701#35-3-2",
+      "path": "항/2/호/1/내용",
+      "read": true,
+      "rows": [
+        {
+          "anchor": 0,
+          "anchor_stated": false,
+          "base": 0,
+          "cond_text": "가. 100억원 이하",
+          "hi": 10000000000,
+          "hi_incl": true,
+          "lo": 0,
+          "lo_incl": true,
+          "rate": {
+            "den": 10000,
+            "num": 30
+          },
+          "rate_text": "1만분의 30"
+        },
+        {
+          "anchor": 10000000000,
+          "anchor_stated": true,
+          "base": 30000000,
+          "cond_text": "나. 100억원 초과 500억원 이하",
+          "hi": 50000000000,
+          "hi_incl": true,
+          "lo": 10000000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 10000,
+            "num": 20
+          },
+          "rate_text": "3천만원 ＋ [(수입금액 － 100억원) × 1만분의 20]"
+        },
+        {
+          "anchor": 50000000000,
+          "anchor_stated": true,
+          "base": 110000000,
+          "cond_text": "다. 500억원 초과",
+          "hi": null,
+          "hi_incl": true,
+          "lo": 50000000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 10000,
+            "num": 3
+          },
+          "rate_text": "1억1천만원 ＋ [(수입금액 － 500억원) × 1만분의 3]"
+        }
+      ],
+      "source_file": "src/lawgokr/025_art_소득세법_35.json",
+      "source_sha256": "175d6b2c804e864174bc51d40c41807624d189f7641fb7a75b54a44a80a5eb20",
+      "table_index": 0,
+      "title": "소득세법 제35조제3항제2호 기업업무추진비 수입금액별 한도 비율표"
+    },
+    {
+      "article": "65_4",
+      "block_sha256": "e0d0a36418cea48c1a0e078bbb0063452611bb1a12e59f57b8c94f63349afb6b",
+      "checks": {
+        "anchors": true,
+        "cont": true,
+        "cont_bad": null,
+        "rates_mono": false,
+        "wf": true
+      },
+      "domain": "tax",
+      "ef_yd": "20260701",
+      "law_id": "002884",
+      "law_name": "국세기본법 시행령",
+      "mst": "283623",
+      "name": "NtbReward65_4_1",
+      "node": "KR:decree:002884:20260701#65_4-1-2",
+      "path": "항/0/호/1/내용",
+      "read": true,
+      "rows": [
+        {
+          "anchor": 0,
+          "anchor_stated": false,
+          "base": 0,
+          "cond_text": "5천만원 이상 5억원 이하",
+          "hi": 500000000,
+          "hi_incl": true,
+          "lo": 50000000,
+          "lo_incl": true,
+          "rate": {
+            "den": 100,
+            "num": 20
+          },
+          "rate_text": "100분의 20"
+        },
+        {
+          "anchor": 500000000,
+          "anchor_stated": true,
+          "base": 100000000,
+          "cond_text": "5억원 초과 20억원 이하",
+          "hi": 2000000000,
+          "hi_incl": true,
+          "lo": 500000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 100,
+            "num": 15
+          },
+          "rate_text": "1억원 + 5억원 초과 금액의 100분의 15"
+        },
+        {
+          "anchor": 2000000000,
+          "anchor_stated": true,
+          "base": 325000000,
+          "cond_text": "20억원 초과 30억원 이하",
+          "hi": 3000000000,
+          "hi_incl": true,
+          "lo": 2000000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 100,
+            "num": 10
+          },
+          "rate_text": "3억2천5백만원 + 20억원 초과 금액의 100분의 10"
+        },
+        {
+          "anchor": 3000000000,
+          "anchor_stated": true,
+          "base": 425000000,
+          "cond_text": "30억원 초과",
+          "hi": null,
+          "hi_incl": true,
+          "lo": 3000000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 100,
+            "num": 5
+          },
+          "rate_text": "4억2천5백만원 + 30억원 초과 금액의 100분의 5"
+        }
+      ],
+      "source_file": "src/lawgokr/027_art_국기법령_65의4.json",
+      "source_sha256": "9ffd63b3dab1db2e1208fb0856fbf543f8ff43840594a5aef2609e2c10dc75e4",
+      "table_index": 0,
+      "title": "국세기본법 시행령 제65조의4제1항제2호 조세탈루 제보 포상금 지급률표"
+    },
+    {
+      "article": "65_4",
+      "block_sha256": "e0d0a36418cea48c1a0e078bbb0063452611bb1a12e59f57b8c94f63349afb6b",
+      "checks": {
+        "anchors": true,
+        "cont": true,
+        "cont_bad": null,
+        "rates_mono": false,
+        "wf": true
+      },
+      "domain": "tax",
+      "ef_yd": "20260701",
+      "law_id": "002884",
+      "law_name": "국세기본법 시행령",
+      "mst": "283623",
+      "name": "NtbReward65_4_6",
+      "node": "KR:decree:002884:20260701#65_4-6",
+      "path": "항/5/내용",
+      "read": true,
+      "rows": [
+        {
+          "anchor": 5000,
+          "anchor_stated": false,
+          "base": 10000,
+          "cond_text": "5천원 이상 5만원 이하",
+          "hi": 50000,
+          "hi_incl": true,
+          "lo": 5000,
+          "lo_incl": true,
+          "rate": {
+            "den": 1,
+            "num": 0
+          },
+          "rate_text": "1만원"
+        },
+        {
+          "anchor": 0,
+          "anchor_stated": false,
+          "base": 0,
+          "cond_text": "5만원 초과 125만원 이하",
+          "hi": 1250000,
+          "hi_incl": true,
+          "lo": 50000,
+          "lo_incl": false,
+          "rate": {
+            "den": 100,
+            "num": 20
+          },
+          "rate_text": "거부금액의 100분의 20에 해당하는 금액"
+        },
+        {
+          "anchor": 1250000,
+          "anchor_stated": false,
+          "base": 250000,
+          "cond_text": "125만원 초과",
+          "hi": null,
+          "hi_incl": true,
+          "lo": 1250000,
+          "lo_incl": false,
+          "rate": {
+            "den": 1,
+            "num": 0
+          },
+          "rate_text": "25만원"
+        }
+      ],
+      "source_file": "src/lawgokr/027_art_국기법령_65의4.json",
+      "source_sha256": "9ffd63b3dab1db2e1208fb0856fbf543f8ff43840594a5aef2609e2c10dc75e4",
+      "table_index": 0,
+      "title": "국세기본법 시행령 제65조의4제6항 신용카드·현금영수증 거부 신고 포상금표"
+    },
+    {
+      "article": "65_4",
+      "block_sha256": "e0d0a36418cea48c1a0e078bbb0063452611bb1a12e59f57b8c94f63349afb6b",
+      "checks": {
+        "anchors": true,
+        "cont": true,
+        "cont_bad": null,
+        "rates_mono": false,
+        "wf": true
+      },
+      "domain": "tax",
+      "ef_yd": "20260701",
+      "law_id": "002884",
+      "law_name": "국세기본법 시행령",
+      "mst": "283623",
+      "name": "NtbReward65_4_17",
+      "node": "KR:decree:002884:20260701#65_4-17",
+      "path": "항/16/내용",
+      "read": true,
+      "rows": [
+        {
+          "anchor": 0,
+          "anchor_stated": false,
+          "base": 0,
+          "cond_text": "2천만원 이상 2억원 이하",
+          "hi": 200000000,
+          "hi_incl": true,
+          "lo": 20000000,
+          "lo_incl": true,
+          "rate": {
+            "den": 100,
+            "num": 15
+          },
+          "rate_text": "100분의 15"
+        },
+        {
+          "anchor": 200000000,
+          "anchor_stated": true,
+          "base": 30000000,
+          "cond_text": "2억원 초과 5억원 이하",
+          "hi": 500000000,
+          "hi_incl": true,
+          "lo": 200000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 100,
+            "num": 10
+          },
+          "rate_text": "3천만원+2억원을 초과하는 금액의 100분의 10"
+        },
+        {
+          "anchor": 500000000,
+          "anchor_stated": true,
+          "base": 60000000,
+          "cond_text": "5억원 초과",
+          "hi": null,
+          "hi_incl": true,
+          "lo": 500000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 100,
+            "num": 5
+          },
+          "rate_text": "6천만원+5억원을 초과하는 금액의 100분의 5"
+        }
+      ],
+      "source_file": "src/lawgokr/027_art_국기법령_65의4.json",
+      "source_sha256": "9ffd63b3dab1db2e1208fb0856fbf543f8ff43840594a5aef2609e2c10dc75e4",
+      "table_index": 0,
+      "title": "국세기본법 시행령 제65조의4제17항 포상금표"
+    },
+    {
+      "article": "65_4",
+      "block_sha256": "e0d0a36418cea48c1a0e078bbb0063452611bb1a12e59f57b8c94f63349afb6b",
+      "checks": {
+        "anchors": true,
+        "cont": true,
+        "cont_bad": null,
+        "rates_mono": false,
+        "wf": true
+      },
+      "domain": "tax",
+      "ef_yd": "20260701",
+      "law_id": "002884",
+      "law_name": "국세기본법 시행령",
+      "mst": "283623",
+      "name": "NtbReward65_4_19",
+      "node": "KR:decree:002884:20260701#65_4-19",
+      "path": "항/18/내용",
+      "read": true,
+      "rows": [
+        {
+          "anchor": 0,
+          "anchor_stated": false,
+          "base": 10000,
+          "cond_text": "5만원 이하",
+          "hi": 50000,
+          "hi_incl": true,
+          "lo": 0,
+          "lo_incl": true,
+          "rate": {
+            "den": 1,
+            "num": 0
+          },
+          "rate_text": "1만원"
+        },
+        {
+          "anchor": 0,
+          "anchor_stated": false,
+          "base": 0,
+          "cond_text": "5만원 초과 125만원 이하",
+          "hi": 1250000,
+          "hi_incl": true,
+          "lo": 50000,
+          "lo_incl": false,
+          "rate": {
+            "den": 100,
+            "num": 20
+          },
+          "rate_text": "현금영수증을 발급하지 않은 금액의 100분의 20에 해당하는 금액"
+        },
+        {
+          "anchor": 1250000,
+          "anchor_stated": false,
+          "base": 250000,
+          "cond_text": "125만원 초과",
+          "hi": null,
+          "hi_incl": true,
+          "lo": 1250000,
+          "lo_incl": false,
+          "rate": {
+            "den": 1,
+            "num": 0
+          },
+          "rate_text": "25만원"
+        }
+      ],
+      "source_file": "src/lawgokr/027_art_국기법령_65의4.json",
+      "source_sha256": "9ffd63b3dab1db2e1208fb0856fbf543f8ff43840594a5aef2609e2c10dc75e4",
+      "table_index": 0,
+      "title": "국세기본법 시행령 제65조의4제19항 현금영수증 미발급 신고 포상금표"
+    },
+    {
+      "article": "277",
+      "block_sha256": "5dec23fac032112061bc5ba463c07b1bac93bdfe93d7fcd4e49d2793286e4242",
+      "checks": {
+        "anchors": true,
+        "cont": true,
+        "cont_bad": null,
+        "rates_mono": false,
+        "wf": true
+      },
+      "domain": "customs",
+      "ef_yd": "20260701",
+      "law_id": "002421",
+      "law_name": "관세법 시행령",
+      "mst": "283621",
+      "name": "CustomsReward277",
+      "node": "KR:decree:002421:20260701#277-4",
+      "path": "항/3/내용",
+      "read": true,
+      "rows": [
+        {
+          "anchor": 0,
+          "anchor_stated": false,
+          "base": 0,
+          "cond_text": "2천만원 이상 5억원 이하",
+          "hi": 500000000,
+          "hi_incl": true,
+          "lo": 20000000,
+          "lo_incl": true,
+          "rate": {
+            "den": 100,
+            "num": 20
+          },
+          "rate_text": "100분의 20"
+        },
+        {
+          "anchor": 500000000,
+          "anchor_stated": true,
+          "base": 100000000,
+          "cond_text": "5억원 초과 20억원 이하",
+          "hi": 2000000000,
+          "hi_incl": true,
+          "lo": 500000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 100,
+            "num": 15
+          },
+          "rate_text": "1억원 + 5억원 초과 금액의 100분의 15"
+        },
+        {
+          "anchor": 2000000000,
+          "anchor_stated": true,
+          "base": 325000000,
+          "cond_text": "20억원 초과 30억원 이하",
+          "hi": 3000000000,
+          "hi_incl": true,
+          "lo": 2000000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 100,
+            "num": 10
+          },
+          "rate_text": "3억2천5백만원 + 20억원 초과 금액의 100분의 10"
+        },
+        {
+          "anchor": 3000000000,
+          "anchor_stated": true,
+          "base": 425000000,
+          "cond_text": "30억원 초과",
+          "hi": null,
+          "hi_incl": true,
+          "lo": 3000000000,
+          "lo_incl": false,
+          "rate": {
+            "den": 100,
+            "num": 5
+          },
+          "rate_text": "4억2천5백만원 + 30억원 초과 금액의 100분의 5"
+        }
+      ],
+      "source_file": "src/lawgokr/028_art_관세법령_277.json",
+      "source_sha256": "8023ff1ddbcfcb22515800507448df16ff0d66fd8a11303c7b1022ebd812b8a9",
+      "table_index": 0,
+      "title": "관세법 시행령 제277조제4항 포상금 지급 기준표"
+    },
+    {
+      "article": "90",
+      "block_sha256": "3fd81270973166145ae90df975c0960a851e1a9b203ec77fb9b75b0f41aa44a2",
+      "domain": "customs",
+      "ef_yd": "20260701",
+      "error": "금액 조건 줄이 없음(금액 표가 아님)",
+      "law_id": "002421",
+      "law_name": "관세법 시행령",
+      "mst": "283621",
+      "name": "CustomsSafeguard90",
+      "path": "항/3/내용",
+      "read": false,
+      "source_file": "src/lawgokr/026_art_관세법령_90.json",
+      "source_sha256": "937b4a01ab128ff8e5a275f71b98c85dd57b4d76f9d8b678f9bc1c04c0cdeef3",
+      "table_index": 0,
+      "title": "관세법 시행령 제90조제4항 특별긴급관세 가격 기준 표"
+    }
+  ]
+}

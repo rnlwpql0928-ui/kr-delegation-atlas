@@ -1,0 +1,23 @@
+{
+  "kinds": {
+    "anchor_plus_1e7": {
+      "caught": 67,
+      "trials": 67
+    },
+    "base_plus_10000": {
+      "caught": 71,
+      "trials": 71
+    },
+    "boundary_both_closed": {
+      "caught": 71,
+      "trials": 71
+    },
+    "rate_num_plus_1": {
+      "caught": 69,
+      "trials": 69
+    }
+  },
+  "missed": [],
+  "schema": "law-atlas-pro.taxcus.t1.mutate.v1",
+  "tables_used": 22
+}

@@ -1,0 +1,79 @@
+{
+  "domain": "envfood",
+  "generated_at": "2026-12-14",
+  "notes": [
+    "대기환경보전법 현행 원문(mst 286741, 2026-12-10 시행)에 제56조의2가 부재함을 확인해 추출 스텁 행('--- 제56조의2 (NOT FOUND) ---')을 제거(885→884행)하고 manifest.json·study.json·upper_numbers.jsonl의 SHA-256과 줄번호를 원자적으로 갱신함."
+  ],
+  "files": [
+    {
+      "filename": "air_dec_291815_bp15.txt",
+      "path": "domains/envfood/sources/air_dec_291815_bp15.txt",
+      "bytes": 18731,
+      "lines": 184,
+      "sha256": "14d3b214a6dd265e1fdb49433da0708966aaddb28a932c0e28ee918138e3bc29"
+    },
+    {
+      "filename": "air_dec_291815_bp1_3.txt",
+      "path": "domains/envfood/sources/air_dec_291815_bp1_3.txt",
+      "bytes": 1820,
+      "lines": 20,
+      "sha256": "ef5c97754df9d52f015ec1d674fcf70b6e0c0774059c07f1dfc46b9e68d337e9"
+    },
+    {
+      "filename": "air_dec_291815_bp7.txt",
+      "path": "domains/envfood/sources/air_dec_291815_bp7.txt",
+      "bytes": 974,
+      "lines": 12,
+      "sha256": "e1a3696fc23729f4ed3d06106da7f6f7b09bfa5a7d9a0f9fe8c3471d3e384ad3"
+    },
+    {
+      "filename": "air_rul_292735_bp7.txt",
+      "path": "domains/envfood/sources/air_rul_292735_bp7.txt",
+      "bytes": 5586,
+      "lines": 48,
+      "sha256": "20787c7dc8753d3c18d4451ebd1314fe7ffd12e0da6d27e3d86b7fadeb0afd1c"
+    },
+    {
+      "filename": "envfood_key_articles.txt",
+      "path": "domains/envfood/sources/envfood_key_articles.txt",
+      "bytes": 133806,
+      "lines": 884,
+      "sha256": "1c4f949a7d3e97ef2e82755ba49606873bafa4dac663faa1e7063f2df18f3b05"
+    },
+    {
+      "filename": "food_dec_288767_bp1.txt",
+      "path": "domains/envfood/sources/food_dec_288767_bp1.txt",
+      "bytes": 13165,
+      "lines": 151,
+      "sha256": "9fed092585e199a94a71ea14f062c88f1042967deb3122a9c4f325209d9c5e1f"
+    },
+    {
+      "filename": "food_dec_288767_bp2.txt",
+      "path": "domains/envfood/sources/food_dec_288767_bp2.txt",
+      "bytes": 17976,
+      "lines": 172,
+      "sha256": "5eb5d95d6e29a0048df7a516cd7e30a5a4287b9c5ef90499010f4aedc782cb4d"
+    },
+    {
+      "filename": "sap_dec_277417_bp4.txt",
+      "path": "domains/envfood/sources/sap_dec_277417_bp4.txt",
+      "bytes": 3401,
+      "lines": 40,
+      "sha256": "9ab127e9b7503a14d6c58acbe83ec2374a7ede2786ec9748fb34bd07b0cabaed"
+    },
+    {
+      "filename": "waste_dec_291813_bp5_3.txt",
+      "path": "domains/envfood/sources/waste_dec_291813_bp5_3.txt",
+      "bytes": 3850,
+      "lines": 48,
+      "sha256": "38b79579965aa22a1401a6eb994125b076740bfb1f252d056cef0d66fa791870"
+    },
+    {
+      "filename": "waste_dec_291813_bp8.txt",
+      "path": "domains/envfood/sources/waste_dec_291813_bp8.txt",
+      "bytes": 20299,
+      "lines": 211,
+      "sha256": "d53269044e331b7ac0a7049182f65dd4abc6727bb08364e5ee687b5e4409ffa2"
+    }
+  ]
+}

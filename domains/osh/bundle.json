@@ -1,0 +1,187 @@
+{
+  "schema": "law-atlas-pro.bundle.v1",
+  "domain": "osh",
+  "built": "2026-12-14",
+  "note": "N2 산업안전보건법(001766) 연쇄 5개 중앙법령(법·시행령·시행규칙·안전보건기준규칙·취업제한규칙) 묶음. 조문·삭제·별표·위임 문구 수는 oshscan(domains/osh/bundle_counts.json)에서 결정적으로 추출했고, 행정규칙(공식 체계도 66건 참조)과 지원 성격 자치법규 241건은 domains/osh/hierarchy.json에 기록했다.",
+  "counts": {
+    "folders": 5,
+    "files": 5,
+    "articles_total": 1265,
+    "articles_live": 1242,
+    "articles_deleted": 23,
+    "byeolpyo_live": 90,
+    "admrules_reference_total": 66,
+    "ordin_unique_support_only": 241
+  },
+  "related_files": [
+    {
+      "file": "domains/osh/bundle_counts.json",
+      "sha256": "7fbdf876ac2867214b0c6f4b8256966af0fdce18ec5a71b5393f1073bda57299"
+    },
+    {
+      "file": "domains/osh/hierarchy.json",
+      "sha256": "4ae0b390c939a68e761de107133876d33e957e0bac0b6135fe349fbca6df8b64"
+    },
+    {
+      "file": "domains/osh/sources/manifest.json",
+      "sha256": "a3b41fd958ecdee786a1a0661082df38222fb60cfc655b7ebf6f5fcdbcfa4468"
+    }
+  ],
+  "laws": [
+    {
+      "node_id": "KR:act:001766:20261208",
+      "law_name": "산업안전보건법",
+      "folder": "산업안전보건법",
+      "file": "285379_20261208.html",
+      "kind": "법률",
+      "law_id": "001766",
+      "mst": "285379",
+      "ef_yd": "20261208",
+      "promulgated": "20260407",
+      "promulgation_no": "21534",
+      "articles_total": 184,
+      "articles_live": 184,
+      "articles_deleted": 0,
+      "byeolpyo_live": 0,
+      "byeolpyo_total": 0,
+      "revisions_5y_total": 11,
+      "revisions_5y_own": 0,
+      "delegation_counts": {
+        "대통령령": 101,
+        "고용노동부령": 209,
+        "고시": 16,
+        "조례": 0,
+        "별표": 0
+      },
+      "source": {
+        "file": "upstream/central_web/285379_20261208.html",
+        "sha256": "928d423bd5551c9e77e3b38d8357dc056764170e883ce1b1d3206506423a66c2",
+        "via": "oshscan bundle (official law.go.kr lsInfoR.do HTML)"
+      }
+    },
+    {
+      "node_id": "KR:decree:003786:20261208",
+      "law_name": "산업안전보건법 시행령",
+      "folder": "산업안전보건법시행령",
+      "file": "292361_20261208.html",
+      "kind": "대통령령",
+      "law_id": "003786",
+      "mst": "292361",
+      "ef_yd": "20261208",
+      "promulgated": "20261207",
+      "promulgation_no": "36905",
+      "articles_total": 125,
+      "articles_live": 125,
+      "articles_deleted": 0,
+      "byeolpyo_live": 35,
+      "byeolpyo_total": 35,
+      "revisions_5y_total": 18,
+      "revisions_5y_own": 0,
+      "delegation_counts": {
+        "대통령령": 72,
+        "고용노동부령": 34,
+        "고시": 18,
+        "조례": 0,
+        "별표": 62
+      },
+      "source": {
+        "file": "upstream/central_web/292361_20261208.html",
+        "sha256": "957b4f996b230607444681fd31c89a1429975e49cfd6621ecea3d0e1db124d33",
+        "via": "oshscan bundle (official law.go.kr lsInfoR.do HTML)"
+      }
+    },
+    {
+      "node_id": "KR:rule:007364:20261208",
+      "law_name": "산업안전보건법 시행규칙",
+      "folder": "산업안전보건법시행규칙",
+      "file": "292611_20261208.html",
+      "kind": "고용노동부령",
+      "law_id": "007364",
+      "mst": "292611",
+      "ef_yd": "20261208",
+      "promulgated": "20261208",
+      "promulgation_no": "490",
+      "articles_total": 252,
+      "articles_live": 252,
+      "articles_deleted": 0,
+      "byeolpyo_live": 27,
+      "byeolpyo_total": 27,
+      "revisions_5y_total": 20,
+      "revisions_5y_own": 0,
+      "delegation_counts": {
+        "대통령령": 0,
+        "고용노동부령": 56,
+        "고시": 67,
+        "조례": 0,
+        "별표": 106
+      },
+      "source": {
+        "file": "upstream/central_web/292611_20261208.html",
+        "sha256": "a9b1413fc97874edc2337496bec781f0d5f64a2c18bfb822b0639bd4282969b0",
+        "via": "oshscan bundle (official law.go.kr lsInfoR.do HTML)"
+      }
+    },
+    {
+      "node_id": "KR:rule:007363:20260302",
+      "law_name": "산업안전보건기준에 관한 규칙",
+      "folder": "산업안전보건기준에관한규칙",
+      "file": "273603_20260302.html",
+      "kind": "고용노동부령",
+      "law_id": "007363",
+      "mst": "273603",
+      "ef_yd": "20260302",
+      "promulgated": "20250901",
+      "promulgation_no": "450",
+      "articles_total": 690,
+      "articles_live": 669,
+      "articles_deleted": 21,
+      "byeolpyo_live": 18,
+      "byeolpyo_total": 18,
+      "revisions_5y_total": 15,
+      "revisions_5y_own": 0,
+      "delegation_counts": {
+        "대통령령": 0,
+        "고용노동부령": 3,
+        "고시": 9,
+        "조례": 0,
+        "별표": 61
+      },
+      "source": {
+        "file": "upstream/central_web/273603_20260302.html",
+        "sha256": "d39b74d7b8815096393d9259c8877eaeac70f187adf7a6e51d091a24ef9a783e",
+        "via": "oshscan bundle (official law.go.kr lsInfoR.do HTML)"
+      }
+    },
+    {
+      "node_id": "KR:rule:007844:20260407",
+      "law_name": "유해ㆍ위험작업의 취업 제한에 관한 규칙",
+      "folder": "유해위험작업취업제한규칙",
+      "file": "285435_20260407.html",
+      "kind": "고용노동부령",
+      "law_id": "007844",
+      "mst": "285435",
+      "ef_yd": "20260407",
+      "promulgated": "20260407",
+      "promulgation_no": "464",
+      "articles_total": 14,
+      "articles_live": 12,
+      "articles_deleted": 2,
+      "byeolpyo_live": 10,
+      "byeolpyo_total": 10,
+      "revisions_5y_total": 4,
+      "revisions_5y_own": 0,
+      "delegation_counts": {
+        "대통령령": 0,
+        "고용노동부령": 0,
+        "고시": 0,
+        "조례": 0,
+        "별표": 6
+      },
+      "source": {
+        "file": "upstream/central_web/285435_20260407.html",
+        "sha256": "673a86d9aac4ce07a5a606d3da3dad02bf1c28b73b893067a72e9af79f3d6fb5",
+        "via": "oshscan bundle (official law.go.kr lsInfoR.do HTML)"
+      }
+    }
+  ]
+}

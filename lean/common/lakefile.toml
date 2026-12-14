@@ -1,0 +1,5 @@
+name = "LawKr"
+defaultTargets = ["LawKr"]
+
+[[lean_lib]]
+name = "LawKr"

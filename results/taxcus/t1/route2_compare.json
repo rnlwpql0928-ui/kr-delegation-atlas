@@ -1,0 +1,138 @@
+[
+ [
+  "IncomeTax55",
+  "same",
+  []
+ ],
+ [
+  "CorpTax55_1",
+  "same",
+  []
+ ],
+ [
+  "CorpTax55_2",
+  "same",
+  []
+ ],
+ [
+  "InheritTax26",
+  "same",
+  []
+ ],
+ [
+  "CompRE9_1",
+  "DIFF",
+  [
+   "rows 7 vs 3",
+   "r0.hi 300000000 vs 1500000000",
+   "r0.rate 5/1000 vs 10/1000",
+   "r1.lo 300000000 vs 1500000000",
+   "r1.hi 600000000 vs 4500000000",
+   "r1.base 1500000 vs 15000000"
+  ]
+ ],
+ [
+  "CompRE9_2",
+  "DIFF",
+  [
+   "r3.rate 20/1000 vs 13/1000",
+   "r4.base 35600000 vs 26500000",
+   "r4.rate 30/1000 vs 15/1000",
+   "r5.base 110600000 vs 64000000",
+   "r5.rate 40/1000 vs 20/1000",
+   "r6.base 286600000 vs 152000000"
+  ]
+ ],
+ [
+  "CompRE14_1",
+  "DIFF",
+  [
+   "rows 3 vs 7",
+   "r0.hi 1500000000 vs 300000000",
+   "r0.rate 10/1000 vs 5/1000",
+   "r1.lo 1500000000 vs 300000000",
+   "r1.hi 4500000000 vs 600000000",
+   "r1.base 15000000 vs 1500000"
+  ]
+ ],
+ [
+  "CompRE14_4",
+  "same",
+  []
+ ],
+ [
+  "LocalIncome92",
+  "same",
+  []
+ ],
+ [
+  "LocalCorp103_20_1",
+  "same",
+  []
+ ],
+ [
+  "LocalCorp103_20_2",
+  "same",
+  []
+ ],
+ [
+  "PropTax111_LandGen",
+  "same",
+  []
+ ],
+ [
+  "PropTax111_LandSep",
+  "same",
+  []
+ ],
+ [
+  "PropTax111_House",
+  "same",
+  []
+ ],
+ [
+  "EarnedDed47",
+  "same",
+  []
+ ],
+ [
+  "CorpEntertain25",
+  "same",
+  []
+ ],
+ [
+  "IncomeEntertain35",
+  "same",
+  []
+ ],
+ [
+  "NtbReward65_4_1",
+  "same",
+  []
+ ],
+ [
+  "NtbReward65_4_6",
+  "same",
+  []
+ ],
+ [
+  "NtbReward65_4_17",
+  "same",
+  []
+ ],
+ [
+  "NtbReward65_4_19",
+  "same",
+  []
+ ],
+ [
+  "CustomsReward277",
+  "same",
+  []
+ ],
+ [
+  "CustomsSafeguard90",
+  "rust_skip",
+  "ds_skip"
+ ]
+]

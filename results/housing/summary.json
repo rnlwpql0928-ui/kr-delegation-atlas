@@ -1,0 +1,178 @@
+{
+ "schema": "law-atlas-pro.housing.summary.v1",
+ "domain": "housing",
+ "built": "2026-12-14",
+ "candidates": 50,
+ "active_fp_count": 0,
+ "active_fp_rate_pct": 0.0,
+ "by_stage": {
+  "H1": 0,
+  "H2": 50
+ },
+ "by_kind": {
+  "deleted_target": 1,
+  "missing_target": 12,
+  "orphan_delegation": 30,
+  "stale_date": 7
+ },
+ "by_family": {
+  "공공주택특별법": 22,
+  "공동주택관리법": 1,
+  "공인중개사법": 1,
+  "도시및주거환경정비법": 3,
+  "민간임대주택에관한특별법": 3,
+  "부동산거래신고등에관한법률": 7,
+  "재건축초과이익환수에관한법률": 1,
+  "주택법": 12
+ },
+ "by_method": {
+  "기계 검사": 50,
+  "증명": 99
+ },
+ "human_checked_candidates": 0,
+ "lean": {
+  "toolchain": "leanprover/lean4:v4.35.0",
+  "common_dep": "../common",
+  "mathlib": false,
+  "hand_modules": 6,
+  "core_modules": 1,
+  "gen_modules": 2,
+  "exported_theorems": 99,
+  "forbidden_tokens": 0,
+  "axioms_standard_only": true,
+  "oldlap_job_id": "pc_1a2700511ec_33632",
+  "build1_sec": 37.58,
+  "build2_sec": 34.71,
+  "olean_count": 10,
+  "double_build_match": true,
+  "olean_bundle_sha256": "6bcfc34f87bb43cf479e544457574a2d74e7874b8b3fa8d56481dc5b211ec96f",
+  "hnum_double_gen_match": true,
+  "hnum_brackets_sha256": "426e8c0a171beb1b524d67c3d10ef99ce649e6fb0d4120fdb59e19f0910c68c8",
+  "hnum_ranges_sha256": "c1cef88de750ca148d03446684b1a0d3dca06ea811d2a5919815253795f9a535",
+  "h1_groups_total": 70,
+  "h1_dual_table_audit": {
+   "cos_job_ids": [
+    "c70d27c0-ac5b-4714-9244-59349c981cea",
+    "ad3c5f95-5e2a-4495-a7ec-76b9817eee3d"
+   ],
+   "ais_job_ids": [
+    "20261213143914-04653c",
+    "20261213150608-c2033f"
+   ],
+   "p0_errors": 0,
+   "p1_errors": 0,
+   "verdict": "PASS"
+  }
+ },
+ "rust_tools": {
+  "hbundle": {
+   "note20u_job": "pc_1a26fccb5ab_34332",
+   "fmt": "pass",
+   "clippy": "pass",
+   "tests_passed": 15,
+   "tests_failed": 0
+  },
+  "hnum": {
+   "note20u_job": "pc_1a26fccb5ab_34332",
+   "det_job": "pc_1a26fe75006_23920",
+   "fmt": "pass",
+   "clippy": "pass",
+   "tests_passed": 13,
+   "tests_failed": 0
+  },
+  "hrefs": {
+   "version": "v3.2",
+   "note20u_job": "pc_1a27015db50_10388",
+   "corpus_job": "pc_1a26febcb21_32248",
+   "fmt": "pass",
+   "clippy": "pass",
+   "tests_passed": 26,
+   "unit_tests_passed": 21,
+   "property_tests_passed": 5,
+   "property_generated_cases": 700,
+   "tests_failed": 0
+  }
+ },
+ "poteto_controls": {
+  "file": "results/housing/poteto_controls.json",
+  "sha256": "b0d46e00aa2ff84b022c9f1c332be12a8aa541f532dbbb9efb3183075f3dc218",
+  "lean_controls_job": "pc_1a27018353d_32796",
+  "lean_negative_controls_refuted": "10/10",
+  "lean_antecedent_hits_exit": 0,
+  "rust_property_job": "pc_1a27015db50_10388",
+  "property_tests_passed": 5,
+  "property_generated_cases": 700,
+  "no_comments_unresolved": 0,
+  "no_comments_verified_exceptions": 1,
+  "replay_3arm": {
+   "arm_a_pre_amendment_detected": "11/12",
+   "arm_b_amended_cleared": "12/12",
+   "arm_c_near_miss_candidates": 0
+  }
+ },
+ "sample30": {
+  "note": "hrefs v3.2 계층 표본 30건(deleted_target 1 + missing_target 12 + stale_date 7 + orphan_delegation 10) 독립 원문 대조. v2 표본 회귀 결과: v2 TP 15/15 유지(0 손실), v2 FP 13/13 전부 해소(기관명 4/4 포함).",
+  "sample_size": 30,
+  "cos_audit": {
+   "model": "gpt-6-2-thinking xhigh",
+   "job_ids": [
+    "ad3c5f95-5e2a-4495-a7ec-76b9817eee3d",
+    "587a0ea7-4ad9-4e03-b1b1-d368f68f8656"
+   ],
+   "tp": 19,
+   "version_lag": 11,
+   "fp": 0,
+   "blocked": 0,
+   "fp_rate_pct": 0.0
+  },
+  "ais_audit": {
+   "model": "gemini-4-neon xhigh",
+   "job_id": "20261213150608-c2033f",
+   "tp": 21,
+   "version_lag": 9,
+   "fp": 0,
+   "fp_rate_pct": 0.0
+  }
+ },
+ "regression": {
+  "cases_locked": 10,
+  "expected_lines": 12,
+  "passed_lines": 11,
+  "passed_cases": 9,
+  "missed_cases": [
+   "c10"
+  ],
+  "missed_reason": "공동주택관리법 시행령 제98조① 괄호 안 조 번호 없는 단독 호 인용('(제1호 및 제8호의 사무...)') — 오탐 방지를 위한 재현 한계",
+  "reasons_verified_from_lawgokr": 12,
+  "cases_json_sha256": "c3f2a70db0b17cb5263dda68fd83d136c477426212199d98a9b0d89e1c23bfe6",
+  "expect_jsonl_sha256": "659d8def740d5e724104b80c137d7b3a2d4daa6d079758fa6b41fa4d54515f23"
+ },
+ "upper_numbers": {
+  "file": "results/housing/upper_numbers.jsonl",
+  "rows": 42,
+  "sha256": "6cd039616aae8f6c45a2e4523e1c0aa7795c4a6b335ba080a777e89a2f25bd58"
+ },
+ "study_map": {
+  "file": "domains/housing/study.json",
+  "exams": 2,
+  "concepts": 9,
+  "edges": 7,
+  "sha256": "3d00c4a0dda4851ac4b24a56383906a9a3270114e37d59bb7c04abdbcbe523bd"
+ },
+ "artifacts_sha256": {
+  "domains/housing/bundle.json": "a87e45006886aab04131726c05115565edc2c0ce533bb92efa83f91e4c9bbf71",
+  "domains/housing/bundle_counts.json": "f00073f94a725665b6a316a6c0b0c2d655f91ee068e9b334b68761099e5d9361",
+  "domains/housing/hierarchy.json": "2d14e07b3582e2f7a7e6c460c3f7c411241fde5cf09a48bc255c3b5dcdb6a830",
+  "domains/housing/study.json": "3d00c4a0dda4851ac4b24a56383906a9a3270114e37d59bb7c04abdbcbe523bd",
+  "results/housing/candidates.jsonl": "556b50a308430e197b5e69c966a51967029786b7caca74fde5cf61a20d04fa71",
+  "results/housing/candidates.csv": "930e77891c2c5bfaf8e96551b4cd0256584c6374b366ba64aad3b37f7e55f637",
+  "results/housing/sample30.jsonl": "f2e4137ba1df4731875549b0d00ae6d26975eb9ec58301b4aeda362ba3b1e52a",
+  "results/housing/regression.jsonl": "8f8b66a99c7b9b0ce7caf5e13a079f15c5c8e6f58d49cec7b79de3e2d0d5167e",
+  "results/housing/upper_numbers.jsonl": "6cd039616aae8f6c45a2e4523e1c0aa7795c4a6b335ba080a777e89a2f25bd58",
+  "results/housing/h2_candidates.jsonl": "f62d6034635a8773a95bf17b26413360c478aa99e8c75c5c459b7446724464d9",
+  "results/housing/h2_summary.json": "62d2c420d04bf91d41e7f047b6b0fb64283c9900814c2fcb7035955235424dc9",
+  "results/housing/poteto_controls.json": "b0d46e00aa2ff84b022c9f1c332be12a8aa541f532dbbb9efb3183075f3dc218",
+  "tools/housing/hrefs/tests/property.rs": "54f9aaf8d03206e8bb568ab500a7171bffdc5a444d08c657a21b2b42c4370d97"
+ },
+ "node_id_out_of_spec": []
+}

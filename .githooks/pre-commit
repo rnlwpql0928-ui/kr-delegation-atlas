@@ -1,0 +1,5 @@
+#!/bin/sh
+set -eu
+
+root=$(git rev-parse --show-toplevel)
+exec powershell.exe -NoLogo -NoProfile -NonInteractive -File "$root/.githooks/lean-build.ps1"

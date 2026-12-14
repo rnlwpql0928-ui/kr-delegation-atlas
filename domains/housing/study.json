@@ -1,0 +1,439 @@
+{
+ "schema": "law-atlas-pro.study.v1",
+ "domain": "housing",
+ "exams": [
+  {
+   "exam": "공인중개사 자격시험 제1차·제2차 시험(「공인중개사법 시행령」 별표 1; 2026년도 제37회 한국산업인력공단 공고 제2026-117호)",
+   "subject": "제1차 민사특별법(부동산 중개 관련 규정) · 제2차 공인중개사법령/부동산거래신고법령 · 부동산공시법령 · 부동산공법",
+   "issuer": "국토교통부(「공인중개사법 시행령」 제6조·별표 1) · 한국산업인력공단(Q-Net, 공고 제2026-117호; 2025년 제36회 응시 1차 80,387명 · 2차 33,247명)",
+   "source": {
+    "url": "https://www.law.go.kr/법령별표서식/(공인중개사법%20시행령,1)",
+    "pdf_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=168101105",
+    "file": "domains/housing/sources/brokerdecree_288933_byeolpyo1.json",
+    "sha256": "48beb45abf9d4a906866e7631661afb0346d4cf99d276480e57e85ce400e150e",
+    "retrieved": "2026-12-11"
+   },
+   "scope_items": [
+    {
+     "label": "제1차시험 — 「민법」 및 민사특별법 중 부동산 중개에 관련되는 규정",
+     "limitation": "한정 있음: 「민법」(총칙 중 법률행위, 질권을 제외한 물권법, 계약법 중 총칙·매매·교환·임대차) 및 민사특별법 중 부동산 중개에 관련되는 규정",
+     "laws": [
+      {
+       "law_name": "주택임대차보호법",
+       "articles": null,
+       "annex": null,
+       "node_ids": [
+        "KR:act:001248:20260102",
+        "KR:decree:004950:20260701"
+       ]
+      }
+     ],
+     "quote": "「민법」(총칙 중 법률행위, 질권을 제외한 물권법, 계약법 중 총칙·매매·교환·임대차) 및 민사특별법 중 부동산 중개에 관련되는 규정"
+    },
+    {
+     "label": "제2차시험 — 공인중개사의 업무 및 부동산 거래신고에 관한 법령 및 중개실무",
+     "limitation": null,
+     "laws": [
+      {
+       "law_name": "공인중개사법",
+       "articles": null,
+       "annex": "별표 1(시행규칙 중개보수 상한요율)·별표 2(오피스텔)",
+       "node_ids": [
+        "KR:act:001654:20260828",
+        "KR:decree:003673:20260828",
+        "KR:rule:007292:20260828"
+       ]
+      },
+      {
+       "law_name": "부동산 거래신고 등에 관한 법률",
+       "articles": null,
+       "annex": null,
+       "node_ids": [
+        "KR:act:012480:20270909",
+        "KR:decree:012790:20261001",
+        "KR:rule:012794:20260210"
+       ]
+      }
+     ],
+     "quote": "공인중개사의 업무 및 부동산 거래신고에 관한 법령(「공인중개사법」, 「부동산 거래신고 등에 관한 법률」) 및 중개실무"
+    },
+    {
+     "label": "제2차시험 — 부동산공시에 관한 법령 및 부동산 관련 세법",
+     "limitation": "한정 있음: 「공간정보의 구축 및 관리 등에 관한 법률」 제2장제4절 및 제3장; 부동산 관련 세법(공고 제2026-117호: 상속세, 증여세, 법인세, 부가가치세 제외)",
+     "laws": [
+      {
+       "law_name": "부동산등기법",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      },
+      {
+       "law_name": "공간정보의 구축 및 관리 등에 관한 법률",
+       "articles": null,
+       "chapter": "제2장제4절 및 제3장",
+       "annex": null,
+       "node_ids": []
+      }
+     ],
+     "quote": "부동산공시에 관한 법령(「부동산등기법」, 「공간정보의 구축 및 관리 등에 관한 법률」 제2장제4절 및 제3장) 및 부동산 관련 세법"
+    },
+    {
+     "label": "제2차시험 — 부동산공법 중 부동산 중개에 관련되는 규정",
+     "limitation": "한정 있음: 부동산 중개에 관련되는 규정",
+     "laws": [
+      {
+       "law_name": "도시 및 주거환경정비법",
+       "articles": null,
+       "annex": null,
+       "node_ids": [
+        "KR:act:009410:20270909",
+        "KR:decree:009521:20260630",
+        "KR:rule:009524:20260211"
+       ]
+      },
+      {
+       "law_name": "주택법",
+       "articles": null,
+       "annex": null,
+       "node_ids": [
+        "KR:act:001809:20270309",
+        "KR:decree:004949:20261124",
+        "KR:rule:008242:20260804"
+       ]
+      },
+      {
+       "law_name": "국토의 계획 및 이용에 관한 법률",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      },
+      {
+       "law_name": "건축법",
+       "articles": null,
+       "annex": null,
+       "node_ids": [
+        "KR:act:001823:20261112"
+       ]
+      },
+      {
+       "law_name": "도시개발법",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      },
+      {
+       "law_name": "농지법",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      }
+     ],
+     "quote": "부동산공법(「국토의 계획 및 이용에 관한 법률」·「건축법」·「도시개발법」ㆍ「도시 및 주거환경정비법」ㆍ「주택법」ㆍ「농지법」) 중 부동산 중개에 관련되는 규정"
+    }
+   ]
+  },
+  {
+   "exam": "주택관리사보 자격시험 제2차 시험(「공동주택관리법 시행령」 별표 7)",
+   "subject": "주택관리 관계법규 · 공동주택관리실무",
+   "issuer": "국토교통부(「공동주택관리법 시행령」 제74조제6항·별표 7) · 한국산업인력공단(Q-Net; 2025년 응시 1차 18,683명 · 2차 3,791명)",
+   "source": {
+    "url": "https://www.law.go.kr/법령별표서식/(공동주택관리법%20시행령,7)",
+    "pdf_url": "https://www.law.go.kr/LSW/flDownload.do?flSeq=164994973",
+    "file": "domains/housing/sources/aptdecree_287261_byeolpyo7.json",
+    "sha256": "376996ef82ea5c9b856c9f40b2d091a718f50252cdf01833f14793499295943e",
+    "retrieved": "2026-12-11"
+   },
+   "scope_items": [
+    {
+     "label": "제2차 시험 가. 주택관리 관계법규 (housing 묶음 포함 5개 법률)",
+     "limitation": "한정 있음: 다음의 법률 중 주택관리에 관련되는 규정",
+     "laws": [
+      {
+       "law_name": "주택법",
+       "articles": null,
+       "annex": null,
+       "node_ids": [
+        "KR:act:001809:20270309",
+        "KR:decree:004949:20261124",
+        "KR:rule:008242:20260804",
+        "KR:decree:004948:20260908",
+        "KR:rule:008240:20260729",
+        "KR:rule:008243:20261124"
+       ]
+      },
+      {
+       "law_name": "공동주택관리법",
+       "articles": null,
+       "annex": "별표 4(시설공사별 담보책임기간)",
+       "node_ids": [
+        "KR:act:012345:20280513",
+        "KR:decree:012644:20260701",
+        "KR:rule:012648:20260730"
+       ]
+      },
+      {
+       "law_name": "민간임대주택에 관한 특별법",
+       "articles": null,
+       "annex": null,
+       "node_ids": [
+        "KR:act:000243:20270909",
+        "KR:decree:004552:20270428",
+        "KR:rule:007899:20261027"
+       ]
+      },
+      {
+       "law_name": "공공주택 특별법",
+       "articles": null,
+       "annex": null,
+       "node_ids": [
+        "KR:act:009595:20260908",
+        "KR:decree:009727:20261203",
+        "KR:rule:009724:20261113"
+       ]
+      },
+      {
+       "law_name": "도시 및 주거환경정비법",
+       "articles": null,
+       "annex": null,
+       "node_ids": [
+        "KR:act:009410:20270909",
+        "KR:decree:009521:20260630",
+        "KR:rule:009524:20260211"
+       ]
+      }
+     ],
+     "quote": "가. 주택관리 관계법규: 다음의 법률 중 주택관리에 관련되는 규정 1) 「주택법」 2) 「공동주택관리법」 3) 「민간임대주택에 관한 특별법」 4) 「공공주택 특별법」 ... 11) 「도시 및 주거환경정비법」"
+    },
+    {
+     "label": "제2차 시험 가. 주택관리 관계법규 (타 분야 연계 8개 법률)",
+     "limitation": "한정 있음: 다음의 법률 중 주택관리에 관련되는 규정(건축·소방·전기·집합건물 등)",
+     "laws": [
+      {
+       "law_name": "건축법",
+       "articles": null,
+       "annex": null,
+       "node_ids": [
+        "KR:act:001823:20261112"
+       ]
+      },
+      {
+       "law_name": "소방기본법",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      },
+      {
+       "law_name": "화재의 예방 및 안전관리에 관한 법률",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      },
+      {
+       "law_name": "소방시설 설치 및 관리에 관한 법률",
+       "articles": null,
+       "annex": null,
+       "node_ids": [
+        "KR:act:009503:20241201"
+       ]
+      },
+      {
+       "law_name": "승강기 안전관리법",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      },
+      {
+       "law_name": "전기사업법",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      },
+      {
+       "law_name": "시설물의 안전 및 유지관리에 관한 특별법",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      },
+      {
+       "law_name": "도시재정비 촉진을 위한 특별법",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      },
+      {
+       "law_name": "집합건물의 소유 및 관리에 관한 법률",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      }
+     ],
+     "quote": "5) 「건축법」 6) 「소방기본법」 7) 「화재의 예방 및 안전관리에 관한 법률」, 「소방시설 설치 및 관리에 관한 법률」 8) 「승강기 안전관리법」 9) 「전기사업법」 10) 「시설물의 안전 및 유지관리에 관한 특별법」 12) 「도시재정비 촉진을 위한 특별법」 13) 「집합건물의 소유 및 관리에 관한 법률」"
+    },
+    {
+     "label": "제2차 시험 나. 공동주택관리실무 (하자관리·입주자관리·시설관리 등)",
+     "limitation": null,
+     "laws": [
+      {
+       "law_name": "공동주택관리법 시행령",
+       "articles": [
+        "제36조"
+       ],
+       "annex": "별표 4(시설공사별 담보책임기간)",
+       "node_ids": [
+        "KR:decree:012644:20260701#36",
+        "KR:decree:012644:20260701#byeolpyo-4"
+       ]
+      }
+     ],
+     "quote": "나. 공동주택관리실무: 시설관리, 환경관리, 공동주택회계관리, 입주자관리, 공동주거관리이론, 대외업무, 사무ㆍ인사관리, 안전ㆍ방재관리 및 리모델링, 공동주택 하자관리(보수공사를 포함한다) 등"
+    }
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "id": "c.brokerage_fee_cap",
+   "label": "주택 중개보수 상한요율 및 시·도 조례 위임(공인중개사법 제32조④ · 시행규칙 제20조 · 별표 1)",
+   "lean_module": "Housing.Brokerage.Fee",
+   "anchors": [
+    "KR:act:001654:20260828#32-4",
+    "KR:rule:007292:20260828#20",
+    "KR:rule:007292:20260828#byeolpyo-1",
+    "KR:rule:007292:20260828#byeolpyo-2"
+   ]
+  },
+  {
+   "id": "c.small_deposit_priority",
+   "label": "소액임차인 최우선변제 보증금·범위·상한(주택임대차보호법 제8조 · 시행령 제10조·제11조)",
+   "lean_module": "Housing.Tenancy.SmallDeposit",
+   "anchors": [
+    "KR:act:001248:20260102#8",
+    "KR:decree:004950:20260701#10",
+    "KR:decree:004950:20260701#11"
+   ]
+  },
+  {
+   "id": "c.community_facility",
+   "label": "주민공동시설 최소 면적 및 세대수별 필수시설(주택건설기준 등에 관한 규정 제55조의2)",
+   "lean_module": "Housing.Construction.Community",
+   "anchors": [
+    "KR:act:001809:20270309#35",
+    "KR:decree:004948:20260908#55_2"
+   ]
+  },
+  {
+   "id": "c.subscription_points",
+   "label": "민영주택 청약 가점제 적용기준(주택공급에 관한 규칙 별표 1, 만점 84점)",
+   "lean_module": "Housing.Supply.Points",
+   "anchors": [
+    "KR:act:001809:20270309#54",
+    "KR:rule:008243:20261124#28",
+    "KR:rule:008243:20261124#byeolpyo-1"
+   ]
+  },
+  {
+   "id": "c.apt_defect_warranty",
+   "label": "공동주택 하자담보책임기간 상한 및 시설공사별 기간(공동주택관리법 제36조③ · 시행령 제36조 · 별표 4)",
+   "lean_module": "Housing.Management.Defect",
+   "anchors": [
+    "KR:act:012345:20280513#36-3",
+    "KR:decree:012644:20260701#36",
+    "KR:decree:012644:20260701#byeolpyo-4"
+   ]
+  },
+  {
+   "id": "c.reconstruction_charge",
+   "label": "재건축부담금 초과이익 구간별 부과율 누진표(재건축초과이익 환수에 관한 법률 제12조)",
+   "lean_module": "Housing.Reconstruction.Charge",
+   "anchors": [
+    "KR:act:010209:20270909#12"
+   ]
+  },
+  {
+   "id": "c.redev_ordinance_bounds",
+   "label": "정비사업 숫자 기준 및 시·도 조례 위임 범위(도시 및 주거환경정비법 · 시행령)",
+   "lean_module": "Housing.Gen.Ranges",
+   "anchors": [
+    "KR:act:009410:20270909#3",
+    "KR:act:009410:20270909#76",
+    "KR:decree:009521:20260630#10"
+   ]
+  },
+  {
+   "id": "c.realty_tx_report",
+   "label": "부동산 거래신고 및 외국인 토지취득·허가구역(부동산 거래신고 등에 관한 법률)",
+   "lean_module": null,
+   "anchors": [
+    "KR:act:012480:20270909#3",
+    "KR:act:012480:20270909#7",
+    "KR:decree:012790:20261001#3"
+   ]
+  },
+  {
+   "id": "c.public_private_rental",
+   "label": "공공주택 및 민간임대주택 입주·공급·등록 체계(공공주택 특별법 · 민간임대주택에 관한 특별법)",
+   "lean_module": "Housing.Gen.Brackets",
+   "anchors": [
+    "KR:act:009595:20260908#48",
+    "KR:act:000243:20270909#43_2"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "from": "c.brokerage_fee_cap",
+   "to": "c.realty_tx_report",
+   "kind": "co_examined",
+   "evidence": "공인중개사법 시행령 별표 1 제2차시험 제1과목: 「공인중개사법」 및 「부동산 거래신고 등에 관한 법률」"
+  },
+  {
+   "from": "c.community_facility",
+   "to": "c.subscription_points",
+   "kind": "same_act_delegation",
+   "evidence": "주택법 제35조(주택건설기준 등) → 주택건설기준 등에 관한 규정 제55조의2; 주택법 제54조(주택의 공급) → 주택공급에 관한 규칙 별표 1"
+  },
+  {
+   "from": "c.community_facility",
+   "to": "c.apt_defect_warranty",
+   "kind": "lifecycle_next",
+   "evidence": "주택법 사업계획승인·건설 기준 완료 후 사용검사 → 공동주택관리법 제36조·시행령 별표 4 담보책임기간 기산"
+  },
+  {
+   "from": "c.redev_ordinance_bounds",
+   "to": "c.reconstruction_charge",
+   "kind": "depends_on",
+   "evidence": "재건축초과이익 환수에 관한 법률 제2조·제3조가 「도시 및 주거환경정비법」상 재건축사업을 부과 대상으로 지정"
+  },
+  {
+   "from": "c.redev_ordinance_bounds",
+   "to": "c.subscription_points",
+   "kind": "cross_reference",
+   "evidence": "주택공급에 관한 규칙 제2조·제3조가 「도시 및 주거환경정비법」 관리처분계획인가 주택을 당첨자·적용대상 산정에 인용"
+  },
+  {
+   "from": "c.small_deposit_priority",
+   "to": "c.brokerage_fee_cap",
+   "kind": "transaction_pair",
+   "evidence": "주택 임대차 계약 시 보증금·월차임 환산액(공인중개사법 시행규칙 제20조⑤1)과 최우선변제 소액보증금 범위(주택임대차보호법 시행령 제10조·제11조) 대조"
+  },
+  {
+   "from": "c.public_private_rental",
+   "to": "c.subscription_points",
+   "kind": "cross_reference",
+   "evidence": "주택공급에 관한 규칙이 「공공주택 특별법」 공공임대주택·공공주택지구를 당첨자·우선공급 기준에 인용"
+  }
+ ],
+ "evidence_check": {
+  "checked": [
+   "공인중개사법 시행령 별표 1 본문(domains/housing/sources/brokerdecree_288933_byeolpyo1.json, 법제처 원문 JSON 직접 대조)",
+   "공동주택관리법 시행령 별표 7 본문(domains/housing/sources/aptdecree_287261_byeolpyo7.json, 법제처 원문 JSON 직접 대조)",
+   "공인중개사법 시행규칙 별표 1·2 및 제20조, 주택공급에 관한 규칙 별표 1, 공동주택관리법 시행령 별표 4(모두 domains/housing/sources/ 원문 대조 및 Lean 형식화)",
+   "2025년 큐넷 응시자 통계(공인중개사 1차 80,387·2차 33,247 / 주택관리사보 1차 18,683·2차 3,791; docs/03_분야확장.md 출처)"
+  ],
+  "not_checked": [
+   "공인중개사 2차 부동산공시법령·부동산 관련 세법 세부 출제비율 원문 PDF(한국산업인력공단 공고 제2026-117호 첨부 PDF 자체는 housing 저장소에 미수록)",
+   "주택관리사보 제2차 시험 타 분야 연계 법률(소방기본법·승강기안전관리법·전기사업법·집합건물법 등) 원문 조문 대조"
+  ],
+  "checked_on": "2026-12-14"
+ }
+}

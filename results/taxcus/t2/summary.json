@@ -1,0 +1,893 @@
+{
+  "schema": "law-atlas-pro.taxcus.t2.summary.v1",
+  "as_of": "2026-12-13",
+  "method": "machine",
+  "scope_note": "본문만 봄(부칙 절, <개정 …> 같은 꺾쇠 꼬리표, [본조신설 …] 같은 대괄호 꼬리표 제외). 결과는 기계가 찾은 불일치 후보이며 판정이 아니다.",
+  "files_scanned": 76,
+  "articles_scanned": 8183,
+  "body_lines_scanned": 120145,
+  "candidates": 631,
+  "by_kind": {
+    "danglingRef": 33,
+    "refToInactive": 105,
+    "wrongLevel": 3,
+    "delegationGap": 197,
+    "duplicateDesignation": 0,
+    "designationGap": 4,
+    "figureSlip": 0,
+    "missingList": 2,
+    "expired": 287,
+    "staleName": 0
+  },
+  "by_law": {
+    "개별소비세법": {
+      "delegationGap": 1
+    },
+    "개별소비세법 시행령": {
+      "delegationGap": 1,
+      "expired": 1
+    },
+    "관세법": {
+      "delegationGap": 9
+    },
+    "관세법 시행규칙": {
+      "refToInactive": 1
+    },
+    "관세법 시행령": {
+      "delegationGap": 9
+    },
+    "관세사법 시행령": {
+      "delegationGap": 2
+    },
+    "국세기본법": {
+      "delegationGap": 3
+    },
+    "국세기본법 시행령": {
+      "delegationGap": 3,
+      "refToInactive": 1
+    },
+    "국제조세조정에 관한 법률 시행령": {
+      "delegationGap": 2
+    },
+    "농어촌특별세법": {
+      "danglingRef": 1,
+      "delegationGap": 1,
+      "refToInactive": 1
+    },
+    "농어촌특별세법 시행령": {
+      "danglingRef": 1,
+      "refToInactive": 1
+    },
+    "법인세법": {
+      "delegationGap": 5,
+      "expired": 1,
+      "refToInactive": 1
+    },
+    "법인세법 시행규칙": {
+      "danglingRef": 3,
+      "refToInactive": 5
+    },
+    "법인세법 시행령": {
+      "danglingRef": 1,
+      "delegationGap": 5,
+      "expired": 2,
+      "refToInactive": 6
+    },
+    "부가가치세법": {
+      "delegationGap": 5
+    },
+    "부가가치세법 시행규칙": {
+      "missingList": 1
+    },
+    "부가가치세법 시행령": {
+      "delegationGap": 4,
+      "refToInactive": 1
+    },
+    "상속세 및 증여세법": {
+      "delegationGap": 2,
+      "expired": 3,
+      "refToInactive": 1
+    },
+    "상속세 및 증여세법 시행령": {
+      "danglingRef": 1,
+      "delegationGap": 2
+    },
+    "세무사법": {
+      "delegationGap": 3
+    },
+    "세무사법 시행령": {
+      "delegationGap": 1,
+      "designationGap": 1,
+      "refToInactive": 2
+    },
+    "소득세법": {
+      "delegationGap": 7,
+      "designationGap": 3
+    },
+    "소득세법 시행규칙": {
+      "danglingRef": 2,
+      "expired": 1,
+      "refToInactive": 8
+    },
+    "소득세법 시행령": {
+      "danglingRef": 1,
+      "delegationGap": 16,
+      "expired": 22,
+      "refToInactive": 5
+    },
+    "인지세법": {
+      "delegationGap": 2
+    },
+    "인지세법 시행령": {
+      "delegationGap": 1
+    },
+    "자유무역협정의 이행을 위한 관세법의 특례에 관한 법률": {
+      "delegationGap": 6
+    },
+    "자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 시행령": {
+      "delegationGap": 3
+    },
+    "조세특례제한법": {
+      "danglingRef": 1,
+      "delegationGap": 6,
+      "expired": 99,
+      "refToInactive": 5
+    },
+    "조세특례제한법 시행규칙": {
+      "danglingRef": 4,
+      "refToInactive": 9
+    },
+    "조세특례제한법 시행령": {
+      "danglingRef": 4,
+      "delegationGap": 14,
+      "expired": 25,
+      "refToInactive": 14,
+      "wrongLevel": 3
+    },
+    "종합부동산세법": {
+      "delegationGap": 1
+    },
+    "종합부동산세법 시행규칙": {
+      "danglingRef": 1
+    },
+    "종합부동산세법 시행령": {
+      "delegationGap": 2,
+      "expired": 1
+    },
+    "주세법 시행령": {
+      "danglingRef": 1,
+      "delegationGap": 1
+    },
+    "증권거래세법 시행령": {
+      "delegationGap": 1
+    },
+    "지방세기본법": {
+      "delegationGap": 3
+    },
+    "지방세법": {
+      "delegationGap": 6,
+      "missingList": 1
+    },
+    "지방세법 시행규칙": {
+      "danglingRef": 1
+    },
+    "지방세법 시행령": {
+      "danglingRef": 1,
+      "delegationGap": 1,
+      "expired": 1,
+      "refToInactive": 2
+    },
+    "지방세징수법": {
+      "danglingRef": 2
+    },
+    "지방세특례제한법": {
+      "danglingRef": 4,
+      "delegationGap": 11,
+      "expired": 128,
+      "refToInactive": 6
+    },
+    "지방세특례제한법 시행규칙": {
+      "danglingRef": 1
+    },
+    "지방세특례제한법 시행령": {
+      "danglingRef": 3,
+      "delegationGap": 58,
+      "expired": 3,
+      "refToInactive": 36
+    }
+  },
+  "reference_candidates_by_anchor": {
+    "danglingRef:bare": 5,
+    "danglingRef:bare-hang": 1,
+    "danglingRef:chained": 9,
+    "danglingRef:explicit": 15,
+    "danglingRef:same-jo": 1,
+    "danglingRef:same-law": 2,
+    "refToInactive:bare": 9,
+    "refToInactive:bare-hang": 1,
+    "refToInactive:chained": 19,
+    "refToInactive:explicit": 74,
+    "refToInactive:same-jo": 1,
+    "refToInactive:same-law": 1,
+    "wrongLevel:explicit": 3
+  },
+  "cites_total": 52766,
+  "unresolved": {
+    "total": 6716,
+    "by_reason": {
+      "같은 뒤 법령 종류 누락": 1,
+      "같은 법 앞 인용 없음": 5,
+      "같은 조 앞 인용 없음": 8,
+      "같은 항 앞 인용 없음": 3,
+      "같은 항 앞 인용에 항 없음": 2,
+      "다른 법령 이름": 132,
+      "따옴표 안 인용": 237,
+      "묶음 밖 법령": 5930,
+      "조 번호 오기": 9,
+      "종전·개정전 법령 인용": 147,
+      "준용 법령 치환 절": 5,
+      "협정·조약 조문": 237
+    }
+  },
+  "figure_pairs_found": 0,
+  "delegation_rows": 3016,
+  "delegation_lower_missing": 0,
+  "staleName_reference": {
+    "rule": "옛 정부조직법 판(조 제목·「…을 둔다」·「…부」 각 호 줄)에 중앙행정기관으로 있었고 현행 판에 없는 이름만 잡는다. 본문 이름의 끝을 가장 긴 것부터 맞추고 현행 이름이 먼저 맞으면 잡지 않는다.",
+    "skipped": false,
+    "current_file": "asof/정부조직법/법률.md",
+    "current_names": [
+      {
+        "name": "경찰청",
+        "line": 351,
+        "quote": "**⑤** 치안에 관한 사무를 관장하기 위하여 행정안전부장관 소속으로 경찰청을 둔다. <개정 2014.11.19, 2017.7.26>"
+      },
+      {
+        "name": "고용노동부",
+        "line": 419,
+        "quote": "##### 제44조 (고용노동부)"
+      },
+      {
+        "name": "공소청",
+        "line": 323,
+        "quote": "**②** 검사에 관한 사무를 관장하기 위하여 법무부장관 소속으로 공소청을 둔다. <개정 2025.10.1>"
+      },
+      {
+        "name": "과학기술정보통신부",
+        "line": 293,
+        "quote": "##### 제31조 (과학기술정보통신부)"
+      },
+      {
+        "name": "관세청",
+        "line": 281,
+        "quote": "**⑤** 관세의 부과ㆍ감면 및 징수와 수출입물품의 통관 및 밀수출입단속에 관한 사무를 관장하기 위하여 재정경제부장관 소속으로 관세청을 둔다. <개정 2025.10.1>"
+      },
+      {
+        "name": "교육부",
+        "line": 299,
+        "quote": "##### 제32조 (교육부)"
+      },
+      {
+        "name": "국가데이터처",
+        "line": 229,
+        "quote": "##### 제27조 (국가데이터처)"
+      },
+      {
+        "name": "국가보훈부",
+        "line": 363,
+        "quote": "##### 제38조 (국가보훈부)"
+      },
+      {
+        "name": "국가유산청",
+        "line": 373,
+        "quote": "**③** 국가유산에 관한 사무를 관장하기 위하여 문화체육관광부장관 소속으로 국가유산청을 둔다. <개정 2024.2.13>"
+      },
+      {
+        "name": "국방부",
+        "line": 327,
+        "quote": "##### 제36조 (국방부)"
+      },
+      {
+        "name": "국세청",
+        "line": 277,
+        "quote": "**③** 내국세의 부과ㆍ감면 및 징수에 관한 사무를 관장하기 위하여 재정경제부장관 소속으로 국세청을 둔다. <개정 2025.10.1>"
+      },
+      {
+        "name": "국토교통부",
+        "line": 429,
+        "quote": "##### 제46조 (국토교통부)"
+      },
+      {
+        "name": "기상청",
+        "line": 415,
+        "quote": "**②** 기상에 관한 사무를 관장하기 위하여 기후에너지환경부장관 소속으로 기상청을 둔다. <개정 2025.10.1>"
+      },
+      {
+        "name": "기획예산처",
+        "line": 205,
+        "quote": "##### 제23조 (기획예산처)"
+      },
+      {
+        "name": "기후에너지환경부",
+        "line": 411,
+        "quote": "##### 제43조 (기후에너지환경부)"
+      },
+      {
+        "name": "농림축산식품부",
+        "line": 377,
+        "quote": "##### 제40조 (농림축산식품부)"
+      },
+      {
+        "name": "농촌진흥청",
+        "line": 383,
+        "quote": "**③** 농촌진흥에 관한 사무를 관장하기 위하여 농림축산식품부장관 소속으로 농촌진흥청을 둔다."
+      },
+      {
+        "name": "대통령경호처",
+        "line": 149,
+        "quote": "##### 제16조 (대통령경호처)"
+      },
+      {
+        "name": "문화체육관광부",
+        "line": 367,
+        "quote": "##### 제39조 (문화체육관광부)"
+      },
+      {
+        "name": "방위사업청",
+        "line": 337,
+        "quote": "**⑤** 방위력 개선사업, 군수물자 조달 및 방위산업 육성에 관한 사무를 관장하기 위하여 국방부장관 소속으로 방위사업청을 둔다."
+      },
+      {
+        "name": "법무부",
+        "line": 319,
+        "quote": "##### 제35조 (법무부)"
+      },
+      {
+        "name": "법제처",
+        "line": 217,
+        "quote": "##### 제25조 (법제처)"
+      },
+      {
+        "name": "병무청",
+        "line": 333,
+        "quote": "**③** 징집ㆍ소집 그 밖에 병무행정에 관한 사무를 관장하기 위하여 국방부장관 소속으로 병무청을 둔다."
+      },
+      {
+        "name": "보건복지부",
+        "line": 403,
+        "quote": "##### 제42조 (보건복지부)"
+      },
+      {
+        "name": "산림청",
+        "line": 387,
+        "quote": "**⑤** 산림에 관한 사무를 관장하기 위하여 농림축산식품부장관 소속으로 산림청을 둔다."
+      },
+      {
+        "name": "산업통상부",
+        "line": 391,
+        "quote": "##### 제41조 (산업통상부)"
+      },
+      {
+        "name": "성평등가족부",
+        "line": 425,
+        "quote": "##### 제45조 (성평등가족부)"
+      },
+      {
+        "name": "소방청",
+        "line": 355,
+        "quote": "**⑦** 소방에 관한 사무를 관장하기 위하여 행정안전부장관 소속으로 소방청을 둔다. <신설 2017.7.26>"
+      },
+      {
+        "name": "식품의약품안전처",
+        "line": 223,
+        "quote": "##### 제26조 (식품의약품안전처)"
+      },
+      {
+        "name": "외교부",
+        "line": 305,
+        "quote": "##### 제33조 (외교부)"
+      },
+      {
+        "name": "인사혁신처",
+        "line": 211,
+        "quote": "##### 제24조 (인사혁신처)"
+      },
+      {
+        "name": "재외동포청",
+        "line": 311,
+        "quote": "**③** 재외동포에 관한 사무를 관장하기 위하여 외교부장관 소속으로 재외동포청을 둔다. <신설 2023.3.4>"
+      },
+      {
+        "name": "재정경제부",
+        "line": 271,
+        "quote": "##### 제30조 (재정경제부)"
+      },
+      {
+        "name": "조달청",
+        "line": 285,
+        "quote": "**⑦** 정부가 행하는 물자(군수품을 제외한다)의 구매ㆍ공급 및 관리에 관한 사무와 정부의 주요시설공사계약에 관한 사무를 관장하기 위하여 재정경제부장관 소속으로 조달청을 둔다. <개정 2025.10.1>"
+      },
+      {
+        "name": "중대범죄수사청",
+        "line": 359,
+        "quote": "**⑨** 중대범죄 수사에 관한 사무를 관장하기 위하여 행정안전부장관 소속으로 중대범죄수사청을 둔다. <신설 2025.10.1>"
+      },
+      {
+        "name": "중소벤처기업부",
+        "line": 443,
+        "quote": "##### 제48조 (중소벤처기업부)"
+      },
+      {
+        "name": "지식재산처",
+        "line": 235,
+        "quote": "##### 제28조 (지식재산처)"
+      },
+      {
+        "name": "질병관리청",
+        "line": 407,
+        "quote": "**②** 방역ㆍ검역 등 감염병에 관한 사무 및 각종 질병에 관한 조사ㆍ시험ㆍ연구에 관한 사무를 관장하기 위하여 보건복지부장관 소속으로 질병관리청을 둔다."
+      },
+      {
+        "name": "통일부",
+        "line": 315,
+        "quote": "##### 제34조 (통일부)"
+      },
+      {
+        "name": "해양경찰청",
+        "line": 439,
+        "quote": "**②** 해양에서의 경찰 및 오염방제에 관한 사무를 관장하기 위하여 해양수산부장관 소속으로 해양경찰청을 둔다. <신설 2017.7.26>"
+      },
+      {
+        "name": "해양수산부",
+        "line": 435,
+        "quote": "##### 제47조 (해양수산부)"
+      },
+      {
+        "name": "행정안전부",
+        "line": 341,
+        "quote": "##### 제37조 (행정안전부)"
+      }
+    ],
+    "old_editions": [
+      {
+        "sha": "386b4d961bbfef05fc33b828d95c83cff6dcbe5e",
+        "file": "gov_old/386b4d961bbfef05fc33b828d95c83cff6dcbe5e.md",
+        "mst": "84029",
+        "promulgated": "2008-02-29",
+        "names": 34
+      },
+      {
+        "sha": "acb2f754a69b2a50be5f78991e4ca09a4b57f477",
+        "file": "gov_old/acb2f754a69b2a50be5f78991e4ca09a4b57f477.md",
+        "mst": "105609",
+        "promulgated": "2010-06-04",
+        "names": 34
+      },
+      {
+        "sha": "07dc42c2639381648fced19da6d6b6b6b2922799",
+        "file": "gov_old/07dc42c2639381648fced19da6d6b6b6b2922799.md",
+        "mst": "115225",
+        "promulgated": "2011-07-25",
+        "names": 34
+      },
+      {
+        "sha": "fedc2b6e6d1019ac8afc768ac8843ba8aad7beec",
+        "file": "gov_old/fedc2b6e6d1019ac8afc768ac8843ba8aad7beec.md",
+        "mst": "148142",
+        "promulgated": "2013-12-24",
+        "names": 36
+      },
+      {
+        "sha": "8da8e50ee5487a44a4dc4013c465fd5e789b9b9a",
+        "file": "gov_old/8da8e50ee5487a44a4dc4013c465fd5e789b9b9a.md",
+        "mst": "162063",
+        "promulgated": "2014-11-19",
+        "names": 36
+      },
+      {
+        "sha": "4afd93242f1039ef02b07144014ee4ddf53020cf",
+        "file": "gov_old/4afd93242f1039ef02b07144014ee4ddf53020cf.md",
+        "mst": "177655",
+        "promulgated": "2015-12-22",
+        "names": 36
+      },
+      {
+        "sha": "a5079605cea50568f9829ccfd44fbd2ba58d9ad0",
+        "file": "gov_old/a5079605cea50568f9829ccfd44fbd2ba58d9ad0.md",
+        "mst": "195013",
+        "promulgated": "2017-07-26",
+        "names": 38
+      },
+      {
+        "sha": "66979573106f57538b4d78d90f6df0218b7d8963",
+        "file": "gov_old/66979573106f57538b4d78d90f6df0218b7d8963.md",
+        "mst": "203689",
+        "promulgated": "2018-06-08",
+        "names": 38
+      },
+      {
+        "sha": "61700676e003884cb2691f102a1ef8c19a0a9060",
+        "file": "gov_old/61700676e003884cb2691f102a1ef8c19a0a9060.md",
+        "mst": "225467",
+        "promulgated": "2020-12-31",
+        "names": 39
+      },
+      {
+        "sha": "8d6656243bf62edcedc7e25deed663cccfd9b7d3",
+        "file": "gov_old/8d6656243bf62edcedc7e25deed663cccfd9b7d3.md",
+        "mst": "233771",
+        "promulgated": "2021-07-08",
+        "names": 39
+      },
+      {
+        "sha": "d78b151db5c057681deaca9763e2fb3be4d68d43",
+        "file": "gov_old/d78b151db5c057681deaca9763e2fb3be4d68d43.md",
+        "mst": "257315",
+        "promulgated": "2023-12-26",
+        "names": 40
+      },
+      {
+        "sha": "f1ed11fc3de8562122fed31aeaeeb7fb9e163088",
+        "file": "gov_old/f1ed11fc3de8562122fed31aeaeeb7fb9e163088.md",
+        "mst": "260409",
+        "promulgated": "2024-02-13",
+        "names": 40
+      },
+      {
+        "sha": "110aa5b4bdfdca2ef924bed482337359ef3cad9d",
+        "file": "gov_old/110aa5b4bdfdca2ef924bed482337359ef3cad9d.md",
+        "mst": "280421",
+        "promulgated": "2025-12-23",
+        "names": 42
+      },
+      {
+        "sha": "9b216e1fb7613a7c2c0c2897244c5c11f3f601c4",
+        "file": "gov_old/9b216e1fb7613a7c2c0c2897244c5c11f3f601c4.md",
+        "mst": "285135",
+        "promulgated": "2026-03-24",
+        "names": 42
+      }
+    ],
+    "old_only_names": [
+      {
+        "name": "검찰청",
+        "shas": [
+          "386b4d961bbfef05fc33b828d95c83cff6dcbe5e",
+          "acb2f754a69b2a50be5f78991e4ca09a4b57f477",
+          "07dc42c2639381648fced19da6d6b6b6b2922799",
+          "fedc2b6e6d1019ac8afc768ac8843ba8aad7beec",
+          "8da8e50ee5487a44a4dc4013c465fd5e789b9b9a",
+          "4afd93242f1039ef02b07144014ee4ddf53020cf",
+          "a5079605cea50568f9829ccfd44fbd2ba58d9ad0",
+          "66979573106f57538b4d78d90f6df0218b7d8963",
+          "61700676e003884cb2691f102a1ef8c19a0a9060",
+          "8d6656243bf62edcedc7e25deed663cccfd9b7d3",
+          "d78b151db5c057681deaca9763e2fb3be4d68d43",
+          "f1ed11fc3de8562122fed31aeaeeb7fb9e163088"
+        ],
+        "file": "gov_old/386b4d961bbfef05fc33b828d95c83cff6dcbe5e.md",
+        "line": 246,
+        "quote": "**②** 검사에 관한 사무를 관장하기 위하여 법무부장관소속으로 검찰청을 둔다."
+      },
+      {
+        "name": "교육과학기술부",
+        "shas": [
+          "386b4d961bbfef05fc33b828d95c83cff6dcbe5e",
+          "acb2f754a69b2a50be5f78991e4ca09a4b57f477",
+          "07dc42c2639381648fced19da6d6b6b6b2922799"
+        ],
+        "file": "gov_old/386b4d961bbfef05fc33b828d95c83cff6dcbe5e.md",
+        "line": 224,
+        "quote": "##### 제24조 (교육과학기술부)"
+      },
+      {
+        "name": "국가보훈처",
+        "shas": [
+          "386b4d961bbfef05fc33b828d95c83cff6dcbe5e",
+          "acb2f754a69b2a50be5f78991e4ca09a4b57f477",
+          "07dc42c2639381648fced19da6d6b6b6b2922799",
+          "fedc2b6e6d1019ac8afc768ac8843ba8aad7beec",
+          "8da8e50ee5487a44a4dc4013c465fd5e789b9b9a",
+          "4afd93242f1039ef02b07144014ee4ddf53020cf",
+          "a5079605cea50568f9829ccfd44fbd2ba58d9ad0",
+          "66979573106f57538b4d78d90f6df0218b7d8963",
+          "61700676e003884cb2691f102a1ef8c19a0a9060",
+          "8d6656243bf62edcedc7e25deed663cccfd9b7d3"
+        ],
+        "file": "gov_old/386b4d961bbfef05fc33b828d95c83cff6dcbe5e.md",
+        "line": 170,
+        "quote": "##### 제21조 (국가보훈처)"
+      },
+      {
+        "name": "국민안전처",
+        "shas": [
+          "8da8e50ee5487a44a4dc4013c465fd5e789b9b9a",
+          "4afd93242f1039ef02b07144014ee4ddf53020cf"
+        ],
+        "file": "gov_old/8da8e50ee5487a44a4dc4013c465fd5e789b9b9a.md",
+        "line": 184,
+        "quote": "##### 제22조의2 (국민안전처)"
+      },
+      {
+        "name": "국토해양부",
+        "shas": [
+          "386b4d961bbfef05fc33b828d95c83cff6dcbe5e",
+          "acb2f754a69b2a50be5f78991e4ca09a4b57f477",
+          "07dc42c2639381648fced19da6d6b6b6b2922799"
+        ],
+        "file": "gov_old/386b4d961bbfef05fc33b828d95c83cff6dcbe5e.md",
+        "line": 342,
+        "quote": "##### 제37조 (국토해양부)"
+      },
+      {
+        "name": "기획재정부",
+        "shas": [
+          "386b4d961bbfef05fc33b828d95c83cff6dcbe5e",
+          "acb2f754a69b2a50be5f78991e4ca09a4b57f477",
+          "07dc42c2639381648fced19da6d6b6b6b2922799",
+          "fedc2b6e6d1019ac8afc768ac8843ba8aad7beec",
+          "8da8e50ee5487a44a4dc4013c465fd5e789b9b9a",
+          "4afd93242f1039ef02b07144014ee4ddf53020cf",
+          "a5079605cea50568f9829ccfd44fbd2ba58d9ad0",
+          "66979573106f57538b4d78d90f6df0218b7d8963",
+          "61700676e003884cb2691f102a1ef8c19a0a9060",
+          "8d6656243bf62edcedc7e25deed663cccfd9b7d3",
+          "d78b151db5c057681deaca9763e2fb3be4d68d43",
+          "f1ed11fc3de8562122fed31aeaeeb7fb9e163088"
+        ],
+        "file": "gov_old/386b4d961bbfef05fc33b828d95c83cff6dcbe5e.md",
+        "line": 202,
+        "quote": "##### 제23조 (기획재정부)"
+      },
+      {
+        "name": "노동부",
+        "shas": [
+          "386b4d961bbfef05fc33b828d95c83cff6dcbe5e"
+        ],
+        "file": "gov_old/386b4d961bbfef05fc33b828d95c83cff6dcbe5e.md",
+        "line": 334,
+        "quote": "##### 제35조 (노동부)"
+      },
+      {
+        "name": "농림수산식품부",
+        "shas": [
+          "386b4d961bbfef05fc33b828d95c83cff6dcbe5e",
+          "acb2f754a69b2a50be5f78991e4ca09a4b57f477",
+          "07dc42c2639381648fced19da6d6b6b6b2922799"
+        ],
+        "file": "gov_old/386b4d961bbfef05fc33b828d95c83cff6dcbe5e.md",
+        "line": 290,
+        "quote": "##### 제31조 (농림수산식품부)"
+      },
+      {
+        "name": "문화재청",
+        "shas": [
+          "386b4d961bbfef05fc33b828d95c83cff6dcbe5e",
+          "acb2f754a69b2a50be5f78991e4ca09a4b57f477",
+          "07dc42c2639381648fced19da6d6b6b6b2922799",
+          "fedc2b6e6d1019ac8afc768ac8843ba8aad7beec",
+          "8da8e50ee5487a44a4dc4013c465fd5e789b9b9a",
+          "4afd93242f1039ef02b07144014ee4ddf53020cf",
+          "a5079605cea50568f9829ccfd44fbd2ba58d9ad0",
+          "66979573106f57538b4d78d90f6df0218b7d8963",
+          "61700676e003884cb2691f102a1ef8c19a0a9060",
+          "8d6656243bf62edcedc7e25deed663cccfd9b7d3",
+          "d78b151db5c057681deaca9763e2fb3be4d68d43"
+        ],
+        "file": "gov_old/386b4d961bbfef05fc33b828d95c83cff6dcbe5e.md",
+        "line": 286,
+        "quote": "**③** 문화재에 관한 사무를 관장하기 위하여 문화체육관광부장관소속으로 문화재청을 둔다."
+      },
+      {
+        "name": "미래창조과학부",
+        "shas": [
+          "fedc2b6e6d1019ac8afc768ac8843ba8aad7beec",
+          "8da8e50ee5487a44a4dc4013c465fd5e789b9b9a",
+          "4afd93242f1039ef02b07144014ee4ddf53020cf"
+        ],
+        "file": "gov_old/fedc2b6e6d1019ac8afc768ac8843ba8aad7beec.md",
+        "line": 248,
+        "quote": "##### 제28조 (미래창조과학부)"
+      },
+      {
+        "name": "보건복지가족부",
+        "shas": [
+          "386b4d961bbfef05fc33b828d95c83cff6dcbe5e"
+        ],
+        "file": "gov_old/386b4d961bbfef05fc33b828d95c83cff6dcbe5e.md",
+        "line": 318,
+        "quote": "##### 제33조 (보건복지가족부)"
+      },
+      {
+        "name": "산업통상자원부",
+        "shas": [
+          "fedc2b6e6d1019ac8afc768ac8843ba8aad7beec",
+          "8da8e50ee5487a44a4dc4013c465fd5e789b9b9a",
+          "4afd93242f1039ef02b07144014ee4ddf53020cf",
+          "a5079605cea50568f9829ccfd44fbd2ba58d9ad0",
+          "66979573106f57538b4d78d90f6df0218b7d8963",
+          "61700676e003884cb2691f102a1ef8c19a0a9060",
+          "8d6656243bf62edcedc7e25deed663cccfd9b7d3",
+          "d78b151db5c057681deaca9763e2fb3be4d68d43",
+          "f1ed11fc3de8562122fed31aeaeeb7fb9e163088"
+        ],
+        "file": "gov_old/fedc2b6e6d1019ac8afc768ac8843ba8aad7beec.md",
+        "line": 330,
+        "quote": "##### 제37조 (산업통상자원부)"
+      },
+      {
+        "name": "소방방재청",
+        "shas": [
+          "386b4d961bbfef05fc33b828d95c83cff6dcbe5e",
+          "acb2f754a69b2a50be5f78991e4ca09a4b57f477",
+          "07dc42c2639381648fced19da6d6b6b6b2922799",
+          "fedc2b6e6d1019ac8afc768ac8843ba8aad7beec"
+        ],
+        "file": "gov_old/386b4d961bbfef05fc33b828d95c83cff6dcbe5e.md",
+        "line": 276,
+        "quote": "**⑥** 소방, 방재, 민방위 운영 및 안전관리에 관한 사무를 관장하기 위하여 행정안전부장관소속으로 소방방재청을 둔다."
+      },
+      {
+        "name": "식품의약품안전청",
+        "shas": [
+          "386b4d961bbfef05fc33b828d95c83cff6dcbe5e",
+          "acb2f754a69b2a50be5f78991e4ca09a4b57f477",
+          "07dc42c2639381648fced19da6d6b6b6b2922799"
+        ],
+        "file": "gov_old/386b4d961bbfef05fc33b828d95c83cff6dcbe5e.md",
+        "line": 322,
+        "quote": "**②** 식품 및 의약품의 안전에 관한 사무를 관장하기 위하여 보건복지가족부장관소속으로 식품의약품안전청을 둔다."
+      },
+      {
+        "name": "안전행정부",
+        "shas": [
+          "fedc2b6e6d1019ac8afc768ac8843ba8aad7beec"
+        ],
+        "file": "gov_old/fedc2b6e6d1019ac8afc768ac8843ba8aad7beec.md",
+        "line": 290,
+        "quote": "##### 제34조 (안전행정부)"
+      },
+      {
+        "name": "여성가족부",
+        "shas": [
+          "acb2f754a69b2a50be5f78991e4ca09a4b57f477",
+          "07dc42c2639381648fced19da6d6b6b6b2922799",
+          "fedc2b6e6d1019ac8afc768ac8843ba8aad7beec",
+          "8da8e50ee5487a44a4dc4013c465fd5e789b9b9a",
+          "4afd93242f1039ef02b07144014ee4ddf53020cf",
+          "a5079605cea50568f9829ccfd44fbd2ba58d9ad0",
+          "66979573106f57538b4d78d90f6df0218b7d8963",
+          "61700676e003884cb2691f102a1ef8c19a0a9060",
+          "8d6656243bf62edcedc7e25deed663cccfd9b7d3",
+          "d78b151db5c057681deaca9763e2fb3be4d68d43",
+          "f1ed11fc3de8562122fed31aeaeeb7fb9e163088"
+        ],
+        "file": "gov_old/acb2f754a69b2a50be5f78991e4ca09a4b57f477.md",
+        "line": 338,
+        "quote": "##### 제36조 (여성가족부)"
+      },
+      {
+        "name": "여성부",
+        "shas": [
+          "386b4d961bbfef05fc33b828d95c83cff6dcbe5e"
+        ],
+        "file": "gov_old/386b4d961bbfef05fc33b828d95c83cff6dcbe5e.md",
+        "line": 338,
+        "quote": "##### 제36조 (여성부)"
+      },
+      {
+        "name": "외교통상부",
+        "shas": [
+          "386b4d961bbfef05fc33b828d95c83cff6dcbe5e",
+          "acb2f754a69b2a50be5f78991e4ca09a4b57f477",
+          "07dc42c2639381648fced19da6d6b6b6b2922799"
+        ],
+        "file": "gov_old/386b4d961bbfef05fc33b828d95c83cff6dcbe5e.md",
+        "line": 230,
+        "quote": "##### 제25조 (외교통상부)"
+      },
+      {
+        "name": "중소기업청",
+        "shas": [
+          "386b4d961bbfef05fc33b828d95c83cff6dcbe5e",
+          "acb2f754a69b2a50be5f78991e4ca09a4b57f477",
+          "07dc42c2639381648fced19da6d6b6b6b2922799",
+          "fedc2b6e6d1019ac8afc768ac8843ba8aad7beec",
+          "8da8e50ee5487a44a4dc4013c465fd5e789b9b9a",
+          "4afd93242f1039ef02b07144014ee4ddf53020cf"
+        ],
+        "file": "gov_old/386b4d961bbfef05fc33b828d95c83cff6dcbe5e.md",
+        "line": 310,
+        "quote": "**③** 중소기업에 관한 사무를 관장하기 위하여 지식경제부장관소속으로 중소기업청을 둔다."
+      },
+      {
+        "name": "지식경제부",
+        "shas": [
+          "386b4d961bbfef05fc33b828d95c83cff6dcbe5e",
+          "acb2f754a69b2a50be5f78991e4ca09a4b57f477",
+          "07dc42c2639381648fced19da6d6b6b6b2922799"
+        ],
+        "file": "gov_old/386b4d961bbfef05fc33b828d95c83cff6dcbe5e.md",
+        "line": 304,
+        "quote": "##### 제32조 (지식경제부)"
+      },
+      {
+        "name": "통계청",
+        "shas": [
+          "386b4d961bbfef05fc33b828d95c83cff6dcbe5e",
+          "acb2f754a69b2a50be5f78991e4ca09a4b57f477",
+          "07dc42c2639381648fced19da6d6b6b6b2922799",
+          "fedc2b6e6d1019ac8afc768ac8843ba8aad7beec",
+          "8da8e50ee5487a44a4dc4013c465fd5e789b9b9a",
+          "4afd93242f1039ef02b07144014ee4ddf53020cf",
+          "a5079605cea50568f9829ccfd44fbd2ba58d9ad0",
+          "66979573106f57538b4d78d90f6df0218b7d8963",
+          "61700676e003884cb2691f102a1ef8c19a0a9060",
+          "8d6656243bf62edcedc7e25deed663cccfd9b7d3",
+          "d78b151db5c057681deaca9763e2fb3be4d68d43",
+          "f1ed11fc3de8562122fed31aeaeeb7fb9e163088"
+        ],
+        "file": "gov_old/386b4d961bbfef05fc33b828d95c83cff6dcbe5e.md",
+        "line": 220,
+        "quote": "**⑨** 통계의 기준설정과 인구조사 및 각종 통계에 관한 사무를 관장하기 위하여 기획재정부장관소속으로 통계청을 둔다."
+      },
+      {
+        "name": "특허청",
+        "shas": [
+          "386b4d961bbfef05fc33b828d95c83cff6dcbe5e",
+          "acb2f754a69b2a50be5f78991e4ca09a4b57f477",
+          "07dc42c2639381648fced19da6d6b6b6b2922799",
+          "fedc2b6e6d1019ac8afc768ac8843ba8aad7beec",
+          "8da8e50ee5487a44a4dc4013c465fd5e789b9b9a",
+          "4afd93242f1039ef02b07144014ee4ddf53020cf",
+          "a5079605cea50568f9829ccfd44fbd2ba58d9ad0",
+          "66979573106f57538b4d78d90f6df0218b7d8963",
+          "61700676e003884cb2691f102a1ef8c19a0a9060",
+          "8d6656243bf62edcedc7e25deed663cccfd9b7d3",
+          "d78b151db5c057681deaca9763e2fb3be4d68d43",
+          "f1ed11fc3de8562122fed31aeaeeb7fb9e163088"
+        ],
+        "file": "gov_old/386b4d961bbfef05fc33b828d95c83cff6dcbe5e.md",
+        "line": 314,
+        "quote": "**⑤** 특허ㆍ실용신안ㆍ디자인 및 상표에 관한 사무와 이에 대한 심사ㆍ심판사무를 관장하기 위하여 지식경제부장관소속으로 특허청을 둔다."
+      },
+      {
+        "name": "행정자치부",
+        "shas": [
+          "8da8e50ee5487a44a4dc4013c465fd5e789b9b9a",
+          "4afd93242f1039ef02b07144014ee4ddf53020cf"
+        ],
+        "file": "gov_old/8da8e50ee5487a44a4dc4013c465fd5e789b9b9a.md",
+        "line": 314,
+        "quote": "##### 제34조 (행정자치부)"
+      },
+      {
+        "name": "환경부",
+        "shas": [
+          "386b4d961bbfef05fc33b828d95c83cff6dcbe5e",
+          "acb2f754a69b2a50be5f78991e4ca09a4b57f477",
+          "07dc42c2639381648fced19da6d6b6b6b2922799",
+          "fedc2b6e6d1019ac8afc768ac8843ba8aad7beec",
+          "8da8e50ee5487a44a4dc4013c465fd5e789b9b9a",
+          "4afd93242f1039ef02b07144014ee4ddf53020cf",
+          "a5079605cea50568f9829ccfd44fbd2ba58d9ad0",
+          "66979573106f57538b4d78d90f6df0218b7d8963",
+          "61700676e003884cb2691f102a1ef8c19a0a9060",
+          "8d6656243bf62edcedc7e25deed663cccfd9b7d3",
+          "d78b151db5c057681deaca9763e2fb3be4d68d43",
+          "f1ed11fc3de8562122fed31aeaeeb7fb9e163088"
+        ],
+        "file": "gov_old/386b4d961bbfef05fc33b828d95c83cff6dcbe5e.md",
+        "line": 326,
+        "quote": "##### 제34조 (환경부)"
+      }
+    ]
+  },
+  "node_id_check": {
+    "spec": "spec/ids.md",
+    "checked": 13022,
+    "mismatched": 0,
+    "lower_missing_rows": 0
+  },
+  "edition_mismatch_files": []
+}

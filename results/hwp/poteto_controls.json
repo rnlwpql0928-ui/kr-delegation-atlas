@@ -1,0 +1,171 @@
+{
+  "wave": "Wave 2 Track W2-1 (base+hwp)",
+  "track": "base (Track 1 + HWP5/HWPX pipeline)",
+  "lean_build": {
+    "status": "PASS",
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib": false,
+    "shared_kernel_dep": "../common",
+    "lean_files_local": 97,
+    "lean_lake_jobs_total": 102,
+    "theorems_local_total": 787,
+    "examples_local_total": 17,
+    "hwp_new_theorems": 22,
+    "build1_job_id": "pc_1a271788154_34036",
+    "build1_elapsed_s": 207.13,
+    "build2_job_id": "pc_1a271d47c12_9020",
+    "build2_elapsed_s": 203.93,
+    "warnings": 0,
+    "forbidden_token_hits": 0,
+    "placeholder_lg_hits": 0,
+    "olean_count": 97,
+    "double_build_match": true,
+    "double_build_manifest_sha256": "c1913624936ec7f1082c5a9a1cdafa8ac77ba9b6ccabc5aec210a9baa77c465e",
+    "hwp_core_sha256": "90892754930283afe787da6c0368563b27163210ba48293e80dcdf73a7f76bf8",
+    "hwp_tables_sha256": "d4206cc3e8fccaa77a7d654b8691efae9f7b09a6f483b80a0ac84694cf3b8f9f",
+    "double_leangen_match": true,
+    "temp_lake_build_cleaned": true
+  },
+  "axioms_check": {
+    "status": "PASS",
+    "oldlap_job_id": "pc_1a271d83998_34960",
+    "axioms_rc": 0,
+    "theorems_checked": 31,
+    "zero_axiom_theorems": 20,
+    "standard_axiom_theorems": 11,
+    "nonstandard_axioms": 0,
+    "allowed_axioms_observed": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "antecedent_hit_counts": {
+    "status": "PASS",
+    "oldlap_job_id": "pc_1a271d83998_34960",
+    "witness_eval_rc": 0,
+    "hwp_files_parsed": 21,
+    "hwp5_files": 19,
+    "hwpx_files": 2,
+    "cells_total": 888,
+    "cells_parsed": 696,
+    "cells_merged_header": 80,
+    "cells_review": 112,
+    "cells_unparsed": 0,
+    "numeric_values_total": 313,
+    "ministerial_brokerage_upper_witness": 16,
+    "municipal_brokerage_all_witness": 208,
+    "municipal_brokerage_sido_hwp_active": 13,
+    "ministerial_officetel_rates_witness": 2,
+    "ministerial_danger_quantities_witness": 41,
+    "ministerial_osh_thresholds_witness": 2,
+    "municipal_parking_fees_witness": 24,
+    "empty_witness_lists": 0
+  },
+  "lean_negative_controls": {
+    "status": "PASS",
+    "oldlap_job_id": "pc_1a271d83998_34960",
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "non_destructive": true,
+    "temp_files_deleted_after_run": true,
+    "controls_total": 6,
+    "controls_refuted": 6,
+    "cases": [
+      {
+        "id": "NC1_hwp_brokerage_rate_breach",
+        "target": "LawPro.Hwp.cellWithinUpper ministerialBrokerageUpper (txKind=1, tier=1, rate cap 6/1000)",
+        "injected_value": "7/1000 (1천분의 7 > 1천분의 6)",
+        "expected": "decide refutation (rc=1)",
+        "observed_rc": 1,
+        "strict_refute": true,
+        "observed_error": "Tactic `decide` proved that the proposition LawPro.Hwp.cellWithinUpper LawPro.Hwp.Gen.ministerialBrokerageUpper ... is false"
+      },
+      {
+        "id": "NC2_hwp_brokerage_cap_breach",
+        "target": "LawPro.Hwp.cellWithinUpper ministerialBrokerageUpper (txKind=1, tier=1, cap 250,000원)",
+        "injected_value": "260,000원 (> 250,000원 cap)",
+        "expected": "decide refutation (rc=1)",
+        "observed_rc": 1,
+        "strict_refute": true,
+        "observed_error": "Tactic `decide` proved that the proposition LawPro.Hwp.cellWithinUpper LawPro.Hwp.Gen.ministerialBrokerageUpper ... is false"
+      },
+      {
+        "id": "NC3_hwp_missing_tier_rejected",
+        "target": "LawPro.Hwp.cellWithinUpper ministerialBrokerageUpper (non-existent tier=99)",
+        "injected_value": "tier=99, 1/1000",
+        "expected": "decide refutation (rc=1)",
+        "observed_rc": 1,
+        "strict_refute": true,
+        "observed_error": "Tactic `decide` proved that the proposition LawPro.Hwp.cellWithinUpper LawPro.Hwp.Gen.ministerialBrokerageUpper ... is false"
+      },
+      {
+        "id": "NC4_hwp_zero_den_rejected",
+        "target": "LawPro.Hwp.cellWithinUpper ministerialBrokerageUpper (zero denominator den=0)",
+        "injected_value": "1/0 (div0)",
+        "expected": "decide refutation (rc=1)",
+        "observed_rc": 1,
+        "strict_refute": true,
+        "observed_error": "Tactic `decide` proved that the proposition LawPro.Hwp.cellWithinUpper LawPro.Hwp.Gen.ministerialBrokerageUpper ... is false"
+      },
+      {
+        "id": "NC5_hwp_officetel_breach",
+        "target": "(LawPro.Bound.le 9/1000).holds (officetel non-housing cap)",
+        "injected_value": "10/1000 (> 9/1000 cap)",
+        "expected": "decide refutation (rc=1)",
+        "observed_rc": 1,
+        "strict_refute": true,
+        "observed_error": "Tactic `decide` proved that the proposition (LawPro.Bound.le { num := 9, den := 1000 }).holds { num := 10, den := 1000 } = true is false"
+      },
+      {
+        "id": "NC6_hwp_empty_list_antivacuous",
+        "target": "LawPro.Hwp.allWithinUpper ministerialBrokerageUpper [] (anti-vacuous-truth guard)",
+        "injected_value": "empty list []",
+        "expected": "decide refutation (rc=1)",
+        "observed_rc": 1,
+        "strict_refute": true,
+        "observed_error": "Tactic `decide` proved that the proposition LawPro.Hwp.allWithinUpper LawPro.Hwp.Gen.ministerialBrokerageUpper [] = true is false"
+      }
+    ]
+  },
+  "rust_hwp_crate": {
+    "crate": "tools/hwp (lawpro-hwp)",
+    "state_machine": "상태 기계 없음 (단일 통과 결정론적 HWP5/HWPX 파서 및 Lean 생성기)",
+    "unsafe_forbidden": true,
+    "note20u_job_id": "pc_1a272056ac9_39604",
+    "fmt_check": "PASS",
+    "clippy_D_warnings": "PASS",
+    "tests_passed": 13,
+    "tests_failed": 0,
+    "property_test": "prop_seeded_hwp5_and_hwpx_roundtrip_oracle_120_cases",
+    "property_cases": 120,
+    "positive_controls_test": "positive_controls_and_fail_closed_boundaries",
+    "w2_dual_audit_regression_tests": [
+      "w2_ad_01_korean_fraction_full_denominator_not_suffix_truncated",
+      "w2_ad_02_banner_currency_scale_multiplies_or_reviews",
+      "w2_ad_03_compound_korean_currency_parsed_or_flagged_review",
+      "w2_ad_04_brokerage_numeric_tier_and_fail_closed_and_hwpx_missing_cell_addr"
+    ],
+    "double_parse_jsonl_match": true,
+    "double_parse_csv_match": true,
+    "double_leangen_match": true,
+    "src_todo_fixme_hits": 0,
+    "src_unwrap_expect_hits": 0,
+    "src_unsafe_hits": 0
+  },
+  "empirical_30cell_verification": {
+    "report_path": "results/hwp/sample30_verification.json",
+    "report_sha256": "a851a90ab3ab38a935c08649fa6eccb2551b0792178bf999b729b38db531d847",
+    "cos_oldlap_jobs": [
+      "fb27f7df-b0de-43fe-b360-16482aef2a31",
+      "ab5d8c61-e397-47a0-b3a6-59c0a32094ad"
+    ],
+    "ais_web_job": "20261213211429-d90413",
+    "gcp_vertex_calls": 0,
+    "tp": 30,
+    "fp": 0,
+    "fp_rate_pct": 0.0,
+    "gate_threshold_pct": 5.0,
+    "model_reviewed": true,
+    "human_checked": false,
+    "status": "PASS"
+  }
+}

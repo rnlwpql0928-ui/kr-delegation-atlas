@@ -1,0 +1,18 @@
+[package]
+name = "efscan"
+version = "0.1.0"
+edition = "2021"
+description = "Deterministic HTML parser and multi-family structural/reference candidate detector for N3 환경·식품 핵심 3법 + 중대재해처벌법 chain (non-legal mechanical check)"
+publish = false
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "efscan"
+path = "src/main.rs"
+
+[dependencies]
+
+[profile.release]
+debug = false

@@ -1,0 +1,17 @@
+{"path":"5.라.1)","line":84,"raw":"제2호가목","kind":"internal","target":"2.가","from":null,"to":null,"resolved":true,"members":[],"skipped_branches":[],"flag":null}
+{"path":"5.라.2)","line":86,"raw":"제2호자목","kind":"internal","target":"2.자","from":null,"to":null,"resolved":true,"members":[],"skipped_branches":[],"flag":null}
+{"path":"9.나","line":122,"raw":"제8호가목1)","kind":"internal","target":"8.가.1)","from":null,"to":null,"resolved":true,"members":[],"skipped_branches":[],"flag":null}
+{"path":"9.바","line":139,"raw":"가목부터마목까지","kind":"range","target":null,"from":"9.가","to":"9.마","resolved":true,"members":["9.가","9.나","9.다","9.라","9.마"],"skipped_branches":[],"flag":null}
+{"path":"12.나","line":164,"raw":"별표1제14호나목2)","kind":"external","target":"별표1제14호나목2)","from":null,"to":null,"resolved":false,"members":[],"skipped_branches":[],"flag":null}
+{"path":"13.라","line":181,"raw":"가목부터다목까지","kind":"range","target":null,"from":"13.가","to":"13.다","resolved":true,"members":["13.가","13.나","13.다"],"skipped_branches":[],"flag":null}
+{"path":"18.자.1)","line":236,"raw":"별표1제1호","kind":"external","target":"별표1제1호","from":null,"to":null,"resolved":false,"members":[],"skipped_branches":[],"flag":null}
+{"path":"18.자.2)","line":237,"raw":"별표1제2호","kind":"external","target":"별표1제2호","from":null,"to":null,"resolved":false,"members":[],"skipped_branches":[],"flag":null}
+{"path":"19.아","line":251,"raw":"마목부터사목까지","kind":"range","target":null,"from":"19.마","to":"19.사","resolved":true,"members":["19.마","19.바","19.사"],"skipped_branches":[],"flag":null}
+{"path":"22.바","line":278,"raw":"가목부터마목까지","kind":"range","target":null,"from":"22.가","to":"22.마","resolved":true,"members":["22.가","22.나","22.다","22.라","22.마"],"skipped_branches":[],"flag":null}
+{"path":"23.바","line":289,"raw":"가목부터마목까지","kind":"range","target":null,"from":"23.가","to":"23.마","resolved":true,"members":["23.가","23.나","23.다","23.라","23.마"],"skipped_branches":[],"flag":null}
+{"path":"24.나","line":293,"raw":"제4호나목","kind":"internal","target":"4.나","from":null,"to":null,"resolved":true,"members":[],"skipped_branches":[],"flag":null}
+{"path":"30.가","line":329,"raw":"제1호부터제27호까지","kind":"range","target":null,"from":"1","to":"27","resolved":true,"members":["1","2","3","4","5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27"],"skipped_branches":["27의2"],"flag":"range_skips_branch"}
+{"path":"30.가.2)","line":334,"raw":"제4호","kind":"internal","target":"4","from":null,"to":null,"resolved":true,"members":[],"skipped_branches":[],"flag":null}
+{"path":"30.가.3)가)","line":339,"raw":"제23호마목","kind":"internal","target":"23.마","from":null,"to":null,"resolved":true,"members":[],"skipped_branches":[],"flag":null}
+{"path":"비고.3","line":371,"raw":"제2호","kind":"internal","target":"비고.2","from":null,"to":null,"resolved":true,"members":[],"skipped_branches":[],"flag":null}
+{"path":"비고.4","line":378,"raw":"제1호부터제30호까지","kind":"range","target":null,"from":"1","to":"30","resolved":true,"members":["1","2","3","4","5","6","7","8","9","10","11","12","13","14","15","16","17","18","19","20","21","22","23","24","25","26","27","27의2","28","29","30"],"skipped_branches":[],"flag":null}

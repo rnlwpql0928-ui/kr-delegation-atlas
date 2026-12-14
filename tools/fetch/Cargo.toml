@@ -1,0 +1,15 @@
+[package]
+name = "lawpro-fetch"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "law-atlas-pro upstream collector: JSONL fetch jobs with lock, pacing, throttle stop and ledger"
+publish = false
+
+[workspace]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+ureq = { version = "3", default-features = false, features = ["native-tls"] }

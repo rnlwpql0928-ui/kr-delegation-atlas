@@ -1,0 +1,11 @@
+[package]
+name = "bfscan"
+version = "0.1.0"
+edition = "2021"
+description = "Deterministic reader of Korean statute annex texts (pdftotext -layout output)"
+publish = false
+
+[dependencies]
+
+[profile.release]
+debug = false

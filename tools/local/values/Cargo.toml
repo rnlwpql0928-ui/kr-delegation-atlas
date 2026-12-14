@@ -1,0 +1,15 @@
+[package]
+name = "lawpro-values"
+version = "0.1.0"
+edition = "2021"
+description = "위임 범위 값 뽑기(L5 결정적 길): 상위 테두리와 자치법규 값·원문 조각·위치"
+
+[workspace]
+exclude = ["vendor/ordin"]
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"
+# 원격 동기화는 이 폴더만 보내므로 형제 크레이트(..\ordin)의 사본을 vendor\ordin에 둔다(고치지 않음, vendor\ordin\SNAPSHOT.txt).
+lawpro-ordin = { path = "vendor/ordin" }

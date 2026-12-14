@@ -1,0 +1,947 @@
+{
+  "by_class": {
+    "matter": 349,
+    "numeric_range": 122,
+    "other": 43
+  },
+  "by_domain": {
+    "building": 293,
+    "fire": 14,
+    "housing": 110,
+    "tax": 97
+  },
+  "by_range_op": {
+    "between": 11,
+    "ge": 6,
+    "le": 36,
+    "none": 406,
+    "pm": 10,
+    "scope": 45
+  },
+  "chains": 514,
+  "info_missing_laws": [],
+  "laws": {
+    "건축물관리법": {
+      "article_files_read": 3,
+      "chains": 5,
+      "delegated_articles_listed": 3,
+      "domain": "building",
+      "linked_count_sum": 692
+    },
+    "건축물관리법 시행규칙": {
+      "article_files_read": 1,
+      "chains": 1,
+      "delegated_articles_listed": 1,
+      "domain": "building",
+      "linked_count_sum": 123
+    },
+    "건축물관리법 시행령": {
+      "article_files_read": 10,
+      "chains": 10,
+      "delegated_articles_listed": 10,
+      "domain": "building",
+      "linked_count_sum": 1637
+    },
+    "건축물의 구조기준 등에 관한 규칙": {
+      "article_files_read": 1,
+      "chains": 1,
+      "delegated_articles_listed": 1,
+      "domain": "building",
+      "linked_count_sum": 1
+    },
+    "건축물의 설비기준 등에 관한 규칙": {
+      "article_files_read": 1,
+      "chains": 1,
+      "delegated_articles_listed": 1,
+      "domain": "building",
+      "linked_count_sum": 11
+    },
+    "건축법": {
+      "article_files_read": 27,
+      "chains": 37,
+      "delegated_articles_listed": 27,
+      "domain": "building",
+      "linked_count_sum": 4727
+    },
+    "건축법 시행규칙": {
+      "article_files_read": 3,
+      "chains": 4,
+      "delegated_articles_listed": 3,
+      "domain": "building",
+      "linked_count_sum": 595
+    },
+    "건축법 시행령": {
+      "article_files_read": 34,
+      "chains": 58,
+      "delegated_articles_listed": 34,
+      "domain": "building",
+      "linked_count_sum": 6220
+    },
+    "공인중개사법": {
+      "article_files_read": 2,
+      "chains": 2,
+      "delegated_articles_listed": 2,
+      "domain": "housing",
+      "linked_count_sum": 251
+    },
+    "공인중개사법 시행규칙": {
+      "article_files_read": 1,
+      "chains": 2,
+      "delegated_articles_listed": 1,
+      "domain": "housing",
+      "linked_count_sum": 30
+    },
+    "국토의 계획 및 이용에 관한 법률": {
+      "article_files_read": 18,
+      "chains": 29,
+      "delegated_articles_listed": 18,
+      "domain": "building",
+      "linked_count_sum": 3489
+    },
+    "국토의 계획 및 이용에 관한 법률 시행령": {
+      "article_files_read": 37,
+      "chains": 94,
+      "delegated_articles_listed": 37,
+      "domain": "building",
+      "linked_count_sum": 8753
+    },
+    "농어촌특별세법 시행령": {
+      "article_files_read": 1,
+      "chains": 2,
+      "delegated_articles_listed": 1,
+      "domain": "tax",
+      "linked_count_sum": 484
+    },
+    "도시 및 주거환경정비법": {
+      "article_files_read": 36,
+      "chains": 57,
+      "delegated_articles_listed": 36,
+      "domain": "housing",
+      "linked_count_sum": 1875
+    },
+    "도시 및 주거환경정비법 시행령": {
+      "article_files_read": 32,
+      "chains": 49,
+      "delegated_articles_listed": 32,
+      "domain": "housing",
+      "linked_count_sum": 1439
+    },
+    "소득세법 시행령": {
+      "article_files_read": 1,
+      "chains": 1,
+      "delegated_articles_listed": 1,
+      "domain": "tax",
+      "linked_count_sum": 21
+    },
+    "소방기본법": {
+      "article_files_read": 4,
+      "chains": 5,
+      "delegated_articles_listed": 4,
+      "domain": "fire",
+      "linked_count_sum": 72
+    },
+    "소방기본법 시행령": {
+      "article_files_read": 1,
+      "chains": 1,
+      "delegated_articles_listed": 1,
+      "domain": "fire",
+      "linked_count_sum": 14
+    },
+    "소방시설 설치 및 관리에 관한 법률": {
+      "article_files_read": 2,
+      "chains": 2,
+      "delegated_articles_listed": 2,
+      "domain": "fire",
+      "linked_count_sum": 32
+    },
+    "위험물안전관리법": {
+      "article_files_read": 3,
+      "chains": 4,
+      "delegated_articles_listed": 3,
+      "domain": "fire",
+      "linked_count_sum": 64
+    },
+    "조세특례제한법": {
+      "article_files_read": 1,
+      "chains": 3,
+      "delegated_articles_listed": 1,
+      "domain": "tax",
+      "linked_count_sum": 725
+    },
+    "조세특례제한법 시행령": {
+      "article_files_read": 2,
+      "chains": 2,
+      "delegated_articles_listed": 2,
+      "domain": "tax",
+      "linked_count_sum": 121
+    },
+    "종합부동산세법": {
+      "article_files_read": 1,
+      "chains": 1,
+      "delegated_articles_listed": 1,
+      "domain": "tax",
+      "linked_count_sum": 230
+    },
+    "종합부동산세법 시행령": {
+      "article_files_read": 1,
+      "chains": 1,
+      "delegated_articles_listed": 1,
+      "domain": "tax",
+      "linked_count_sum": 228
+    },
+    "주차장법": {
+      "article_files_read": 21,
+      "chains": 30,
+      "delegated_articles_listed": 21,
+      "domain": "building",
+      "linked_count_sum": 4804
+    },
+    "주차장법 시행규칙": {
+      "article_files_read": 7,
+      "chains": 13,
+      "delegated_articles_listed": 7,
+      "domain": "building",
+      "linked_count_sum": 1414
+    },
+    "주차장법 시행령": {
+      "article_files_read": 9,
+      "chains": 10,
+      "delegated_articles_listed": 9,
+      "domain": "building",
+      "linked_count_sum": 1308
+    },
+    "지방세기본법": {
+      "article_files_read": 6,
+      "chains": 6,
+      "delegated_articles_listed": 6,
+      "domain": "tax",
+      "linked_count_sum": 1952
+    },
+    "지방세기본법 시행령": {
+      "article_files_read": 6,
+      "chains": 11,
+      "delegated_articles_listed": 6,
+      "domain": "tax",
+      "linked_count_sum": 1710
+    },
+    "지방세법": {
+      "article_files_read": 22,
+      "chains": 29,
+      "delegated_articles_listed": 22,
+      "domain": "tax",
+      "linked_count_sum": 3031
+    },
+    "지방세징수법": {
+      "article_files_read": 4,
+      "chains": 4,
+      "delegated_articles_listed": 4,
+      "domain": "tax",
+      "linked_count_sum": 334
+    },
+    "지방세징수법 시행령": {
+      "article_files_read": 3,
+      "chains": 4,
+      "delegated_articles_listed": 3,
+      "domain": "tax",
+      "linked_count_sum": 222
+    },
+    "지방세특례제한법": {
+      "article_files_read": 18,
+      "chains": 32,
+      "delegated_articles_listed": 18,
+      "domain": "tax",
+      "linked_count_sum": 2645
+    },
+    "지방세특례제한법 시행령": {
+      "article_files_read": 1,
+      "chains": 1,
+      "delegated_articles_listed": 1,
+      "domain": "tax",
+      "linked_count_sum": 243
+    },
+    "화재의 예방 및 안전관리에 관한 법률": {
+      "article_files_read": 1,
+      "chains": 1,
+      "delegated_articles_listed": 1,
+      "domain": "fire",
+      "linked_count_sum": 16
+    },
+    "화재의 예방 및 안전관리에 관한 법률 시행령": {
+      "article_files_read": 1,
+      "chains": 1,
+      "delegated_articles_listed": 1,
+      "domain": "fire",
+      "linked_count_sum": 14
+    }
+  },
+  "linked_count_total": 49527,
+  "missing_article_files": [],
+  "no_delegation_laws": [
+    {
+      "law_name": "개별소비세법",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "개별소비세법 시행규칙",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "개별소비세법 시행령",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "건축물의 피난ㆍ방화구조 등의 기준에 관한 규칙",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "공인중개사법 시행령",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "관세법",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "관세법 시행규칙",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "관세법 시행령",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "관세사법",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "관세사법 시행규칙",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "관세사법 시행령",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "교육세법",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "교육세법 시행령",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "교통ㆍ에너지ㆍ환경세법",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "교통ㆍ에너지ㆍ환경세법 시행규칙",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "교통ㆍ에너지ㆍ환경세법 시행령",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "국세기본법",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "국세기본법 시행규칙",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "국세기본법 시행령",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "국세징수법",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "국세징수법 시행규칙",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "국세징수법 시행령",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "국제조세조정에 관한 법률",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "국제조세조정에 관한 법률 시행규칙",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "국제조세조정에 관한 법률 시행령",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행규칙",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "농어촌특별세법",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "다중이용업소의 안전관리에 관한 특별법",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "다중이용업소의 안전관리에 관한 특별법 시행규칙",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "다중이용업소의 안전관리에 관한 특별법 시행령",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "도시 및 주거환경정비법 시행규칙",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "법인세법",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "법인세법 시행규칙",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "법인세법 시행령",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "부가가치세법",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "부가가치세법 시행규칙",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "부가가치세법 시행령",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "상속세 및 증여세법",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "상속세 및 증여세법 시행규칙",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "상속세 및 증여세법 시행령",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "세무사법",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "세무사법 시행규칙",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "세무사법 시행령",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "소득세법",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "소득세법 시행규칙",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "소방기본법 시행규칙",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "소방시설 설치 및 관리에 관한 법률 시행규칙",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "소방시설 설치 및 관리에 관한 법률 시행령",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "소방시설공사업법",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "소방시설공사업법 시행규칙",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "소방시설공사업법 시행령",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "소방용품의 품질관리 등에 관한 규칙",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "수출용 원재료에 대한 관세 등 환급에 관한 특례법",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "수출용 원재료에 대한 관세 등 환급에 관한 특례법 시행규칙",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "수출용 원재료에 대한 관세 등 환급에 관한 특례법 시행령",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "위험물안전관리법 시행규칙",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "위험물안전관리법 시행령",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "인지세법",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "인지세법 시행규칙",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "인지세법 시행령",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "자유무역협정의 이행을 위한 관세법의 특례에 관한 법률",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 시행규칙",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 시행령",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "조세범 처벌법",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "조세범 처벌절차법",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "조세범 처벌절차법 시행령",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "조세특례제한법 시행규칙",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "종합부동산세법 시행규칙",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "주세법",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "주세법 시행규칙",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "주세법 시행령",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "증권거래세법",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "증권거래세법 시행규칙",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "증권거래세법 시행령",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "지방세기본법 시행규칙",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "지방세법 시행규칙",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "지방세법 시행령",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "지방세징수법 시행규칙",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "지방세특례제한법 시행규칙",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "초고층 및 지하연계 복합건축물 재난관리에 관한 특별법",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "초고층 및 지하연계 복합건축물 재난관리에 관한 특별법 시행규칙",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "초고층 및 지하연계 복합건축물 재난관리에 관한 특별법 시행령",
+      "result": "조례 위임 없음"
+    },
+    {
+      "law_name": "화재의 예방 및 안전관리에 관한 법률 시행규칙",
+      "result": "조례 위임 없음"
+    }
+  ],
+  "review_chains": [
+    {
+      "chain_id": "013478_15_1",
+      "node_note": "item_without_paragraph:1;review:range_word_unclear",
+      "wording_head": "1. 사용승인 후 30년 이상 지난 건축물 중 조례로 정하는 규모의 건축물"
+    },
+    {
+      "chain_id": "001823_61_1",
+      "node_note": "bounds_in_items",
+      "wording_head": "① 전용주거지역과 일반주거지역 안에서 건축하는 건축물은 일조 등의 확보를 위하여 정북방향(正北方向)의 인접 "
+    },
+    {
+      "chain_id": "002118_6_1",
+      "node_note": "subitem_without_paragraph:나",
+      "wording_head": "나. 해당 지역에 적용되는 법 제55조, 법 제56조, 법 제60조 및 법 제61조에 따른 기준을 100분의"
+    },
+    {
+      "chain_id": "002118_6_2",
+      "node_note": "subitem_without_paragraph:나",
+      "wording_head": "나. 법 제56조에 따른 용적률의 기준은 해당 지역에 적용되는 용적률에 주민공동시설에 해당하는 용적률을 가산"
+    },
+    {
+      "chain_id": "002118_15_1",
+      "node_note": "review:multiple_bounds:2",
+      "wording_head": "⑦ 법 제20조제3항에 따라 신고해야 하는 가설건축물의 존치기간은 3년 이내로 하며, 존치기간의 연장이 필요"
+    },
+    {
+      "chain_id": "002118_27_2_3",
+      "node_note": "bounds_in_items",
+      "wording_head": "④ 제1항에 따른 건축물(제1항에 따른 건축물과 제1항에 해당되지 아니하는 건축물이 하나의 건축물로 복합된 "
+    },
+    {
+      "chain_id": "002118_27_2_4",
+      "node_note": "review:weak_bound",
+      "wording_head": "⑥ 공개공지등에는 연간 60일 이내의 기간 동안 건축조례로 정하는 바에 따라 주민들을 위한 문화행사를 열거나"
+    },
+    {
+      "chain_id": "002118_28_1",
+      "node_note": "review:range_word_unclear",
+      "wording_head": "② 법 제44조제2항에 따라 연면적의 합계가 2천 제곱미터(공장인 경우에는 3천 제곱미터) 이상인 건축물(축"
+    },
+    {
+      "chain_id": "002118_86_2",
+      "node_note": "subitem_without_paragraph:나",
+      "wording_head": "나. 가목에도 불구하고 서로 마주보는 건축물 중 높은 건축물(높은 건축물을 중심으로 마주보는 두 동의 축이 "
+    },
+    {
+      "chain_id": "002118_86_3",
+      "node_note": "subitem_without_paragraph:가",
+      "wording_head": "가. 채광을 위한 창문 등이 있는 벽면으로부터 직각방향으로 건축물 각 부분 높이의 0.5배(도시형 생활주택의"
+    },
+    {
+      "chain_id": "009294_52_2_1",
+      "node_note": "review:range_word_unclear",
+      "wording_head": "⑤ 특별시ㆍ광역시ㆍ특별자치시ㆍ특별자치도ㆍ시 또는 군은 제2항에 따라 납부받은 공공시설등의 설치 비용의 100"
+    },
+    {
+      "chain_id": "009294_75_3_1",
+      "node_note": "bounds_in_items",
+      "wording_head": "② 성장관리계획구역에서는 제77조제1항에도 불구하고 다음 각 호의 구분에 따른 범위에서 성장관리계획으로 정하"
+    },
+    {
+      "chain_id": "009294_77_1",
+      "node_note": "bounds_in_items",
+      "wording_head": "① 제36조에 따라 지정된 용도지역에서 건폐율의 최대한도는 관할 구역의 면적과 인구 규모, 용도지역의 특성 "
+    },
+    {
+      "chain_id": "009294_78_1",
+      "node_note": "bounds_in_items",
+      "wording_head": "① 제36조에 따라 지정된 용도지역에서 용적률의 최대한도는 관할 구역의 면적과 인구 규모, 용도지역의 특성 "
+    },
+    {
+      "chain_id": "009419_25_2",
+      "node_note": "item_without_paragraph:3;review:range_word_unclear",
+      "wording_head": "3. 이미 결정된 도시ㆍ군계획시설의 세부시설을 변경하는 경우로서 세부시설 면적, 건축물 연면적 또는 건축물 "
+    },
+    {
+      "chain_id": "009419_41_1",
+      "node_note": "bounds_in_items",
+      "wording_head": "⑤법 제47조제7항 각 호 외의 부분 전단에서 \"대통령령으로 정하는 건축물 또는 공작물\"이란 다음 각 호의 "
+    },
+    {
+      "chain_id": "009419_46_2",
+      "node_note": "review:bound_outside_delegating_sentence",
+      "wording_head": "⑪ 제1항에도 불구하고 법 제51조제1항제8호의2에 따라 지정된 지구단위계획구역 내 준주거지역(제45조제2항"
+    },
+    {
+      "chain_id": "009419_50_2_2",
+      "node_note": "subitem_without_paragraph:가",
+      "wording_head": "가. 국가 또는 지방자치단체가 공익 목적으로 건축하는 가설건축물 또는 「건축법 시행령」 제15조제5항제4호에"
+    },
+    {
+      "chain_id": "009419_51_1",
+      "node_note": "item_without_paragraph:4;review:range_word_unclear",
+      "wording_head": "4. 옹벽 설치(제53조에 따라 허가를 받지 않아도 되는 옹벽 설치는 제외한다) 또는 2미터 이상(여러 차례"
+    },
+    {
+      "chain_id": "009419_53_1",
+      "node_note": "bounds_in_items",
+      "wording_head": "법 제56조제4항제3호에서 \"대통령령으로 정하는 경미한 행위\"란 다음 각 호의 행위를 말한다. 다만, 다음 "
+    },
+    {
+      "chain_id": "009419_57_1",
+      "node_note": "subitem_without_paragraph:다",
+      "wording_head": "다. 해당 토지에 건축하려는 건축물 또는 설치하려는 공작물이 다음의 어느 하나에 해당하는 경우로서 특별시ㆍ광"
+    },
+    {
+      "chain_id": "009419_57_2",
+      "node_note": "subitem_without_paragraph:4)",
+      "wording_head": "4) 1)의 용도지역에서 2) 및 3)의 요건을 모두 갖춘 건축물을 건축하기 위한 기존 개발행위의 전체 면적"
+    },
+    {
+      "chain_id": "009419_57_3",
+      "node_note": "subitem_without_paragraph:3)",
+      "wording_head": "3) 2)의 용도로 개발행위가 완료되었거나 개발행위허가 등에 따라 개발행위가 진행 중이거나 예정된 토지로부터"
+    },
+    {
+      "chain_id": "009419_57_4",
+      "node_note": "subitem_without_paragraph:2)",
+      "wording_head": "2) 특별시ㆍ광역시ㆍ특별자치시ㆍ특별자치도ㆍ시 또는 군의 도시ㆍ군계획조례로 정하는 용도의 건축물을 건축할 것"
+    },
+    {
+      "chain_id": "009419_57_5",
+      "node_note": "subitem_without_paragraph:1)",
+      "wording_head": "1) 건축물의 집단화를 유도하기 위하여 특별시ㆍ광역시ㆍ특별자치시ㆍ특별자치도ㆍ시 또는 군의 도시ㆍ군계획조례로 "
+    },
+    {
+      "chain_id": "009419_57_7",
+      "node_note": "subitem_without_paragraph:5)",
+      "wording_head": "5) 기반시설 또는 경관, 그 밖에 필요한 사항에 관하여 특별시ㆍ광역시ㆍ특별자치시ㆍ특별자치도ㆍ시 또는 군의 "
+    },
+    {
+      "chain_id": "009419_59_1",
+      "node_note": "review:range_word_unclear",
+      "wording_head": "②법 제60조제1항에 따른 이행보증금(이하 \"이행보증금\"이라 한다)의 예치금액은 기반시설의 설치나 그에 필요"
+    },
+    {
+      "chain_id": "009419_84_1",
+      "node_note": "bounds_in_items",
+      "wording_head": "①법 제77조제1항 및 제2항에 따른 건폐율은 다음 각 호의 범위에서 특별시ㆍ광역시ㆍ특별자치시ㆍ특별자치도ㆍ시"
+    },
+    {
+      "chain_id": "009419_84_2",
+      "node_note": "bounds_in_items",
+      "wording_head": "④법 제77조제3항에 따라 다음 각 호의 지역에서의 건폐율은 각 호에서 정한 범위에서 특별시ㆍ광역시ㆍ특별자치"
+    },
+    {
+      "chain_id": "009419_84_5",
+      "node_note": "review:range_word_unclear",
+      "wording_head": "⑧ 제1항에도 불구하고 법 제77조제4항제3호에 따라 생산녹지지역 또는 자연녹지지역(자연녹지지역은 도시ㆍ군계"
+    },
+    {
+      "chain_id": "009419_84_6",
+      "node_note": "review:multiple_bounds:2",
+      "wording_head": "⑨ 제1항에도 불구하고 자연녹지지역에 설치되는 도시ㆍ군계획시설 중 유원지의 건폐율은 30퍼센트의 범위에서 도"
+    },
+    {
+      "chain_id": "009419_84_10",
+      "node_note": "item_without_paragraph:5;review:range_word_unclear",
+      "wording_head": "5. 「산업입지 및 개발에 관한 법률」 제2조제8호라목에 따른 농공단지 : 70퍼센트 이하. 다만, 해당 지"
+    },
+    {
+      "chain_id": "009419_85_1",
+      "node_note": "bounds_in_items",
+      "wording_head": "①법 제78조제1항 및 제2항에 따른 용적률은 다음 각 호의 범위에서 관할구역의 면적, 인구규모 및 용도지역"
+    },
+    {
+      "chain_id": "009419_85_3",
+      "node_note": "bounds_in_items",
+      "wording_head": "⑥법 제78조제3항의 규정에 의하여 다음 각 호의 지역 안에서의 용적률은 각 호에서 정한 범위 안에서 특별시"
+    },
+    {
+      "chain_id": "009419_85_9",
+      "node_note": "subitem_without_paragraph:나",
+      "wording_head": "나. 필요감염병관리시설 외 시설의 면적은 제1항에 따라 도시ㆍ군계획조례로 정하는 용적률에 해당하는 면적 이내"
+    },
+    {
+      "chain_id": "009410_2_1",
+      "node_note": "subitem_without_paragraph:2);review:range_word_unclear",
+      "wording_head": "2) 건설ㆍ공급되는 주택의 전체 세대수 또는 전체 연면적 중 토지등소유자 대상 분양분(제80조에 따른 지분형"
+    },
+    {
+      "chain_id": "009410_2_2",
+      "node_note": "subitem_without_paragraph:다",
+      "wording_head": "다. 다음의 요건을 모두 충족하는 건축물로서 대통령령으로 정하는 바에 따라 시ㆍ도조례로 정하는 건축물"
+    },
+    {
+      "chain_id": "009410_2_3",
+      "node_note": "subitem_without_paragraph:라",
+      "wording_head": "라. 도시미관을 저해하거나 노후화된 건축물로서 대통령령으로 정하는 바에 따라 시ㆍ도조례로 정하는 건축물"
+    },
+    {
+      "chain_id": "009410_76_1",
+      "node_note": "subitem_without_paragraph:가",
+      "wording_head": "가. 2명 이상이 1토지를 공유한 경우로서 시ㆍ도조례로 주택공급을 따로 정하고 있는 경우에는 시ㆍ도조례로 정"
+    },
+    {
+      "chain_id": "009410_102_1",
+      "node_note": "subitem_without_paragraph:다",
+      "wording_head": "다. 그 밖에 시ㆍ도조례로 정하는 사항"
+    },
+    {
+      "chain_id": "009410_120_1",
+      "node_note": "review:range_word_unclear",
+      "wording_head": "시장ㆍ군수등은 정비사업의 투명성 강화를 위하여 조합이 시행하는 정비사업에 관한 다음 각 호의 사항을 매년 1"
+    },
+    {
+      "chain_id": "009410_126_2",
+      "node_note": "subitem_without_paragraph:라",
+      "wording_head": "라. 그 밖에 이 법과 시·도조례로 정하는 사항"
+    },
+    {
+      "chain_id": "009521_12_1",
+      "node_note": "review:range_word_unclear",
+      "wording_head": "① 토지등소유자 또는 추진위원회는 법 제14조제1항에 따라 정비계획의 입안권자에게 정비계획의 입안을 제안하려"
+    },
+    {
+      "chain_id": "009521_55_4",
+      "node_note": "subitem_without_paragraph:가",
+      "wording_head": "가. 「철도의 건설 및 철도시설 유지관리에 관한 법률」 제2조제1호에 따른 철도 또는 「도시철도법」 제2조제"
+    },
+    {
+      "chain_id": "009521_55_5",
+      "node_note": "subitem_without_paragraph:나",
+      "wording_head": "나. 세 개 이상의 대중교통 정류장이 인접해 있거나 고속버스ㆍ시외버스 터미널, 간선도로의 교차지 등 양호한 "
+    },
+    {
+      "chain_id": "009521_68_2",
+      "node_note": "item_without_paragraph:3;bounds_in_items",
+      "wording_head": "3. 다음 각 목에 따른 금액의 범위에서 인수자가 정하는 금액을 합산한 금액. 이 경우 인수자가 시ㆍ도지사 "
+    },
+    {
+      "chain_id": "009521_95_1",
+      "node_note": "bounds_in_items",
+      "wording_head": "② 법 제126조제2항제6호에서 \"대통령령으로 정하는 일정 비율\"이란 다음 각 호의 비율을 말한다. 다만, "
+    },
+    {
+      "chain_id": "009502_5_2",
+      "node_note": "item_without_paragraph:1;review:weak_bound",
+      "wording_head": "1. 시·도의 조례가 정하는 바에 따라 관할소방서장의 승인을 받아 지정수량 이상의 위험물을 90일 이내의 기"
+    },
+    {
+      "chain_id": "009502_39_1",
+      "node_note": "review:range_word_unclear",
+      "wording_head": "⑥제4조 및 제5조제2항 각 호 외의 부분 후단의 규정에 따른 조례에는 200만원 이하의 과태료를 정할 수 "
+    },
+    {
+      "chain_id": "001814_19_5",
+      "node_note": "unreadable_marker",
+      "wording_head": "? 개방주차장의 지정에 필요한 절차, 개방시간, 보조금의 지원, 시설물 관리 및 운영에 대한 손해배상책임 등"
+    },
+    {
+      "chain_id": "001814_19_6",
+      "node_note": "unreadable_marker",
+      "wording_head": "? 특별시장ㆍ광역시장, 시장ㆍ군수 또는 구청장은 부설주차장에 영유아동반 자동차등을 위한 주차공간이 필요하다고"
+    },
+    {
+      "chain_id": "008238_4_2",
+      "node_note": "item_without_paragraph:3;review:range_word_unclear",
+      "wording_head": "3. 너비 6미터 미만의 도로에 설치해서는 안 된다. 다만, 보행자의 통행이나 연도(沿道: 옆길)의 이용에 "
+    },
+    {
+      "chain_id": "008238_4_3",
+      "node_note": "subitem_without_paragraph:나",
+      "wording_head": "나. 주차대수 규모가 50대 이상인 경우: 주차대수의 2퍼센트부터 4퍼센트까지의 범위에서 장애인의 주차수요를"
+    },
+    {
+      "chain_id": "008238_6_3",
+      "node_note": "item_without_paragraph:14;review:range_word_unclear",
+      "wording_head": "14. 노외주차장에는 제3조제1항제2호에 따른 확장형 주차단위구획을 주차단위구획 총수(평행주차형식의 주차단위"
+    },
+    {
+      "chain_id": "008238_7_2_2",
+      "node_note": "review:bound_outside_delegating_sentence",
+      "wording_head": "③ 법 제19조제10항에 따라 해당 지방자치단체의 조례로 정하는 부설주차장 설치 제한의 기준은 최고한도로 정"
+    },
+    {
+      "chain_id": "004946_7_1",
+      "node_note": "bounds_in_items",
+      "wording_head": "② 법 제19조제4항 후단에 따른 시설물의 부지 인근의 범위는 다음 각 호의 어느 하나의 범위에서 특별자치시"
+    },
+    {
+      "chain_id": "004946_11_2_1",
+      "node_note": "subitem_without_paragraph:나",
+      "wording_head": "나. 개방주차장으로 지정할 필요가 있는 시설물로서 시ㆍ군 또는 구의 조례에서 정하는 시설물"
+    },
+    {
+      "chain_id": "011277_83_1",
+      "node_note": "item_without_paragraph:1;review:range_word_unclear",
+      "wording_head": "1. 특별시ㆍ광역시ㆍ특별자치시ㆍ도 또는 특별자치도(이하 \"시ㆍ도등\"이라 한다)에 두는 지방세심의위원회는 위원"
+    },
+    {
+      "chain_id": "011277_83_2",
+      "node_note": "item_without_paragraph:2;review:range_word_unclear",
+      "wording_head": "2. 시ㆍ군ㆍ구에 두는 지방세심의위원회는 위원장 1명과 부위원장 1명을 포함하여 19명 이내의 위원으로 성별"
+    },
+    {
+      "chain_id": "001649_111_2",
+      "node_note": "subitem_without_paragraph:나",
+      "wording_head": "나. 특별시ㆍ광역시(군 지역은 제외한다)ㆍ특별자치시(읍ㆍ면지역은 제외한다)ㆍ특별자치도(읍ㆍ면지역은 제외한다)"
+    },
+    {
+      "chain_id": "001649_127_1",
+      "node_note": "review:upto_bound",
+      "wording_head": "③ 지방자치단체의 장은 제1항에도 불구하고 조례로 정하는 바에 따라 자동차세의 세율을 배기량 등을 고려하여 "
+    },
+    {
+      "chain_id": "011178_75_2_1",
+      "node_note": "review:multiple_bounds:3",
+      "wording_head": "① 다음 각 호의 어느 하나에 해당하는 사업을 영위하기 위하여 취득하는 부동산으로서 그 업종, 투자금액 및 "
+    },
+    {
+      "chain_id": "011178_75_5_1",
+      "node_note": "review:bound_outside_delegating_sentence",
+      "wording_head": "⑤ 지방자치단체의 장은 제4항에 따라 취득세를 경감하는 경우 해당 지역의 재정 여건 등을 고려하여 100분의"
+    },
+    {
+      "chain_id": "011178_75_6_1",
+      "node_note": "review:bound_outside_delegating_sentence",
+      "wording_head": "② 지방자치단체의 장은 제1항에 따라 취득세를 경감하는 경우 해당 지역의 재정 여건 등을 고려하여 100분의"
+    },
+    {
+      "chain_id": "011178_80_2_1",
+      "node_note": "item_without_paragraph:2;review:multiple_bounds:2",
+      "wording_head": "2. 지방자치단체의 장은 해당 지역의 재정 여건 등을 고려하여 제1호에 따라 취득세를 감면하는 경우에는 10"
+    },
+    {
+      "chain_id": "011178_80_2_2",
+      "node_note": "item_without_paragraph:2;review:multiple_bounds:2",
+      "wording_head": "2. 지방자치단체의 장은 해당 지역의 재정 여건 등을 고려하여 제1호에 따라 취득세를 감면하는 경우에는 10"
+    }
+  ],
+  "schema": "lawpro-chains.summary.v1",
+  "skipped_files": []
+}

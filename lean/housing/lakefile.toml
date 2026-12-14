@@ -1,0 +1,9 @@
+name = "Housing"
+defaultTargets = ["Housing"]
+
+[[require]]
+name = "LawKr"
+path = "../common"
+
+[[lean_lib]]
+name = "Housing"

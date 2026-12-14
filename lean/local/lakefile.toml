@@ -1,0 +1,9 @@
+name = "LawProLocal"
+defaultTargets = ["LawProLocal"]
+
+[[require]]
+name = "LawKr"
+path = "../common"
+
+[[lean_lib]]
+name = "LawProLocal"

@@ -1,0 +1,259 @@
+{
+ "schema": "law-atlas-pro.poteto-controls.v1",
+ "domain": "housing",
+ "built": "2026-12-14",
+ "lean_anti_vacuous_controls": {
+  "node": "oldlap",
+  "pcompute_job_id": "pc_1a27018353d_32796",
+  "base_lean_build_job_id": "pc_1a2700511ec_33632",
+  "lean_housing_untouched": true,
+  "temp_files_cleaned": true,
+  "existing_lean_procs": 0,
+  "antecedent_hits_exit": 0,
+  "antecedent_hits": {
+   "Housing.Brokerage.saleTable_rows": 6,
+   "Housing.Brokerage.leaseTable_rows": 6,
+   "Housing.Brokerage.sale_boundary_hits": [1, 1, 1, 1, 1, 1],
+   "Housing.Brokerage.lease_boundary_hits": [1, 1, 1, 1, 1, 1],
+   "Housing.Reconstruction.steps_rows": 6,
+   "Housing.Reconstruction.boundary_hits": [1, 1, 1, 1, 1, 1, 1],
+   "Housing.Tenancy.regions10_count": 4,
+   "Housing.Tenancy.dec10_2_cap_active_witness": {
+    "input": [55000000, 100000000],
+    "output": 50000000
+   },
+   "Housing.Tenancy.dec10_2_uncapped_witness": {
+    "input": [55000000, 200000000],
+    "output": 55000000
+   },
+   "Housing.Construction.areaRows_count": 2,
+   "Housing.Construction.area_sample_hits_100_999_1000_2000": [1, 1, 1, 1],
+   "Housing.Construction.facilityRows_count": 3,
+   "Housing.Construction.facility_sample_hits_150_300_400_500": [1, 2, 2, 3],
+   "Housing.Supply.homeless_rows": 16,
+   "Housing.Supply.dependents_rows": 7,
+   "Housing.Supply.account_rows": 17,
+   "Housing.Management.bands_count": 4,
+   "Housing.Management.facility_codes_1_to_21_single_hit": 21,
+   "Housing.Gen.g_2_sample_hits_0_299_300_500": [1, 1, 1, 1],
+   "Housing.Gen.ranges_sample_r1_and_r21": {
+    "r_1_low": 20,
+    "r_1_cap": 30,
+    "r_21_low": 5,
+    "r_21_cap": 5
+   }
+  },
+  "negative_controls_total": 10,
+  "negative_controls_refuted_by_decide": 10,
+  "syntax_or_type_errors": 0,
+  "wrapper_note": "All 10/10 `lake env lean` invocations exited 1 strictly via `Tactic \\`decide\\` proved that the proposition ... is false` (0 syntax/type/unknown-identifier errors) and `POS_HITS_EXIT=0`. The outer PowerShell wrapper exited 4 only because its regex matched `tactic 'decide' failed` (single quotes) rather than Lean 4.35's backtick wording.",
+  "negative_controls": [
+   {
+    "id": "neg_01_fee_gap_200m",
+    "module": "Housing.Brokerage.Fee",
+    "mutation": "Lower bound of bracket 3 shifted 200000000 -> 200000001 (gap at 200M)",
+    "proposition": "Cond.tiles (List.map Row.cond badSale) = true",
+    "lean_exit": 1,
+    "decide_proved_false": true,
+    "error": "Tactic `decide` proved that the proposition Cond.tiles (List.map Row.cond badSale) = true is false"
+   },
+   {
+    "id": "neg_02_fee_caps_mismatch",
+    "module": "Housing.Brokerage.Fee",
+    "mutation": "Bracket 2 cap shifted 800000 -> 800001",
+    "proposition": "capsMeet badCapSale = true",
+    "lean_exit": 1,
+    "decide_proved_false": true,
+    "error": "Tactic `decide` proved that the proposition capsMeet badCapSale = true is false"
+   },
+   {
+    "id": "neg_03_charge_bases_mismatch",
+    "module": "Housing.Reconstruction.Charge",
+    "mutation": "Step 3 fixed base shifted 5000000 -> 5000001",
+    "proposition": "basesMeet badSteps = true",
+    "lean_exit": 1,
+    "decide_proved_false": true,
+    "error": "Tactic `decide` proved that the proposition basesMeet badSteps = true is false"
+   },
+   {
+    "id": "neg_04_smalldeposit_cap_bypass",
+    "module": "Housing.Tenancy.SmallDeposit",
+    "mutation": "Claim dec10_2 returns uncapped 55M when housing value is 100M (half cap = 50M)",
+    "proposition": "dec10_2 55000000 100000000 = 55000000",
+    "lean_exit": 1,
+    "decide_proved_false": true,
+    "error": "Tactic `decide` proved that the proposition dec10_2 55000000 100000000 = 55000000 is false"
+   },
+   {
+    "id": "neg_05_smalldeposit_order_inverted",
+    "module": "Housing.Tenancy.SmallDeposit",
+    "mutation": "Reverse region amount ordering amount10.reverse",
+    "proposition": "nonIncreasing amount10.reverse = true",
+    "lean_exit": 1,
+    "decide_proved_false": true,
+    "error": "Tactic `decide` proved that the proposition nonIncreasing amount10.reverse = true is false"
+   },
+   {
+    "id": "neg_06_community_area_gap",
+    "module": "Housing.Construction.Community",
+    "mutation": "Area bracket 2 shifted 1000 -> 1001 (gap at 1000 households)",
+    "proposition": "Cond.tilesFrom 100 [[(Cmp.ge, 100), (Cmp.lt, 1000)], [(Cmp.ge, 1001)]] = true",
+    "lean_exit": 1,
+    "decide_proved_false": true,
+    "error": "Tactic `decide` proved that the proposition Cond.tilesFrom 100 [[(Cmp.ge, 100), (Cmp.lt, 1000)], [(Cmp.ge, 1001)]] = true is false"
+   },
+   {
+    "id": "neg_07_points_top_exceeds_cap",
+    "module": "Housing.Supply.Points",
+    "mutation": "Last homeless row score shifted 32 -> 33 vs cap1 = 32",
+    "proposition": "Option.map Prod.snd badHomeless.getLast? = some cap1",
+    "lean_exit": 1,
+    "decide_proved_false": true,
+    "error": "Tactic `decide` proved that the proposition Option.map Prod.snd badHomeless.getLast? = some cap1 is false"
+   },
+   {
+    "id": "neg_08_defect_over_act_cap",
+    "module": "Housing.Management.Defect",
+    "mutation": "Band 3 warranty years shifted 5 -> 11 (> actCapYears = 10)",
+    "proposition": "((List.filterMap Prod.snd badBands).all fun y => decide (y <= actCapYears)) = true",
+    "lean_exit": 1,
+    "decide_proved_false": true,
+    "error": "Tactic `decide` proved that the proposition ((List.filterMap Prod.snd badBands).all fun y => decide (y ≤ actCapYears)) = true is false"
+   },
+   {
+    "id": "neg_09_gen_bracket_gap",
+    "module": "Housing.Gen.Brackets",
+    "mutation": "g_2 upper bracket shifted 300 -> 301 (gap at 300)",
+    "proposition": "Cond.tilesFrom 0 badG2 = true",
+    "lean_exit": 1,
+    "decide_proved_false": true,
+    "error": "Tactic `decide` proved that the proposition Cond.tilesFrom 0 badG2 = true is false"
+   },
+   {
+    "id": "neg_10_gen_range_exceed",
+    "module": "Housing.Gen.Ranges",
+    "mutation": "Tight bound r_21_low (5) incremented by 1 vs r_21_cap (5)",
+    "proposition": "Housing.Gen.r_21_low + 1 <= Housing.Gen.r_21_cap",
+    "lean_exit": 1,
+    "decide_proved_false": true,
+    "error": "Tactic `decide` proved that the proposition Housing.Gen.r_21_low + 1 ≤ Housing.Gen.r_21_cap is false"
+   }
+  ]
+ },
+ "rust_property_tests": {
+  "node": "note20u",
+  "pcompute_job_id": "pc_1a27015db50_10388",
+  "crate": "tools/housing/hrefs",
+  "test_file": "tools/housing/hrefs/tests/property.rs",
+  "test_file_sha256": "54f9aaf8d03206e8bb568ab500a7171bffdc5a444d08c657a21b2b42c4370d97",
+  "cargo_fmt_check": "pass",
+  "cargo_clippy_all_targets_deny_warnings": "pass",
+  "unit_and_regression_tests_passed": 21,
+  "property_tests_passed": 5,
+  "total_tests_passed": 26,
+  "tests_failed": 0,
+  "tests_ignored": 0,
+  "generated_cases_total": 700,
+  "properties": [
+   {
+    "name": "prop_external_continuation_never_leaks_self_doc",
+    "seed": "0xC0DE_0001",
+    "generated_cases": 200,
+    "positive_control": "Unqualified missing self-doc citation emits missing_target"
+   },
+   {
+    "name": "prop_img_block_isolation",
+    "seed": "0xC0DE_0002",
+    "generated_cases": 100,
+    "positive_control": "Unenclosed missing 제999조 outside <img>...</img> emits missing_target"
+   },
+   {
+    "name": "prop_agency_exclusions_vs_abolished_oracle",
+    "seed": "0xC0DE_0003",
+    "generated_cases": 150,
+    "positive_control": "Abolished agency names (행정자치부장관/국가보훈처장/건설교통부장관) emit stale_agency while 주무부장관/국토부령/건설교통부령 제N호/부구청장 emit 0"
+   },
+   {
+    "name": "prop_orphan_delegation_title_and_parenthetical_oracle",
+    "seed": "0xC0DE_0004",
+    "generated_cases": 100,
+    "positive_control": "Unmatched standalone delegation clause emits orphan_delegation; parenthetical definitions and title-matched decree articles emit 0"
+   },
+   {
+    "name": "prop_subitem_mok_matches_oracle",
+    "seed": "0xC0DE_0005",
+    "generated_cases": 150,
+    "positive_control": "Exact 3-way oracle across existing / missing / deleted 가~하 목 subitems"
+   }
+  ]
+ },
+ "no_comments_audit": {
+  "scanned_globs": [
+   "tools/housing/hrefs/src/*.rs",
+   "tools/housing/hrefs/tests/*.rs",
+   "lean/housing/Housing.lean",
+   "lean/housing/Housing/**/*.lean"
+  ],
+  "todo_fixme_hack_workaround": 0,
+  "ignored_tests": 0,
+  "unsafe_blocks": 0,
+  "forbidden_lean_tokens": 0,
+  "verified_exceptions": [
+   {
+    "file": "tools/housing/hrefs/src/lib.rs",
+    "line": 224,
+    "attribute": "#[allow(clippy::too_many_arguments)]",
+    "reason": "Internal candidate struct constructor `fn cand(...)` mirroring the fixed JSONL output schema"
+   }
+  ],
+  "unresolved_issues": 0
+ },
+ "lauren_review_3arm_replay": {
+  "node": "note20u",
+  "pcompute_job_id": "pc_1a27015db50_10388",
+  "exact_cli": "hrefs --legalize <snapshot>/kr --bundle <snapshot>/bundle_counts.json --out-dir <out> --today 20260416 --subset",
+  "arm_a_pre_amendment_P": {
+   "locked_cases": 10,
+   "expected_lines": 12,
+   "detected_lines": 11,
+   "detected_cases": 9,
+   "missed": [
+    {
+     "case": "c10",
+     "line": 1729,
+     "kind": "missing_target",
+     "reason": "Bare intra-paragraph item citation without article number `(제1호 및 제8호의 사무...)` — documented recall limit to prevent false positives"
+    }
+   ]
+  },
+  "arm_b_amended_F": {
+   "locked_cases": 10,
+   "expected_lines": 12,
+   "cleared_lines": 12,
+   "remaining_false_hits": 0
+  },
+  "arm_c_legitimate_near_miss_N": {
+   "fixture": "near_miss_ctrl (combining valid subitem 제2조제7호의2다목, external continuation 「협동조합 기본법」 제2조제1호 및 제2조제3호, <img> formula block with 제999조, excluded terms 주무부장관/국토부령/건설교통부령 제344호/부구청장, future date 2027-12-31, parenthetical delegation definition)",
+   "rule_sha256": "530559194b9d47bd1bed3d2ac1884c371d7afd52d223faeac9748892df2c2d3f",
+   "candidates_emitted": 0,
+   "pass": true
+  }
+ },
+ "recurring_mistakes_table": [
+  {
+   "pattern": "Parser regex/substring heuristics leaking across clause, tag, or agency boundaries (v2 FP 43.3%)",
+   "root_cause": "Ad-hoc single-line scanning without external-law continuation state, multiline <img> state machine, or exact abolished-agency allow/exclude boundaries",
+   "structural_prevention": "Explicit scanner state in `hrefs` v3.2 + 5 deterministic seeded generator+oracle property tests (`tests/property.rs`, 700 cases) + Arm C near-miss zero-FP control"
+  },
+  {
+   "pattern": "Lean 4.35 tactic/elaboration blowups (`decide` on O(k^2) proofs, string `decide`, Hangul inductive constructors, PS5.1 BOM/stderr)",
+   "root_cause": "Relying on brute-force `decide` over quadratic case splits and assuming shell UTF-8/stderr defaults across Windows PS5.1 -> oldlap",
+   "structural_prevention": "O(k) `mono_of_step` lemmas + `rfl` on equal string lists + ASCII inductive constructors + UTF8-no-BOM writer + 10 non-destructive `decide` negative controls proving non-vacuity"
+  },
+  {
+   "pattern": "Cross-snapshot summary drift (summarizing post-amendment `f_quote` instead of verbatim `versions_F` line + SHA-256)",
+   "root_cause": "Extracting `f_quote` from prose notes rather than programmatically binding `versions_F` line numbers and SHA-256 hashes",
+   "structural_prevention": "Programmatic `versions_F` extraction with mandatory `p_quote != f_quote`, `f_line`, `p_file_sha256`, `f_file_sha256`, and `lsRvsDocInfoR.do` `reason_sha256` on all 12/12 rows"
+  }
+ ]
+}

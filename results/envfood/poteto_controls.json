@@ -1,0 +1,177 @@
+{
+  "schema": "law-atlas-pro.envfood.poteto-controls.v1",
+  "domain": "envfood",
+  "generated_at": "2026-12-14",
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "oldlap_job_id": "pc_1a2731501c3_26668",
+  "double_build": {
+    "build1_sec": 89.1,
+    "build2_sec": 21.42,
+    "warnings": 0,
+    "forbidden_tokens": 0,
+    "olean_count": 6,
+    "double_build_match": true,
+    "olean_bundle_sha256": "e3d9a5f04c4359671fdf3b74673d8e0f53e593ad15a1d5631f14f77dd92f79cd"
+  },
+  "axioms_audit": {
+    "theorems_checked": 95,
+    "zero_axioms_count": 46,
+    "standard_axioms_only_count": 49,
+    "nonstandard_axioms": 0,
+    "axioms_rc": 0
+  },
+  "antecedent_hit_witnesses": {
+    "hits_rc": 0,
+    "witness_count": 20,
+    "outputs": [
+      "AIR_FAC_HITS_0_2_10_20_80=[1, 1, 1, 1, 1]",
+      "AIR_FAC_SUM_WITNESS=(EnvFood.Air.Standards.AirFacilityClass.class1, EnvFood.Air.Standards.AirFacilityClass.class3)",
+      "AIR_SURCHARGE_FALLBACK_0=200000000",
+      "AIR_PM10_HYST=(EnvFood.Air.Standards.AlertLevel.advisory, EnvFood.Air.Standards.AlertLevel.none, EnvFood.Air.Standards.AlertLevel.advisory)",
+      "AIR_O3_TRANS=(EnvFood.Air.Standards.AlertLevel.warning, EnvFood.Air.Standards.AlertLevel.advisory, EnvFood.Air.Standards.AlertLevel.none)",
+      "AIR_O3_120_BOUNDARY=(EnvFood.Air.Standards.AlertLevel.advisory, false, true)",
+      "FOOD_BP1_COUNTS=(26, (33, 33))",
+      "FOOD_BP1_NONMFG_HITS_0_20_21_10000_10001=[1, 1, 1, 1, 1]",
+      "FOOD_WON_CEIL_BOUNDARY=(5, 8)",
+      "FOOD_ART100_CORP=(15000, 0)",
+      "WASTE_PERMIT_SPLIT=(some 48, some 60, none)",
+      "WASTE_SURCHARGE_FALLBACK_0=100000000",
+      "WASTE_BP53_RECORDS=(7, 5)",
+      "WASTE_BP53_YEAR_HITS_2005_2010_2015_2020_2023_2025=[1, 1, 1, 1, 1, 1]",
+      "WASTE_BP53_START_OVERRIDE=((2020, (7, 1)), ((2020, (10, 1)), (2025, (12, 31))))",
+      "WASTE_BP53_EXPIRY_NON_INT=((2027, (6, 30)), (2026, (12, 31)))",
+      "SAPA_CH2_HITS_0_4_5_500=[1, 1, 1, 1]",
+      "SAPA_PUNITIVE_ENTITY_VS_INDIV=(0, 5000)",
+      "SAPA_SEMI_ANNUAL=(false, true)",
+      "SAPA_BP4_SEQ_HALF=(12500000, 50000000)"
+    ]
+  },
+  "negative_controls": {
+    "total": 15,
+    "refuted": 15,
+    "bad": 0,
+    "all_refuted_by_decide_false": true,
+    "cases": [
+      {
+        "id": "nc01_air_fac_gap_80",
+        "module": "EnvFood.Air.Standards",
+        "mutation": "Gap at 80 tons in facilityClassConds ([<80], [>=81])",
+        "lean_exit": 1,
+        "decide_proved_false": true,
+        "error": "nc/nc01_air_fac_gap_80.lean:3:131: error: Tactic `decide` proved that the proposition   Cond.tiles       [[(Cmp.lt, 2)], [(Cmp.ge, 2), (Cmp.lt, 10)], [(Cmp.ge, 10), (Cmp.lt, 20)], [(Cmp.ge, 20), (Cmp.lt, 80)],         [(Cmp.ge, 81)]] =     true is false"
+      },
+      {
+        "id": "nc02_air_pm10_1h_false_issue",
+        "module": "EnvFood.Air.Standards",
+        "mutation": "PM10 1-hour duration must not trigger advisory",
+        "lean_exit": 1,
+        "decide_proved_false": true,
+        "error": "nc/nc02_air_pm10_1h_false_issue.lean:3:54: error: Tactic `decide` proved that the proposition   pm10AlertLevel 200 1 true = AlertLevel.advisory is false"
+      },
+      {
+        "id": "nc03_air_zero_rev_not_zero_cap",
+        "module": "EnvFood.Air.Standards",
+        "mutation": "Regression: zero revenue must fall back to 200M KRW, not 0",
+        "lean_exit": 1,
+        "decide_proved_false": true,
+        "error": "nc/nc03_air_zero_rev_not_zero_cap.lean:3:47: error: Tactic `decide` proved that the proposition   airSurchargeCapWon false 0 = 0 is false"
+      },
+      {
+        "id": "nc04_food_bp1_nonmfg_gap_20",
+        "module": "EnvFood.Food.Standards",
+        "mutation": "Gap at 21M in bp1NonMfg boundary ([<=20], [>21])",
+        "lean_exit": 1,
+        "decide_proved_false": true,
+        "error": "nc/nc04_food_bp1_nonmfg_gap_20.lean:3:85: error: Tactic `decide` proved that the proposition   Cond.tiles [[(Cmp.le, 20)], [(Cmp.gt, 21), (Cmp.le, 30)], [(Cmp.gt, 30)]] = true is false"
+      },
+      {
+        "id": "nc05_food_won_20m_plus_1_tier1",
+        "module": "EnvFood.Food.Standards",
+        "mutation": "Regression: 20,000,001 won must not land in Tier 1 (5 manwon/day)",
+        "lean_exit": 1,
+        "decide_proved_false": true,
+        "error": "nc/nc05_food_won_20m_plus_1_tier1.lean:3:76: error: Tactic `decide` proved that the proposition   lookupBp1DailyManwon FoodBusinessKind.nonMfg (FoodSalesBasis.prevYearAnnual 20000001) = 5 is false"
+      },
+      {
+        "id": "nc06_food_art82_art6_excluded",
+        "module": "EnvFood.Food.Standards",
+        "mutation": "Art. 6 violation must be excluded from surcharge substitution",
+        "lean_exit": 1,
+        "decide_proved_false": true,
+        "error": "nc/nc06_food_art82_art6_excluded.lean:3:72: error: Tactic `decide` proved that the proposition   foodSurchargeAllowedCapWon true true false = 1000000000 is false"
+      },
+      {
+        "id": "nc07_waste_bp53_year_overlap",
+        "module": "EnvFood.Waste.Standards",
+        "mutation": "Overlap at 2008 in suitabilityPermitYearConds ([<=2008], [>=2008])",
+        "lean_exit": 1,
+        "decide_proved_false": true,
+        "error": "nc/nc07_waste_bp53_year_overlap.lean:3:93: error: Tactic `decide` proved that the proposition   Cond.tiles [[(Cmp.le, 2008)], [(Cmp.ge, 2008), (Cmp.le, 2013)], [(Cmp.ge, 2014)]] = true is false"
+      },
+      {
+        "id": "nc08_waste_sanction_blocks_7y",
+        "module": "EnvFood.Waste.Standards",
+        "mutation": "Admin sanction must block 5->7 year extension",
+        "lean_exit": 1,
+        "decide_proved_false": true,
+        "error": "nc/nc08_waste_sanction_blocks_7y.lean:3:89: error: Tactic `decide` proved that the proposition   suitabilityEffectiveYears WasteBusinessType.finalDisposal [WasteSanctionKind.adminSanctionOrSurcharge] = 7 is false"
+      },
+      {
+        "id": "nc09_waste_zero_rev_not_zero_cap",
+        "module": "EnvFood.Waste.Standards",
+        "mutation": "Regression: zero revenue must fall back to 100M KRW, not 0",
+        "lean_exit": 1,
+        "decide_proved_false": true,
+        "error": "nc/nc09_waste_zero_rev_not_zero_cap.lean:3:49: error: Tactic `decide` proved that the proposition   wasteSurchargeCapWon false 0 = 0 is false"
+      },
+      {
+        "id": "nc10_sapa_ch2_gap_5",
+        "module": "EnvFood.Sapa.Rules",
+        "mutation": "Gap at 5 workers in ch2WorkerConds ([<5], [>=6])",
+        "lean_exit": 1,
+        "decide_proved_false": true,
+        "error": "nc/nc10_sapa_ch2_gap_5.lean:3:59: error: Tactic `decide` proved that the proposition   Cond.tiles [[(Cmp.lt, 5)], [(Cmp.ge, 6)]] = true is false"
+      },
+      {
+        "id": "nc11_sapa_semi_annual_2_0_fails",
+        "module": "EnvFood.Sapa.Rules",
+        "mutation": "Regression: 2 checks in H1 + 0 in H2 must not satisfy semi-annual check",
+        "lean_exit": 1,
+        "decide_proved_false": true,
+        "error": "nc/nc11_sapa_semi_annual_2_0_fails.lean:3:52: error: Tactic `decide` proved that the proposition   satisfiesSemiAnnualCheck 2 0 = true is false"
+      },
+      {
+        "id": "nc12_sapa_indiv_not_entity_exempt",
+        "module": "EnvFood.Sapa.Rules",
+        "mutation": "Regression: Art. 15 entity due-diligence proviso must not exempt individual owner",
+        "lean_exit": 1,
+        "decide_proved_false": true,
+        "error": "nc/nc12_sapa_indiv_not_entity_exempt.lean:3:65: error: Tactic `decide` proved that the proposition   maxPunitiveDamages 1000 true true false true = 0 is false"
+      },
+      {
+        "id": "nc13_waste_bp53_expiry_not_next_start",
+        "module": "EnvFood.Waste.Standards",
+        "mutation": "Regression (W3-F3): 2020-07-01 + 7y expiry is 2027-06-30, not next start date 2027-07-01",
+        "lean_exit": 1,
+        "decide_proved_false": true,
+        "error": "nc/nc13_waste_bp53_expiry_not_next_start.lean:3:89: error: Tactic `decide` proved that the proposition   suitabilityExpiryDate (2020, 7, 1) 7 false (2025, 12, 31) = (2027, 7, 1) is false"
+      },
+      {
+        "id": "nc14_waste_permit_collect_final_impossible",
+        "module": "EnvFood.Waste.Standards",
+        "mutation": "Regression (W4-N4): collectionTransport + finalOrComprehensiveDisposal (30m) must be rejected (none)",
+        "lean_exit": 1,
+        "decide_proved_false": true,
+        "error": "nc/nc14_waste_permit_collect_final_impossible.lean:3:98: error: Tactic `decide` proved that the proposition   permitTotalMaxMonths WasteFacilityNeed.collectionTransport WasteExtensionTrack.finalOrComprehensiveDisposal = some 30 is false"
+      },
+      {
+        "id": "nc15_waste_permit_incin_collect_impossible",
+        "module": "EnvFood.Waste.Standards",
+        "mutation": "Regression (W4-N4): requiresIncineratorOrLandfill + collectionTransport (42m) must be rejected (none)",
+        "lean_exit": 1,
+        "decide_proved_false": true,
+        "error": "nc/nc15_waste_permit_incin_collect_impossible.lean:3:99: error: Tactic `decide` proved that the proposition   permitTotalMaxMonths WasteFacilityNeed.requiresIncineratorOrLandfill WasteExtensionTrack.collectionTransport = some 42 is false"
+      }
+    ]
+  }
+}

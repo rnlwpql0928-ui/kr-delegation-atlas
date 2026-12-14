@@ -1,0 +1,269 @@
+{
+  "domain": "envfood",
+  "generated_at": "2026-12-14",
+  "source_system": "law.go.kr official lsStmd / 법령체계도 API",
+  "families": [
+    {
+      "family": "air",
+      "title": "대기환경보전법",
+      "law_id": "001773",
+      "mst": "286741",
+      "ef_yd": "20261210",
+      "rule_form": "기후에너지환경부령",
+      "official_url": "https://www.law.go.kr/LSW/lsInfoP.do?lsId=001773",
+      "source_file": "upstream/hierarchy/286741.json",
+      "source_sha256": "236149407aff491be945724c28514cf58a11d76257b17df97eae1ccd37408b9d",
+      "ordin_unique_count": 309,
+      "admin_rule_step_sum": 96,
+      "statute_node_count": 3,
+      "ordinance_character_note": "대기환경보전법 연계 자치법규 309건 중 상위 제목이 수도급수 조례(117건)·상수도 급수 조례(36건)·경유자동차 저공해 촉진 및 지원 조례(56건+) 등 지원·급수·기금 성격이 혼재하며, 시행령 연계 조례(17건)는 대기오염 예보·경보·미세먼지 저감 조례 중심임(docs/03_분야확장.md §3).",
+      "tree": {
+        "title": "대기환경보전법",
+        "kind": "법률",
+        "law_id": "001773",
+        "mst": "286741",
+        "ef_yd": "20261210",
+        "admin_rule_count": 28,
+        "ordin_step_count": 292,
+        "ordin_top_titles": [
+          "수도급수 조례 117건",
+          "상수도 급수 조례 36건",
+          "경유자동차 저공해 촉진 및 지원에 관한 조례 33건",
+          "경유자동차 및 건설기계 저공해 촉진과 지원에 관한 조례 16건",
+          "자동차 공회전 제한에 관한 조례 10건",
+          "환경기본 조례 10건"
+        ],
+        "children": [
+          {
+            "title": "대기환경보전법 시행령",
+            "kind": "대통령령",
+            "law_id": "003302",
+            "mst": "291815",
+            "ef_yd": "20261210",
+            "admin_rule_count": 14,
+            "ordin_step_count": 17,
+            "ordin_top_titles": [
+              "대기오염 예보 및 경보에 관한 조례 9건",
+              "대기오염 경보에 관한 조례 2건",
+              "미세먼지 저감 및 관리에 관한 조례 2건",
+              "미세먼지 저감 및 관리 조례 1건",
+              "오존 예보 및 경보에 관한 조례 1건",
+              "대기오염예보 및 경보 조례 1건"
+            ],
+            "children": [
+              {
+                "title": "대기환경보전법 시행규칙",
+                "kind": "기후에너지환경부령",
+                "law_id": "007038",
+                "mst": "292735",
+                "ef_yd": "20261210",
+                "admin_rule_count": 54,
+                "ordin_step_count": 0,
+                "ordin_top_titles": [],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "family": "food",
+      "title": "식품위생법",
+      "law_id": "001805",
+      "mst": "285339",
+      "ef_yd": "20261008",
+      "rule_form": "총리령",
+      "official_url": "https://www.law.go.kr/LSW/lsInfoP.do?lsId=001805",
+      "source_file": "upstream/hierarchy/285339.json",
+      "source_sha256": "11914d3a3e690564630ec81beccd32f456ffab14d5e79cf8ebf39f7aa343332e",
+      "ordin_unique_count": 497,
+      "admin_rule_step_sum": 40,
+      "statute_node_count": 4,
+      "ordinance_character_note": "식품위생법 연계 자치법규 497건에는 식품진흥기금 설치·운용 조례, 식품접객업 옥외영업·시설기준 특례, 음식문화개선·식중독 예방 지원 조례가 다수 포함됨(docs/03_분야확장.md §3).",
+      "tree": {
+        "title": "식품위생법",
+        "kind": "법률",
+        "law_id": "001805",
+        "mst": "285339",
+        "ef_yd": "20261008",
+        "admin_rule_count": 11,
+        "ordin_step_count": 59,
+        "ordin_top_titles": [
+          "식품접객업 옥외영업에 관한 조례 53건",
+          "식품접객업 옥외영업 및 옥외조리에 관한 조례 2건",
+          "식품접객업 옥외영업 조리행위 허용에 관한 조례 1건",
+          "식품접객업 옥외영업 운영에 관한 조례 1건",
+          "식품접객업 옥외영업허가에 관한 조례 1건",
+          "식품접객업의 옥외영업에 관한 조례 1건"
+        ],
+        "children": [
+          {
+            "title": "식품위생법 시행령",
+            "kind": "대통령령",
+            "law_id": "004097",
+            "mst": "288767",
+            "ef_yd": "20260818",
+            "admin_rule_count": 12,
+            "ordin_step_count": 267,
+            "ordin_top_titles": [
+              "식품진흥기금 설치 및 운용 조례 114건",
+              "식품접객업 옥외영업에 관한 조례 52건",
+              "식품진흥기금 운용 조례 41건",
+              "식품진흥기금 조례 25건",
+              "식품진흥기금 관리ㆍ운용 조례 7건",
+              "식품진흥기금 운용ㆍ관리 조례 4건"
+            ],
+            "children": [
+              {
+                "title": "식품위생법 시행규칙",
+                "kind": "총리령",
+                "law_id": "007634",
+                "mst": "289161",
+                "ef_yd": "20260901",
+                "admin_rule_count": 17,
+                "ordin_step_count": 0,
+                "ordin_top_titles": [],
+                "children": []
+              }
+            ]
+          },
+          {
+            "title": "식품위생 분야 종사자의 건강진단 규칙",
+            "kind": "총리령",
+            "law_id": "011797",
+            "mst": "290621",
+            "ef_yd": "20260929",
+            "admin_rule_count": 0,
+            "ordin_step_count": 227,
+            "ordin_top_titles": [
+              "보건소 수가 조례 101건",
+              "보건소 진료비 및 수수료 징수 조례 18건",
+              "보건소 진료비 및 수수료 조례 12건",
+              "보건소 등 수가 조례 6건",
+              "보건소 진료비 및 수수료에 관한 조례 5건",
+              "보건소ㆍ보건지소 및 보건진료소 운영에 관한 조례 5건"
+            ],
+            "children": []
+          }
+        ]
+      }
+    },
+    {
+      "family": "waste",
+      "title": "폐기물관리법",
+      "law_id": "001771",
+      "mst": "279797",
+      "ef_yd": "20261112",
+      "rule_form": "기후에너지환경부령",
+      "official_url": "https://www.law.go.kr/LSW/lsInfoP.do?lsId=001771",
+      "source_file": "upstream/hierarchy/279797.json",
+      "source_sha256": "192190bbb74f1fab4bfb7b3efe240183b18ebd16a491ae6b8023b4463c113e64",
+      "ordin_unique_count": 803,
+      "admin_rule_step_sum": 73,
+      "statute_node_count": 3,
+      "ordinance_character_note": "폐기물관리법 연계 자치법규 803건에는 생활폐기물 수집·운반 대행업체 평가, 종량제봉투 수수료·감면, 폐기물처리시설 주변영향지역 지원·기금 조례가 다수 포함됨(docs/03_분야확장.md §3).",
+      "tree": {
+        "title": "폐기물관리법",
+        "kind": "법률",
+        "law_id": "001771",
+        "mst": "279797",
+        "ef_yd": "20261112",
+        "admin_rule_count": 12,
+        "ordin_step_count": 803,
+        "ordin_top_titles": [
+          "생활폐기물 수집ㆍ운반 대행업체 평가 조례 130건",
+          "음식물류 폐기물의 발생억제, 수집ㆍ운반 및 재활용에 관한 조례 104건",
+          "폐기물 관리에 관한 조례 104건",
+          "폐기물 관리 조례 94건",
+          "음식물류 폐기물 발생억제, 수집ㆍ운반 및 재활용에 관한 조례 48건",
+          "음식물류 폐기물 감량기기 설치 및 지원 조례 19건"
+        ],
+        "children": [
+          {
+            "title": "폐기물관리법 시행령",
+            "kind": "대통령령",
+            "law_id": "005353",
+            "mst": "291813",
+            "ef_yd": "20261112",
+            "admin_rule_count": 10,
+            "ordin_step_count": 211,
+            "ordin_top_titles": [
+              "음식물류 폐기물의 발생억제, 수집ㆍ운반 및 재활용에 관한 조례 95건",
+              "음식물류 폐기물 발생억제, 수집ㆍ운반 및 재활용에 관한 조례 41건",
+              "음식물류 폐기물의 수집ㆍ운반 및 재활용 촉진을 위한 조례 6건",
+              "음식물류 폐기물 발생억제, 수집ㆍ운반 및 재활용 촉진을 위한 조례 6건",
+              "음식물류 폐기물 관리 조례 5건",
+              "음식물류 폐기물의 발생억제 수집ㆍ운반 및 재활용에 관한 조례 5건"
+            ],
+            "children": [
+              {
+                "title": "폐기물관리법 시행규칙",
+                "kind": "기후에너지환경부령",
+                "law_id": "008567",
+                "mst": "291947",
+                "ef_yd": "20261210",
+                "admin_rule_count": 51,
+                "ordin_step_count": 207,
+                "ordin_top_titles": [
+                  "폐기물 관리에 관한 조례 93건",
+                  "폐기물 관리 조례 84건",
+                  "폐기물 관리 및 수수료 등에 관한 조례 16건",
+                  "생활폐기물 관리 조례 4건",
+                  "생활폐기물 관리에 관한 조례 2건",
+                  "폐기물관리 등에 관한 조례 2건"
+                ],
+                "children": []
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "family": "sapa",
+      "title": "중대재해 처벌 등에 관한 법률",
+      "law_id": "013993",
+      "mst": "228817",
+      "ef_yd": "20220127",
+      "rule_form": "",
+      "official_url": "https://www.law.go.kr/LSW/lsInfoP.do?lsId=013993",
+      "source_file": "upstream/hierarchy/228817.json",
+      "source_sha256": "02f5ebc2a670c5248a8866cfb3eff93d1e8092e59496b9dbda8c76ad8504b416",
+      "ordin_unique_count": 0,
+      "admin_rule_step_sum": 7,
+      "statute_node_count": 2,
+      "ordinance_character_note": "중대재해 처벌 등에 관한 법률은 국가 법령·시행령 체계 중심으로 운영되며 공식 법령체계도 기준 연계 자치법규 0건임(시행규칙 부재, 법률 1건 + 시행령 1건 구조).",
+      "tree": {
+        "title": "중대재해 처벌 등에 관한 법률",
+        "kind": "법률",
+        "law_id": "013993",
+        "mst": "228817",
+        "ef_yd": "20220127",
+        "admin_rule_count": 1,
+        "ordin_step_count": 0,
+        "ordin_top_titles": [],
+        "children": [
+          {
+            "title": "중대재해 처벌 등에 관한 법률 시행령",
+            "kind": "대통령령",
+            "law_id": "014159",
+            "mst": "277417",
+            "ef_yd": "20251001",
+            "admin_rule_count": 6,
+            "ordin_step_count": 0,
+            "ordin_top_titles": [],
+            "children": []
+          }
+        ]
+      }
+    }
+  ],
+  "totals": {
+    "families": 4,
+    "core_statutes": 11,
+    "statute_nodes_in_trees": 12,
+    "unique_ordinances_sum_across_families": 1609,
+    "admin_rule_step_sum_across_families": 216
+  }
+}

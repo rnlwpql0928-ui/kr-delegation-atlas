@@ -1,0 +1,258 @@
+{
+  "schema": "law-atlas-pro.poteto-controls.v1",
+  "domain": "osh",
+  "built": "2026-12-14",
+  "lean_anti_vacuous_controls": {
+    "node": "oldlap",
+    "pcompute_job_id": "pc_1a2717038dd_34700",
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib": false,
+    "temp_files_cleaned": true,
+    "existing_lean_procs": 0,
+    "build1_sec": 21.35,
+    "build2_sec": 23.21,
+    "warnings": 0,
+    "olean_count": 7,
+    "double_build_match": true,
+    "olean_bundle_sha256": "2fae378edbd516955c6e9d7c198a78fc60ba52795578159d07e614a6e314e6df",
+    "theorems_checked": 89,
+    "theorems_standard_axioms": 64,
+    "theorems_zero_axioms": 25,
+    "nonstandard_axioms": 0,
+    "antecedent_hits_exit": 0,
+    "antecedent_hits_count": 19,
+    "antecedent_hits": {
+      "BP2_LOW_COUNT": "11",
+      "BP2_TIER300_HITS_0_299_300_500": "[1, 1, 1, 1]",
+      "BP2_TIER100_HITS_0_99_100_250": "[1, 1, 1, 1]",
+      "BP4_HIRING_HITS_1_7_8_30_31": "[1, 1, 1, 1, 1]",
+      "BP4_TASKCHANGE_HITS_1_7_8": "[1, 1, 1]",
+      "BP4_1H_HALF_MINS_NOTE3": "30",
+      "BP4_1H_HALF_MINS_27_5": "30",
+      "SYS_MGR_HITS_0_19_20_49_50": "[1, 1, 1, 1, 1]",
+      "SYS_MGR_ACTIVE_WITNESS": "true",
+      "SYS_MGR_PROVISO_WITNESS": "false",
+      "SYS_SUP_ACTIVE_WITNESS": "true",
+      "SYS_JOINT_ACTIVE_WITNESS": "true",
+      "ORG_BP9_EXCLUSION_WITNESS": "(true, false)",
+      "ORG_HEALTH_CONST_COMBINED": "(1, 2)",
+      "ORG_BP5_PHOTO_HITS_50_99_100_5000": "[1, 1, 1, 1]",
+      "PEN_SCALE_WORKER_HITS_5_10_50_100": "[1, 1, 1, 1]",
+      "PEN_REDUCE_WITNESS_5M_70_DISC30": "2500000",
+      "PEN_REDUCE_WITNESS_120M_FLOOR": "1000000",
+      "PEN_REDUCE_WITNESS_ARREARS": "5000000"
+    },
+    "negative_controls_total": 10,
+    "negative_controls_refuted_by_decide": 10,
+    "syntax_or_type_errors": 0,
+    "negative_controls": [
+      {
+        "id": "nc01_bp2_gap_300",
+        "module": "Osh.Rule.Byeolpyo2",
+        "mutation": "Gap at 300 in tier300Conds ([<300], [>=301])",
+        "lean_exit": 1,
+        "decide_proved_false": true,
+        "error": "Tactic `decide` proved that the proposition Cond.tiles [[(Cmp.lt, 300)], [(Cmp.ge, 301)]] = true is false"
+      },
+      {
+        "id": "nc02_bp2_overlap_100",
+        "module": "Osh.Rule.Byeolpyo2",
+        "mutation": "Overlap at 100 in tier100Conds ([<=100], [>=100])",
+        "lean_exit": 1,
+        "decide_proved_false": true,
+        "error": "Tactic `decide` proved that the proposition Cond.tiles [[(Cmp.le, 100)], [(Cmp.ge, 100)]] = true is false"
+      },
+      {
+        "id": "nc03_bp4_hiring_gap_8d",
+        "module": "Osh.Rule.Byeolpyo4",
+        "mutation": "Gap at day 8 in hiringContractDayTable",
+        "lean_exit": 1,
+        "decide_proved_false": true,
+        "error": "Tactic `decide` proved that the proposition Cond.tilesFrom 1 [[(Cmp.ge, 1), (Cmp.le, 7)], [(Cmp.gt, 8), (Cmp.le, 30)], [(Cmp.gt, 30)]] = true is false"
+      },
+      {
+        "id": "nc04_bp4_special_split_15",
+        "module": "Osh.Rule.Byeolpyo4",
+        "mutation": "Wrong special-education split 4 + 11 = 16",
+        "lean_exit": 1,
+        "decide_proved_false": true,
+        "error": "Tactic `decide` proved that the proposition specialSplitInitialHours + 11 = workerSpecialHours SpecialEduKind.regularFull is false"
+      },
+      {
+        "id": "nc05_bp4_edu02_zero_trunc",
+        "module": "Osh.Rule.Byeolpyo4",
+        "mutation": "Regression check: 1h note3 half-min must not truncate to 0",
+        "lean_exit": 1,
+        "decide_proved_false": true,
+        "error": "Tactic `decide` proved that the proposition effectiveNote3MinMinutes WorkerCourse.hiring 1 true false 10 = 0 is false"
+      },
+      {
+        "id": "nc06_sys_mgr_gap_20",
+        "module": "Osh.Org.System",
+        "mutation": "Gap at 20 workers in managerBandConds",
+        "lean_exit": 1,
+        "decide_proved_false": true,
+        "error": "Tactic `decide` proved that the proposition Cond.tiles [[(Cmp.lt, 20)], [(Cmp.ge, 21), (Cmp.lt, 50)], [(Cmp.ge, 50)]] = true is false"
+      },
+      {
+        "id": "nc07_sys_org01_diff_employer",
+        "module": "Osh.Org.System",
+        "mutation": "Regression check: joint officer with different employers must be false",
+        "lean_exit": 1,
+        "decide_proved_false": true,
+        "error": "Tactic `decide` proved that the proposition jointSafetyOfficerAllowed true false 2 SafetyDedicatedSector.nonConstruction 100 true 0 = true is false"
+      },
+      {
+        "id": "nc08_org_tab02_photo_gap",
+        "module": "Osh.Decree.OrgTables",
+        "mutation": "Gap at 100 workers in Decree BP5 item 35 photo-processing exception",
+        "lean_exit": 1,
+        "decide_proved_false": true,
+        "error": "Tactic `decide` proved that the proposition Cond.tiles [[(Cmp.lt, 100)], [(Cmp.ge, 101), (Cmp.lt, 5000)], [(Cmp.ge, 5000)]] = true is false"
+      },
+      {
+        "id": "nc09_pen_ceilings_unsorted",
+        "module": "Osh.Penalty.Structure",
+        "mutation": "Unsorted fine ceiling list [5000,3000,1500,1000,300,500]",
+        "lean_exit": 1,
+        "decide_proved_false": true,
+        "error": "Tactic `decide` proved that the proposition strictlyDecreasing [5000, 3000, 1500, 1000, 300, 500] = true is false"
+      },
+      {
+        "id": "nc10_pen_pen01_no_reason",
+        "module": "Osh.Penalty.Structure",
+        "mutation": "Regression check: discretionary fine reduction without reason must stay at base",
+        "lean_exit": 1,
+        "decide_proved_false": true,
+        "error": "Tactic `decide` proved that the proposition applyFineReductionWon 5000000 ScaleBand.rate100 false 50 false = 2500000 is false"
+      }
+    ]
+  },
+  "rust_property_tests": {
+    "node": "note20u",
+    "pcompute_job_id": "pc_1a27204ae60_36036",
+    "crate": "tools/osh",
+    "test_file": "tools/osh/tests/property.rs",
+    "test_file_sha256": "8be126a201f8505ae301d30575a26b4c2c32cd32dbe1619cf2271b7cf6a6ac9a",
+    "cargo_fmt_check": "pass",
+    "cargo_clippy_all_targets_deny_warnings": "pass",
+    "unit_and_regression_tests_passed": 9,
+    "property_tests_passed": 8,
+    "total_tests_passed": 17,
+    "tests_failed": 0,
+    "tests_ignored": 0,
+    "generated_cases_total": 1600,
+    "properties": [
+      {
+        "name": "prop_1_external_continuation_and_old_law_isolation",
+        "seed": "0x0540_0001",
+        "generated_cases": 200,
+        "positive_control": "Unqualified SelfDoc article citation resolves to SelfDoc while external continuation and old-law phrases never leak SelfDoc"
+      },
+      {
+        "name": "prop_2_inline_and_unclosed_img_never_swallows_prose",
+        "seed": "0x0540_0002",
+        "generated_cases": 200,
+        "positive_control": "Both closed and unclosed <img tags preserve subsequent articles and catch missing_target; clean doc emits 0"
+      },
+      {
+        "name": "prop_3_circled_numerals_1_to_50_roundtrip_and_indexing",
+        "seed": "0x0540_0003",
+        "generated_cases": 200,
+        "positive_control": "Circled numerals ①..㊿ index paragraphs 1..50 without false missing_target while catching max_p+1"
+      },
+      {
+        "name": "prop_4_spec_ids_boundary_and_sha256_validator",
+        "seed": "0x0540_0004",
+        "generated_cases": 200,
+        "positive_control": "Canonical node_ids pass validation while depth-5 anchors and invalid SHA-256 strings fail closed"
+      },
+      {
+        "name": "prop_5_buchik_isolation_never_shadows_main_body",
+        "seed": "0x0540_0005",
+        "generated_cases": 200,
+        "positive_control": "Addenda (부칙) articles never shadow main-body citations to missing articles"
+      },
+      {
+        "name": "prop_6_detector_precision_stale_date_deleted_and_agency",
+        "seed": "0x0540_0006",
+        "generated_cases": 200,
+        "positive_control": "Injected deleted_target, stale_date, and stale_agency all trigger while clean statutes emit 0"
+      },
+      {
+        "name": "prop_7_editorial_move_tags_and_multiline_deleted_articles",
+        "seed": "0x0540_0007",
+        "generated_cases": 200,
+        "positive_control": "2-line moved/deleted headers and [제N조에서 이동] tags emit 0 FP on ranges while catching direct citation to moved article"
+      },
+      {
+        "name": "prop_8_long_external_list_amendment_law_and_malformed_refs",
+        "seed": "0x0540_0008",
+        "generated_cases": 200,
+        "positive_control": "Long external lists with stray 까지 and 일부개정법률 keep external context, malformed_refs catches stray 까지 and 에N호, clean ref emits 0"
+      }
+    ]
+  },
+  "no_comments_audit": {
+    "scanned_globs": [
+      "tools/osh/src/*.rs",
+      "tools/osh/tests/*.rs",
+      "lean/osh/Osh.lean",
+      "lean/osh/Osh/**/*.lean"
+    ],
+    "todo_fixme_hack_workaround": 0,
+    "ignored_tests": 0,
+    "unsafe_blocks": 0,
+    "rust_comments": 0,
+    "rust_unwrap_or_expect_in_src": 0,
+    "forbidden_lean_tokens": 0,
+    "verified_exceptions": [
+      {
+        "file": "tools/osh/src/html.rs",
+        "line": 479,
+        "attribute": "#[allow(clippy::too_many_arguments)]",
+        "reason": "Internal HTML document parser entry point `parse_html_doc` accepting explicit statute metadata fields without introducing wrapper boilerplate"
+      }
+    ],
+    "unresolved_issues": 0
+  },
+  "lauren_review_3arm_replay": {
+    "node": "note20u",
+    "pcompute_job_id": "pc_1a2714b2c30_41912",
+    "exact_cli": "oshscan scan --manifest <snapshot>/manifest.json --gov <snapshot>/gov.html --today 20261214 --subset --out-dir <out>",
+    "arm_a_pre_amendment_P": {
+      "locked_cases": 8,
+      "detected_cases": 8,
+      "text_change_guard_verified": 8,
+      "missed": []
+    },
+    "arm_b_amended_F": {
+      "locked_cases": 8,
+      "cleared_cases": 8,
+      "remaining_false_hits": 0
+    },
+    "arm_c_legitimate_near_miss_N": {
+      "fixture": "arm_c_nearmiss.html (combining valid circled paragraphs up to 25, external law continuation, inline unclosed <img tag, editorial [제N조에서 이동] tag, current agency names 기후에너지환경부장관/국가데이터처장/산업통상부장관, future date 2027-12-31, valid range 제2조부터 제5조까지)",
+      "fixture_sha256": "c29beae2b88167a72f6fd70cc6529fdea1d810fc9ec6816bcd3729ca9cc3a2ac",
+      "candidates_emitted": 0,
+      "pass": true
+    }
+  },
+  "recurring_mistakes_table": [
+    {
+      "pattern": "Parser regex/context leaks across external lists, editorial move tags, and 2-line bare deleted headers (initial OSH scan emitted 33 FPs)",
+      "root_cause": "Treating `일부개정법률` as SelfDoc, breaking Abbrev context on stray `까지`, leaving `[제N조에서 이동]` tags in scanned lines, and missing 2-line bare deleted article headers",
+      "structural_prevention": "Fixed all 4 classes in `oshscan` v2 (`tools/osh/src/{html,detect,scan,lib}.rs`), added `prop_7`/`prop_8` seeded tests (1,600 total property cases), Arm C near-miss 0-FP control, and dual-family 30-sample verification (0/30 FP = 0.00%)"
+    },
+    {
+      "pattern": "Silent integer truncation and omitted statutory preconditions in hand-formalized Lean tables (COS+AIS Pass 1/2 catches)",
+      "root_cause": "Using whole-hour `Nat` division (`1 / 2 = 0` for 1-hour education), omitting Decree BP5 item 35 photo-processing 100-worker exception, omitting `sameEmployer`/`workplaceCount>=2`/`isBp3Covered`/`hasDiscretionaryReason` preconditions, and counting prior violations instead of taking `highestPriorTier` within 5y",
+      "structural_prevention": "Dual-family raw-text audit (COS Pass 1 & Pass 2 + AIS-Web Pass 1), exact minute/won units, closed `ScaleBand`/`ContractDuration` enums, `highestPriorTier` via `foldl max 0`, and 10 Lean 4.35 `decide` negative controls including direct regression checks (`nc05`, `nc07`, `nc08`, `nc10`)"
+    },
+    {
+      "pattern": "Truncated regression quotes hiding the actual changed token (`p_quote == f_quote` on long sentences)",
+      "root_cause": "Slicing `p_quote`/`f_quote` to 240 chars before verifying the diff substring visibility",
+      "structural_prevention": "Store full verbatim statutory lines in `results/osh/regression.jsonl` and enforce `p_quote != f_quote`, `old_tok in p_quote`, `new_tok in f_quote`, and `old_tok not in f_quote.replace(new_tok, '')` on all 8/8 cases"
+    }
+  ]
+}

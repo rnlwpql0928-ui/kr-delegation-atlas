@@ -1,0 +1,1098 @@
+{
+ "schema": "law-atlas-pro.bundle.v1",
+ "domain": "fire",
+ "built": "2026-12-11",
+ "note": "조문 수·별표 수·5년 개정 횟수가 null인 법령은 기초 오케 수집 결과를 기다리는 중이다(counts_status). 숫자가 있는 칸은 sources의 응답 파일에서 셌다.",
+ "laws": [
+  {
+   "law_name": "소방시설 설치 및 관리에 관한 법률",
+   "abbr": "소방시설법",
+   "kind": "법률",
+   "law_id": "009503",
+   "mst": "236977",
+   "ef_yd": "20241201",
+   "promulgated": "20211130",
+   "last_change_kind": "전부개정",
+   "parent_mst": null,
+   "articles": 61,
+   "byeolpyo": 0,
+   "revisions_5y": 3,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "src/lawmcp/fire_act_artlist.json",
+     "sha256": "6c9408cfe5ad455bfe6f0ee69fd4c5baeba9dc413f48c3405b74992e155e6e1d",
+     "what": "get_article_list 조문수"
+    },
+    {
+     "file": "src/lawmcp/fire_act_cmp_5y.json",
+     "sha256": "4d84f17bd8c6f32ccfe6711f1cee0a8ce8c99630c7ff495b5af39776d95d7e6e",
+     "what": "compare_law_versions 2021-12-11~2026-12-11 사이에_시행된_개정(공포번호 서로 다른 것 셈)"
+    }
+   ],
+   "revisions_5y_rows": [
+    {
+     "ef_yd": "20221201",
+     "no": "18522",
+     "kind": "전부개정",
+     "mst": "236977"
+    },
+    {
+     "ef_yd": "20221201",
+     "no": "18661",
+     "kind": "타법개정",
+     "mst": "238323"
+    },
+    {
+     "ef_yd": "20230704",
+     "no": "19160",
+     "kind": "일부개정",
+     "mst": "247269"
+    },
+    {
+     "ef_yd": "20241201",
+     "no": "18522",
+     "kind": "전부개정",
+     "mst": "236977"
+    }
+   ],
+   "counts_status": "요청 중(upstream/requests/oke-lawpro-bldfire.jsonl, 기초 오케 수집기)",
+   "count_check": "본문 HTML 조문 머리표 61개(법제처 get_article_list 값 61), 별표서식 칸의 별표 0개"
+  },
+  {
+   "law_name": "소방시설 설치 및 관리에 관한 법률 시행령",
+   "abbr": "소방시설법 시행령",
+   "kind": "대통령령",
+   "law_id": "009694",
+   "mst": "290451",
+   "ef_yd": "20261002",
+   "promulgated": "20260929",
+   "last_change_kind": "타법개정",
+   "parent_mst": "236977",
+   "articles": 52,
+   "byeolpyo": 10,
+   "revisions_5y": 12,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "src/lawmcp/fire_decree_artlist.json",
+     "sha256": "e0a4befdc76c1306173c1882a31db1b96ac65528536229ad0cfbaf6563cb9b82",
+     "what": "get_article_list 조문수"
+    },
+    {
+     "file": "(MCP get_attached_form 목록, 00:17 대화 안)",
+     "what": "별표 10개"
+    },
+    {
+     "file": "src/lawmcp/fire_decree_cmp_5y.json",
+     "sha256": "78bb6d73d608474194216835c83a44858ae6efd17399209bf6993766a6a9e741",
+     "what": "compare_law_versions 2021-12-11~2026-12-11 사이에_시행된_개정(공포번호 서로 다른 것 셈)"
+    }
+   ],
+   "revisions_5y_rows": [
+    {
+     "ef_yd": "20220225",
+     "no": "31949",
+     "kind": "일부개정",
+     "mst": "234919"
+    },
+    {
+     "ef_yd": "20220831",
+     "no": "32893",
+     "kind": "일부개정",
+     "mst": "244517"
+    },
+    {
+     "ef_yd": "20221201",
+     "no": "33004",
+     "kind": "전부개정",
+     "mst": "245535"
+    },
+    {
+     "ef_yd": "20230307",
+     "no": "33321",
+     "kind": "타법개정",
+     "mst": "248669"
+    },
+    {
+     "ef_yd": "20240517",
+     "no": "34487",
+     "kind": "타법개정",
+     "mst": "262301"
+    },
+    {
+     "ef_yd": "20240517",
+     "no": "34488",
+     "kind": "타법개정",
+     "mst": "262427"
+    },
+    {
+     "ef_yd": "20241231",
+     "no": "35151",
+     "kind": "일부개정",
+     "mst": "267669"
+    },
+    {
+     "ef_yd": "20250828",
+     "no": "35716",
+     "kind": "타법개정",
+     "mst": "273459"
+    },
+    {
+     "ef_yd": "20251201",
+     "no": "35860",
+     "kind": "일부개정",
+     "mst": "279911"
+    },
+    {
+     "ef_yd": "20260301",
+     "no": "35860",
+     "kind": "일부개정",
+     "mst": "279911"
+    },
+    {
+     "ef_yd": "20260324",
+     "no": "36220",
+     "kind": "타법개정",
+     "mst": "284781"
+    },
+    {
+     "ef_yd": "20260701",
+     "no": "36432",
+     "kind": "타법개정",
+     "mst": "287375"
+    },
+    {
+     "ef_yd": "20261002",
+     "no": "36728",
+     "kind": "타법개정",
+     "mst": "290451"
+    }
+   ]
+  },
+  {
+   "law_name": "소방시설 설치 및 관리에 관한 법률 시행규칙",
+   "abbr": "소방시설법 시행규칙",
+   "kind": "행정안전부령",
+   "law_id": "009730",
+   "mst": "292557",
+   "ef_yd": "20261204",
+   "promulgated": "20261204",
+   "last_change_kind": "일부개정",
+   "parent_mst": "290451",
+   "articles": 44,
+   "byeolpyo": 10,
+   "revisions_5y": null,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "src/lawmcp/fire_rule_artlist.json",
+     "sha256": "4a9516c61590582fca38ea0f3d2f9c95293f3a77a510d0e0fc78590afbf558a2",
+     "what": "get_article_list 조문수"
+    },
+    {
+     "file": "src/lawmcp/fire_rule_bplist.json",
+     "sha256": "c2002109c8237da8da01d9845808730c3c3996ef32d98fa444213576c3b9f6f2",
+     "what": "get_attached_form 목록(별표만 셈)"
+    }
+   ],
+   "counts_status": "요청 중(upstream/requests/oke-lawpro-bldfire.jsonl, 기초 오케 수집기)"
+  },
+  {
+   "law_name": "소방용품의 품질관리 등에 관한 규칙",
+   "abbr": "소방용품품질관리규칙",
+   "kind": "행정안전부령",
+   "law_id": "007517",
+   "mst": "291411",
+   "ef_yd": "20261019",
+   "promulgated": "20261019",
+   "last_change_kind": "타법개정",
+   "parent_mst": "290451",
+   "articles": 49,
+   "byeolpyo": 22,
+   "revisions_5y": null,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "upstream/central_web/291411_20261019.html",
+     "sha256": "7c930a834f6d6874f9b2e9811c26ec0959b84507a993f85388418148351129f0",
+     "what": "조문 수 = 본문 조문 머리표(label for=Y…) 수, 별표 수 = 별표서식 칸의 서로 다른 [별표 N] 수(법제처 조회값이 있는 6개 법령에서 같은 값 확인)"
+    }
+   ],
+   "counts_status": "요청 중(upstream/requests/oke-lawpro-bldfire.jsonl, 기초 오케 수집기)"
+  },
+  {
+   "law_name": "화재의 예방 및 안전관리에 관한 법률",
+   "abbr": "화재예방법",
+   "kind": "법률",
+   "law_id": "014189",
+   "mst": "283705",
+   "ef_yd": "20260227",
+   "promulgated": "20260227",
+   "last_change_kind": "일부개정",
+   "parent_mst": null,
+   "articles": 52,
+   "byeolpyo": 0,
+   "revisions_5y": null,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "upstream/info/by_name/화재의 예방 및 안전관리에 관한 법률.json",
+     "sha256": "ebd6e77d4f8fd1ffb7ac7b8b181040d30268bfaf6a5ff8b2ee30ceed966086b8",
+     "what": "법령ID(기초 오케 get_law_info, mst 일치 확인)"
+    },
+    {
+     "file": "upstream/central_web/283705_20260227.html",
+     "sha256": "5cb1a1f79e0f61cdda2ba62be1448f5689417ea4448921dfcd336516b7ee01a7",
+     "what": "조문 수 = 본문 조문 머리표(label for=Y…) 수, 별표 수 = 별표서식 칸의 서로 다른 [별표 N] 수(법제처 조회값이 있는 6개 법령에서 같은 값 확인)"
+    }
+   ],
+   "counts_status": "요청 중(upstream/requests/oke-lawpro-bldfire.jsonl, 기초 오케 수집기)"
+  },
+  {
+   "law_name": "화재의 예방 및 안전관리에 관한 법률 시행령",
+   "abbr": "화재예방법 시행령",
+   "kind": "대통령령",
+   "law_id": "014353",
+   "mst": "287389",
+   "ef_yd": "20260701",
+   "promulgated": "20260623",
+   "last_change_kind": "타법개정",
+   "parent_mst": "283705",
+   "articles": 51,
+   "byeolpyo": 9,
+   "revisions_5y": null,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "upstream/info/by_name/화재의 예방 및 안전관리에 관한 법률 시행령.json",
+     "sha256": "3e0b336c99d5c313570194ab23dfcd05beb91550fde1c1ac0a55df64020d54f8",
+     "what": "법령ID(기초 오케 get_law_info, mst 일치 확인)"
+    },
+    {
+     "file": "upstream/central_web/287389_20260701.html",
+     "sha256": "d0943cc46c7ad6d720bc4d2e23b2e31675c92d33e68a18cd4f9164a89c60bc91",
+     "what": "조문 수 = 본문 조문 머리표(label for=Y…) 수, 별표 수 = 별표서식 칸의 서로 다른 [별표 N] 수(법제처 조회값이 있는 6개 법령에서 같은 값 확인)"
+    }
+   ],
+   "counts_status": "요청 중(upstream/requests/oke-lawpro-bldfire.jsonl, 기초 오케 수집기)"
+  },
+  {
+   "law_name": "화재의 예방 및 안전관리에 관한 법률 시행규칙",
+   "abbr": "화재예방법 시행규칙",
+   "kind": "행정안전부령",
+   "law_id": "014356",
+   "mst": "287849",
+   "ef_yd": "20260701",
+   "promulgated": "20260701",
+   "last_change_kind": "타법개정",
+   "parent_mst": "287389",
+   "articles": 50,
+   "byeolpyo": 10,
+   "revisions_5y": null,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "upstream/info/by_name/화재의 예방 및 안전관리에 관한 법률 시행규칙.json",
+     "sha256": "0de6332ed9dac1328870983c8d60f82de23ad6298463b2f735e9653955ef1cc7",
+     "what": "법령ID(기초 오케 get_law_info, mst 일치 확인)"
+    },
+    {
+     "file": "upstream/central_web/287849_20260701.html",
+     "sha256": "c79051374d7012dddb306900f70a4069693056004b8e8b3fee06ddabdaed89a0",
+     "what": "조문 수 = 본문 조문 머리표(label for=Y…) 수, 별표 수 = 별표서식 칸의 서로 다른 [별표 N] 수(법제처 조회값이 있는 6개 법령에서 같은 값 확인)"
+    }
+   ],
+   "counts_status": "요청 중(upstream/requests/oke-lawpro-bldfire.jsonl, 기초 오케 수집기)"
+  },
+  {
+   "law_name": "소방기본법",
+   "abbr": null,
+   "kind": "법률",
+   "law_id": "009505",
+   "mst": "286459",
+   "ef_yd": "20260903",
+   "promulgated": "20260602",
+   "last_change_kind": "일부개정",
+   "parent_mst": null,
+   "articles": 90,
+   "byeolpyo": 0,
+   "revisions_5y": null,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "upstream/info/by_name/소방기본법.json",
+     "sha256": "bc56c7f518dd6ff09579b0da48a28aa5a44a5921091e82786e966b055b75e8a6",
+     "what": "법령ID(기초 오케 get_law_info, mst 일치 확인)"
+    },
+    {
+     "file": "upstream/central_web/286459_20260903.html",
+     "sha256": "8bfefee02189f6f271498f4e63fd9f3529c9aeb3712b0b715d13a4de7a23333a",
+     "what": "조문 수 = 본문 조문 머리표(label for=Y…) 수, 별표 수 = 별표서식 칸의 서로 다른 [별표 N] 수(법제처 조회값이 있는 6개 법령에서 같은 값 확인)"
+    }
+   ],
+   "counts_status": "요청 중(upstream/requests/oke-lawpro-bldfire.jsonl, 기초 오케 수집기)"
+  },
+  {
+   "law_name": "소방기본법 시행령",
+   "abbr": null,
+   "kind": "대통령령",
+   "law_id": "009696",
+   "mst": "289137",
+   "ef_yd": "20260903",
+   "promulgated": "20260901",
+   "last_change_kind": "일부개정",
+   "parent_mst": "286459",
+   "articles": 41,
+   "byeolpyo": 7,
+   "revisions_5y": null,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "upstream/info/by_name/소방기본법 시행령.json",
+     "sha256": "7c6fb87b0e43ce9bbd2f7b1bac6d63791880faa3365ff06c79124a09a31c8092",
+     "what": "법령ID(기초 오케 get_law_info, mst 일치 확인)"
+    },
+    {
+     "file": "upstream/central_web/289137_20260903.html",
+     "sha256": "808c24eaf55fcc364bc5f2f85f2e6a59fb2513ca4165f8b88d65c725e9ca237f",
+     "what": "조문 수 = 본문 조문 머리표(label for=Y…) 수, 별표 수 = 별표서식 칸의 서로 다른 [별표 N] 수(법제처 조회값이 있는 6개 법령에서 같은 값 확인)"
+    }
+   ],
+   "counts_status": "요청 중(upstream/requests/oke-lawpro-bldfire.jsonl, 기초 오케 수집기)"
+  },
+  {
+   "law_name": "소방기본법 시행규칙",
+   "abbr": null,
+   "kind": "행정안전부령",
+   "law_id": "009693",
+   "mst": "289509",
+   "ef_yd": "20260903",
+   "promulgated": "20260903",
+   "last_change_kind": "일부개정",
+   "parent_mst": "289137",
+   "articles": 30,
+   "byeolpyo": 11,
+   "revisions_5y": null,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "upstream/info/by_name/소방기본법 시행규칙.json",
+     "sha256": "1e523848655cbbb6662f541491ba0513cd1356b9f4763d1ccd9ac39b8b6ac830",
+     "what": "법령ID(기초 오케 get_law_info, mst 일치 확인)"
+    },
+    {
+     "file": "upstream/central_web/289509_20260903.html",
+     "sha256": "daaf951a212055354c75e751cd8bb86ff98617c9854f985d3a28be7a9e7d0ffe",
+     "what": "조문 수 = 본문 조문 머리표(label for=Y…) 수, 별표 수 = 별표서식 칸의 서로 다른 [별표 N] 수(법제처 조회값이 있는 6개 법령에서 같은 값 확인)"
+    }
+   ],
+   "counts_status": "요청 중(upstream/requests/oke-lawpro-bldfire.jsonl, 기초 오케 수집기)"
+  },
+  {
+   "law_name": "위험물안전관리법",
+   "abbr": "위험물관리법",
+   "kind": "법률",
+   "law_id": "009502",
+   "mst": "259933",
+   "ef_yd": "20250807",
+   "promulgated": "20240206",
+   "last_change_kind": "타법개정",
+   "parent_mst": null,
+   "articles": 46,
+   "byeolpyo": 0,
+   "revisions_5y": null,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "upstream/info/by_name/위험물안전관리법.json",
+     "sha256": "62f34aa2d9ff488f85d46008f10121651aef7e55543b605936fbaf6429d54056",
+     "what": "법령ID(기초 오케 get_law_info, mst 일치 확인)"
+    },
+    {
+     "file": "upstream/central_web/259933_20250807.html",
+     "sha256": "79ec788854272fa3010a4c07154f5a7be5a61de8e88193466efa0eaeb8a333a0",
+     "what": "조문 수 = 본문 조문 머리표(label for=Y…) 수, 별표 수 = 별표서식 칸의 서로 다른 [별표 N] 수(법제처 조회값이 있는 6개 법령에서 같은 값 확인)"
+    }
+   ],
+   "counts_status": "요청 중(upstream/requests/oke-lawpro-bldfire.jsonl, 기초 오케 수집기)"
+  },
+  {
+   "law_name": "위험물안전관리법 시행령",
+   "abbr": null,
+   "kind": "대통령령",
+   "law_id": "009707",
+   "mst": "287381",
+   "ef_yd": "20260701",
+   "promulgated": "20260623",
+   "last_change_kind": "타법개정",
+   "parent_mst": "259933",
+   "articles": 29,
+   "byeolpyo": 9,
+   "revisions_5y": null,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "upstream/info/by_name/위험물안전관리법 시행령.json",
+     "sha256": "9ce5fe3efb4bdded407de5c2c7454c6cf8a39e72ce052090a946ae48808dea86",
+     "what": "법령ID(기초 오케 get_law_info, mst 일치 확인)"
+    },
+    {
+     "file": "upstream/central_web/287381_20260701.html",
+     "sha256": "681dd0478e61cd75d04682d2253adfe15fae16377a4e310eb9b59a394a30d502",
+     "what": "조문 수 = 본문 조문 머리표(label for=Y…) 수, 별표 수 = 별표서식 칸의 서로 다른 [별표 N] 수(법제처 조회값이 있는 6개 법령에서 같은 값 확인)"
+    }
+   ],
+   "counts_status": "요청 중(upstream/requests/oke-lawpro-bldfire.jsonl, 기초 오케 수집기)"
+  },
+  {
+   "law_name": "위험물안전관리법 시행규칙",
+   "abbr": null,
+   "kind": "행정안전부령",
+   "law_id": "009732",
+   "mst": "287841",
+   "ef_yd": "20260701",
+   "promulgated": "20260701",
+   "last_change_kind": "타법개정",
+   "parent_mst": "287381",
+   "articles": 82,
+   "byeolpyo": 27,
+   "revisions_5y": null,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "upstream/info/by_name/위험물안전관리법 시행규칙.json",
+     "sha256": "1cc0b429f3d4a8c2921adacaac99face4a1a18db308e6384620e4098285d2f18",
+     "what": "법령ID(기초 오케 get_law_info, mst 일치 확인)"
+    },
+    {
+     "file": "upstream/central_web/287841_20260701.html",
+     "sha256": "e38f472e3eec3d58f426af22a037bb8607d60132d9096cb04076bdaee9c32798",
+     "what": "조문 수 = 본문 조문 머리표(label for=Y…) 수, 별표 수 = 별표서식 칸의 서로 다른 [별표 N] 수(법제처 조회값이 있는 6개 법령에서 같은 값 확인)"
+    }
+   ],
+   "counts_status": "요청 중(upstream/requests/oke-lawpro-bldfire.jsonl, 기초 오케 수집기)"
+  },
+  {
+   "law_name": "다중이용업소의 안전관리에 관한 특별법",
+   "abbr": "다중이용업소법",
+   "kind": "법률",
+   "law_id": "010235",
+   "mst": "247231",
+   "ef_yd": "20240104",
+   "promulgated": "20230103",
+   "last_change_kind": "일부개정",
+   "parent_mst": null,
+   "articles": 39,
+   "byeolpyo": 0,
+   "revisions_5y": null,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "upstream/info/by_name/다중이용업소의 안전관리에 관한 특별법.json",
+     "sha256": "6c250ab3b72acaeeec13a57e0b26062fcb0fa0adfb04f10dbfff1290c6e10b5f",
+     "what": "법령ID(기초 오케 get_law_info, mst 일치 확인)"
+    },
+    {
+     "file": "upstream/central_web/247231_20240104.html",
+     "sha256": "b718f948b61ffddab4991c73698f6d1ded1fa4af076ecfd5ce9b30774fad2e11",
+     "what": "조문 수 = 본문 조문 머리표(label for=Y…) 수, 별표 수 = 별표서식 칸의 서로 다른 [별표 N] 수(법제처 조회값이 있는 6개 법령에서 같은 값 확인)"
+    }
+   ],
+   "counts_status": "요청 중(upstream/requests/oke-lawpro-bldfire.jsonl, 기초 오케 수집기)"
+  },
+  {
+   "law_name": "다중이용업소의 안전관리에 관한 특별법 시행령",
+   "abbr": "다중이용업소법 시행령",
+   "kind": "대통령령",
+   "law_id": "010409",
+   "mst": "287233",
+   "ef_yd": "20260701",
+   "promulgated": "20260623",
+   "last_change_kind": "타법개정",
+   "parent_mst": "247231",
+   "articles": 35,
+   "byeolpyo": 8,
+   "revisions_5y": null,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "upstream/info/by_name/다중이용업소의 안전관리에 관한 특별법 시행령.json",
+     "sha256": "9f4172164cc56bdc55d808ef071d42158f05961bcda61479fa85e6d719f07360",
+     "what": "법령ID(기초 오케 get_law_info, mst 일치 확인)"
+    },
+    {
+     "file": "upstream/central_web/287233_20260701.html",
+     "sha256": "3c2309fa8ea6c08b2e000f24f40d36d3a171b83beff7a940b1ceb2e1ea1f3084",
+     "what": "조문 수 = 본문 조문 머리표(label for=Y…) 수, 별표 수 = 별표서식 칸의 서로 다른 [별표 N] 수(법제처 조회값이 있는 6개 법령에서 같은 값 확인)"
+    }
+   ],
+   "counts_status": "요청 중(upstream/requests/oke-lawpro-bldfire.jsonl, 기초 오케 수집기)"
+  },
+  {
+   "law_name": "다중이용업소의 안전관리에 관한 특별법 시행규칙",
+   "abbr": "다중이용업소법 시행규칙",
+   "kind": "행정안전부령",
+   "law_id": "010407",
+   "mst": "287773",
+   "ef_yd": "20260701",
+   "promulgated": "20260701",
+   "last_change_kind": "타법개정",
+   "parent_mst": "287233",
+   "articles": 34,
+   "byeolpyo": 7,
+   "revisions_5y": null,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "upstream/info/by_name/다중이용업소의 안전관리에 관한 특별법 시행규칙.json",
+     "sha256": "37d4350c6e05b3d16e774a95027aa6c96345c1f4782518e254c17f1e2c51d00f",
+     "what": "법령ID(기초 오케 get_law_info, mst 일치 확인)"
+    },
+    {
+     "file": "upstream/central_web/287773_20260701.html",
+     "sha256": "9684b0e3a9256a8f2f33f6087933b5441dbcf3989d6688ce071ab79216a05be0",
+     "what": "조문 수 = 본문 조문 머리표(label for=Y…) 수, 별표 수 = 별표서식 칸의 서로 다른 [별표 N] 수(법제처 조회값이 있는 6개 법령에서 같은 값 확인)"
+    }
+   ],
+   "counts_status": "요청 중(upstream/requests/oke-lawpro-bldfire.jsonl, 기초 오케 수집기)"
+  },
+  {
+   "law_name": "소방시설공사업법",
+   "abbr": null,
+   "kind": "법률",
+   "law_id": "009500",
+   "mst": "259473",
+   "ef_yd": "20250131",
+   "promulgated": "20240130",
+   "last_change_kind": "일부개정",
+   "parent_mst": null,
+   "articles": 59,
+   "byeolpyo": 0,
+   "revisions_5y": null,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "upstream/info/by_name/소방시설공사업법.json",
+     "sha256": "976c649f9539c1ac01bdc9dd4d26da781a1f6097a557b3be49c5eeaff4d247c7",
+     "what": "법령ID(기초 오케 get_law_info, mst 일치 확인)"
+    },
+    {
+     "file": "upstream/central_web/259473_20250131.html",
+     "sha256": "2941447b782a719cfbc92ce1c7ce9fa8a898f4db6c22e5ee77a4e528586ee359",
+     "what": "조문 수 = 본문 조문 머리표(label for=Y…) 수, 별표 수 = 별표서식 칸의 서로 다른 [별표 N] 수(법제처 조회값이 있는 6개 법령에서 같은 값 확인)"
+    }
+   ],
+   "counts_status": "요청 중(upstream/requests/oke-lawpro-bldfire.jsonl, 기초 오케 수집기)"
+  },
+  {
+   "law_name": "소방시설공사업법 시행령",
+   "abbr": null,
+   "kind": "대통령령",
+   "law_id": "009695",
+   "mst": "287253",
+   "ef_yd": "20260701",
+   "promulgated": "20260623",
+   "last_change_kind": "타법개정",
+   "parent_mst": "259473",
+   "articles": 43,
+   "byeolpyo": 6,
+   "revisions_5y": null,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "upstream/info/by_name/소방시설공사업법 시행령.json",
+     "sha256": "a47f35d7e4004612486c8c5a5e8a30279b443568c7ce84db34d753bf915b364f",
+     "what": "법령ID(기초 오케 get_law_info, mst 일치 확인)"
+    },
+    {
+     "file": "upstream/central_web/287253_20260701.html",
+     "sha256": "7f6839f84a49be6374d01a4a7fb37e9a045046d24f556b2c4ab23f4e8edcee12",
+     "what": "조문 수 = 본문 조문 머리표(label for=Y…) 수, 별표 수 = 별표서식 칸의 서로 다른 [별표 N] 수(법제처 조회값이 있는 6개 법령에서 같은 값 확인)"
+    }
+   ],
+   "counts_status": "요청 중(upstream/requests/oke-lawpro-bldfire.jsonl, 기초 오케 수집기)"
+  },
+  {
+   "law_name": "소방시설공사업법 시행규칙",
+   "abbr": null,
+   "kind": "행정안전부령",
+   "law_id": "009731",
+   "mst": "291417",
+   "ef_yd": "20261020",
+   "promulgated": "20261020",
+   "last_change_kind": "일부개정",
+   "parent_mst": "287253",
+   "articles": 50,
+   "byeolpyo": 14,
+   "revisions_5y": null,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "upstream/info/by_name/소방시설공사업법 시행규칙.json",
+     "sha256": "2e8ec165d29eef596bd1cb6fcbdc1e0f8c9f5c639af52b8a02b715191227e633",
+     "what": "법령ID(기초 오케 get_law_info, mst 일치 확인)"
+    },
+    {
+     "file": "upstream/central_web/291417_20261020.html",
+     "sha256": "231239db7618cec58ae6ecd86853f03ffbf5bd95f658838d492371f00e0e0f36",
+     "what": "조문 수 = 본문 조문 머리표(label for=Y…) 수, 별표 수 = 별표서식 칸의 서로 다른 [별표 N] 수(법제처 조회값이 있는 6개 법령에서 같은 값 확인)"
+    }
+   ],
+   "counts_status": "요청 중(upstream/requests/oke-lawpro-bldfire.jsonl, 기초 오케 수집기)"
+  },
+  {
+   "law_name": "초고층 및 지하연계 복합건축물 재난관리에 관한 특별법",
+   "abbr": "초고층재난관리법",
+   "kind": "법률",
+   "law_id": "011348",
+   "mst": "260837",
+   "ef_yd": "20250828",
+   "promulgated": "20240227",
+   "last_change_kind": "타법개정",
+   "parent_mst": null,
+   "articles": 39,
+   "byeolpyo": 0,
+   "revisions_5y": null,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "upstream/info/by_name/초고층 및 지하연계 복합건축물 재난관리에 관한 특별법.json",
+     "sha256": "479eb95e7270d541d641d3c8c03cc9a0dd2e59622309fa2073159fd404aa9c2c",
+     "what": "법령ID(기초 오케 get_law_info, mst 일치 확인)"
+    },
+    {
+     "file": "upstream/central_web/260837_20250828.html",
+     "sha256": "c3d1c0f5f2cedb8c3797f0fec261b3c920dbc29d4b645f0a2e0c3eee542ad7f3",
+     "what": "조문 수 = 본문 조문 머리표(label for=Y…) 수, 별표 수 = 별표서식 칸의 서로 다른 [별표 N] 수(법제처 조회값이 있는 6개 법령에서 같은 값 확인)"
+    }
+   ],
+   "counts_status": "요청 중(upstream/requests/oke-lawpro-bldfire.jsonl, 기초 오케 수집기)"
+  },
+  {
+   "law_name": "초고층 및 지하연계 복합건축물 재난관리에 관한 특별법 시행령",
+   "abbr": "초고층재난관리법 시행령",
+   "kind": "대통령령",
+   "law_id": "011567",
+   "mst": "287387",
+   "ef_yd": "20260701",
+   "promulgated": "20260623",
+   "last_change_kind": "타법개정",
+   "parent_mst": "260837",
+   "articles": 20,
+   "byeolpyo": 3,
+   "revisions_5y": null,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "upstream/info/by_name/초고층 및 지하연계 복합건축물 재난관리에 관한 특별법 시행령.json",
+     "sha256": "08d823d2674f470bfa411fbdff2378cad3d45a1565021df932b1f8a85ca9ed11",
+     "what": "법령ID(기초 오케 get_law_info, mst 일치 확인)"
+    },
+    {
+     "file": "upstream/central_web/287387_20260701.html",
+     "sha256": "483feeaf4ea2be86c81a14c0e8f68179319f3980f5ac3dcc580759fe33f9fa4a",
+     "what": "조문 수 = 본문 조문 머리표(label for=Y…) 수, 별표 수 = 별표서식 칸의 서로 다른 [별표 N] 수(법제처 조회값이 있는 6개 법령에서 같은 값 확인)"
+    }
+   ],
+   "counts_status": "요청 중(upstream/requests/oke-lawpro-bldfire.jsonl, 기초 오케 수집기)"
+  },
+  {
+   "law_name": "초고층 및 지하연계 복합건축물 재난관리에 관한 특별법 시행규칙",
+   "abbr": "초고층재난관리법 시행규칙",
+   "kind": "행정안전부령",
+   "law_id": "011568",
+   "mst": "287847",
+   "ef_yd": "20260701",
+   "promulgated": "20260701",
+   "last_change_kind": "타법개정",
+   "parent_mst": "287387",
+   "articles": 17,
+   "byeolpyo": 0,
+   "revisions_5y": null,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "upstream/info/by_name/초고층 및 지하연계 복합건축물 재난관리에 관한 특별법 시행규칙.json",
+     "sha256": "770b55c40e1d77708e6969a153a05b6a37da043b6f69b436ed784039196b0b06",
+     "what": "법령ID(기초 오케 get_law_info, mst 일치 확인)"
+    },
+    {
+     "file": "upstream/central_web/287847_20260701.html",
+     "sha256": "89e216427b6768c8b6e22e5b1b7fe671e28f2e795edebcdcc0c473388343e2cd",
+     "what": "조문 수 = 본문 조문 머리표(label for=Y…) 수, 별표 수 = 별표서식 칸의 서로 다른 [별표 N] 수(법제처 조회값이 있는 6개 법령에서 같은 값 확인)"
+    }
+   ],
+   "counts_status": "요청 중(upstream/requests/oke-lawpro-bldfire.jsonl, 기초 오케 수집기)"
+  }
+ ],
+ "admin_rules_listed": [
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률",
+   "title": "가스누설경보기의 화재안전기술기준(NFTC 206) (공고, 시행 20221201)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률",
+   "title": "간이스프링클러설비의 화재안전기술기준(NFTC 103A) (공고, 시행 20241201)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률",
+   "title": "건설현장의 화재안전기술기준(NFTC 606) (공고, 시행 20230701)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률",
+   "title": "고체에어로졸소화설비의 화재안전기술기준(NFTC 110) (공고, 시행 20221201)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률",
+   "title": "고층건축물의 화재안전기술기준(NFTC 604) (공고, 시행 20231220)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률",
+   "title": "공동주택의 화재안전기술기준(NFTC 608) (공고, 시행 20260701)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률",
+   "title": "누전경보기의 화재안전기술기준(NFTC 205) (공고, 시행 20221201)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률",
+   "title": "도로터널의 화재안전기술기준(NFTC 603) (공고, 시행 20260701)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률",
+   "title": "무선통신보조설비의 화재안전기술기준(NFTC 505) (공고, 시행 20221201)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률",
+   "title": "물분무소화설비의 화재안전기술기준(NFTC 104) (공고, 시행 20240701)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률",
+   "title": "미분무소화설비의 화재안전기술기준(NFTC 104A) (공고, 시행 20230210)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률",
+   "title": "분말소화설비의 화재안전기술기준(NFTC 108) (공고, 시행 20230210)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률",
+   "title": "비상경보설비 및 단독경보형감지기의 화재안전기술기준(NFTC 201) (공고, 시행 20221201)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률",
+   "title": "비상방송설비의 화재안전기술기준(NFTC 202) (공고, 시행 20230210)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률",
+   "title": "비상조명등의 화재안전기술기준(NFTC 304) (공고, 시행 20221201)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률",
+   "title": "비상콘센트설비의 화재안전기술기준(NFTC 504) (공고, 시행 20240101)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률",
+   "title": "상수도소화용수설비의 화재안전기술기준(NFTC 401) (공고, 시행 20261007)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률",
+   "title": "소방시설용 비상전원수전설비의 화재안전기술기준(NFTC 602) (공고, 시행 20221201)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률",
+   "title": "소화기구 및 자동소화장치의 화재안전기술기준(NFTC 101) (공고, 시행 20240725)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률",
+   "title": "소화수조 및 저수조의 화재안전기술기준(NFTC 402) (공고, 시행 20221201)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률",
+   "title": "스프링클러설비의 화재안전기술기준(NFTC 103) (공고, 시행 20260701)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률",
+   "title": "연결살수설비의 화재안전기술기준(NFTC 503) (공고, 시행 20240701)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률",
+   "title": "연결송수관설비의 화재안전기술기준(NFTC 502) (공고, 시행 20260701)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률",
+   "title": "옥내소화전설비의 화재안전기술기준(NFTC 102) (공고, 시행 20260701)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률",
+   "title": "옥외소화전설비의 화재안전기술기준(NFTC 109) (공고, 시행 20260301)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률",
+   "title": "유도등 및 유도표지의 화재안전기술기준(NFTC 303) (공고, 시행 20240701)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률",
+   "title": "이산화탄소소화설비의 화재안전기술기준(NFTC 106) (공고, 시행 20240801)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률",
+   "title": "인명구조기구의 화재안전기술기준(NFTC 302) (공고, 시행 20260301)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률",
+   "title": "자동화재속보설비의 화재안전기술기준(NFTC 204) (공고, 시행 20221201)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률",
+   "title": "자동화재탐지설비 및 시각경보장치의 화재안전기술기준(NFTC 203) (공고, 시행 20260301)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률 시행령",
+   "title": "건설현장의 화재안전기술기준(NFTC 606) (공고, 시행 20230701)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률 시행령",
+   "title": "소방청 소관 법률에 따른 행정처분 및 과태료 부과 세부 기준 (예규, 시행 20230927)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률 시행령",
+   "title": "중앙소방기술심의위원회 운영에 관한 규정 (예규, 시행 20250306)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률 시행령",
+   "title": "건설현장의 화재안전성능기준(NFPC 606) (고시, 시행 20230701)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률 시행령",
+   "title": "방염성능기준 (고시, 시행 20251215)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률 시행령",
+   "title": "소방시설관리업 점검능력 평가 등 업무위탁 및 수탁기관 지정 고시 (고시, 시행 20221201)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률 시행령",
+   "title": "소방실무경력 인정범위에 관한 기준 고시 (고시, 시행 20221201)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률 시행령",
+   "title": "소방안전 관련 교과목·소방안전 관련 학과 및 소방관련 학과 등에 관한 기준 (고시, 시행 20231213)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률 시행규칙",
+   "title": "국립소방연구원 화재안전기술기준 운영규정 (예규, 시행 20260401)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률 시행규칙",
+   "title": "소방청 소관 법률에 따른 행정처분 및 과태료 부과 세부 기준 (예규, 시행 20230927)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률 시행규칙",
+   "title": "졸음쉼터 설치 및 관리지침 (예규, 시행 20260424)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률 시행규칙",
+   "title": "소방시설 자체점검사항 등에 관한 고시 (고시, 시행 20221201)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률 시행규칙",
+   "title": "엔지니어링사업대가의 기준 (고시, 시행 20261120)"
+  },
+  {
+   "attached_to": "소방시설 설치 및 관리에 관한 법률 시행규칙",
+   "title": "우수소방대상물 선정 및 포상 등에 관한 운영 규정 (고시, 시행 20221201)"
+  },
+  {
+   "attached_to": "소방용품의 품질관리 등에 관한 규칙",
+   "title": "소방청 소관 법률에 따른 행정처분 및 과태료 부과 세부 기준 (예규, 시행 20230927)"
+  },
+  {
+   "attached_to": "소방용품의 품질관리 등에 관한 규칙",
+   "title": "가스·분말자동소화장치의 우수품질인증 기술기준 (고시, 시행 20221201)"
+  },
+  {
+   "attached_to": "소방용품의 품질관리 등에 관한 규칙",
+   "title": "가스·분말자동소화장치의 형식승인 및 제품검사의 기술기준 (고시, 시행 20240725)"
+  },
+  {
+   "attached_to": "소방용품의 품질관리 등에 관한 규칙",
+   "title": "가스계소화설비 설계프로그램의 성능인증 및 제품검사의 기술기준 (고시, 시행 20260504)"
+  },
+  {
+   "attached_to": "소방용품의 품질관리 등에 관한 규칙",
+   "title": "가스계소화설비용 수동식 기동장치의 성능인증 및 제품검사 기술기준 (고시, 시행 20240605)"
+  },
+  {
+   "attached_to": "소방용품의 품질관리 등에 관한 규칙",
+   "title": "가스관선택밸브의 우수품질인증 기술기준 (고시, 시행 20221201)"
+  },
+  {
+   "attached_to": "소방용품의 품질관리 등에 관한 규칙",
+   "title": "가스관선택밸브의 형식승인 및 제품검사의 기술기준 (고시, 시행 20240719)"
+  },
+  {
+   "attached_to": "소방용품의 품질관리 등에 관한 규칙",
+   "title": "가스누설경보기의 우수품질인증 기술기준 (고시, 시행 20221201)"
+  },
+  {
+   "attached_to": "소방용품의 품질관리 등에 관한 규칙",
+   "title": "가스누설경보기의 형식승인 및 제품검사의 기술기준 (고시, 시행 20241230)"
+  },
+  {
+   "attached_to": "소방용품의 품질관리 등에 관한 규칙",
+   "title": "가압수조식가압송수장치의 성능인증 및 제품검사의 기술기준 (고시, 시행 20230707)"
+  },
+  {
+   "attached_to": "소방용품의 품질관리 등에 관한 규칙",
+   "title": "간이소화장치의 성능인증 및 제품검사의 기술기준 (고시, 시행 20231215)"
+  },
+  {
+   "attached_to": "소방용품의 품질관리 등에 관한 규칙",
+   "title": "간이형수신기의 성능인증 및 제품검사의 기술기준 (고시, 시행 20230531)"
+  },
+  {
+   "attached_to": "소방용품의 품질관리 등에 관한 규칙",
+   "title": "감지기의 우수품질인증 기술기준 (고시, 시행 20221201)"
+  },
+  {
+   "attached_to": "소방용품의 품질관리 등에 관한 규칙",
+   "title": "감지기의 형식승인 및 제품검사의 기술기준 (고시, 시행 20240708)"
+  },
+  {
+   "attached_to": "소방용품의 품질관리 등에 관한 규칙",
+   "title": "경종의 우수품질인증 기술기준 (고시, 시행 20221201)"
+  },
+  {
+   "attached_to": "소방용품의 품질관리 등에 관한 규칙",
+   "title": "경종의 형식승인 및 제품검사의 기술기준 (고시, 시행 20240409)"
+  },
+  {
+   "attached_to": "소방용품의 품질관리 등에 관한 규칙",
+   "title": "고체에어로졸자동소화장치의 우수품질인증 기술기준 (고시, 시행 20221201)"
+  },
+  {
+   "attached_to": "소방용품의 품질관리 등에 관한 규칙",
+   "title": "고체에어로졸자동소화장치의 형식승인 및 제품검사의 기술기준 (고시, 시행 20250314)"
+  },
+  {
+   "attached_to": "소방용품의 품질관리 등에 관한 규칙",
+   "title": "공기안전매트의 성능인증 및 제품검사의 기술기준 (고시, 시행 20221201)"
+  },
+  {
+   "attached_to": "소방용품의 품질관리 등에 관한 규칙",
+   "title": "공기호흡기의 우수품질인증 기술기준 (고시, 시행 20221201)"
+  },
+  {
+   "attached_to": "소방용품의 품질관리 등에 관한 규칙",
+   "title": "공기호흡기의 형식승인 및 제품검사의 기술기준 (고시, 시행 20240419)"
+  },
+  {
+   "attached_to": "소방용품의 품질관리 등에 관한 규칙",
+   "title": "과압배출구의 성능인증 및 제품검사의 기술기준 (고시, 시행 20260901)"
+  },
+  {
+   "attached_to": "소방용품의 품질관리 등에 관한 규칙",
+   "title": "관창의 우수품질인증 기술기준 (고시, 시행 20221201)"
+  },
+  {
+   "attached_to": "소방용품의 품질관리 등에 관한 규칙",
+   "title": "관창의 형식승인 및 제품검사의 기술기준 (고시, 시행 20240419)"
+  },
+  {
+   "attached_to": "소방용품의 품질관리 등에 관한 규칙",
+   "title": "구조대의 우수품질인증 기술기준 (고시, 시행 20221201)"
+  },
+  {
+   "attached_to": "소방용품의 품질관리 등에 관한 규칙",
+   "title": "구조대의 형식승인 및 제품검사의 기술기준 (고시, 시행 20230814)"
+  },
+  {
+   "attached_to": "소방용품의 품질관리 등에 관한 규칙",
+   "title": "기동용수압개폐장치의 우수품질인증 기술기준 (고시, 시행 20221201)"
+  },
+  {
+   "attached_to": "소방용품의 품질관리 등에 관한 규칙",
+   "title": "기동용수압개폐장치의 형식승인 및 제품검사의 기술기준 (고시, 시행 20241101)"
+  },
+  {
+   "attached_to": "소방용품의 품질관리 등에 관한 규칙",
+   "title": "누전경보기의 우수품질인증 기술기준 (고시, 시행 20221201)"
+  },
+  {
+   "attached_to": "소방용품의 품질관리 등에 관한 규칙",
+   "title": "누전경보기의 형식승인 및 제품검사의 기술기준 (고시, 시행 20241230)"
+  }
+ ],
+ "admin_rules_note": "법제처 체계도 응답이 단계마다 일부만 싣는다(행정규칙_수와 다를 수 있음). 전부는 요청 중.",
+ "hierarchy_source": {
+  "file": "src/lawmcp/fire_act_hier.json",
+  "sha256": "9f399a2558ff72e9dc826d69f00b7d6a141607e60e7da2093a36593f4202c475"
+ }
+}

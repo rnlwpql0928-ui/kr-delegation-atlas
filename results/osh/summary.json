@@ -1,0 +1,170 @@
+{
+  "schema": "law-atlas-pro.osh.summary.v1",
+  "domain": "osh",
+  "built": "2026-12-14",
+  "candidates": 7,
+  "active_fp_count": 0,
+  "active_fp_rate_pct": 0.0,
+  "by_stage": {
+    "O1_lean_theorems": 89,
+    "O2_candidates": 7
+  },
+  "by_kind": {
+    "malformed_ref": 2,
+    "missing_target": 1,
+    "orphan_delegation": 4
+  },
+  "by_family": {
+    "산업안전보건법": 7
+  },
+  "by_method": {
+    "기계 검사": 7,
+    "증명": 89
+  },
+  "human_checked_candidates": 0,
+  "model_reviewed_candidates": 7,
+  "corpus": {
+    "statutes": 5,
+    "articles_total": 1265,
+    "articles_live": 1242,
+    "articles_deleted": 23,
+    "byeolpyo_live": 90,
+    "admrules_reference_total": 66,
+    "ordin_unique_support_only": 241,
+    "ordin_numeric_delegation_lines": 0
+  },
+  "lean": {
+    "toolchain": "leanprover/lean4:v4.35.0",
+    "common_dep": "../common",
+    "mathlib": false,
+    "core_modules": 1,
+    "hand_modules": 5,
+    "root_module": "Osh.lean",
+    "exported_theorems": 89,
+    "theorems_standard_axioms": 64,
+    "theorems_zero_axioms": 25,
+    "forbidden_tokens": 0,
+    "axioms_standard_only": true,
+    "oldlap_job_id": "pc_1a2717038dd_34700",
+    "build1_sec": 21.35,
+    "build2_sec": 23.21,
+    "warnings": 0,
+    "olean_count": 7,
+    "double_build_match": true,
+    "olean_bundle_sha256": "2fae378edbd516955c6e9d7c198a78fc60ba52795578159d07e614a6e314e6df",
+    "dual_table_audit": {
+      "cos_job_ids": [
+        "e9c7cc1f-347d-4e76-a3d5-5aff92844abb",
+        "a408eb07-d92b-400f-8291-306ca2d3c983"
+      ],
+      "ais_job_ids": [
+        "20261213212305-b3de1a"
+      ],
+      "p0_found_and_resolved": 10,
+      "remaining_p0_errors": 0,
+      "verdict": "PASS"
+    }
+  },
+  "rust_tools": {
+    "oshscan": {
+      "version": "v2",
+      "note20u_test_job": "pc_1a27314a396_11012",
+      "note20u_scan_job": "pc_1a271497bba_55688",
+      "note20u_regression_job": "pc_1a2714b2c30_41912",
+      "fmt": "pass",
+      "clippy": "pass",
+      "tests_passed": 18,
+      "unit_tests_passed": 10,
+      "property_tests_passed": 8,
+      "property_generated_cases": 1600,
+      "tests_failed": 0,
+      "ref_stats": {
+        "total": 3253,
+        "resolved": 2851,
+        "unresolved_abbrev": 0,
+        "external_skipped": 386,
+        "buchik_skipped": 1,
+        "in_quote_skipped": 14,
+        "old_law_skipped": 1
+      },
+      "clean_clone_no_upstream_verified": true
+    }
+  },
+  "poteto_controls": {
+    "file": "results/osh/poteto_controls.json",
+    "sha256": "657c067c0cecdedd88537fba96f98e98b039f3f01f7574758da450486b0055c3",
+    "lean_controls_job": "pc_1a2717038dd_34700",
+    "lean_negative_controls_refuted": "10/10",
+    "lean_antecedent_hits_exit": 0,
+    "lean_antecedent_hits_count": 19,
+    "rust_property_job": "pc_1a27204ae60_36036",
+    "property_tests_passed": 8,
+    "property_generated_cases": 1600,
+    "no_comments_unresolved": 0,
+    "no_comments_verified_exceptions": 1,
+    "replay_3arm": {
+      "arm_a_pre_amendment_detected": "8/8",
+      "arm_b_amended_cleared": "8/8",
+      "arm_c_near_miss_candidates": 0
+    }
+  },
+  "sample30": {
+    "note": "oshscan v2 전수 후보 7건(malformed_ref 2, missing_target 1, orphan_delegation 4) + 계층 정상/FP방지 음성 대조 23건 = 30건 독립 원문 대조. S06(영 제99조②)은 3부령 본칙에 명시 인용이 없는 구조적 TP이나 안전보건기준규칙 제3편 제5장(제522조 이하)에 고압·잠수 실질 규정이 존재함을 병기했고, S15(영 제49조4호)는 AIS-Web이 별표 13 단서 해석상 1건 FN 재현 한계를 지적해 투명 공개함.",
+    "sample_size": 30,
+    "cos_audit": {
+      "model": "gpt-6-2-thinking xhigh",
+      "job_id": "249952a4-aae8-4560-9ebd-569c1195fd00",
+      "active_tp": 7,
+      "control_tn": 23,
+      "fp": 0,
+      "fp_rate_pct": 0.0
+    },
+    "ais_audit": {
+      "model": "gemini-4-neon High",
+      "job_id": "20261213213251-94e5e9",
+      "active_tp": 7,
+      "control_tn": 22,
+      "control_fn_note": 1,
+      "fp": 0,
+      "fp_rate_pct": 0.0
+    }
+  },
+  "regression": {
+    "cases_locked": 8,
+    "passed_cases": 8,
+    "text_change_guard_passed": 8,
+    "reasons_verified_from_lawgokr": 8,
+    "arm_c_near_miss_fp": 0,
+    "replay_note20u_job": "pc_1a2714b2c30_41912",
+    "file": "results/osh/regression.jsonl",
+    "sha256": "bc1d347ec7e42aeb01d0e83208f28d07fd05277bbbde70ee7a901e60fc59357f"
+  },
+  "upper_numbers": {
+    "file": "results/osh/upper_numbers.jsonl",
+    "rows": 47,
+    "sha256": "22744a77c321203684ec21e8a755207bdef57a73c9f04a171d9770dd0617715f"
+  },
+  "study_map": {
+    "file": "domains/osh/study.json",
+    "exams": 3,
+    "concepts": 8,
+    "edges": 7,
+    "sha256": "95809723b5650959b07b58fa89b5794ebeab20ae25ce0210c7a08c4fc5b9f5db"
+  },
+  "artifacts_sha256": {
+    "domains/osh/bundle.json": "e7b76b51d66e0769d3e53cc799f9c964693bc117465ba66e6d80a92c4515bae4",
+    "domains/osh/bundle_counts.json": "7fbdf876ac2867214b0c6f4b8256966af0fdce18ec5a71b5393f1073bda57299",
+    "domains/osh/hierarchy.json": "4ae0b390c939a68e761de107133876d33e957e0bac0b6135fe349fbca6df8b64",
+    "domains/osh/study.json": "95809723b5650959b07b58fa89b5794ebeab20ae25ce0210c7a08c4fc5b9f5db",
+    "domains/osh/sources/manifest.json": "a3b41fd958ecdee786a1a0661082df38222fb60cfc655b7ebf6f5fcdbcfa4468",
+    "results/osh/candidates.jsonl": "442729bc68194cbe7b602e4150726a6416387069c248cd9468622c74b4490ab1",
+    "results/osh/candidates.csv": "58924305b459470472e4171917d992b45adc398f3679640372026949912b9731",
+    "results/osh/scan_summary.json": "363e8948d64afa7dab2e84656c403fdd1ae92b08dcad90d0279645ba8bf829ff",
+    "results/osh/sample30.jsonl": "3c91560bf3216a377ed65c2cbdf128dd92bcde4b78d2f5fbdad48723718fcf1d",
+    "results/osh/regression.jsonl": "bc1d347ec7e42aeb01d0e83208f28d07fd05277bbbde70ee7a901e60fc59357f",
+    "results/osh/upper_numbers.jsonl": "22744a77c321203684ec21e8a755207bdef57a73c9f04a171d9770dd0617715f",
+    "results/osh/poteto_controls.json": "657c067c0cecdedd88537fba96f98e98b039f3f01f7574758da450486b0055c3",
+    "tools/osh/tests/property.rs": "8be126a201f8505ae301d30575a26b4c2c32cd32dbe1619cf2271b7cf6a6ac9a"
+  },
+  "node_id_out_of_spec": []
+}

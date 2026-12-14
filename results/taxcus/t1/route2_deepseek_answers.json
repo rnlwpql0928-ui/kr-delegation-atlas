@@ -1,0 +1,1302 @@
+{
+  "IncomeTax55": {
+    "rows": [
+      {
+        "cond_text": "1,400만원 이하",
+        "rate_text": "과세표준의 6퍼센트",
+        "lo": 0,
+        "lo_incl": true,
+        "hi": 14000000,
+        "hi_incl": true,
+        "base": 0,
+        "rate_num": 6,
+        "rate_den": 100,
+        "anchor": 0,
+        "anchor_stated": false
+      },
+      {
+        "cond_text": "1,400만원 초과 5,000만원 이하",
+        "rate_text": "84만원 + (1,400만원을 초과하는 금액의 15퍼센트)",
+        "lo": 14000000,
+        "lo_incl": false,
+        "hi": 50000000,
+        "hi_incl": true,
+        "base": 840000,
+        "rate_num": 15,
+        "rate_den": 100,
+        "anchor": 14000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "5,000만원 초과 8,800만원 이하",
+        "rate_text": "624만원 + (5,000만원을 초과하는 금액의 24퍼센트)",
+        "lo": 50000000,
+        "lo_incl": false,
+        "hi": 88000000,
+        "hi_incl": true,
+        "base": 6240000,
+        "rate_num": 24,
+        "rate_den": 100,
+        "anchor": 50000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "8,800만원 초과 1억5천만원 이하",
+        "rate_text": "1,536만원 + (8,800만원을 초과하는 금액의 35퍼센트)",
+        "lo": 88000000,
+        "lo_incl": false,
+        "hi": 150000000,
+        "hi_incl": true,
+        "base": 15360000,
+        "rate_num": 35,
+        "rate_den": 100,
+        "anchor": 88000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "1억5천만원 초과 3억원 이하",
+        "rate_text": "3,706만원 + (1억5천만원을 초과하는 금액의 38퍼센트)",
+        "lo": 150000000,
+        "lo_incl": false,
+        "hi": 300000000,
+        "hi_incl": true,
+        "base": 37060000,
+        "rate_num": 38,
+        "rate_den": 100,
+        "anchor": 150000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "3억원 초과 5억원 이하",
+        "rate_text": "9,406만원 + (3억원을 초과하는 금액의 40퍼센트)",
+        "lo": 300000000,
+        "lo_incl": false,
+        "hi": 500000000,
+        "hi_incl": true,
+        "base": 94060000,
+        "rate_num": 40,
+        "rate_den": 100,
+        "anchor": 300000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "5억원 초과 10억원 이하",
+        "rate_text": "1억7,406만원 + (5억원을 초과하는 금액의 42퍼센트)",
+        "lo": 500000000,
+        "lo_incl": false,
+        "hi": 1000000000,
+        "hi_incl": true,
+        "base": 174060000,
+        "rate_num": 42,
+        "rate_den": 100,
+        "anchor": 500000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "10억원 초과",
+        "rate_text": "3억8,406만원 + (10억원을 초과하는 금액의 45퍼센트)",
+        "lo": 1000000000,
+        "lo_incl": false,
+        "hi": null,
+        "hi_incl": true,
+        "base": 384060000,
+        "rate_num": 45,
+        "rate_den": 100,
+        "anchor": 1000000000,
+        "anchor_stated": true
+      }
+    ]
+  },
+  "CorpTax55_1": {
+    "rows": [
+      {
+        "cond_text": "2억원 이하",
+        "rate_text": "과세표준의 100분의 10",
+        "lo": 0,
+        "lo_incl": true,
+        "hi": 200000000,
+        "hi_incl": true,
+        "base": 0,
+        "rate_num": 10,
+        "rate_den": 100,
+        "anchor": 0,
+        "anchor_stated": false
+      },
+      {
+        "cond_text": "2억원 초과 200억원 이하",
+        "rate_text": "2천만원 + (2억원을 초과하는 금액의 100분의 20)",
+        "lo": 200000000,
+        "lo_incl": false,
+        "hi": 20000000000,
+        "hi_incl": true,
+        "base": 20000000,
+        "rate_num": 20,
+        "rate_den": 100,
+        "anchor": 200000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "200억원 초과 3천억원 이하",
+        "rate_text": "39억8천만원 + (200억원을 초과하는 금액의 100분의 22)",
+        "lo": 20000000000,
+        "lo_incl": false,
+        "hi": 300000000000,
+        "hi_incl": true,
+        "base": 3980000000,
+        "rate_num": 22,
+        "rate_den": 100,
+        "anchor": 20000000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "3천억원 초과",
+        "rate_text": "655억8천만원 + (3천억원을 초과하는 금액의 100분의 25)",
+        "lo": 300000000000,
+        "lo_incl": false,
+        "hi": null,
+        "hi_incl": true,
+        "base": 65580000000,
+        "rate_num": 25,
+        "rate_den": 100,
+        "anchor": 300000000000,
+        "anchor_stated": true
+      }
+    ]
+  },
+  "CorpTax55_2": {
+    "rows": [
+      {
+        "cond_text": "200억원 이하",
+        "rate_text": "과세표준의 100분의 20",
+        "lo": 0,
+        "lo_incl": true,
+        "hi": 20000000000,
+        "hi_incl": true,
+        "base": 0,
+        "rate_num": 20,
+        "rate_den": 100,
+        "anchor": 0,
+        "anchor_stated": false
+      },
+      {
+        "cond_text": "200억원 초과 3천억원 이하",
+        "rate_text": "40억원 + (200억원을 초과하는 금액의 100분의 22)",
+        "lo": 20000000000,
+        "lo_incl": false,
+        "hi": 300000000000,
+        "hi_incl": true,
+        "base": 4000000000,
+        "rate_num": 22,
+        "rate_den": 100,
+        "anchor": 20000000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "3천억원 초과",
+        "rate_text": "656억원 + (3천억원을 초과하는 금액의 100분의 25)",
+        "lo": 300000000000,
+        "lo_incl": false,
+        "hi": null,
+        "hi_incl": true,
+        "base": 65600000000,
+        "rate_num": 25,
+        "rate_den": 100,
+        "anchor": 300000000000,
+        "anchor_stated": true
+      }
+    ]
+  },
+  "InheritTax26": {
+    "rows": [
+      {
+        "cond_text": "1억원 이하",
+        "rate_text": "과세표준의 100분의 10",
+        "lo": 0,
+        "lo_incl": true,
+        "hi": 100000000,
+        "hi_incl": true,
+        "base": 0,
+        "rate_num": 10,
+        "rate_den": 100,
+        "anchor": 0,
+        "anchor_stated": false
+      },
+      {
+        "cond_text": "1억원 초과 5억원 이하",
+        "rate_text": "1천만원 + (1억원을 초과하는 금액의 100분의 20)",
+        "lo": 100000000,
+        "lo_incl": false,
+        "hi": 500000000,
+        "hi_incl": true,
+        "base": 10000000,
+        "rate_num": 20,
+        "rate_den": 100,
+        "anchor": 100000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "5억원 초과 10억원 이하",
+        "rate_text": "9천만원 + (5억원을 초과하는 금액의 100분의 30)",
+        "lo": 500000000,
+        "lo_incl": false,
+        "hi": 1000000000,
+        "hi_incl": true,
+        "base": 90000000,
+        "rate_num": 30,
+        "rate_den": 100,
+        "anchor": 500000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "10억원 초과 30억원 이하",
+        "rate_text": "2억4천만원 + (10억원을 초과하는 금액의 100분의 40)",
+        "lo": 1000000000,
+        "lo_incl": false,
+        "hi": 3000000000,
+        "hi_incl": true,
+        "base": 240000000,
+        "rate_num": 40,
+        "rate_den": 100,
+        "anchor": 1000000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "30억원 초과",
+        "rate_text": "10억4천만원 + (30억원을 초과하는 금액의 100분의 50)",
+        "lo": 3000000000,
+        "lo_incl": false,
+        "hi": null,
+        "hi_incl": true,
+        "base": 1040000000,
+        "rate_num": 50,
+        "rate_den": 100,
+        "anchor": 3000000000,
+        "anchor_stated": true
+      }
+    ]
+  },
+  "CompRE9_1": {
+    "rows": [
+      {
+        "cond_text": "15억원 이하",
+        "rate_text": "1천분의 10",
+        "lo": 0,
+        "lo_incl": true,
+        "hi": 1500000000,
+        "hi_incl": true,
+        "base": 0,
+        "rate_num": 10,
+        "rate_den": 1000,
+        "anchor": 0,
+        "anchor_stated": false
+      },
+      {
+        "cond_text": "15억원 초과 45억원 이하",
+        "rate_text": "1천500만원+(15억원을 초과하는 금액의 1천분의 20)",
+        "lo": 1500000000,
+        "lo_incl": false,
+        "hi": 4500000000,
+        "hi_incl": true,
+        "base": 15000000,
+        "rate_num": 20,
+        "rate_den": 1000,
+        "anchor": 1500000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "45억원 초과",
+        "rate_text": "7천500만원+(45억원을 초과하는 금액의 1천분의 30)",
+        "lo": 4500000000,
+        "lo_incl": false,
+        "hi": null,
+        "hi_incl": true,
+        "base": 75000000,
+        "rate_num": 30,
+        "rate_den": 1000,
+        "anchor": 4500000000,
+        "anchor_stated": true
+      }
+    ]
+  },
+  "CompRE9_2": {
+    "rows": [
+      {
+        "cond_text": "3억원 이하",
+        "rate_text": "1천분의 5",
+        "lo": 0,
+        "lo_incl": true,
+        "hi": 300000000,
+        "hi_incl": true,
+        "base": 0,
+        "rate_num": 5,
+        "rate_den": 1000,
+        "anchor": 0,
+        "anchor_stated": false
+      },
+      {
+        "cond_text": "3억원 초과 6억원 이하",
+        "rate_text": "150만원+(3억원을 초과하는 금액의 1천분의 7)",
+        "lo": 300000000,
+        "lo_incl": false,
+        "hi": 600000000,
+        "hi_incl": true,
+        "base": 1500000,
+        "rate_num": 7,
+        "rate_den": 1000,
+        "anchor": 300000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "6억원 초과 12억원 이하",
+        "rate_text": "360만원+(6억원을 초과하는 금액의 1천분의 10)",
+        "lo": 600000000,
+        "lo_incl": false,
+        "hi": 1200000000,
+        "hi_incl": true,
+        "base": 3600000,
+        "rate_num": 10,
+        "rate_den": 1000,
+        "anchor": 600000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "12억원 초과 25억원 이하",
+        "rate_text": "960만원+(12억원을 초과하는 금액의 1천분의 13)",
+        "lo": 1200000000,
+        "lo_incl": false,
+        "hi": 2500000000,
+        "hi_incl": true,
+        "base": 9600000,
+        "rate_num": 13,
+        "rate_den": 1000,
+        "anchor": 1200000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "25억원 초과 50억원 이하",
+        "rate_text": "2천650만원+(25억원을 초과하는 금액의 1천분의 15)",
+        "lo": 2500000000,
+        "lo_incl": false,
+        "hi": 5000000000,
+        "hi_incl": true,
+        "base": 26500000,
+        "rate_num": 15,
+        "rate_den": 1000,
+        "anchor": 2500000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "50억원 초과 94억원 이하",
+        "rate_text": "6천400만원+(50억원을 초과하는 금액의 1천분의 20)",
+        "lo": 5000000000,
+        "lo_incl": false,
+        "hi": 9400000000,
+        "hi_incl": true,
+        "base": 64000000,
+        "rate_num": 20,
+        "rate_den": 1000,
+        "anchor": 5000000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "94억원 초과",
+        "rate_text": "1억5천200만원+(94억원을 초과하는 금액의 1천분의 27)",
+        "lo": 9400000000,
+        "lo_incl": false,
+        "hi": null,
+        "hi_incl": true,
+        "base": 152000000,
+        "rate_num": 27,
+        "rate_den": 1000,
+        "anchor": 9400000000,
+        "anchor_stated": true
+      }
+    ]
+  },
+  "CompRE14_1": {
+    "rows": [
+      {
+        "cond_text": "3억원 이하",
+        "rate_text": "1천분의 5",
+        "lo": 0,
+        "lo_incl": true,
+        "hi": 300000000,
+        "hi_incl": true,
+        "base": 0,
+        "rate_num": 5,
+        "rate_den": 1000,
+        "anchor": 0,
+        "anchor_stated": false
+      },
+      {
+        "cond_text": "3억원 초과 6억원 이하",
+        "rate_text": "150만원+(3억원을 초과하는 금액의 1천분의 7)",
+        "lo": 300000000,
+        "lo_incl": false,
+        "hi": 600000000,
+        "hi_incl": true,
+        "base": 1500000,
+        "rate_num": 7,
+        "rate_den": 1000,
+        "anchor": 300000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "6억원 초과 12억원 이하",
+        "rate_text": "360만원+(6억원을 초과하는 금액의 1천분의 10)",
+        "lo": 600000000,
+        "lo_incl": false,
+        "hi": 1200000000,
+        "hi_incl": true,
+        "base": 3600000,
+        "rate_num": 10,
+        "rate_den": 1000,
+        "anchor": 600000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "12억원 초과 25억원 이하",
+        "rate_text": "960만원+(12억원을 초과하는 금액의 1천분의 20)",
+        "lo": 1200000000,
+        "lo_incl": false,
+        "hi": 2500000000,
+        "hi_incl": true,
+        "base": 9600000,
+        "rate_num": 20,
+        "rate_den": 1000,
+        "anchor": 1200000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "25억원 초과 50억원 이하",
+        "rate_text": "3천560만원+(25억원을 초과하는 금액의 1천분의 30)",
+        "lo": 2500000000,
+        "lo_incl": false,
+        "hi": 5000000000,
+        "hi_incl": true,
+        "base": 35600000,
+        "rate_num": 30,
+        "rate_den": 1000,
+        "anchor": 2500000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "50억원 초과 94억원 이하",
+        "rate_text": "1억1천60만원+(50억원을 초과하는 금액의 1천분의 40)",
+        "lo": 5000000000,
+        "lo_incl": false,
+        "hi": 9400000000,
+        "hi_incl": true,
+        "base": 110600000,
+        "rate_num": 40,
+        "rate_den": 1000,
+        "anchor": 5000000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "94억원 초과",
+        "rate_text": "2억8천660만원+(94억원을 초과하는 금액의 1천분의 50)",
+        "lo": 9400000000,
+        "lo_incl": false,
+        "hi": null,
+        "hi_incl": true,
+        "base": 286600000,
+        "rate_num": 50,
+        "rate_den": 1000,
+        "anchor": 9400000000,
+        "anchor_stated": true
+      }
+    ]
+  },
+  "CompRE14_4": {
+    "rows": [
+      {
+        "cond_text": "200억원 이하",
+        "rate_text": "1천분의 5",
+        "lo": 0,
+        "lo_incl": true,
+        "hi": 20000000000,
+        "hi_incl": true,
+        "base": 0,
+        "rate_num": 5,
+        "rate_den": 1000,
+        "anchor": 0,
+        "anchor_stated": false
+      },
+      {
+        "cond_text": "200억원 초과 400억원 이하",
+        "rate_text": "1억원+(200억원을 초과하는 금액의 1천분의 6)",
+        "lo": 20000000000,
+        "lo_incl": false,
+        "hi": 40000000000,
+        "hi_incl": true,
+        "base": 100000000,
+        "rate_num": 6,
+        "rate_den": 1000,
+        "anchor": 20000000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "400억원 초과",
+        "rate_text": "2억2천만원+(400억원을 초과하는 금액의 1천분의 7)",
+        "lo": 40000000000,
+        "lo_incl": false,
+        "hi": null,
+        "hi_incl": true,
+        "base": 220000000,
+        "rate_num": 7,
+        "rate_den": 1000,
+        "anchor": 40000000000,
+        "anchor_stated": true
+      }
+    ]
+  },
+  "LocalIncome92": {
+    "rows": [
+      {
+        "cond_text": "1천400만원 이하",
+        "rate_text": "과세표준의 1천분의 6",
+        "lo": 0,
+        "lo_incl": true,
+        "hi": 14000000,
+        "hi_incl": true,
+        "base": 0,
+        "rate_num": 6,
+        "rate_den": 1000,
+        "anchor": 0,
+        "anchor_stated": false
+      },
+      {
+        "cond_text": "1천400만원 초과 5천만원 이하",
+        "rate_text": "8만4천원 + (1천400만원을 초과하는 금액의 1천분의 15)",
+        "lo": 14000000,
+        "lo_incl": false,
+        "hi": 50000000,
+        "hi_incl": true,
+        "base": 84000,
+        "rate_num": 15,
+        "rate_den": 1000,
+        "anchor": 14000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "5천만원 초과 8천800만원 이하",
+        "rate_text": "62만4천원 + (5천만원을 초과하는 금액의 1천분의 24)",
+        "lo": 50000000,
+        "lo_incl": false,
+        "hi": 88000000,
+        "hi_incl": true,
+        "base": 624000,
+        "rate_num": 24,
+        "rate_den": 1000,
+        "anchor": 50000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "8천800만원 초과 1억5천만원 이하",
+        "rate_text": "153만6천원 + (8천800만원을 초과하는 금액의 1천분의 35)",
+        "lo": 88000000,
+        "lo_incl": false,
+        "hi": 150000000,
+        "hi_incl": true,
+        "base": 1536000,
+        "rate_num": 35,
+        "rate_den": 1000,
+        "anchor": 88000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "1억5천만원 초과 3억원 이하",
+        "rate_text": "370만6천원 + (1억5천만원을 초과하는 금액의 1천분의 38)",
+        "lo": 150000000,
+        "lo_incl": false,
+        "hi": 300000000,
+        "hi_incl": true,
+        "base": 3706000,
+        "rate_num": 38,
+        "rate_den": 1000,
+        "anchor": 150000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "3억원 초과 5억원 이하",
+        "rate_text": "940만6천원 + (3억원을 초과하는 금액의 1천분의 40)",
+        "lo": 300000000,
+        "lo_incl": false,
+        "hi": 500000000,
+        "hi_incl": true,
+        "base": 9406000,
+        "rate_num": 40,
+        "rate_den": 1000,
+        "anchor": 300000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "5억원 초과 10억원 이하",
+        "rate_text": "1천740만6천원 + (5억원을 초과하는 금액의 1천분의 42)",
+        "lo": 500000000,
+        "lo_incl": false,
+        "hi": 1000000000,
+        "hi_incl": true,
+        "base": 17406000,
+        "rate_num": 42,
+        "rate_den": 1000,
+        "anchor": 500000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "10억원 초과",
+        "rate_text": "3천840만6천원 + (10억원을 초과하는 금액의 1천분의 45)",
+        "lo": 1000000000,
+        "lo_incl": false,
+        "hi": null,
+        "hi_incl": true,
+        "base": 38406000,
+        "rate_num": 45,
+        "rate_den": 1000,
+        "anchor": 1000000000,
+        "anchor_stated": true
+      }
+    ]
+  },
+  "LocalCorp103_20_1": {
+    "rows": [
+      {
+        "cond_text": "2억원 이하",
+        "rate_text": "과세표준의 1천분의 10",
+        "lo": 0,
+        "lo_incl": true,
+        "hi": 200000000,
+        "hi_incl": true,
+        "base": 0,
+        "rate_num": 10,
+        "rate_den": 1000,
+        "anchor": 0,
+        "anchor_stated": false
+      },
+      {
+        "cond_text": "2억원 초과 200억원 이하",
+        "rate_text": "200만원 + (2억원을 초과하는 금액의 1천분의 20)",
+        "lo": 200000000,
+        "lo_incl": false,
+        "hi": 20000000000,
+        "hi_incl": true,
+        "base": 2000000,
+        "rate_num": 20,
+        "rate_den": 1000,
+        "anchor": 200000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "200억원 초과 3천억원 이하",
+        "rate_text": "3억9천800만원 + (200억원을 초과하는 금액의 1천분의 22)",
+        "lo": 20000000000,
+        "lo_incl": false,
+        "hi": 300000000000,
+        "hi_incl": true,
+        "base": 398000000,
+        "rate_num": 22,
+        "rate_den": 1000,
+        "anchor": 20000000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "3천억원 초과",
+        "rate_text": "65억5천800만원 + (3천억원을 초과하는 금액의 1천분의 25)",
+        "lo": 300000000000,
+        "lo_incl": false,
+        "hi": null,
+        "hi_incl": true,
+        "base": 6558000000,
+        "rate_num": 25,
+        "rate_den": 1000,
+        "anchor": 300000000000,
+        "anchor_stated": true
+      }
+    ]
+  },
+  "LocalCorp103_20_2": {
+    "rows": [
+      {
+        "cond_text": "200억원 이하",
+        "rate_text": "과세표준의 1천분의 20",
+        "lo": 0,
+        "lo_incl": true,
+        "hi": 20000000000,
+        "hi_incl": true,
+        "base": 0,
+        "rate_num": 20,
+        "rate_den": 1000,
+        "anchor": 0,
+        "anchor_stated": false
+      },
+      {
+        "cond_text": "200억원 초과 3천억원 이하",
+        "rate_text": "4억원 + (200억원을 초과하는 금액의 1천분의 22)",
+        "lo": 20000000000,
+        "lo_incl": false,
+        "hi": 300000000000,
+        "hi_incl": true,
+        "base": 400000000,
+        "rate_num": 22,
+        "rate_den": 1000,
+        "anchor": 20000000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "3천억원 초과",
+        "rate_text": "65억6천만원 + (3천억원을 초과하는 금액의 1천분의 25)",
+        "lo": 300000000000,
+        "lo_incl": false,
+        "hi": null,
+        "hi_incl": true,
+        "base": 6560000000,
+        "rate_num": 25,
+        "rate_den": 1000,
+        "anchor": 300000000000,
+        "anchor_stated": true
+      }
+    ]
+  },
+  "PropTax111_LandGen": {
+    "rows": [
+      {
+        "cond_text": "5,000만원 이하",
+        "rate_text": "1,000분의 2",
+        "lo": 0,
+        "lo_incl": true,
+        "hi": 50000000,
+        "hi_incl": true,
+        "base": 0,
+        "rate_num": 2,
+        "rate_den": 1000,
+        "anchor": 0,
+        "anchor_stated": false
+      },
+      {
+        "cond_text": "5,000만원 초과 1억원 이하",
+        "rate_text": "10만원＋5,000만원 초과금액의 1,000분의 3",
+        "lo": 50000000,
+        "lo_incl": false,
+        "hi": 100000000,
+        "hi_incl": true,
+        "base": 100000,
+        "rate_num": 3,
+        "rate_den": 1000,
+        "anchor": 50000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "1억원 초과",
+        "rate_text": "25만원＋1억원 초과금액의 1,000분의 5",
+        "lo": 100000000,
+        "lo_incl": false,
+        "hi": null,
+        "hi_incl": true,
+        "base": 250000,
+        "rate_num": 5,
+        "rate_den": 1000,
+        "anchor": 100000000,
+        "anchor_stated": true
+      }
+    ]
+  },
+  "PropTax111_LandSep": {
+    "rows": [
+      {
+        "cond_text": "2억원 이하",
+        "rate_text": "1,000분의 2",
+        "lo": 0,
+        "lo_incl": true,
+        "hi": 200000000,
+        "hi_incl": true,
+        "base": 0,
+        "rate_num": 2,
+        "rate_den": 1000,
+        "anchor": 0,
+        "anchor_stated": false
+      },
+      {
+        "cond_text": "2억원 초과 10억원 이하",
+        "rate_text": "40만원＋2억원 초과금액의 1,000분의 3",
+        "lo": 200000000,
+        "lo_incl": false,
+        "hi": 1000000000,
+        "hi_incl": true,
+        "base": 400000,
+        "rate_num": 3,
+        "rate_den": 1000,
+        "anchor": 200000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "10억원 초과",
+        "rate_text": "280만원＋10억원 초과금액의 1,000분의 4",
+        "lo": 1000000000,
+        "lo_incl": false,
+        "hi": null,
+        "hi_incl": true,
+        "base": 2800000,
+        "rate_num": 4,
+        "rate_den": 1000,
+        "anchor": 1000000000,
+        "anchor_stated": true
+      }
+    ]
+  },
+  "PropTax111_House": {
+    "rows": [
+      {
+        "cond_text": "6천만원 이하",
+        "rate_text": "1,000분의 1",
+        "lo": 0,
+        "lo_incl": true,
+        "hi": 60000000,
+        "hi_incl": true,
+        "base": 0,
+        "rate_num": 1,
+        "rate_den": 1000,
+        "anchor": 0,
+        "anchor_stated": false
+      },
+      {
+        "cond_text": "6천만원 초과 1억5천만원 이하",
+        "rate_text": "60,000원＋6천만원 초과금액의 1,000분의 1.5",
+        "lo": 60000000,
+        "lo_incl": false,
+        "hi": 150000000,
+        "hi_incl": true,
+        "base": 60000,
+        "rate_num": 15,
+        "rate_den": 10000,
+        "anchor": 60000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "1억5천만원 초과 3억원 이하",
+        "rate_text": "195,000원＋1억5천만원 초과금액의 1,000분의 2.5",
+        "lo": 150000000,
+        "lo_incl": false,
+        "hi": 300000000,
+        "hi_incl": true,
+        "base": 195000,
+        "rate_num": 25,
+        "rate_den": 10000,
+        "anchor": 150000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "3억원 초과",
+        "rate_text": "570,000원＋3억원 초과금액의 1,000분의 4",
+        "lo": 300000000,
+        "lo_incl": false,
+        "hi": null,
+        "hi_incl": true,
+        "base": 570000,
+        "rate_num": 4,
+        "rate_den": 1000,
+        "anchor": 300000000,
+        "anchor_stated": true
+      }
+    ]
+  },
+  "EarnedDed47": {
+    "rows": [
+      {
+        "cond_text": "500만원 이하",
+        "rate_text": "총 급여액의 100분의 70",
+        "lo": 0,
+        "lo_incl": true,
+        "hi": 5000000,
+        "hi_incl": true,
+        "base": 0,
+        "rate_num": 70,
+        "rate_den": 100,
+        "anchor": 0,
+        "anchor_stated": false
+      },
+      {
+        "cond_text": "500만원 초과 1천 500만원 이하",
+        "rate_text": "350만원＋(500만원을 초과하는 금액의 100분의 40)",
+        "lo": 5000000,
+        "lo_incl": false,
+        "hi": 15000000,
+        "hi_incl": true,
+        "base": 3500000,
+        "rate_num": 40,
+        "rate_den": 100,
+        "anchor": 5000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "1천 500만원 초과 4천 500만원 이하",
+        "rate_text": "750만원＋(1천 500만원을 초과하는 금액의 100분의 15)",
+        "lo": 15000000,
+        "lo_incl": false,
+        "hi": 45000000,
+        "hi_incl": true,
+        "base": 7500000,
+        "rate_num": 15,
+        "rate_den": 100,
+        "anchor": 15000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "4천 500만원 초과 1억원 이하",
+        "rate_text": "1천 200만원＋(4천 500만원을 초과하는 금액의 100분의 5)",
+        "lo": 45000000,
+        "lo_incl": false,
+        "hi": 100000000,
+        "hi_incl": true,
+        "base": 12000000,
+        "rate_num": 5,
+        "rate_den": 100,
+        "anchor": 45000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "1억원 초과",
+        "rate_text": "1천 475만원＋(1억원을 초과하는 금액의 100분의 2)",
+        "lo": 100000000,
+        "lo_incl": false,
+        "hi": null,
+        "hi_incl": true,
+        "base": 14750000,
+        "rate_num": 2,
+        "rate_den": 100,
+        "anchor": 100000000,
+        "anchor_stated": true
+      }
+    ]
+  },
+  "CorpEntertain25": {
+    "rows": [
+      {
+        "cond_text": "100억원 이하",
+        "rate_text": "0.3퍼센트",
+        "lo": 0,
+        "lo_incl": true,
+        "hi": 10000000000,
+        "hi_incl": true,
+        "base": 0,
+        "rate_num": 3,
+        "rate_den": 1000,
+        "anchor": 0,
+        "anchor_stated": false
+      },
+      {
+        "cond_text": "100억원 초과 500억원 이하",
+        "rate_text": "3천만원 + (수입금액 － 100억원) × 0.2퍼센트",
+        "lo": 10000000000,
+        "lo_incl": false,
+        "hi": 50000000000,
+        "hi_incl": true,
+        "base": 30000000,
+        "rate_num": 2,
+        "rate_den": 1000,
+        "anchor": 10000000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "500억원 초과",
+        "rate_text": "1억1천만원 + (수입금액 － 500억원) × 0.03퍼센트",
+        "lo": 50000000000,
+        "lo_incl": false,
+        "hi": null,
+        "hi_incl": true,
+        "base": 110000000,
+        "rate_num": 3,
+        "rate_den": 10000,
+        "anchor": 50000000000,
+        "anchor_stated": true
+      }
+    ]
+  },
+  "IncomeEntertain35": {
+    "rows": [
+      {
+        "cond_text": "100억원 이하",
+        "rate_text": "1만분의 30",
+        "lo": 0,
+        "lo_incl": true,
+        "hi": 10000000000,
+        "hi_incl": true,
+        "base": 0,
+        "rate_num": 30,
+        "rate_den": 10000,
+        "anchor": 0,
+        "anchor_stated": false
+      },
+      {
+        "cond_text": "100억원 초과 500억원 이하",
+        "rate_text": "3천만원 ＋ [(수입금액 － 100억원) × 1만분의 20]",
+        "lo": 10000000000,
+        "lo_incl": false,
+        "hi": 50000000000,
+        "hi_incl": true,
+        "base": 30000000,
+        "rate_num": 20,
+        "rate_den": 10000,
+        "anchor": 10000000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "500억원 초과",
+        "rate_text": "1억1천만원 ＋ [(수입금액 － 500억원) × 1만분의 3]",
+        "lo": 50000000000,
+        "lo_incl": false,
+        "hi": null,
+        "hi_incl": true,
+        "base": 110000000,
+        "rate_num": 3,
+        "rate_den": 10000,
+        "anchor": 50000000000,
+        "anchor_stated": true
+      }
+    ]
+  },
+  "NtbReward65_4_1": {
+    "rows": [
+      {
+        "cond_text": "5천만원 이상 5억원 이하",
+        "rate_text": "100분의 20",
+        "lo": 50000000,
+        "lo_incl": true,
+        "hi": 500000000,
+        "hi_incl": true,
+        "base": 0,
+        "rate_num": 20,
+        "rate_den": 100,
+        "anchor": 0,
+        "anchor_stated": false
+      },
+      {
+        "cond_text": "5억원 초과 20억원 이하",
+        "rate_text": "1억원 + 5억원 초과 금액의 100분의 15",
+        "lo": 500000000,
+        "lo_incl": false,
+        "hi": 2000000000,
+        "hi_incl": true,
+        "base": 100000000,
+        "rate_num": 15,
+        "rate_den": 100,
+        "anchor": 500000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "20억원 초과 30억원 이하",
+        "rate_text": "3억2천5백만원 + 20억원 초과 금액의 100분의 10",
+        "lo": 2000000000,
+        "lo_incl": false,
+        "hi": 3000000000,
+        "hi_incl": true,
+        "base": 325000000,
+        "rate_num": 10,
+        "rate_den": 100,
+        "anchor": 2000000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "30억원 초과",
+        "rate_text": "4억2천5백만원 + 30억원 초과 금액의 100분의 5",
+        "lo": 3000000000,
+        "lo_incl": false,
+        "hi": null,
+        "hi_incl": true,
+        "base": 425000000,
+        "rate_num": 5,
+        "rate_den": 100,
+        "anchor": 3000000000,
+        "anchor_stated": true
+      }
+    ]
+  },
+  "NtbReward65_4_6": {
+    "rows": [
+      {
+        "cond_text": "5천원 이상 5만원 이하",
+        "rate_text": "1만원",
+        "lo": 5000,
+        "lo_incl": true,
+        "hi": 50000,
+        "hi_incl": true,
+        "base": 10000,
+        "rate_num": 0,
+        "rate_den": 1,
+        "anchor": 5000,
+        "anchor_stated": false
+      },
+      {
+        "cond_text": "5만원 초과 125만원 이하",
+        "rate_text": "거부금액의 100분의 20에 해당하는 금액",
+        "lo": 50000,
+        "lo_incl": false,
+        "hi": 1250000,
+        "hi_incl": true,
+        "base": 0,
+        "rate_num": 20,
+        "rate_den": 100,
+        "anchor": 0,
+        "anchor_stated": false
+      },
+      {
+        "cond_text": "125만원 초과",
+        "rate_text": "25만원",
+        "lo": 1250000,
+        "lo_incl": false,
+        "hi": null,
+        "hi_incl": true,
+        "base": 250000,
+        "rate_num": 0,
+        "rate_den": 1,
+        "anchor": 1250000,
+        "anchor_stated": false
+      }
+    ]
+  },
+  "NtbReward65_4_17": {
+    "rows": [
+      {
+        "cond_text": "2천만원 이상 2억원 이하",
+        "rate_text": "100분의 15",
+        "lo": 20000000,
+        "lo_incl": true,
+        "hi": 200000000,
+        "hi_incl": true,
+        "base": 0,
+        "rate_num": 15,
+        "rate_den": 100,
+        "anchor": 0,
+        "anchor_stated": false
+      },
+      {
+        "cond_text": "2억원 초과 5억원 이하",
+        "rate_text": "3천만원+2억원을 초과하는 금액의 100분의 10",
+        "lo": 200000000,
+        "lo_incl": false,
+        "hi": 500000000,
+        "hi_incl": true,
+        "base": 30000000,
+        "rate_num": 10,
+        "rate_den": 100,
+        "anchor": 200000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "5억원 초과",
+        "rate_text": "6천만원+5억원을 초과하는 금액의 100분의 5",
+        "lo": 500000000,
+        "lo_incl": false,
+        "hi": null,
+        "hi_incl": true,
+        "base": 60000000,
+        "rate_num": 5,
+        "rate_den": 100,
+        "anchor": 500000000,
+        "anchor_stated": true
+      }
+    ]
+  },
+  "NtbReward65_4_19": {
+    "rows": [
+      {
+        "cond_text": "5만원 이하",
+        "rate_text": "1만원",
+        "lo": 0,
+        "lo_incl": true,
+        "hi": 50000,
+        "hi_incl": true,
+        "base": 10000,
+        "rate_num": 0,
+        "rate_den": 1,
+        "anchor": 0,
+        "anchor_stated": false
+      },
+      {
+        "cond_text": "5만원 초과 125만원 이하",
+        "rate_text": "현금영수증을 발급하지 않은 금액의 100분의 20에 해당하는 금액",
+        "lo": 50000,
+        "lo_incl": false,
+        "hi": 1250000,
+        "hi_incl": true,
+        "base": 0,
+        "rate_num": 20,
+        "rate_den": 100,
+        "anchor": 0,
+        "anchor_stated": false
+      },
+      {
+        "cond_text": "125만원 초과",
+        "rate_text": "25만원",
+        "lo": 1250000,
+        "lo_incl": false,
+        "hi": null,
+        "hi_incl": true,
+        "base": 250000,
+        "rate_num": 0,
+        "rate_den": 1,
+        "anchor": 1250000,
+        "anchor_stated": false
+      }
+    ]
+  },
+  "CustomsReward277": {
+    "rows": [
+      {
+        "cond_text": "2천만원 이상 5억원 이하",
+        "rate_text": "100분의 20",
+        "lo": 20000000,
+        "lo_incl": true,
+        "hi": 500000000,
+        "hi_incl": true,
+        "base": 0,
+        "rate_num": 20,
+        "rate_den": 100,
+        "anchor": 0,
+        "anchor_stated": false
+      },
+      {
+        "cond_text": "5억원 초과 20억원 이하",
+        "rate_text": "1억원 + 5억원 초과 금액의 100분의 15",
+        "lo": 500000000,
+        "lo_incl": false,
+        "hi": 2000000000,
+        "hi_incl": true,
+        "base": 100000000,
+        "rate_num": 15,
+        "rate_den": 100,
+        "anchor": 500000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "20억원 초과 30억원 이하",
+        "rate_text": "3억2천5백만원 + 20억원 초과 금액의 100분의 10",
+        "lo": 2000000000,
+        "lo_incl": false,
+        "hi": 3000000000,
+        "hi_incl": true,
+        "base": 325000000,
+        "rate_num": 10,
+        "rate_den": 100,
+        "anchor": 2000000000,
+        "anchor_stated": true
+      },
+      {
+        "cond_text": "30억원 초과",
+        "rate_text": "4억2천5백만원 + 30억원 초과 금액의 100분의 5",
+        "lo": 3000000000,
+        "lo_incl": false,
+        "hi": null,
+        "hi_incl": true,
+        "base": 425000000,
+        "rate_num": 5,
+        "rate_den": 100,
+        "anchor": 3000000000,
+        "anchor_stated": true
+      }
+    ]
+  },
+  "CustomsSafeguard90": {
+    "skip": "금액 구간 표가 아님: 기준가격 대비 수입가격의 하락률(퍼센트) 구간 표"
+  }
+}

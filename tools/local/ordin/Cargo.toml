@@ -1,0 +1,11 @@
+[package]
+name = "lawpro-ordin"
+version = "0.1.0"
+edition = "2024"
+description = "자치법규 구조층(L4 앞부분): 자치법규 본문 색인·조항 노드·인용 선·중앙 법령 풀기"
+
+[workspace]
+
+[dependencies]
+serde_json = "1"
+sha2 = "0.10"

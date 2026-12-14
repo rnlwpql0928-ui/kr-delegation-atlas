@@ -1,0 +1,399 @@
+{
+ "schema": "law-atlas-pro.study.v1",
+ "domain": "fire",
+ "exams": [
+  {
+   "exam": "소방시설관리사 제1차 시험(2026년도 제26회)",
+   "subject": "소방관련 법령",
+   "issuer": "한국산업인력공단(Q-net) 시행계획 공고; 근거 「소방시설 설치 및 관리에 관한 법률 시행령」 부칙(대통령령 제33004호) 제6조",
+   "source": {
+    "url": "https://www.q-net.or.kr/man004.do?ARTL_SEQ=5252724&BOARD_ID=Q001&gId=34&gSite=L&id=man00402",
+    "file": "src/exam/qnet_firemgr_2026_26th_plan.pdf",
+    "sha256": "3a3982117d69acc17cde4807f552625188fdb8de733370cae0317d867cdb71f5",
+    "retrieved": "2026-12-11"
+   },
+   "scope_items": [
+    {
+     "label": "①「소방기본법」, 같은 법 시행령 및 같은 법 시행규칙",
+     "laws": [
+      {
+       "law_name": "소방기본법",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      },
+      {
+       "law_name": "소방기본법 시행령",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      },
+      {
+       "law_name": "소방기본법 시행규칙",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      }
+     ],
+     "quote": "3. 소방관련 법령(①「소방기본법」, 같은 법 시행령 및 같은 법 시행규칙,"
+    },
+    {
+     "label": "②「소방시설공사업법」, 같은 법 시행령 및 같은 법 시행규칙",
+     "laws": [
+      {
+       "law_name": "소방시설공사업법",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      },
+      {
+       "law_name": "소방시설공사업법 시행령",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      },
+      {
+       "law_name": "소방시설공사업법 시행규칙",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      }
+     ],
+     "quote": "②「소방시설공사업법」, 같은 법 시행령 및 같은 법 시행규칙"
+    },
+    {
+     "label": "③「소방시설 설치 및 관리에 관한 법률」, 같은 법 시행령 및 같은 법 시행규칙",
+     "laws": [
+      {
+       "law_name": "소방시설 설치 및 관리에 관한 법률",
+       "articles": null,
+       "annex": null,
+       "node_ids": [
+        "KR:act:009503:20241201"
+       ]
+      },
+      {
+       "law_name": "소방시설 설치 및 관리에 관한 법률 시행령",
+       "articles": null,
+       "annex": null,
+       "node_ids": [
+        "KR:decree:009694:20261002"
+       ]
+      },
+      {
+       "law_name": "소방시설 설치 및 관리에 관한 법률 시행규칙",
+       "articles": null,
+       "annex": null,
+       "node_ids": [
+        "KR:rule:009730:20261204"
+       ]
+      }
+     ],
+     "quote": "③「소방시설 설치 및 관리에 관한 법률」, 같은 법 시행령"
+    },
+    {
+     "label": "④「화재의 예방 및 안전관리에 관한 법률」, 같은 법 시행령 및 같은 법 시행규칙",
+     "laws": [
+      {
+       "law_name": "화재의 예방 및 안전관리에 관한 법률",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      },
+      {
+       "law_name": "화재의 예방 및 안전관리에 관한 법률 시행령",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      },
+      {
+       "law_name": "화재의 예방 및 안전관리에 관한 법률 시행규칙",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      }
+     ],
+     "quote": "④「화재의 예방 및 안전관리에 관한 법률」, 같은 법 시행령"
+    },
+    {
+     "label": "⑤「위험물안전관리법」, 같은 법 시행령 및 같은 법 시행규칙",
+     "laws": [
+      {
+       "law_name": "위험물안전관리법",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      },
+      {
+       "law_name": "위험물안전관리법 시행령",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      },
+      {
+       "law_name": "위험물안전관리법 시행규칙",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      }
+     ],
+     "quote": "⑤「위험물안전관리법」, 같은 법 시행령 및 같은 법 시행규칙,"
+    },
+    {
+     "label": "⑥「다중이용업소의 안전관리에 관한 특별법」, 같은 법 시행령 및 같은 법 시행규칙",
+     "laws": [
+      {
+       "law_name": "다중이용업소의 안전관리에 관한 특별법",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      },
+      {
+       "law_name": "다중이용업소의 안전관리에 관한 특별법 시행령",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      },
+      {
+       "law_name": "다중이용업소의 안전관리에 관한 특별법 시행규칙",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      }
+     ],
+     "quote": "⑥「다중이용업소의 안전관리에 관한 특별법」, 같은 법 시행령 및"
+    }
+   ]
+  },
+  {
+   "exam": "소방설비기사(기계분야) 필기(적용기간 2026.01.01~2027.12.31)",
+   "subject": "소방관계법규",
+   "issuer": "한국산업인력공단(Q-net) 출제기준",
+   "source": {
+    "url": "https://www.q-net.or.kr/pageLink.do?link=cst/cstReport&jmCd=1900&mcrtrNo=1017",
+    "file": "src/exam/qnet_fire_engineer_mech_2026-2027_viewer_p4-5.txt",
+    "sha256": "1f6004678dd832ded6916279e0510d3377c4596652e2f280f807c796c7562d4d",
+    "retrieved": "2026-12-11"
+   },
+   "scope_items": [
+    {
+     "label": "소방기본법, 시행령, 시행규칙",
+     "laws": [
+      {
+       "law_name": "소방기본법",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      },
+      {
+       "law_name": "소방기본법 시행령",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      },
+      {
+       "law_name": "소방기본법 시행규칙",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      }
+     ],
+     "quote": "1. 소방기본법, 시행령, 시행규칙"
+    },
+    {
+     "label": "화재의 예방 및 안전관리에 관한 법, 시행령, 시행규칙",
+     "laws": [
+      {
+       "law_name": "화재의 예방 및 안전관리에 관한 법률",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      },
+      {
+       "law_name": "화재의 예방 및 안전관리에 관한 법률 시행령",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      },
+      {
+       "law_name": "화재의 예방 및 안전관리에 관한 법률 시행규칙",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      }
+     ],
+     "quote": "1. 화재의 예방 및 안전관리에 관한 법, 시행령, 시행규칙"
+    },
+    {
+     "label": "소방시설 설치 및 관리에 관한 법, 시행령, 시행규칙",
+     "laws": [
+      {
+       "law_name": "소방시설 설치 및 관리에 관한 법률",
+       "articles": null,
+       "annex": null,
+       "node_ids": [
+        "KR:act:009503:20241201"
+       ]
+      },
+      {
+       "law_name": "소방시설 설치 및 관리에 관한 법률 시행령",
+       "articles": null,
+       "annex": null,
+       "node_ids": [
+        "KR:decree:009694:20261002"
+       ]
+      },
+      {
+       "law_name": "소방시설 설치 및 관리에 관한 법률 시행규칙",
+       "articles": null,
+       "annex": null,
+       "node_ids": [
+        "KR:rule:009730:20261204"
+       ]
+      }
+     ],
+     "quote": "1. 소방시설 설치 및 관리에 관한 법, 시행령, 시행규칙"
+    },
+    {
+     "label": "소방시설공사업법, 시행령, 시행규칙",
+     "laws": [
+      {
+       "law_name": "소방시설공사업법",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      },
+      {
+       "law_name": "소방시설공사업법 시행령",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      },
+      {
+       "law_name": "소방시설공사업법 시행규칙",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      }
+     ],
+     "quote": "1. 소방시설공사업법, 시행령, 시행규칙"
+    },
+    {
+     "label": "위험물안전관리법, 시행령, 시행규칙",
+     "laws": [
+      {
+       "law_name": "위험물안전관리법",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      },
+      {
+       "law_name": "위험물안전관리법 시행령",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      },
+      {
+       "law_name": "위험물안전관리법 시행규칙",
+       "articles": null,
+       "annex": null,
+       "node_ids": []
+      }
+     ],
+     "quote": "1. 위험물안전관리법, 시행령, 시행규칙"
+    }
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "id": "c.bldg_use_class",
+   "label": "건축법 시행령 별표 1 용도별 건축물의 종류",
+   "anchors": [
+    "KR:decree:002118:20261112#3_5",
+    "KR:decree:002118:20261112#byeolpyo-1"
+   ]
+  },
+  {
+   "id": "c.specific_fire_object",
+   "label": "특정소방대상물(소방시설법 시행령 별표 2)",
+   "anchors": [
+    "KR:act:009503:20241201#2-1-3",
+    "KR:decree:009694:20261002#5",
+    "KR:decree:009694:20261002#byeolpyo-2"
+   ]
+  },
+  {
+   "id": "c.install_duty",
+   "label": "특정소방대상물에 설치·관리해야 하는 소방시설(시행령 제11조·별표 4)",
+   "anchors": [
+    "KR:act:009503:20241201#12",
+    "KR:decree:009694:20261002#11",
+    "KR:decree:009694:20261002#byeolpyo-4"
+   ]
+  },
+  {
+   "id": "c.fire_safety_standard",
+   "label": "화재안전기준: 화재안전성능기준(NFPC, 소방청 고시)·화재안전기술기준(NFTC, 공고)",
+   "anchors": [
+    "KR:act:009503:20241201#2-1-6"
+   ]
+  },
+  {
+   "id": "c.occupant_capacity",
+   "label": "수용인원의 산정 방법(시행령 별표 7)",
+   "anchors": [
+    "KR:decree:009694:20261002#byeolpyo-7"
+   ]
+  },
+  {
+   "id": "c.area_floor_calc",
+   "label": "면적·높이·층수 등의 산정방법(건축법 시행령 제119조)",
+   "anchors": [
+    "KR:decree:002118:20261112#119"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "from": "c.bldg_use_class",
+   "to": "c.specific_fire_object",
+   "kind": "classifies",
+   "evidence": "소방시설법 제2조제2항(용어는 「건축법」 등에서 정하는 바에 따름); 같은 법 시행령 제5조·별표 2; 건축법 시행령 제3조의5·별표 1"
+  },
+  {
+   "from": "c.specific_fire_object",
+   "to": "c.install_duty",
+   "kind": "requires",
+   "evidence": "소방시설법 제12조제1항; 같은 법 시행령 제11조·별표 4"
+  },
+  {
+   "from": "c.install_duty",
+   "to": "c.fire_safety_standard",
+   "kind": "details",
+   "evidence": "소방시설법 제2조제1항제6호(화재안전기준 정의); 제12조제1항(화재안전기준에 따라 설치·관리)"
+  },
+  {
+   "from": "c.occupant_capacity",
+   "to": "c.install_duty",
+   "kind": "depends_on",
+   "evidence": "소방시설법 시행령 별표 7(수용인원 산정) → 같은 영 별표 4 중 수용인원 기준 문턱"
+  },
+  {
+   "from": "c.area_floor_calc",
+   "to": "c.install_duty",
+   "kind": "depends_on",
+   "evidence": "소방시설법 제2조제2항; 건축법 시행령 제119조 → 소방시설법 시행령 별표 4 중 연면적·층수 문턱"
+  }
+ ],
+ "evidence_check": {
+  "checked": [
+   "소방시설법 시행령 별표 2·4·7 본문(원문 PDF 글과 대조: 수용인원·연면적·층수 문턱이 별표 4에 있음)",
+   "건축법 시행령 제119조 있음(법제처 verify_citations, 조문 제목 「면적 등의 산정방법」)"
+  ],
+  "not_checked": [
+   "소방시설법 제2조제1항제6호·제2조제2항·제12조제1항, 같은 법 시행령 제5조·제11조, 건축법 시행령 제3조의5의 조문 글(기초 칸 사본 요청 중)"
+  ],
+  "checked_on": "2026-12-11"
+ }
+}

@@ -1,0 +1,34 @@
+{
+  "note": "T1 누진표 목록. file은 법제처 get_article 응답 파일 이름(실행 기록 src/lawgokr/), path는 응답 안 자리, table은 그 글 안 몇 번째 표(0부터).",
+  "tables": [
+    {"name": "IncomeTax55", "file": "015_art_소득세법_55.json", "law_name": "소득세법", "law_id": "001565", "kind": "act", "mst": "280405", "ef_yd": "20260701", "article": "55", "path": "항/0/내용", "table": 0, "title": "소득세법 제55조제1항 종합소득 세율표", "domain": "tax"},
+    {"name": "CorpTax55_1", "file": "016_art_법인세법_55.json", "law_name": "법인세법", "law_id": "001563", "kind": "act", "mst": "280349", "ef_yd": "20260701", "article": "55", "path": "항/0/호/0/내용", "table": 0, "title": "법인세법 제55조제1항제1호 내국법인 세율표", "domain": "tax"},
+    {"name": "CorpTax55_2", "file": "016_art_법인세법_55.json", "law_name": "법인세법", "law_id": "001563", "kind": "act", "mst": "280349", "ef_yd": "20260701", "article": "55", "path": "항/0/호/1/내용", "table": 0, "title": "법인세법 제55조제1항제2호 제60조의2제1항제1호 내국법인 세율표", "domain": "tax"},
+    {"name": "InheritTax26", "file": "017_art_상증세법_26.json", "law_name": "상속세 및 증여세법", "law_id": "001561", "kind": "act", "mst": "276123", "ef_yd": "20260102", "article": "26", "path": "본문", "table": 0, "title": "상속세 및 증여세법 제26조 상속세 세율표", "domain": "tax"},
+    {"name": "CompRE9_1", "file": "018_art_종부세법_9.json", "law_name": "종합부동산세법", "law_id": "009873", "kind": "act", "mst": "280417", "ef_yd": "20260101", "article": "9", "path": "항/0/호/0/내용", "table": 0, "title": "종합부동산세법 제9조제1항제1호 2주택 이하 세율표", "domain": "tax"},
+    {"name": "CompRE9_2", "file": "018_art_종부세법_9.json", "law_name": "종합부동산세법", "law_id": "009873", "kind": "act", "mst": "280417", "ef_yd": "20260101", "article": "9", "path": "항/0/호/1/내용", "table": 0, "title": "종합부동산세법 제9조제1항제2호 3주택 이상 세율표", "domain": "tax"},
+    {"name": "CompRE14_1", "file": "019_art_종부세법_14.json", "law_name": "종합부동산세법", "law_id": "009873", "kind": "act", "mst": "280417", "ef_yd": "20260101", "article": "14", "path": "항/0/내용", "table": 0, "title": "종합부동산세법 제14조제1항 종합합산과세대상 토지 세율표", "domain": "tax"},
+    {"name": "CompRE14_4", "file": "019_art_종부세법_14.json", "law_name": "종합부동산세법", "law_id": "009873", "kind": "act", "mst": "280417", "ef_yd": "20260101", "article": "14", "path": "항/3/내용", "table": 0, "title": "종합부동산세법 제14조제4항 별도합산과세대상 토지 세율표", "domain": "tax"},
+    {"name": "LocalIncome92", "file": "020_art_지방세법_92.json", "law_name": "지방세법", "law_id": "001649", "kind": "act", "mst": "282559", "ef_yd": "20260701", "article": "92", "path": "항/0/내용", "table": 0, "title": "지방세법 제92조제1항 개인지방소득세 표준세율표", "domain": "tax"},
+    {"name": "LocalCorp103_20_1", "file": "021_art_지방세법_103의20.json", "law_name": "지방세법", "law_id": "001649", "kind": "act", "mst": "282559", "ef_yd": "20260701", "article": "103_20", "path": "항/0/호/0/내용", "table": 0, "title": "지방세법 제103조의20제1항제1호 법인지방소득세 표준세율표", "domain": "tax"},
+    {"name": "LocalCorp103_20_2", "file": "021_art_지방세법_103의20.json", "law_name": "지방세법", "law_id": "001649", "kind": "act", "mst": "282559", "ef_yd": "20260701", "article": "103_20", "path": "항/0/호/1/내용", "table": 0, "title": "지방세법 제103조의20제1항제2호 법인지방소득세 표준세율표", "domain": "tax"},
+    {"name": "PropTax111_LandGen", "file": "022_art_지방세법_111.json", "law_name": "지방세법", "law_id": "001649", "kind": "act", "mst": "282559", "ef_yd": "20260701", "article": "111", "path": "항/0/호/0/목/0/내용", "table": 0, "title": "지방세법 제111조제1항제1호가목 종합합산과세대상 토지 재산세율표", "domain": "tax"},
+    {"name": "PropTax111_LandSep", "file": "022_art_지방세법_111.json", "law_name": "지방세법", "law_id": "001649", "kind": "act", "mst": "282559", "ef_yd": "20260701", "article": "111", "path": "항/0/호/0/목/1/내용", "table": 0, "title": "지방세법 제111조제1항제1호나목 별도합산과세대상 토지 재산세율표", "domain": "tax"},
+    {"name": "PropTax111_House", "file": "022_art_지방세법_111.json", "law_name": "지방세법", "law_id": "001649", "kind": "act", "mst": "282559", "ef_yd": "20260701", "article": "111", "path": "항/0/호/2/목/1/내용", "table": 0, "title": "지방세법 제111조제1항제3호나목 주택 재산세율표", "domain": "tax"},
+    {"name": "EarnedDed47", "file": "023_art_소득세법_47.json", "law_name": "소득세법", "law_id": "001565", "kind": "act", "mst": "280405", "ef_yd": "20260701", "article": "47", "path": "항/0/내용", "table": 0, "title": "소득세법 제47조제1항 근로소득공제표", "domain": "tax"},
+    {"name": "CorpEntertain25", "file": "024_art_법인세법_25.json", "law_name": "법인세법", "law_id": "001563", "kind": "act", "mst": "280349", "ef_yd": "20260701", "article": "25", "path": "항/3/호/1/내용", "table": 0, "title": "법인세법 제25조제4항제2호 기업업무추진비 수입금액별 한도 비율표", "domain": "tax"},
+    {"name": "IncomeEntertain35", "file": "025_art_소득세법_35.json", "law_name": "소득세법", "law_id": "001565", "kind": "act", "mst": "280405", "ef_yd": "20260701", "article": "35", "path": "항/2/호/1/내용", "table": 0, "title": "소득세법 제35조제3항제2호 기업업무추진비 수입금액별 한도 비율표", "domain": "tax"},
+    {"name": "NtbReward65_4_1", "file": "027_art_국기법령_65의4.json", "law_name": "국세기본법 시행령", "law_id": "002884", "kind": "decree", "mst": "283623", "ef_yd": "20260701", "article": "65_4", "path": "항/0/호/1/내용", "table": 0, "title": "국세기본법 시행령 제65조의4제1항제2호 조세탈루 제보 포상금 지급률표", "domain": "tax"},
+    {"name": "NtbReward65_4_6", "file": "027_art_국기법령_65의4.json", "law_name": "국세기본법 시행령", "law_id": "002884", "kind": "decree", "mst": "283623", "ef_yd": "20260701", "article": "65_4", "path": "항/5/내용", "table": 0, "title": "국세기본법 시행령 제65조의4제6항 신용카드·현금영수증 거부 신고 포상금표", "domain": "tax"},
+    {"name": "NtbReward65_4_17", "file": "027_art_국기법령_65의4.json", "law_name": "국세기본법 시행령", "law_id": "002884", "kind": "decree", "mst": "283623", "ef_yd": "20260701", "article": "65_4", "path": "항/16/내용", "table": 0, "title": "국세기본법 시행령 제65조의4제17항 포상금표", "domain": "tax"},
+    {"name": "NtbReward65_4_19", "file": "027_art_국기법령_65의4.json", "law_name": "국세기본법 시행령", "law_id": "002884", "kind": "decree", "mst": "283623", "ef_yd": "20260701", "article": "65_4", "path": "항/18/내용", "table": 0, "title": "국세기본법 시행령 제65조의4제19항 현금영수증 미발급 신고 포상금표", "domain": "tax"},
+    {"name": "CustomsReward277", "file": "028_art_관세법령_277.json", "law_name": "관세법 시행령", "law_id": "002421", "kind": "decree", "mst": "283621", "ef_yd": "20260701", "article": "277", "path": "항/3/내용", "table": 0, "title": "관세법 시행령 제277조제4항 포상금 지급 기준표", "domain": "customs"},
+    {"name": "CustomsSafeguard90", "file": "026_art_관세법령_90.json", "law_name": "관세법 시행령", "law_id": "002421", "kind": "decree", "mst": "283621", "ef_yd": "20260701", "article": "90", "path": "항/3/내용", "table": 0, "title": "관세법 시행령 제90조제4항 특별긴급관세 가격 기준 표", "domain": "customs"}
+  ],
+  "pairs": [
+    {"a": "IncomeTax55", "b": "LocalIncome92", "k": 10, "why": "소득세법 제55조제1항 세율표와 지방세법 제92조제1항 개인지방소득세 표준세율표: 경계가 같고 세율·누적액이 10분의 1인가"},
+    {"a": "CorpTax55_1", "b": "LocalCorp103_20_1", "k": 10, "why": "법인세법 제55조제1항제1호와 지방세법 제103조의20제1항제1호: 경계가 같고 세율·누적액이 10분의 1인가"},
+    {"a": "CorpTax55_2", "b": "LocalCorp103_20_2", "k": 10, "why": "법인세법 제55조제1항제2호와 지방세법 제103조의20제1항제2호: 경계가 같고 세율·누적액이 10분의 1인가"},
+    {"a": "CorpEntertain25", "b": "IncomeEntertain35", "k": 1, "why": "법인세법 제25조제4항제2호와 소득세법 제35조제3항제2호 기업업무추진비 수입금액별 비율표: 같은 경계·같은 값인가"}
+  ]
+}

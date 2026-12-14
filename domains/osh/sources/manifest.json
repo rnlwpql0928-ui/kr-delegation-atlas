@@ -1,0 +1,133 @@
+{
+  "schema": "law-atlas-pro.osh.sources-manifest.v1",
+  "domain": "osh",
+  "built": "2026-12-14",
+  "excerpts": [
+    {
+      "file": "domains/osh/sources/rule_292611_byeolpyo2.txt",
+      "bytes": 2034,
+      "sha256": "20513c8435af822130ed0c5655f9ad956be501b4095c9eae8c4a6e84af6418c2",
+      "origin": "upstream/attached/292611_20261208/2.json"
+    },
+    {
+      "file": "domains/osh/sources/rule_292611_byeolpyo4.txt",
+      "bytes": 13160,
+      "sha256": "79fba9c735a63e01f6d7953f02936e982feb7337e4c630bb175712435299b0cd",
+      "origin": "upstream/attached/292611_20261208/4.json"
+    },
+    {
+      "file": "domains/osh/sources/decree_292361_byeolpyo2.txt",
+      "bytes": 4558,
+      "sha256": "1fe5b726f7dca80da02e92231a8f499890c3fc38710cc072e0f9ddfc9da77836",
+      "origin": "upstream/attached/292361_20261208/2.json"
+    },
+    {
+      "file": "domains/osh/sources/decree_292361_byeolpyo3.txt",
+      "bytes": 17680,
+      "sha256": "b97f9c785b611948add57c96ef43d52941eb2d24b3bf9bcedddc9edb99a95288",
+      "origin": "upstream/attached/292361_20261208/3.json"
+    },
+    {
+      "file": "domains/osh/sources/decree_292361_byeolpyo5.txt",
+      "bytes": 16899,
+      "sha256": "9fda6aeb1fc2436a83cb2b5d31e0179a023ae2846c51f2aaeb3968d8f25baacb",
+      "origin": "upstream/attached/292361_20261208/5.json"
+    },
+    {
+      "file": "domains/osh/sources/decree_292361_byeolpyo9.txt",
+      "bytes": 4676,
+      "sha256": "a78ec0304ce91d20aa0765aed2bce09618f7d27af190e91984d7184dd2fcc3fd",
+      "origin": "upstream/attached/292361_20261208/9.json"
+    },
+    {
+      "file": "domains/osh/sources/decree_292361_byeolpyo35_gen.txt",
+      "bytes": 17752,
+      "sha256": "28d0bc3ce41c9135ffc7ab87061ae6a84c62e715ca375fdfefa80b05e77394a7",
+      "origin": "upstream/attached/292361_20261208/35.json"
+    },
+    {
+      "file": "domains/osh/sources/osh_key_articles.txt",
+      "bytes": 44500,
+      "sha256": "a435accf916ac8ad842999eea74854b90f28c9cc4d9c27a32f23b798fa8ffd8b",
+      "origin": "upstream/central_web/{285379,292361,292611}_20261208.html"
+    },
+    {
+      "file": "domains/osh/sources/decree_292361_byeolpyo32.json",
+      "bytes": 9399,
+      "sha256": "e5227a6e18c2fe4ebc47881f258f54bc22d9c51bb713e74921b6559b271374a8",
+      "origin": "upstream/attached/292361_20261208/32.json"
+    }
+  ],
+  "upstream_raw": [
+    {
+      "file": "upstream/central_web/285379_20261208.html",
+      "bytes": 685700,
+      "sha256": "928d423bd5551c9e77e3b38d8357dc056764170e883ce1b1d3206506423a66c2"
+    },
+    {
+      "file": "upstream/central_web/292361_20261208.html",
+      "bytes": 636448,
+      "sha256": "957b4f996b230607444681fd31c89a1429975e49cfd6621ecea3d0e1db124d33"
+    },
+    {
+      "file": "upstream/central_web/292611_20261208.html",
+      "bytes": 1147257,
+      "sha256": "a9b1413fc97874edc2337496bec781f0d5f64a2c18bfb822b0639bd4282969b0"
+    },
+    {
+      "file": "upstream/central_web/273603_20260302.html",
+      "bytes": 1628115,
+      "sha256": "d39b74d7b8815096393d9259c8877eaeac70f187adf7a6e51d091a24ef9a783e"
+    },
+    {
+      "file": "upstream/central_web/285435_20260407.html",
+      "bytes": 96951,
+      "sha256": "673a86d9aac4ce07a5a606d3da3dad02bf1c28b73b893067a72e9af79f3d6fb5"
+    },
+    {
+      "file": "upstream/hierarchy/285379.json",
+      "bytes": 12373,
+      "sha256": "1afc11936810a983e0118f59813bc0efb37b0d7d8d3a0a44c63cd4f10080ad1f"
+    },
+    {
+      "file": "upstream/attached/292611_20261208/2.json",
+      "bytes": 3080,
+      "sha256": "3c8ad642f9797a8f0d57577e1cf3bf850dbb61d02e9b17c0a5f4432754865a7d"
+    },
+    {
+      "file": "upstream/attached/292611_20261208/4.json",
+      "bytes": 14394,
+      "sha256": "6ffbc150b2868a38e6dc5a4414c032cd980bbe6dca5b337320c356419fd86f92"
+    },
+    {
+      "file": "upstream/attached/292361_20261208/2.json",
+      "bytes": 5663,
+      "sha256": "006421858a7ad51cfe6b01ad487df80c084e1e998852be26bdb73783c2379c1f"
+    },
+    {
+      "file": "upstream/attached/292361_20261208/3.json",
+      "bytes": 19126,
+      "sha256": "33710768b37d537aa8feacad9860802c61bf936f9572b123ee508667d7132900"
+    },
+    {
+      "file": "upstream/attached/292361_20261208/5.json",
+      "bytes": 18266,
+      "sha256": "2711b025990473bb4a6a32d30149545df6958a7c30e23fd792f7eadebc3ad22b"
+    },
+    {
+      "file": "upstream/attached/292361_20261208/9.json",
+      "bytes": 5779,
+      "sha256": "0f41e7fbb238daa6aa60fb668fe81959f15d835cdc52fd02318fdb67256a762d"
+    },
+    {
+      "file": "upstream/attached/292361_20261208/32.json",
+      "bytes": 9607,
+      "sha256": "f696bea91ed830b6796c9cad32f04242a7f2b016bdc215a3ec9588f17e9108c2"
+    },
+    {
+      "file": "upstream/attached/292361_20261208/35.json",
+      "bytes": 19106,
+      "sha256": "f812b817c51f896889f5eb5ae0e738c78e2fd3899d428d9f49b01859432530c7"
+    }
+  ]
+}

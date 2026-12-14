@@ -1,0 +1,8 @@
+target/
+.lake/
+build/
+*.olean
+.spearhead/
+upstream/
+00_*.md
+sub/

@@ -1,0 +1,1739 @@
+{
+  "parsed_ordinances": 1210,
+  "docs_with_basis_fault": 361,
+  "total_unique_basis_faults": 617,
+  "by_reason": {
+    "deleted": 339,
+    "no_article": 29,
+    "no_subpath": 249
+  },
+  "top_targets": [
+    {
+      "count": 128,
+      "reason": "deleted",
+      "to": "KR:decree:002118:20261112#86-1",
+      "target_label": "건축법 시행령 제86조제1항"
+    },
+    {
+      "count": 50,
+      "reason": "no_subpath",
+      "to": "KR:decree:009419:20261203#30-0-2",
+      "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제30조제2호"
+    },
+    {
+      "count": 34,
+      "reason": "deleted",
+      "to": "KR:decree:009419:20261203#48-0-10",
+      "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제48조제10호"
+    },
+    {
+      "count": 33,
+      "reason": "no_subpath",
+      "to": "KR:rule:009469:20261116#9-0-6",
+      "target_label": "국토의 계획 및 이용에 관한 법률 시행규칙 제9조제6호"
+    },
+    {
+      "count": 24,
+      "reason": "no_subpath",
+      "to": "KR:decree:004946:20260828#17-2",
+      "target_label": "주차장법 시행령 제17조제2항"
+    },
+    {
+      "count": 17,
+      "reason": "deleted",
+      "to": "KR:act:001814:20260828#12-6",
+      "target_label": "주차장법 제12조제6항"
+    },
+    {
+      "count": 15,
+      "reason": "deleted",
+      "to": "KR:act:009294:20260701#120",
+      "target_label": "국토의 계획 및 이용에 관한 법률 제120조"
+    },
+    {
+      "count": 12,
+      "reason": "no_subpath",
+      "to": "KR:rule:009469:20261116#9-0-5",
+      "target_label": "국토의 계획 및 이용에 관한 법률 시행규칙 제9조제5호"
+    },
+    {
+      "count": 11,
+      "reason": "no_subpath",
+      "to": "KR:decree:004946:20260828#17-1",
+      "target_label": "주차장법 시행령 제17조제1항"
+    },
+    {
+      "count": 11,
+      "reason": "no_subpath",
+      "to": "KR:decree:009419:20261203#42_2-2-10",
+      "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제42조의2제2항제10호"
+    },
+    {
+      "count": 10,
+      "reason": "deleted",
+      "to": "KR:decree:009419:20261203#84_2-3",
+      "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제84조의2제3항"
+    },
+    {
+      "count": 7,
+      "reason": "no_article",
+      "to": "KR:act:001584:20260918#78_3-12",
+      "target_label": "조세특례제한법 제78조의3제12항"
+    },
+    {
+      "count": 7,
+      "reason": "no_subpath",
+      "to": "KR:decree:002118:20261112#27_2-3-3",
+      "target_label": "건축법 시행령 제27조의2제3항제3호"
+    },
+    {
+      "count": 6,
+      "reason": "deleted",
+      "to": "KR:decree:002118:20261112#23_2-1-3",
+      "target_label": "건축법 시행령 제23조의2제1항제3호"
+    },
+    {
+      "count": 6,
+      "reason": "deleted",
+      "to": "KR:decree:002118:20261112#23_2-1",
+      "target_label": "건축법 시행령 제23조의2제1항"
+    },
+    {
+      "count": 6,
+      "reason": "no_subpath",
+      "to": "KR:decree:009419:20261203#20-1-2",
+      "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제20조제1항제2호 단서"
+    },
+    {
+      "count": 6,
+      "reason": "deleted",
+      "to": "KR:act:009294:20260701#77-5",
+      "target_label": "국토의 계획 및 이용에 관한 법률 제77조제5항"
+    },
+    {
+      "count": 5,
+      "reason": "deleted",
+      "to": "KR:decree:002118:20261112#23_2-5",
+      "target_label": "건축법 시행령 제23조의2제5항"
+    },
+    {
+      "count": 5,
+      "reason": "deleted",
+      "to": "KR:decree:009419:20261203#28",
+      "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제28조"
+    },
+    {
+      "count": 5,
+      "reason": "no_subpath",
+      "to": "KR:act:001649:20260701#78-1-1-2",
+      "target_label": "지방세법 제78조제1항제1호나목"
+    },
+    {
+      "count": 5,
+      "reason": "no_subpath",
+      "to": "KR:act:001649:20260701#78-1-2",
+      "target_label": "지방세법 제78조제1항제2호"
+    },
+    {
+      "count": 4,
+      "reason": "deleted",
+      "to": "KR:act:001649:20260701#13-5-1",
+      "target_label": "지방세법 제13조제5항제1호"
+    },
+    {
+      "count": 4,
+      "reason": "no_subpath",
+      "to": "KR:decree:009521:20260701#59-1-9",
+      "target_label": "도시 및 주거환경정비법 시행령 제59조제1항제9호"
+    },
+    {
+      "count": 4,
+      "reason": "deleted",
+      "to": "KR:act:001823:20261112#35_2-1",
+      "target_label": "건축법 제35조의2제1항"
+    },
+    {
+      "count": 4,
+      "reason": "deleted",
+      "to": "KR:decree:009419:20261203#22-3",
+      "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제22조제3항"
+    },
+    {
+      "count": 4,
+      "reason": "no_subpath",
+      "to": "KR:act:009294:20260701#49-0-1",
+      "target_label": "국토의 계획 및 이용에 관한 법률 제49조제1호"
+    },
+    {
+      "count": 4,
+      "reason": "no_subpath",
+      "to": "KR:act:009294:20260701#49-0-2",
+      "target_label": "국토의 계획 및 이용에 관한 법률 제49조제2호"
+    },
+    {
+      "count": 3,
+      "reason": "deleted",
+      "to": "KR:decree:004946:20260828#5",
+      "target_label": "주차장법 시행령 제5조"
+    },
+    {
+      "count": 3,
+      "reason": "deleted",
+      "to": "KR:act:011178:20260602#38-4-1",
+      "target_label": "지방세특례제한법 제38조제4항제1호"
+    },
+    {
+      "count": 3,
+      "reason": "deleted",
+      "to": "KR:act:001823:20261112#35-2",
+      "target_label": "건축법 제35조제2항"
+    }
+  ],
+  "sample_docs": [
+    {
+      "ordin_seq": "2159333",
+      "doc_id": "KR:ordin:5860000:2113825:20260810",
+      "title": "장흥군 건축 조례",
+      "fault_count": 9,
+      "faults": [
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5860000:2113825:20260810#31-1",
+          "to": "KR:decree:002118:20261112#23_2-1-3",
+          "target_label": "건축법 시행령 제23조의2제1항제3호",
+          "evidence": "영 제23조의2제1항제3호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5860000:2113825:20260810#31-2",
+          "to": "KR:decree:002118:20261112#23_2-1",
+          "target_label": "건축법 시행령 제23조의2제1항",
+          "evidence": "영 제23조의2제1항"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5860000:2113825:20260810#31-2",
+          "to": "KR:decree:002118:20261112#23_2-5",
+          "target_label": "건축법 시행령 제23조의2제5항",
+          "evidence": "영 제23조의2제5항"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5860000:2113825:20260810#31-5",
+          "to": "KR:decree:002118:20261112#23_7-1-6",
+          "target_label": "건축법 시행령 제23조의7제1항제6호",
+          "evidence": "영 제23조의7제1항제6호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5860000:2113825:20260810#31_2-1",
+          "to": "KR:act:001823:20261112#35_2-1",
+          "target_label": "건축법 제35조의2제1항 단서",
+          "evidence": "법 제35조의2제1항 단서"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5860000:2113825:20260810#32-2",
+          "to": "KR:decree:002118:20261112#23",
+          "target_label": "건축법 시행령 제23조",
+          "evidence": "영 제23조"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5860000:2113825:20260810#32-2",
+          "to": "KR:rule:006191:20260227#23",
+          "target_label": "건축법 시행규칙 제23조",
+          "evidence": "시행규칙 제23조"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:5860000:2113825:20260810#33-2-6",
+          "to": "KR:decree:009419:20261203#42_2-2-10",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제42조의2제2항제10호",
+          "evidence": "「국토의 계획 및 이용에 관한 법률 시행령」제42조의2제2항제10호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5860000:2113825:20260810#43-1",
+          "to": "KR:decree:002118:20261112#86-1",
+          "target_label": "건축법 시행령 제86조제1항",
+          "evidence": "영 제86조제1항"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "2159237",
+      "doc_id": "KR:ordin:5860000:2113921:20260810",
+      "title": "장흥군 관리계획 조례",
+      "fault_count": 8,
+      "faults": [
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5860000:2113921:20260810#26",
+          "to": "KR:decree:009419:20261203#56_2-1-4",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제56조의2제1항제4호",
+          "evidence": "영 제56조의2제1항제4호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5860000:2113921:20260810#26",
+          "to": "KR:decree:009419:20261203#56_2-2",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제56조의2제2항",
+          "evidence": "영 제56조의2제2항"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5860000:2113921:20260810#26_2",
+          "to": "KR:act:009294:20260701#58-5",
+          "target_label": "국토의 계획 및 이용에 관한 법률 제58조제5항",
+          "evidence": "법 제58조제5항"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5860000:2113921:20260810#26_2",
+          "to": "KR:decree:009419:20261203#56_3-5",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제56조의3제5항",
+          "evidence": "영 제56조의3제5항"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:5860000:2113921:20260810#28-1",
+          "to": "KR:decree:009419:20261203#20-1-2",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제20조제1항제2호 단서",
+          "evidence": "제20조제1항제2호 단서"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:5860000:2113921:20260810#31-1",
+          "to": "KR:rule:009469:20261116#9-0-5",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행규칙 제9조제5호",
+          "evidence": "「국토의 계획 및 이용에 관한 법률 시행규칙」(이하 \"규칙\"이라 한다) 제9조제5호"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:5860000:2113921:20260810#67-2",
+          "to": "KR:decree:009419:20261203#30-0-2",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제30조제2호",
+          "evidence": "영 제30조제2호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5860000:2113921:20260810#74-1-2-2",
+          "to": "KR:act:009294:20260701#120",
+          "target_label": "국토의 계획 및 이용에 관한 법률 제120조",
+          "evidence": "법 제120조"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "2190693",
+      "doc_id": "KR:ordin:5120000:2057166:20261127",
+      "title": "문경시 도시계획 조례",
+      "fault_count": 7,
+      "faults": [
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:5120000:2057166:20261127#12-0",
+          "to": "KR:decree:009419:20261203#39-7",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제39조제7항",
+          "evidence": "영 제39조제7항"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5120000:2057166:20261127#20_4-1",
+          "to": "KR:decree:009419:20261203#56_2-1-4",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제56조의2제1항제4호",
+          "evidence": "영 제56조의2제1항제4호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5120000:2057166:20261127#20_4-2",
+          "to": "KR:decree:009419:20261203#56_2-2-5",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제56조의2제2항제5호",
+          "evidence": "영 제56조의2제2항제5호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5120000:2057166:20261127#43-1",
+          "to": "KR:decree:009419:20261203#73-1",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제73조제1항",
+          "evidence": "영 제73조제1항"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5120000:2057166:20261127#43-2",
+          "to": "KR:decree:009419:20261203#73-1",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제73조제1항 단서",
+          "evidence": "영 제73조제1항 단서"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5120000:2057166:20261127#44-1",
+          "to": "KR:decree:009419:20261203#73-2",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제73조제2항",
+          "evidence": "영 제73조제2항"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5120000:2057166:20261127#48-0",
+          "to": "KR:decree:009419:20261203#77-1",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제77조제1항",
+          "evidence": "영 제77조제1항"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "1984767",
+      "doc_id": "KR:ordin:3580000:2098346:20241113",
+      "title": "옹진군 건축 조례",
+      "fault_count": 6,
+      "faults": [
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:3580000:2098346:20241113#21_2-1",
+          "to": "KR:act:001823:20261112#35-2",
+          "target_label": "건축법 제35조제2항",
+          "evidence": "법 제35조제2항"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:3580000:2098346:20241113#21_2-1",
+          "to": "KR:decree:002118:20261112#23_2-1-3",
+          "target_label": "건축법 시행령 제23조의2제1항제3호",
+          "evidence": "영 제23조의2제1항제3호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:3580000:2098346:20241113#21_2-2",
+          "to": "KR:decree:002118:20261112#23_2-1",
+          "target_label": "건축법 시행령 제23조의2제1항",
+          "evidence": "영 제23조의2제1항"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:3580000:2098346:20241113#21_2-2",
+          "to": "KR:decree:002118:20261112#23_2-5",
+          "target_label": "건축법 시행령 제23조의2제5항",
+          "evidence": "영 제23조의2제5항"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:3580000:2098346:20241113#22-5-3",
+          "to": "KR:decree:009419:20261203#42_2-2-10",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제42조의2제2항제10호",
+          "evidence": "「국토의 계획 및 이용에 관한 법률 시행령」제42조의2제2항제10호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:3580000:2098346:20241113#32-1",
+          "to": "KR:decree:002118:20261112#86-1",
+          "target_label": "건축법 시행령 제86조제1항",
+          "evidence": "영 제86조제1항"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "2102673",
+      "doc_id": "KR:ordin:4201000:2020273:20251231",
+      "title": "강릉시 도시계획 조례",
+      "fault_count": 6,
+      "faults": [
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:4201000:2020273:20251231#31-1",
+          "to": "KR:rule:009469:20261116#9-0-6",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행규칙 제9조제6호",
+          "evidence": "「국토의 계획 및 이용에 관한 법률 시행규칙」(이하“규칙”이라 한다)제9조제6호"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:4201000:2020273:20251231#58_3-0",
+          "to": "KR:act:009294:20260701#57-1-16",
+          "target_label": "국토의 계획 및 이용에 관한 법률 제57조제1항제16호",
+          "evidence": "법 제57조제1항제16호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4201000:2020273:20251231#58_4-0",
+          "to": "KR:decree:009419:20261203#84_2-3",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제84조의2제3항",
+          "evidence": "영 제84조의2제3항"
+        },
+        {
+          "reason": "no_article",
+          "from": "KR:ordin:4201000:2020273:20251231#62",
+          "to": "KR:act:009410:20260701#30_2",
+          "target_label": "도시 및 주거환경정비법 제30조의2",
+          "evidence": "「도시 및 주거환경정비법」제30조의2"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:4201000:2020273:20251231#62",
+          "to": "KR:decree:009419:20261203#30-0-2",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제30조제2호",
+          "evidence": "영 제30조제2호"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:4201000:2020273:20251231#80-0",
+          "to": "KR:decree:009419:20261203#134-4",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제134조제4항",
+          "evidence": "영 제134조제4항"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "2122877",
+      "doc_id": "KR:ordin:4500000:2031332:20260415",
+      "title": "공주시 건축 조례",
+      "fault_count": 6,
+      "faults": [
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4500000:2031332:20260415#23-1",
+          "to": "KR:decree:002118:20261112#23_2-1-3",
+          "target_label": "건축법 시행령 제23조의2제1항제3호",
+          "evidence": "영 제23조의2제1항제3호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4500000:2031332:20260415#23-2",
+          "to": "KR:decree:002118:20261112#23_2-1",
+          "target_label": "건축법 시행령 제23조의2제1항",
+          "evidence": "영 제23조의2제1항"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4500000:2031332:20260415#23-2",
+          "to": "KR:decree:002118:20261112#23_2-5",
+          "target_label": "건축법 시행령 제23조의2제5항",
+          "evidence": "영 제23조의2제5항"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4500000:2031332:20260415#23-4",
+          "to": "KR:decree:002118:20261112#23_7-1",
+          "target_label": "건축법 시행령 제23조의7제1항",
+          "evidence": "영 제23조의7제1항"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4500000:2031332:20260415#23-5",
+          "to": "KR:decree:002118:20261112#23_7-2-6",
+          "target_label": "건축법 시행령 제23조의7제2항제6호",
+          "evidence": "영 제23조의7제2항제6호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4500000:2031332:20260415#33-1",
+          "to": "KR:decree:002118:20261112#86-1",
+          "target_label": "건축법 시행령 제86조제1항",
+          "evidence": "영 제86조제1항"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "2139759",
+      "doc_id": "KR:ordin:5790000:2084202:20260701",
+      "title": "순천시 건축 조례",
+      "fault_count": 6,
+      "faults": [
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:5790000:2084202:20260701#15-1-1",
+          "to": "KR:act:001809:20260908#77-1-1",
+          "target_label": "주택법 제77조제1항제1호",
+          "evidence": "「주택법」제77조 제1항 제1호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5790000:2084202:20260701#24-1",
+          "to": "KR:decree:002118:20261112#23_2-1-3",
+          "target_label": "건축법 시행령 제23조의2제1항제3호",
+          "evidence": "영 제23조의2제1항제3호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5790000:2084202:20260701#24-2",
+          "to": "KR:act:001823:20261112#35-2",
+          "target_label": "건축법 제35조제2항",
+          "evidence": "법 제35조제2항"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5790000:2084202:20260701#24-2",
+          "to": "KR:decree:002118:20261112#23_2-1",
+          "target_label": "건축법 시행령 제23조의2제1항",
+          "evidence": "영 제23조의2제1항"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5790000:2084202:20260701#26-2-5",
+          "to": "KR:decree:009419:20261203#48-0-10",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제48조제10호",
+          "evidence": "「국토의 계획 및 이용에 관한 법률 시행령」제48조 제10호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5790000:2084202:20260701#32-1",
+          "to": "KR:decree:002118:20261112#86-1",
+          "target_label": "건축법 시행령 제86조제1항",
+          "evidence": "영 제86조 제1항"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "2168389",
+      "doc_id": "KR:ordin:5190000:2125349:20260916",
+      "title": "청도군 군계획 조례 [제명개정 2020. 10. 5.]",
+      "fault_count": 6,
+      "faults": [
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:5190000:2125349:20260916#58_2-0",
+          "to": "KR:act:009294:20260701#38-0-1",
+          "target_label": "국토의 계획 및 이용에 관한 법률 제38조제1호",
+          "evidence": "법 제38조제1호"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:5190000:2125349:20260916#58_2-0",
+          "to": "KR:act:009294:20260701#38-0-4",
+          "target_label": "국토의 계획 및 이용에 관한 법률 제38조제4호",
+          "evidence": "제4호"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:5190000:2125349:20260916#62-2",
+          "to": "KR:decree:009419:20261203#30-0-2",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제30조제2호",
+          "evidence": "영 제30조제2호"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:5190000:2125349:20260916#67-1-1",
+          "to": "KR:decree:009419:20261203#18-1-2",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제18조제1항제2호 단서",
+          "evidence": "제18조제1항제2호 단서"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5190000:2125349:20260916#67-1-1",
+          "to": "KR:decree:009419:20261203#55-5",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제55조제5항",
+          "evidence": "영 제55조제5항"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:5190000:2125349:20260916#74-0",
+          "to": "KR:decree:009419:20261203#134-4",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제134조제4항",
+          "evidence": "영 제134조 제4항"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "1964129",
+      "doc_id": "KR:ordin:4241000:2070726:20240823",
+      "title": "삼척시 건축 조례",
+      "fault_count": 5,
+      "faults": [
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4241000:2070726:20240823#29-5-3",
+          "to": "KR:decree:009419:20261203#48-0-10",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제48조제10호",
+          "evidence": "「국토의 계획 및 이용에 관한 법률 시행령」 제48조제10호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4241000:2070726:20240823#40-1",
+          "to": "KR:decree:002118:20261112#86-1",
+          "target_label": "건축법 시행령 제86조제1항",
+          "evidence": "영 제86조제1항"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4241000:2070726:20240823#44-2",
+          "to": "KR:act:001823:20261112#35-2",
+          "target_label": "건축법 제35조제2항",
+          "evidence": "법 제35조제2항"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4241000:2070726:20240823#45-2-1",
+          "to": "KR:act:001823:20261112#35-3",
+          "target_label": "건축법 제35조제3항",
+          "evidence": "법 제35조제3항"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4241000:2070726:20240823#45-2-2",
+          "to": "KR:act:001823:20261112#35_2-1",
+          "target_label": "건축법 제35조의2제1항",
+          "evidence": "법 제35조의2제1항"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "2088227",
+      "doc_id": "KR:ordin:4430000:2097928:20251120",
+      "title": "옥천군 건축 조례",
+      "fault_count": 5,
+      "faults": [
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4430000:2097928:20251120#29-1",
+          "to": "KR:decree:002118:20261112#23_2-1-3",
+          "target_label": "건축법 시행령 제23조의2제1항제3호",
+          "evidence": "영 제23조의2제1항제3호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4430000:2097928:20251120#29-2",
+          "to": "KR:decree:002118:20261112#23_2-5",
+          "target_label": "건축법 시행령 제23조의2제5항",
+          "evidence": "영 제23조의2제5항"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4430000:2097928:20251120#29_2-0",
+          "to": "KR:act:001823:20261112#35_2-1",
+          "target_label": "건축법 제35조의2제1항 단서",
+          "evidence": "법 제35조의2제1항 단서"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:4430000:2097928:20251120#31-2-7",
+          "to": "KR:decree:009419:20261203#42_2-2-10",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제42조의2제2항제10호",
+          "evidence": "「국토의 계획 및 이용에 관한 법률 시행령」제42조의2제2항제10호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4430000:2097928:20251120#40-1",
+          "to": "KR:decree:002118:20261112#86-1",
+          "target_label": "건축법 시행령 제86조제1항 각 호 외의 부분",
+          "evidence": "영 제86조제1항 각 호 외의 부분"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "2092395",
+      "doc_id": "KR:ordin:5870000:2136445:20251215",
+      "title": "해남군 군계획 조례",
+      "fault_count": 5,
+      "faults": [
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:5870000:2136445:20251215#36-0",
+          "to": "KR:act:009294:20260701#49-0-1",
+          "target_label": "국토의 계획 및 이용에 관한 법률 제49조제1호",
+          "evidence": "법 제49조제1호"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:5870000:2136445:20251215#36-0",
+          "to": "KR:act:009294:20260701#49-0-2",
+          "target_label": "국토의 계획 및 이용에 관한 법률 제49조제2호",
+          "evidence": "제2호"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:5870000:2136445:20251215#58_4-0",
+          "to": "KR:decree:009419:20261203#84-5-5",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제84조제5항제5호",
+          "evidence": "영 제84조제5항제5호"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:5870000:2136445:20251215#63",
+          "to": "KR:decree:009419:20261203#30-0-2",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제30조제2호",
+          "evidence": "영 제30조제2호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5870000:2136445:20251215#8-1",
+          "to": "KR:decree:009419:20261203#22-3",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제22조제3항",
+          "evidence": "영 제22조제3항"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "2181323",
+      "doc_id": "KR:ordin:5160000:2125764:20261030",
+      "title": "청송군 도시계획 조례",
+      "fault_count": 5,
+      "faults": [
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5160000:2125764:20261030#41-1",
+          "to": "KR:decree:009419:20261203#73-1",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제73조제1항",
+          "evidence": "영 제73조제1항"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5160000:2125764:20261030#41-2",
+          "to": "KR:decree:009419:20261203#73-1",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제73조제1항 단서",
+          "evidence": "영 제73조제1항 단서"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5160000:2125764:20261030#42-1",
+          "to": "KR:decree:009419:20261203#73-2",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제73조제2항",
+          "evidence": "영 제73조제2항"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5160000:2125764:20261030#46-0",
+          "to": "KR:decree:009419:20261203#77-1",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제77조제1항",
+          "evidence": "영 제77조제1항"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:5160000:2125764:20261030#65-1-1",
+          "to": "KR:act:009294:20260701#18-1-2",
+          "target_label": "국토의 계획 및 이용에 관한 법률 제18조제1항제2호 단서",
+          "evidence": "제18조제1항제2호 단서"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "2190811",
+      "doc_id": "KR:ordin:5900000:2098867:20261127",
+      "title": "완도군 도시계획 조례",
+      "fault_count": 5,
+      "faults": [
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:5900000:2098867:20261127#30-1",
+          "to": "KR:rule:009469:20261116#9-0-6",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행규칙 제9조제6호",
+          "evidence": "「국토의 계획 및 이용에 관한 법률 시행규칙」(이하 “시행규칙”이라 한다) 제9조제6호"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:5900000:2098867:20261127#36-0",
+          "to": "KR:act:009294:20260701#49-0-1",
+          "target_label": "국토의 계획 및 이용에 관한 법률 제49조제1호",
+          "evidence": "법 제49조제1호"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:5900000:2098867:20261127#36-0",
+          "to": "KR:act:009294:20260701#49-0-2",
+          "target_label": "국토의 계획 및 이용에 관한 법률 제49조제2호",
+          "evidence": "제2호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5900000:2098867:20261127#49-0",
+          "to": "KR:decree:009419:20261203#77-2",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제77조제2항",
+          "evidence": "영 제77조제2항"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5900000:2098867:20261127#68-1-2-2",
+          "to": "KR:act:009294:20260701#120",
+          "target_label": "국토의 계획 및 이용에 관한 법률 제120조",
+          "evidence": "법 제120조"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "1901619",
+      "doc_id": "KR:ordin:5840000:2037585:20231228",
+      "title": "구례군 건축 조례",
+      "fault_count": 4,
+      "faults": [
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5840000:2037585:20231228#21-4",
+          "to": "KR:rule:009469:20261116#21-3",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행규칙 제21조제3항",
+          "evidence": "같은 법 시행규칙 제21조제3항"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:5840000:2037585:20231228#24-4-3",
+          "to": "KR:act:009294:20260701#48-0-10",
+          "target_label": "국토의 계획 및 이용에 관한 법률 제48조제10호",
+          "evidence": "「국토의 계획 및 이용에 관한 법률」제48조제10호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5840000:2037585:20231228#31-1",
+          "to": "KR:decree:002118:20261112#86-1",
+          "target_label": "건축법 시행령 제86조제1항",
+          "evidence": "영 제86조제1항"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5840000:2037585:20231228#31-2",
+          "to": "KR:decree:002118:20261112#86-1",
+          "target_label": "건축법 시행령 제86조제1항 단서",
+          "evidence": "영 제86조제1항 단서"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "1927813",
+      "doc_id": "KR:ordin:4731000:2119436:20240514",
+      "title": "진안군 건축 조례",
+      "fault_count": 4,
+      "faults": [
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4731000:2119436:20240514#34-2-9",
+          "to": "KR:decree:009419:20261203#48-0-10",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제48조제10호",
+          "evidence": "「국토의 계획 및 이용에 관한 법률 시행령」 제48조제10호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4731000:2119436:20240514#41_2",
+          "to": "KR:decree:002118:20261112#110",
+          "target_label": "건축법 시행령 제110조",
+          "evidence": "영 제110조"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4731000:2119436:20240514#43-1",
+          "to": "KR:decree:002118:20261112#86-1",
+          "target_label": "건축법 시행령 제86조제1항",
+          "evidence": "영 제86조제1항"
+        },
+        {
+          "reason": "no_article",
+          "from": "KR:ordin:4731000:2119436:20240514#54",
+          "to": "KR:act:001823:20261112#115_2",
+          "target_label": "건축법 제115조의2",
+          "evidence": "제115조의2"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "1979117",
+      "doc_id": "KR:ordin:4281000:2230829:20241025",
+      "title": "평창군 군계획 조례",
+      "fault_count": 4,
+      "faults": [
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:4281000:2230829:20241025#32-1",
+          "to": "KR:rule:009469:20261116#9-0-6",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행규칙 제9조제6호",
+          "evidence": "「국토의 계획 및 이용에 관한 법률 시행규칙」 제9조제6호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4281000:2230829:20241025#52-2",
+          "to": "KR:act:009294:20260701#77-5",
+          "target_label": "국토의 계획 및 이용에 관한 법률 제77조제5항",
+          "evidence": "법 제77조제5항"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:4281000:2230829:20241025#60",
+          "to": "KR:decree:009419:20261203#30-0-2",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제30조제2호",
+          "evidence": "영 제30조제2호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4281000:2230829:20241025#65-1-1-3",
+          "to": "KR:act:009294:20260701#120",
+          "target_label": "국토의 계획 및 이용에 관한 법률 제120조",
+          "evidence": "법 제120조"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "2022815",
+      "doc_id": "KR:ordin:4060000:2156810:20250320",
+      "title": "파주시 도시계획 조례",
+      "fault_count": 4,
+      "faults": [
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:4060000:2156810:20250320#32-1-19",
+          "to": "KR:act:009294:20260701#2-6",
+          "target_label": "국토의 계획 및 이용에 관한 법률 제2조제6항",
+          "evidence": "법 제2조제6항"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:4060000:2156810:20250320#64-2",
+          "to": "KR:decree:009419:20261203#30-0-2",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제30조제2호",
+          "evidence": "영 제30조제2호"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:4060000:2156810:20250320#70-1-1",
+          "to": "KR:decree:009419:20261203#20-1-2",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제20조제1항제2호 단서",
+          "evidence": "제20조제1항제2호 단서"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4060000:2156810:20250320#70-1-1",
+          "to": "KR:decree:009419:20261203#28",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제28조",
+          "evidence": "제28조"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "2057305",
+      "doc_id": "KR:ordin:4590000:2151228:20250715",
+      "title": "청양군 건축 조례",
+      "fault_count": 4,
+      "faults": [
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4590000:2151228:20250715#28-2-10-3",
+          "to": "KR:decree:009419:20261203#48-0-10",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제48조제10호",
+          "evidence": "「국토의 계획 및 이용에 관한 법률 시행령」제48조제10호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4590000:2151228:20250715#38-1",
+          "to": "KR:decree:002118:20261112#86-1",
+          "target_label": "건축법 시행령 제86조제1항",
+          "evidence": "영 제86조제1항"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:4590000:2151228:20250715#38-4-2",
+          "to": "KR:decree:002118:20261112#86-3-3-2",
+          "target_label": "건축법 시행령 제86조제3항제3호나목",
+          "evidence": "영 제86조제3항제3호나목"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4590000:2151228:20250715#43-3-1",
+          "to": "KR:act:001823:20261112#35_2",
+          "target_label": "건축법 제35조의2",
+          "evidence": "법 제35조의2"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "2096577",
+      "doc_id": "KR:ordin:6500000:2117451:20251224",
+      "title": "제주특별자치도 도시계획 조례",
+      "fault_count": 4,
+      "faults": [
+        {
+          "reason": "no_article",
+          "from": "KR:ordin:6500000:2117451:20251224#14-1-6-1",
+          "to": "KR:act:001809:20260908#357",
+          "target_label": "주택법 제357조",
+          "evidence": "같은 법 제357조"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:6500000:2117451:20251224#16-2-2-5",
+          "to": "KR:act:001809:20260908#38-1-1",
+          "target_label": "주택법 제38조제1항제1호",
+          "evidence": "「주택법」 제38조제1항제1호"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:6500000:2117451:20251224#16-2-2-5",
+          "to": "KR:decree:004949:20261124#15-5",
+          "target_label": "주택법 시행령 제15조제5항",
+          "evidence": "같은 법 시행령 제15조제5항"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:6500000:2117451:20251224#68-1-4",
+          "to": "KR:act:009294:20260701#120",
+          "target_label": "국토의 계획 및 이용에 관한 법률 제120조",
+          "evidence": "법 제120조"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "2120273",
+      "doc_id": "KR:ordin:3400000:2060637:20260408",
+      "title": "부산광역시 기장군 건축 조례",
+      "fault_count": 4,
+      "faults": [
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:3400000:2060637:20260408#28-1",
+          "to": "KR:decree:002118:20261112#23_2-1-3",
+          "target_label": "건축법 시행령 제23조의2제1항제3호",
+          "evidence": "영 제23조의2제1항제3호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:3400000:2060637:20260408#28-2",
+          "to": "KR:decree:002118:20261112#23_2-1",
+          "target_label": "건축법 시행령 제23조의2제1항",
+          "evidence": "영 제23조의2제1항"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:3400000:2060637:20260408#28-2",
+          "to": "KR:decree:002118:20261112#23_2-5",
+          "target_label": "건축법 시행령 제23조의2제5항",
+          "evidence": "영 제23조의2제5항"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:3400000:2060637:20260408#41-1",
+          "to": "KR:decree:002118:20261112#86-1",
+          "target_label": "건축법 시행령 제86조제1항",
+          "evidence": "영 제86조제1항"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "2121139",
+      "doc_id": "KR:ordin:4251000:2231186:20260410",
+      "title": "홍천군 군계획 조례",
+      "fault_count": 4,
+      "faults": [
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4251000:2231186:20260410#51-0",
+          "to": "KR:decree:009419:20261203#84_3-2",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제84조의3제2항",
+          "evidence": "제84조의3제2항"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:4251000:2231186:20260410#59-2",
+          "to": "KR:decree:009419:20261203#30-0-2",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제30조제2호",
+          "evidence": "영 제30조제2호"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:4251000:2231186:20260410#63_2-1",
+          "to": "KR:decree:009419:20261203#113_2-1",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제113조의2제1항",
+          "evidence": "영 제113조의2제1항"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4251000:2231186:20260410#64-1-2-1",
+          "to": "KR:decree:009419:20261203#55-5",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제55조제5항",
+          "evidence": "영 제55조제5항"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "2158703",
+      "doc_id": "KR:ordin:6500000:2148547:20260807",
+      "title": "제주특별자치도 건축 조례",
+      "fault_count": 4,
+      "faults": [
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:6500000:2148547:20260807#12-4",
+          "to": "KR:decree:009419:20261203#93_2",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제93조의2",
+          "evidence": "제93조의2"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:6500000:2148547:20260807#32_6-2",
+          "to": "KR:act:009500:20250131#30-2",
+          "target_label": "소방시설공사업법 제30조제2항",
+          "evidence": "「소방시설공사업법」 제30조제2항"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:6500000:2148547:20260807#37-2",
+          "to": "KR:act:001823:20261112#35-1",
+          "target_label": "건축법 제35조제1항",
+          "evidence": "제35조제1항"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:6500000:2148547:20260807#37-2",
+          "to": "KR:act:001823:20261112#81",
+          "target_label": "건축법 제81조",
+          "evidence": "제81조"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "2179803",
+      "doc_id": "KR:ordin:4140000:2092511:20261026",
+      "title": "연천군 군계획조례",
+      "fault_count": 4,
+      "faults": [
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:4140000:2092511:20261026#65",
+          "to": "KR:decree:009419:20261203#30-0-2",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제30조제2호",
+          "evidence": "영 제30조제2호"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:4140000:2092511:20261026#70-1-1",
+          "to": "KR:decree:009419:20261203#20-1-2",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제20조제1항제2호 단서",
+          "evidence": "제20조제1항제2호 단서"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4140000:2092511:20261026#70-1-1",
+          "to": "KR:decree:009419:20261203#28",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제28조",
+          "evidence": "제28조"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:4140000:2092511:20261026#75-0",
+          "to": "KR:decree:009419:20261203#115-2",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제115조제2항",
+          "evidence": "영 제115조 제2항"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "2183931",
+      "doc_id": "KR:ordin:5440000:2134530:20261110",
+      "title": "하동군 계획 조례",
+      "fault_count": 4,
+      "faults": [
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:5440000:2134530:20261110#27-1",
+          "to": "KR:rule:009469:20261116#9-0-6",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행규칙 제9조제6호",
+          "evidence": "규칙 제9조제6호"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:5440000:2134530:20261110#39-1-1",
+          "to": "KR:decree:009419:20261203#20-1-2",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제20조제1항제2호 단서",
+          "evidence": "제20조제1항제2호 단서"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5440000:2134530:20261110#39-1-1",
+          "to": "KR:decree:009419:20261203#28",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제28조",
+          "evidence": "제28조"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5440000:2134530:20261110#39-1-1",
+          "to": "KR:decree:009419:20261203#55-5",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제55조제5항",
+          "evidence": "영 제55조제5항"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "2187449",
+      "doc_id": "KR:ordin:3900000:2158052:20261116",
+      "title": "광명시 도시계획 조례",
+      "fault_count": 4,
+      "faults": [
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:3900000:2158052:20261116#18-1",
+          "to": "KR:decree:009419:20261203#42_3-2-13",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제42조의3제2항제13호",
+          "evidence": "영 제42조의3제2항제13호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:3900000:2158052:20261116#18-1",
+          "to": "KR:decree:009419:20261203#42_3-2-14",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제42조의3제2항제14호",
+          "evidence": "제14호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:3900000:2158052:20261116#18-2",
+          "to": "KR:decree:009419:20261203#42_3-2-15",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제42조의3제2항제15호",
+          "evidence": "영 제42조의3제2항제15호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:3900000:2158052:20261116#21-2",
+          "to": "KR:decree:009419:20261203#56_2-2",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제56조의2제2항",
+          "evidence": "영 제56조의2제2항"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "2187775",
+      "doc_id": "KR:ordin:4620000:2140690:20270101",
+      "title": "태안군 도시계획 조례",
+      "fault_count": 4,
+      "faults": [
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4620000:2140690:20270101#51-0",
+          "to": "KR:act:009294:20260701#77-5",
+          "target_label": "국토의 계획 및 이용에 관한 법률 제77조제5항",
+          "evidence": "법 제77조제5항"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4620000:2140690:20270101#51-0",
+          "to": "KR:decree:009419:20261203#56_2-2-4",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제56조의2제2항제4호",
+          "evidence": "영 제56조의2제2항제4호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4620000:2140690:20270101#51-0",
+          "to": "KR:decree:009419:20261203#84_3",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제84조의3",
+          "evidence": "영 제84조의3"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4620000:2140690:20270101#75-0",
+          "to": "KR:act:009294:20260701#58-6",
+          "target_label": "국토의 계획 및 이용에 관한 법률 제58조제6항",
+          "evidence": "법 제58조제6항"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "2190801",
+      "doc_id": "KR:ordin:5900000:2098781:20261127",
+      "title": "완도군 건축 조례",
+      "fault_count": 4,
+      "faults": [
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:5900000:2098781:20261127#16-1",
+          "to": "KR:act:001809:20260908#77-1-1",
+          "target_label": "주택법 제77조제1항제1호",
+          "evidence": "「주택법」제77조제1항제1호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5900000:2098781:20261127#26-3-3",
+          "to": "KR:decree:009419:20261203#48-0-10",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제48조제10호",
+          "evidence": "「국토의 계획 및 이용에 관한 법률 시행령」제48조제10호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5900000:2098781:20261127#34-1",
+          "to": "KR:decree:002118:20261112#86-1",
+          "target_label": "건축법 시행령 제86조제1항",
+          "evidence": "영 제86조제1항"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5900000:2098781:20261127#34-2",
+          "to": "KR:decree:002118:20261112#86-1",
+          "target_label": "건축법 시행령 제86조제1항 단서",
+          "evidence": "영 제86조제1항 단서"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "2192247",
+      "doc_id": "KR:ordin:4311000:2138639:20261208",
+      "title": "화천군 군계획 조례",
+      "fault_count": 4,
+      "faults": [
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:4311000:2138639:20261208#32-1",
+          "to": "KR:rule:009469:20261116#9-0-6",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행규칙 제9조제6호",
+          "evidence": "「국토의 계획 및 이용에 관한 법률 시행규칙」(이하 \"규칙\"이라 한다) 제9조제6호"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:4311000:2138639:20261208#52-0-2-1",
+          "to": "KR:act:009294:20260701#31-2-8-2",
+          "target_label": "국토의 계획 및 이용에 관한 법률 제31조제2항제8호나목",
+          "evidence": "법 제31조제2항제8호나목"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:4311000:2138639:20261208#67-1-2",
+          "to": "KR:decree:009419:20261203#22-1-2",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제22조제1항제2호 단서",
+          "evidence": "제22조제1항제2호 단서"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4311000:2138639:20261208#67-1-2",
+          "to": "KR:decree:009419:20261203#28",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제28조",
+          "evidence": "제28조"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "1884433",
+      "doc_id": "KR:ordin:4530000:2071725:20231220",
+      "title": "서산시 건축 조례",
+      "fault_count": 3,
+      "faults": [
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:4530000:2071725:20231220#28-2-9",
+          "to": "KR:decree:009419:20261203#42_3-0-10",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제42조의3제10호",
+          "evidence": "「국토의 계획 및 이용에 관한 법률 시행령」 제42조의3제10호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4530000:2071725:20231220#36-1",
+          "to": "KR:decree:002118:20261112#86-1",
+          "target_label": "건축법 시행령 제86조제1항",
+          "evidence": "영 제86조제1항"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4530000:2071725:20231220#36-2",
+          "to": "KR:decree:002118:20261112#86-1",
+          "target_label": "건축법 시행령 제86조제1항 단서",
+          "evidence": "영 제86조제1항 단서"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "2037215",
+      "doc_id": "KR:ordin:4681000:2106692:20250514",
+      "title": "익산시 건축조례",
+      "fault_count": 3,
+      "faults": [
+        {
+          "reason": "no_article",
+          "from": "KR:ordin:4681000:2106692:20250514#10_2-1-2",
+          "to": "KR:act:001823:20261112#5_6-1",
+          "target_label": "건축법 제5조의6제1항",
+          "evidence": "법 제5조의6제1항"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4681000:2106692:20250514#19-3-3",
+          "to": "KR:decree:009419:20261203#48-0-10",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제48조제10호",
+          "evidence": "「국토의 계획 및 이용에 관한 법률 시행령」 제48조제10호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4681000:2106692:20250514#36-1",
+          "to": "KR:decree:002118:20261112#86-1",
+          "target_label": "건축법 시행령 제86조제1항",
+          "evidence": "영 제86조제1항"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "2059059",
+      "doc_id": "KR:ordin:4701000:2043794:20250718",
+      "title": "남원시 건축 조례",
+      "fault_count": 3,
+      "faults": [
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4701000:2043794:20250718#20-1-7",
+          "to": "KR:act:001823:20261112#81",
+          "target_label": "건축법 제81조",
+          "evidence": "법 제81조"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4701000:2043794:20250718#35-1",
+          "to": "KR:decree:002118:20261112#86-1",
+          "target_label": "건축법 시행령 제86조제1항",
+          "evidence": "영 제86조제1항"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:4701000:2043794:20250718#36-3",
+          "to": "KR:decree:002118:20261112#27_2-3-3",
+          "target_label": "건축법 시행령 제27조의2제3항제3호",
+          "evidence": "영 제27조의2제3항제3호"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "2071113",
+      "doc_id": "KR:ordin:4201000:2020159:20251022",
+      "title": "강릉시 건축 조례",
+      "fault_count": 3,
+      "faults": [
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:4201000:2020159:20251022#31-4-3",
+          "to": "KR:decree:009419:20261203#42_2-2-10",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제42조의2제2항제10호",
+          "evidence": "「국토의 계획 및 이용에 관한 법률 시행령」 제42조의2제2항제10호"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:4201000:2020159:20251022#32",
+          "to": "KR:decree:002118:20261112#27_2-3-3",
+          "target_label": "건축법 시행령 제27조의2제3항제3호",
+          "evidence": "영 제27조의2제3항제3호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4201000:2020159:20251022#39-1",
+          "to": "KR:decree:002118:20261112#86-1",
+          "target_label": "건축법 시행령 제86조제1항",
+          "evidence": "영 제86조제1항"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "2090923",
+      "doc_id": "KR:ordin:4530000:2071848:20251210",
+      "title": "서산시 도시계획 조례",
+      "fault_count": 3,
+      "faults": [
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:4530000:2071848:20251210#24-1",
+          "to": "KR:rule:009469:20261116#9-0-6",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행규칙 제9조제6호",
+          "evidence": "「국토의 계획 및 이용에 관한 법률 시행규칙」제9조제6호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4530000:2071848:20251210#33-2-4",
+          "to": "KR:decree:009419:20261203#84_2-3",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제84조의2제3항",
+          "evidence": "영 제84조의2제3항"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:4530000:2071848:20251210#41",
+          "to": "KR:decree:009419:20261203#30-0-2",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제30조제2호",
+          "evidence": "영 제30조제2호"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "2092245",
+      "doc_id": "KR:ordin:4600000:2136894:20251215",
+      "title": "홍성군 건축 조례",
+      "fault_count": 3,
+      "faults": [
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4600000:2136894:20251215#34-1",
+          "to": "KR:decree:002118:20261112#23_8-1",
+          "target_label": "건축법 시행령 제23조의8제1항",
+          "evidence": "영 제23조의8제1항"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4600000:2136894:20251215#34-4",
+          "to": "KR:decree:002118:20261112#23_8-2-6",
+          "target_label": "건축법 시행령 제23조의8제2항제6호",
+          "evidence": "영 제23조의8제2항제6호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4600000:2136894:20251215#44-1",
+          "to": "KR:decree:002118:20261112#86-1",
+          "target_label": "건축법 시행령 제86조제1항",
+          "evidence": "영 제86조제1항"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "2098561",
+      "doc_id": "KR:ordin:4641000:2115641:20251226",
+      "title": "전주시 건축 조례",
+      "fault_count": 3,
+      "faults": [
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4641000:2115641:20251226#45-2-3",
+          "to": "KR:act:001823:20261112#35-3",
+          "target_label": "건축법 제35조제3항",
+          "evidence": "법 제35조제3항"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4641000:2115641:20251226#45-2-6",
+          "to": "KR:act:001823:20261112#35_2-1",
+          "target_label": "건축법 제35조의2제1항",
+          "evidence": "법 제35조의2제1항"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4641000:2115641:20251226#46-3-1",
+          "to": "KR:act:001823:20261112#35_2",
+          "target_label": "건축법 제35조의2",
+          "evidence": "법 제35조의2"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "2104795",
+      "doc_id": "KR:ordin:6500000:2117585:20260101",
+      "title": "제주특별자치도세 조례",
+      "fault_count": 3,
+      "faults": [
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:6500000:2117585:20260101#20-1-1",
+          "to": "KR:act:001649:20260701#111-0-1-1",
+          "target_label": "지방세법 제111조제1호가목",
+          "evidence": "법 제111조제1호가목"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:6500000:2117585:20260101#20-1-2",
+          "to": "KR:act:001649:20260701#111-0-1-2",
+          "target_label": "지방세법 제111조제1호나목",
+          "evidence": "법 제111조제1호나목"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:6500000:2117585:20260101#20-2",
+          "to": "KR:act:001649:20260701#111-0-1-3",
+          "target_label": "지방세법 제111조제1호다목",
+          "evidence": "법 제111조제1호다목"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "2105969",
+      "doc_id": "KR:ordin:4781000:2029930:20251231",
+      "title": "고창군 계획 조례",
+      "fault_count": 3,
+      "faults": [
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:4781000:2029930:20251231#60-1",
+          "to": "KR:decree:009419:20261203#84-5-1",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제84조제5항제1호",
+          "evidence": "영 제84조제5항제1호"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:4781000:2029930:20251231#60_2",
+          "to": "KR:decree:009419:20261203#84-5-5",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제84조제5항제5호",
+          "evidence": "영 제84조제5항제5호"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:4781000:2029930:20251231#65-2",
+          "to": "KR:decree:009419:20261203#30-0-2",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제30조제2호",
+          "evidence": "영 제30조제2호"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "2106005",
+      "doc_id": "KR:ordin:5910000:2084996:20251230",
+      "title": "신안군 건축 조례",
+      "fault_count": 3,
+      "faults": [
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5910000:2084996:20251230#11-0-9",
+          "to": "KR:decree:009419:20261203#93_2",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제93조의2",
+          "evidence": "제93조의2"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:5910000:2084996:20251230#21-2",
+          "to": "KR:decree:002118:20261112#27_2-3-3",
+          "target_label": "건축법 시행령 제27조의2제3항제3호",
+          "evidence": "영 제27조의2제3항제3호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:5910000:2084996:20251230#29-1",
+          "to": "KR:decree:002118:20261112#86-1",
+          "target_label": "건축법 시행령 제86조제1항",
+          "evidence": "영 제86조제1항"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "2106795",
+      "doc_id": "KR:ordin:4191000:2230779:20251231",
+      "title": "원주시 도시계획 조례",
+      "fault_count": 3,
+      "faults": [
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:4191000:2230779:20251231#10-0-2",
+          "to": "KR:decree:009419:20261203#42_3-0-4",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제42조의3제4호",
+          "evidence": "영 제42조의3제4호"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:4191000:2230779:20251231#29-1",
+          "to": "KR:rule:009469:20261116#9-0-6",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행규칙 제9조제6호",
+          "evidence": "「국토의 계획 및 이용에 관한 법률 시행규칙 」 제9조제6호"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:4191000:2230779:20251231#57-2",
+          "to": "KR:decree:009419:20261203#30-0-2",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제30조제2호",
+          "evidence": "영 제30조제2호"
+        }
+      ]
+    },
+    {
+      "ordin_seq": "2109185",
+      "doc_id": "KR:ordin:4460000:2037267:20260206",
+      "title": "괴산군 군계획 조례",
+      "fault_count": 3,
+      "faults": [
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:4460000:2037267:20260206#44_2-0-2-3",
+          "to": "KR:decree:002118:20261112#34-1-2-1",
+          "target_label": "건축법 시행령 제34조제1항제2호가목",
+          "evidence": "「건축법 시행령」제34조제1항제2호가목"
+        },
+        {
+          "reason": "no_subpath",
+          "from": "KR:ordin:4460000:2037267:20260206#49",
+          "to": "KR:decree:009419:20261203#30-0-2",
+          "target_label": "국토의 계획 및 이용에 관한 법률 시행령 제30조제2호",
+          "evidence": "영 제30조제2호"
+        },
+        {
+          "reason": "deleted",
+          "from": "KR:ordin:4460000:2037267:20260206#56-1-1-2",
+          "to": "KR:act:009294:20260701#120",
+          "target_label": "국토의 계획 및 이용에 관한 법률 제120조",
+          "evidence": "법 제120조"
+        }
+      ]
+    }
+  ]
+}

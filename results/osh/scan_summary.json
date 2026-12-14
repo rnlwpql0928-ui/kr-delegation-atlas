@@ -1,0 +1,29 @@
+{
+  "schema": "law-atlas-pro.osh.scan-summary.v1",
+  "today": 20261214,
+  "candidates": 7,
+  "by_kind": {
+    "malformed_ref": 2,
+    "missing_target": 1,
+    "orphan_delegation": 4
+  },
+  "by_file": {
+    "산업안전보건기준에관한규칙/273603_20260302.html": 1,
+    "산업안전보건법/285379_20261208.html": 2,
+    "산업안전보건법시행규칙/292611_20261208.html": 2,
+    "산업안전보건법시행령/292361_20261208.html": 2
+  },
+  "ref_stats": {
+    "total": 3253,
+    "resolved": 2851,
+    "unresolved_abbrev": 0,
+    "external_skipped": 386,
+    "buchik_skipped": 1,
+    "in_quote_skipped": 14,
+    "old_law_skipped": 1
+  },
+  "note20u_scan_job": "pc_1a271497bba_55688",
+  "note20u_test_job": "pc_1a27204ae60_36036",
+  "candidates_jsonl_sha256": "442729bc68194cbe7b602e4150726a6416387069c248cd9468622c74b4490ab1",
+  "candidates_csv_sha256": "58924305b459470472e4171917d992b45adc398f3679640372026949912b9731"
+}

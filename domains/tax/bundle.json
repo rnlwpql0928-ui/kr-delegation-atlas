@@ -1,0 +1,5942 @@
+{
+  "schema": "law-atlas-pro.taxcus.bundle.v1",
+  "as_of": "2026-12-13",
+  "domain": "tax",
+  "laws": [
+    {
+      "root": "조세범 처벌법",
+      "name": "조세범 처벌법",
+      "kind": "act",
+      "kind_name": "법률",
+      "law_id": "001583",
+      "mst": "224875",
+      "ef_yd": "20210101",
+      "mst_in_file": "224875",
+      "node_id": "KR:act:001583:20210101",
+      "parent": null,
+      "source_file": "asof/조세범 처벌법/법률.md",
+      "edition_match": true,
+      "articles": 23,
+      "articles_deleted": 2,
+      "byeolpyo": 0,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 0,
+      "amendments_5y_list": [],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 34,
+      "oldest_commit_fetched": "1951-05-07",
+      "admrules": null,
+      "admrules_note": "체계도 응답 없음(받은 체계도 13개 법률 밖)"
+    },
+    {
+      "root": "증권거래세법",
+      "name": "증권거래세법",
+      "kind": "act",
+      "kind_name": "법률",
+      "law_id": "000622",
+      "mst": "239245",
+      "ef_yd": "20220701",
+      "mst_in_file": "239245",
+      "node_id": "KR:act:000622:20220701",
+      "parent": null,
+      "source_file": "asof/증권거래세법/법률.md",
+      "edition_match": true,
+      "articles": 21,
+      "articles_deleted": 2,
+      "byeolpyo": 0,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 0,
+      "amendments_5y_list": [],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 2,
+      "oldest_commit_fetched": "1962-11-28",
+      "admrules": null,
+      "admrules_note": "체계도 응답 없음(받은 체계도 13개 법률 밖)"
+    },
+    {
+      "root": "주세법",
+      "name": "주세법",
+      "kind": "act",
+      "kind_name": "법률",
+      "law_id": "001566",
+      "mst": "267559",
+      "ef_yd": "20250101",
+      "mst_in_file": "267559",
+      "node_id": "KR:act:001566:20250101",
+      "parent": null,
+      "source_file": "asof/주세법/법률.md",
+      "edition_match": true,
+      "articles": 27,
+      "articles_deleted": 0,
+      "byeolpyo": 1,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 5,
+      "amendments_5y_list": [
+        {
+          "date": "2024-12-31",
+          "mst": "267559",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-12-31",
+          "mst": "258017",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-08-08",
+          "mst": "253399",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-12-31",
+          "mst": "247445",
+          "type": "일부개정"
+        },
+        {
+          "date": "2021-12-21",
+          "mst": "237881",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 60,
+      "oldest_commit_fetched": "1949-10-21",
+      "admrules": null,
+      "admrules_note": "체계도 응답 없음(받은 체계도 13개 법률 밖)"
+    },
+    {
+      "root": "교통ㆍ에너지ㆍ환경세법",
+      "name": "교통ㆍ에너지ㆍ환경세법 시행규칙",
+      "kind": "rule",
+      "kind_name": "기획재정부령",
+      "law_id": "006574",
+      "mst": "270243",
+      "ef_yd": "20250401",
+      "mst_in_file": "270243",
+      "node_id": "KR:rule:006574:20250401",
+      "parent": "KR:decree:002619:20261130",
+      "source_file": "asof/교통ㆍ에너지ㆍ환경세법/시행규칙.md",
+      "edition_match": true,
+      "articles": 15,
+      "articles_deleted": 1,
+      "byeolpyo": 0,
+      "byeolpyo_deleted": 0,
+      "forms": 24,
+      "amendments_5y": 2,
+      "amendments_5y_list": [
+        {
+          "date": "2025-03-21",
+          "mst": "270243",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-03-20",
+          "mst": "249101",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 13,
+      "oldest_commit_fetched": "2007-04-05",
+      "admrules": null,
+      "admrules_note": "체계도 응답 없음(받은 체계도 13개 법률 밖)"
+    },
+    {
+      "root": "교통ㆍ에너지ㆍ환경세법",
+      "name": "교통ㆍ에너지ㆍ환경세법",
+      "kind": "act",
+      "kind_name": "법률",
+      "law_id": "000623",
+      "mst": "276071",
+      "ef_yd": "20260102",
+      "mst_in_file": "276071",
+      "node_id": "KR:act:000623:20260102",
+      "parent": null,
+      "source_file": "asof/교통ㆍ에너지ㆍ환경세법/법률.md",
+      "edition_match": true,
+      "articles": 27,
+      "articles_deleted": 0,
+      "byeolpyo": 0,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 5,
+      "amendments_5y_list": [
+        {
+          "date": "2025-10-01",
+          "mst": "276071",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-12-31",
+          "mst": "267527",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-06-09",
+          "mst": "251531",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-08-12",
+          "mst": "244267",
+          "type": "일부개정"
+        },
+        {
+          "date": "2021-12-21",
+          "mst": "238003",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 18,
+      "oldest_commit_fetched": "2006-12-30",
+      "admrules": null,
+      "admrules_note": "체계도 응답 없음(받은 체계도 13개 법률 밖)"
+    },
+    {
+      "root": "부가가치세법",
+      "name": "부가가치세법",
+      "kind": "act",
+      "kind_name": "법률",
+      "law_id": "001571",
+      "mst": "276117",
+      "ef_yd": "20260102",
+      "mst_in_file": "276117",
+      "node_id": "KR:act:001571:20260102",
+      "parent": null,
+      "source_file": "asof/부가가치세법/법률.md",
+      "edition_match": true,
+      "articles": 85,
+      "articles_deleted": 1,
+      "byeolpyo": 0,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 6,
+      "amendments_5y_list": [
+        {
+          "date": "2025-12-23",
+          "mst": "280351",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-10-01",
+          "mst": "276117",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-03-14",
+          "mst": "269797",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-12-31",
+          "mst": "267579",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-12-31",
+          "mst": "257973",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-12-31",
+          "mst": "247465",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 51,
+      "oldest_commit_fetched": "1976-12-22",
+      "admrules": [
+        "부가가치세사무처리규정 (훈령, 시행 20260605)",
+        "재화의 수입에 대한 부가가치세 부과에 관한 예규 (예규, 시행 20261203)",
+        "봉사료를 과세표준에서 제외하고자 하는 사업자가 지켜야 할 사항 고시 (고시, 시행 20240823)",
+        "항공기 제작·수리 또는 정비 관련 국내생산 곤란 원재료 확인 업무처리규정 (고시, 시행 20250421)"
+      ],
+      "admrules_note": "src/lawgokr/006_hier_부가가치세법.json"
+    },
+    {
+      "root": "상속세 및 증여세법",
+      "name": "상속세 및 증여세법",
+      "kind": "act",
+      "kind_name": "법률",
+      "law_id": "001561",
+      "mst": "276123",
+      "ef_yd": "20260102",
+      "mst_in_file": "276123",
+      "node_id": "KR:act:001561:20260102",
+      "parent": null,
+      "source_file": "asof/상속세 및 증여세법/법률.md",
+      "edition_match": true,
+      "articles": 111,
+      "articles_deleted": 3,
+      "byeolpyo": 0,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 11,
+      "amendments_5y_list": [
+        {
+          "date": "2025-12-23",
+          "mst": "280353",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-10-01",
+          "mst": "276123",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-03-14",
+          "mst": "269799",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-02-06",
+          "mst": "259647",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-12-31",
+          "mst": "257987",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-09-14",
+          "mst": "254809",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-08-08",
+          "mst": "253455",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-07-18",
+          "mst": "252781",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-03-21",
+          "mst": "248977",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-12-31",
+          "mst": "247439",
+          "type": "일부개정"
+        },
+        {
+          "date": "2021-12-21",
+          "mst": "237879",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 63,
+      "oldest_commit_fetched": "1996-12-30",
+      "admrules": [
+        "문화유산 및 미술품 물납 심의에 관한 규정 (훈령, 시행 20261019)",
+        "2026년 오피스텔 및 상업용 건물 기준시가 재산정 고시 (고시, 시행 20260101)",
+        "공동주택에 대한 기준시가 (고시, 시행 20050502)",
+        "국세청 건물 기준시가 계산방법 고시 (고시, 시행 20260101)",
+        "문화유산 물납심의위원회 구성 및 운영에 관한 규정 (고시, 시행 20260517)",
+        "물납심의위원회 구성 및 운영에 관한 규정 (고시, 시행 20240523)",
+        "상속세및증여세법에 의한 건물기준시가 (고시, 시행 20080101)",
+        "상업용 건물 또는 특수용도의 건물에 대한 기준시가 (고시, 시행 20000101)",
+        "일반주택에 대한 기준시가 (고시, 시행 20000701)"
+      ],
+      "admrules_note": "src/lawgokr/007_hier_상속세_및_증여세법.json"
+    },
+    {
+      "root": "인지세법",
+      "name": "인지세법",
+      "kind": "act",
+      "kind_name": "법률",
+      "law_id": "001568",
+      "mst": "276139",
+      "ef_yd": "20260102",
+      "mst_in_file": "276139",
+      "node_id": "KR:act:001568:20260102",
+      "parent": null,
+      "source_file": "asof/인지세법/법률.md",
+      "edition_match": true,
+      "articles": 15,
+      "articles_deleted": 1,
+      "byeolpyo": 0,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 3,
+      "amendments_5y_list": [
+        {
+          "date": "2025-10-01",
+          "mst": "276139",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-12-31",
+          "mst": "257989",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-12-31",
+          "mst": "247441",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 35,
+      "oldest_commit_fetched": "1950-03-10",
+      "admrules": null,
+      "admrules_note": "체계도 응답 없음(받은 체계도 13개 법률 밖)"
+    },
+    {
+      "root": "개별소비세법",
+      "name": "개별소비세법",
+      "kind": "act",
+      "kind_name": "법률",
+      "law_id": "001570",
+      "mst": "280345",
+      "ef_yd": "20260424",
+      "mst_in_file": "280345",
+      "node_id": "KR:act:001570:20260424",
+      "parent": null,
+      "source_file": "asof/개별소비세법/법률.md",
+      "edition_match": true,
+      "articles": 40,
+      "articles_deleted": 1,
+      "byeolpyo": 1,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 9,
+      "amendments_5y_list": [
+        {
+          "date": "2025-12-30",
+          "mst": "281901",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-12-23",
+          "mst": "280345",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-12-23",
+          "mst": "280359",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-10-01",
+          "mst": "276051",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-01-31",
+          "mst": "268719",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-12-31",
+          "mst": "267539",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-12-31",
+          "mst": "247457",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-08-12",
+          "mst": "244265",
+          "type": "일부개정"
+        },
+        {
+          "date": "2021-12-21",
+          "mst": "238001",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 35,
+      "oldest_commit_fetched": "2007-12-31",
+      "admrules": null,
+      "admrules_note": "체계도 응답 없음(받은 체계도 13개 법률 밖)"
+    },
+    {
+      "root": "법인세법",
+      "name": "법인세법",
+      "kind": "act",
+      "kind_name": "법률",
+      "law_id": "001563",
+      "mst": "280349",
+      "ef_yd": "20260701",
+      "mst_in_file": "280349",
+      "node_id": "KR:act:001563:20260701",
+      "parent": null,
+      "source_file": "asof/법인세법/법률.md",
+      "edition_match": true,
+      "articles": 213,
+      "articles_deleted": 32,
+      "byeolpyo": 0,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 9,
+      "amendments_5y_list": [
+        {
+          "date": "2025-12-23",
+          "mst": "280349",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-10-01",
+          "mst": "276111",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-03-14",
+          "mst": "269881",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-12-31",
+          "mst": "267551",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-12-31",
+          "mst": "267533",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-12-31",
+          "mst": "257985",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-12-31",
+          "mst": "247463",
+          "type": "일부개정"
+        },
+        {
+          "date": "2021-12-21",
+          "mst": "238037",
+          "type": "일부개정"
+        },
+        {
+          "date": "2021-12-21",
+          "mst": "238137",
+          "type": "타법개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 100,
+      "oldest_commit_fetched": "1971-12-28",
+      "admrules": [
+        "외국법인연락사무소 현황명세서 제출의무 불이행 등에 대한 과태료 양정 및 부과ㆍ징수 규정 (훈령, 시행 20261201)",
+        "증권거래세사무처리규정 (훈령, 시행 20221124)",
+        "비거주자·외국법인에 대한 원천징수절차특례 적용지역 지정고시 (고시, 시행 20060701)",
+        "한국표준산업분류 (고시, 시행 20240701)",
+        "현금영수증가맹점이 지켜야 할 사항 (고시, 시행 20240514)"
+      ],
+      "admrules_note": "src/lawgokr/005_hier_법인세법.json"
+    },
+    {
+      "root": "세무사법",
+      "name": "세무사법",
+      "kind": "act",
+      "kind_name": "법률",
+      "law_id": "000639",
+      "mst": "280355",
+      "ef_yd": "20260624",
+      "mst_in_file": "280355",
+      "node_id": "KR:act:000639:20260624",
+      "parent": null,
+      "source_file": "asof/세무사법/법률.md",
+      "edition_match": true,
+      "articles": 76,
+      "articles_deleted": 1,
+      "byeolpyo": 0,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 2,
+      "amendments_5y_list": [
+        {
+          "date": "2025-12-23",
+          "mst": "280355",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-10-01",
+          "mst": "276125",
+          "type": "타법개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 32,
+      "oldest_commit_fetched": "1961-09-09",
+      "admrules": null,
+      "admrules_note": "체계도 응답 없음(받은 체계도 13개 법률 밖)"
+    },
+    {
+      "root": "교육세법",
+      "name": "교육세법",
+      "kind": "act",
+      "kind_name": "법률",
+      "law_id": "001557",
+      "mst": "280369",
+      "ef_yd": "20260101",
+      "mst_in_file": "280369",
+      "node_id": "KR:act:001557:20260101",
+      "parent": null,
+      "source_file": "asof/교육세법/법률.md",
+      "edition_match": true,
+      "articles": 14,
+      "articles_deleted": 1,
+      "byeolpyo": 0,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 0,
+      "amendments_5y_list": [],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 4,
+      "oldest_commit_fetched": "1958-08-28",
+      "admrules": null,
+      "admrules_note": "체계도 응답 없음(받은 체계도 13개 법률 밖)"
+    },
+    {
+      "root": "국제조세조정에 관한 법률",
+      "name": "국제조세조정에 관한 법률",
+      "kind": "act",
+      "kind_name": "법률",
+      "law_id": "000603",
+      "mst": "280389",
+      "ef_yd": "20260102",
+      "mst_in_file": "280389",
+      "node_id": "KR:act:000603:20260102",
+      "parent": null,
+      "source_file": "asof/국제조세조정에 관한 법률/법률.md",
+      "edition_match": true,
+      "articles": 100,
+      "articles_deleted": 0,
+      "byeolpyo": 0,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 7,
+      "amendments_5y_list": [
+        {
+          "date": "2025-12-23",
+          "mst": "280389",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-10-01",
+          "mst": "276091",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-12-31",
+          "mst": "267549",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-12-31",
+          "mst": "257981",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-07-18",
+          "mst": "252779",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-12-31",
+          "mst": "247437",
+          "type": "일부개정"
+        },
+        {
+          "date": "2021-12-21",
+          "mst": "238035",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 39,
+      "oldest_commit_fetched": "1995-12-06",
+      "admrules": null,
+      "admrules_note": "체계도 응답 없음(받은 체계도 13개 법률 밖)"
+    },
+    {
+      "root": "소득세법",
+      "name": "소득세법",
+      "kind": "act",
+      "kind_name": "법률",
+      "law_id": "001565",
+      "mst": "280405",
+      "ef_yd": "20260701",
+      "mst_in_file": "280405",
+      "node_id": "KR:act:001565:20260701",
+      "parent": null,
+      "source_file": "asof/소득세법/법률.md",
+      "edition_match": true,
+      "articles": 326,
+      "articles_deleted": 67,
+      "byeolpyo": 0,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 11,
+      "amendments_5y_list": [
+        {
+          "date": "2026-09-08",
+          "mst": "289363",
+          "type": "타법개정"
+        },
+        {
+          "date": "2026-04-21",
+          "mst": "285523",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-12-23",
+          "mst": "280411",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-12-23",
+          "mst": "280405",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-10-01",
+          "mst": "276127",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-12-31",
+          "mst": "267581",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-12-31",
+          "mst": "258015",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-08-08",
+          "mst": "253463",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-07-18",
+          "mst": "252783",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-12-31",
+          "mst": "247467",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-08-12",
+          "mst": "244269",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 100,
+      "oldest_commit_fetched": "1999-08-31",
+      "admrules": [
+        "2026년 오피스텔 및 상업용 건물 기준시가 재산정 고시 (고시, 시행 20260101)",
+        "공동주택에 대한 기준시가 (고시, 시행 20050502)",
+        "국세청 건물 기준시가 계산방법 고시 (고시, 시행 20260101)",
+        "비거주자·외국법인에 대한 원천징수절차특례 적용지역 지정고시 (고시, 시행 20060701)",
+        "소득세법에 의한 건물기준시가 (고시, 시행 20080101)",
+        "제8차 한국표준직업분류 (고시, 시행 20250101)",
+        "한국표준산업분류 (고시, 시행 20240701)",
+        "현금영수증가맹점이 지켜야 할 사항 (고시, 시행 20240514)"
+      ],
+      "admrules_note": "src/lawgokr/004_hier_소득세법.json"
+    },
+    {
+      "root": "종합부동산세법",
+      "name": "종합부동산세법",
+      "kind": "act",
+      "kind_name": "법률",
+      "law_id": "009873",
+      "mst": "280417",
+      "ef_yd": "20260101",
+      "mst_in_file": "280417",
+      "node_id": "KR:act:009873:20260101",
+      "parent": null,
+      "source_file": "asof/종합부동산세법/법률.md",
+      "edition_match": true,
+      "articles": 30,
+      "articles_deleted": 3,
+      "byeolpyo": 0,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 6,
+      "amendments_5y_list": [
+        {
+          "date": "2025-12-23",
+          "mst": "280417",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-03-14",
+          "mst": "269879",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-04-18",
+          "mst": "249983",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-03-14",
+          "mst": "248605",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-12-31",
+          "mst": "247443",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-09-15",
+          "mst": "244625",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 30,
+      "oldest_commit_fetched": "2005-01-05",
+      "admrules": [
+        "종합부동산세 사무처리규정 (훈령, 시행 20240601)"
+      ],
+      "admrules_note": "src/lawgokr/008_hier_종합부동산세법.json"
+    },
+    {
+      "root": "농어촌특별세법",
+      "name": "농어촌특별세법 시행령",
+      "kind": "decree",
+      "kind_name": "대통령령",
+      "law_id": "003233",
+      "mst": "280835",
+      "ef_yd": "20260102",
+      "mst_in_file": "280835",
+      "node_id": "KR:decree:003233:20260102",
+      "parent": "KR:act:001569:20260512",
+      "source_file": "asof/농어촌특별세법/시행령.md",
+      "edition_match": true,
+      "articles": 12,
+      "articles_deleted": 2,
+      "byeolpyo": 0,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 7,
+      "amendments_5y_list": [
+        {
+          "date": "2025-12-30",
+          "mst": "280835",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-02-28",
+          "mst": "269551",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-02-29",
+          "mst": "260985",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-03-14",
+          "mst": "248735",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-02-28",
+          "mst": "248243",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-02-17",
+          "mst": "240651",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-02-15",
+          "mst": "240321",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 73,
+      "oldest_commit_fetched": "1994-07-01",
+      "admrules": null,
+      "admrules_note": "체계도 응답 없음(받은 체계도 13개 법률 밖)"
+    },
+    {
+      "root": "인지세법",
+      "name": "인지세법 시행령",
+      "kind": "decree",
+      "kind_name": "대통령령",
+      "law_id": "004530",
+      "mst": "280881",
+      "ef_yd": "20260102",
+      "mst_in_file": "280881",
+      "node_id": "KR:decree:004530:20260102",
+      "parent": "KR:act:001568:20260102",
+      "source_file": "asof/인지세법/시행령.md",
+      "edition_match": true,
+      "articles": 19,
+      "articles_deleted": 2,
+      "byeolpyo": 0,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 3,
+      "amendments_5y_list": [
+        {
+          "date": "2025-12-30",
+          "mst": "280881",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-02-29",
+          "mst": "260975",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-02-28",
+          "mst": "248203",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 34,
+      "oldest_commit_fetched": "1950-03-20",
+      "admrules": null,
+      "admrules_note": "체계도 응답 없음(받은 체계도 13개 법률 밖)"
+    },
+    {
+      "root": "증권거래세법",
+      "name": "증권거래세법 시행령",
+      "kind": "decree",
+      "kind_name": "대통령령",
+      "law_id": "005027",
+      "mst": "280901",
+      "ef_yd": "20260102",
+      "mst_in_file": "280901",
+      "node_id": "KR:decree:005027:20260102",
+      "parent": "KR:act:000622:20220701",
+      "source_file": "asof/증권거래세법/시행령.md",
+      "edition_match": true,
+      "articles": 19,
+      "articles_deleted": 2,
+      "byeolpyo": 0,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 0,
+      "amendments_5y_list": [],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 3,
+      "oldest_commit_fetched": "1962-12-31",
+      "admrules": null,
+      "admrules_note": "체계도 응답 없음(받은 체계도 13개 법률 밖)"
+    },
+    {
+      "root": "지방세법",
+      "name": "지방세법",
+      "kind": "act",
+      "kind_name": "법률",
+      "law_id": "001649",
+      "mst": "282559",
+      "ef_yd": "20260701",
+      "mst_in_file": "282559",
+      "node_id": "KR:act:001649:20260701",
+      "parent": null,
+      "source_file": "asof/지방세법/법률.md",
+      "edition_match": true,
+      "articles": 254,
+      "articles_deleted": 9,
+      "byeolpyo": 0,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 13,
+      "amendments_5y_list": [
+        {
+          "date": "2026-09-08",
+          "mst": "289387",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-12-31",
+          "mst": "282559",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-12-23",
+          "mst": "280415",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-12-23",
+          "mst": "280347",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-10-01",
+          "mst": "276349",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-12-31",
+          "mst": "268065",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-02-13",
+          "mst": "260187",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-12-29",
+          "mst": "257489",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-08-16",
+          "mst": "254021",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-06-09",
+          "mst": "251647",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-03-14",
+          "mst": "248601",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-06-10",
+          "mst": "243151",
+          "type": "타법개정"
+        },
+        {
+          "date": "2021-12-28",
+          "mst": "238261",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 100,
+      "oldest_commit_fetched": "2007-07-23",
+      "admrules": [
+        "2026년도 지방자치단체 전환사업 운영기준 (지침, 시행 20260101)",
+        "지방세 시가표준액 조사·산정 기준 (훈령, 시행 20260101)",
+        "법인등기 시 납부해야 할 등록면허세 산정기준 (등기예규, 시행 20250131)",
+        "지방소비세 납입관리자 지정 고시 (고시, 시행 20260201)"
+      ],
+      "admrules_note": "src/lawgokr/011_hier_지방세법.json"
+    },
+    {
+      "root": "주세법",
+      "name": "주세법 시행규칙",
+      "kind": "rule",
+      "kind_name": "재정경제부령",
+      "law_id": "008233",
+      "mst": "282683",
+      "ef_yd": "20260102",
+      "mst_in_file": "282683",
+      "node_id": "KR:rule:008233:20260102",
+      "parent": "KR:decree:004938:20260401",
+      "source_file": "asof/주세법/시행규칙.md",
+      "edition_match": true,
+      "articles": 7,
+      "articles_deleted": 0,
+      "byeolpyo": 0,
+      "byeolpyo_deleted": 0,
+      "forms": 20,
+      "amendments_5y": 6,
+      "amendments_5y_list": [
+        {
+          "date": "2026-01-02",
+          "mst": "282683",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-03-21",
+          "mst": "270269",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-03-22",
+          "mst": "261297",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-12-14",
+          "mst": "256959",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-03-20",
+          "mst": "249141",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-03-18",
+          "mst": "241413",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 54,
+      "oldest_commit_fetched": "1949-11-17",
+      "admrules": null,
+      "admrules_note": "체계도 응답 없음(받은 체계도 13개 법률 밖)"
+    },
+    {
+      "root": "지방세특례제한법",
+      "name": "지방세특례제한법 시행규칙",
+      "kind": "rule",
+      "kind_name": "행정안전부령",
+      "law_id": "011311",
+      "mst": "282707",
+      "ef_yd": "20260101",
+      "mst_in_file": "282707",
+      "node_id": "KR:rule:011311:20260101",
+      "parent": "KR:decree:011278:20261203",
+      "source_file": "asof/지방세특례제한법/시행규칙.md",
+      "edition_match": true,
+      "articles": 15,
+      "articles_deleted": 1,
+      "byeolpyo": 0,
+      "byeolpyo_deleted": 0,
+      "forms": 14,
+      "amendments_5y": 5,
+      "amendments_5y_list": [
+        {
+          "date": "2025-12-31",
+          "mst": "282707",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-12-31",
+          "mst": "268073",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-02-29",
+          "mst": "260965",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-03-14",
+          "mst": "248905",
+          "type": "일부개정"
+        },
+        {
+          "date": "2021-12-31",
+          "mst": "239085",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 19,
+      "oldest_commit_fetched": "2010-12-23",
+      "admrules": [
+        "자경농민 및 자영어민 확인을 위하여 제출하는 서류 (고시, 시행 20240101)",
+        "한국표준산업분류 (고시, 시행 20240701)"
+      ],
+      "admrules_note": "src/lawgokr/012_hier_지방세특례제한법.json"
+    },
+    {
+      "root": "지방세징수법",
+      "name": "지방세징수법 시행령",
+      "kind": "decree",
+      "kind_name": "대통령령",
+      "law_id": "012834",
+      "mst": "283265",
+      "ef_yd": "20260205",
+      "mst_in_file": "283265",
+      "node_id": "KR:decree:012834:20260205",
+      "parent": "KR:act:012708:20261002",
+      "source_file": "asof/지방세징수법/시행령.md",
+      "edition_match": true,
+      "articles": 117,
+      "articles_deleted": 13,
+      "byeolpyo": 0,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 11,
+      "amendments_5y_list": [
+        {
+          "date": "2026-02-05",
+          "mst": "283265",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-09-23",
+          "mst": "273833",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-12-31",
+          "mst": "268019",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-06-18",
+          "mst": "263161",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-03-26",
+          "mst": "261293",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-03-31",
+          "mst": "249439",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-03-14",
+          "mst": "248593",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-06-07",
+          "mst": "242789",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-02-18",
+          "mst": "240443",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-01-28",
+          "mst": "239965",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-01-21",
+          "mst": "239727",
+          "type": "타법개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 21,
+      "oldest_commit_fetched": "2017-03-27",
+      "admrules": null,
+      "admrules_note": "체계도 응답 없음(받은 체계도 13개 법률 밖)"
+    },
+    {
+      "root": "주세법",
+      "name": "주세법 시행령",
+      "kind": "decree",
+      "kind_name": "대통령령",
+      "law_id": "004938",
+      "mst": "283483",
+      "ef_yd": "20260401",
+      "mst_in_file": "283483",
+      "node_id": "KR:decree:004938:20260401",
+      "parent": "KR:act:001566:20250101",
+      "source_file": "asof/주세법/시행령.md",
+      "edition_match": true,
+      "articles": 33,
+      "articles_deleted": 0,
+      "byeolpyo": 5,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 8,
+      "amendments_5y_list": [
+        {
+          "date": "2026-02-27",
+          "mst": "283483",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-12-30",
+          "mst": "280899",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-02-28",
+          "mst": "269483",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-05-07",
+          "mst": "262547",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-02-29",
+          "mst": "260983",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-12-14",
+          "mst": "256965",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-02-28",
+          "mst": "248229",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-02-15",
+          "mst": "240335",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 100,
+      "oldest_commit_fetched": "1950-05-08",
+      "admrules": null,
+      "admrules_note": "체계도 응답 없음(받은 체계도 13개 법률 밖)"
+    },
+    {
+      "root": "국세징수법",
+      "name": "국세징수법 시행령",
+      "kind": "decree",
+      "kind_name": "대통령령",
+      "law_id": "002891",
+      "mst": "283487",
+      "ef_yd": "20261001",
+      "mst_in_file": "283487",
+      "node_id": "KR:decree:002891:20261001",
+      "parent": "KR:act:001585:20261002",
+      "source_file": "asof/국세징수법/시행령.md",
+      "edition_match": true,
+      "articles": 115,
+      "articles_deleted": 0,
+      "byeolpyo": 1,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 8,
+      "amendments_5y_list": [
+        {
+          "date": "2026-02-27",
+          "mst": "283487",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-12-30",
+          "mst": "280817",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-02-28",
+          "mst": "269539",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-06-18",
+          "mst": "263153",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-02-29",
+          "mst": "260885",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-02-28",
+          "mst": "248227",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-02-18",
+          "mst": "240437",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-02-15",
+          "mst": "240253",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 71,
+      "oldest_commit_fetched": "1950-05-22",
+      "admrules": [
+        "국세징수사무처리규정 (훈령, 시행 20260527)",
+        "국세청 「국세 체납관리단」 운영 규정 (훈령, 시행 20260306)",
+        "고용위기 선제대응지역 지정 고시(경상북도 포항시, 충청남도 서산시) (고시, 시행 20261119)",
+        "고용위기 선제대응지역 지정 고시(울산광역시 남구) (고시, 시행 20260708)",
+        "고용위기 선제대응지역 지정 고시(인천광역시 동구) (고시, 시행 20260416)",
+        "고용위기 선제대응지역 지정 고시(인천광역시 제물포구) (고시, 시행 20260708)",
+        "고용위기 선제대응지역 지정 고시(전남광주통합특별시 여수시) (고시, 시행 20260828)",
+        "고용위기 선제대응지역 지정 고시(전라남도 광양시) (고시, 시행 20260212)",
+        "고용위기 선제대응지역 지정 고시(충청남도 당진시) (고시, 시행 20260824)",
+        "고용위기지역 지정 고시 (고시, 시행 20240101)",
+        "국세 체납관리단 실태확인원증에 대한 고시 (고시, 시행 20260306)",
+        "납부대행수수료에 대한 고시 (고시, 시행 20251202)",
+        "전문매각기관의 선정 및 예술품 등의 매각절차 규정 (고시, 시행 20260701)"
+      ],
+      "admrules_note": "src/lawgokr/003_hier_국세징수법.json"
+    },
+    {
+      "root": "교육세법",
+      "name": "교육세법 시행령",
+      "kind": "decree",
+      "kind_name": "대통령령",
+      "law_id": "002598",
+      "mst": "283617",
+      "ef_yd": "20260227",
+      "mst_in_file": "283617",
+      "node_id": "KR:decree:002598:20260227",
+      "parent": "KR:act:001557:20260101",
+      "source_file": "asof/교육세법/시행령.md",
+      "edition_match": true,
+      "articles": 16,
+      "articles_deleted": 4,
+      "byeolpyo": 0,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 0,
+      "amendments_5y_list": [],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 4,
+      "oldest_commit_fetched": "1958-11-20",
+      "admrules": null,
+      "admrules_note": "체계도 응답 없음(받은 체계도 13개 법률 밖)"
+    },
+    {
+      "root": "국세기본법",
+      "name": "국세기본법 시행령",
+      "kind": "decree",
+      "kind_name": "대통령령",
+      "law_id": "002884",
+      "mst": "283623",
+      "ef_yd": "20260701",
+      "mst_in_file": "283623",
+      "node_id": "KR:decree:002884:20260701",
+      "parent": "KR:act:001586:20261002",
+      "source_file": "asof/국세기본법/시행령.md",
+      "edition_match": true,
+      "articles": 147,
+      "articles_deleted": 24,
+      "byeolpyo": 4,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 9,
+      "amendments_5y_list": [
+        {
+          "date": "2026-02-27",
+          "mst": "283623",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-12-30",
+          "mst": "280815",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-06-02",
+          "mst": "271387",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-02-28",
+          "mst": "269537",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-12-03",
+          "mst": "266783",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-11-12",
+          "mst": "266353",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-02-29",
+          "mst": "260883",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-02-28",
+          "mst": "248239",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-02-15",
+          "mst": "240315",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 75,
+      "oldest_commit_fetched": "1974-12-31",
+      "admrules": [
+        "과세전적부심사사무처리규정 (훈령, 시행 20250701)",
+        "국세 및 관세 관계법규 해석에 관한 업무처리지침 (훈령, 시행 20260102)",
+        "국세심사사무처리규정 (훈령, 시행 20260228)",
+        "국세징수사무처리규정 (훈령, 시행 20260527)",
+        "국세청 소득표본자료 제공 운영규정 (훈령, 시행 20250710)",
+        "국세통계센터운영규정 (훈령, 시행 20250520)",
+        "국세행정정보공개운영지침 (훈령, 시행 20240620)",
+        "납세자보호사무처리규정 (훈령, 시행 20260619)",
+        "법인세 사무처리규정 (훈령, 시행 20260601)",
+        "소득세사무처리규정 (훈령, 시행 20261125)",
+        "차명계좌 신고의 처리와 포상금 지급에 관한 규정 (훈령, 시행 20250528)",
+        "체납자의 은닉재산을 신고한 자에 대한 포상금 지급에 관한 규정 (훈령, 시행 20250613)",
+        "탈세제보포상금 지급규정 (훈령, 시행 20250528)",
+        "해외금융계좌 신고의무 위반행위에 관한 제보 처리와 포상금 지급 규정 (훈령, 시행 20260401)",
+        "재정경제부 소관 법령에 따른 행정처분 및 과태료의 가중처분에 관한 세부지침 (예규, 시행 20260102)",
+        "국제조세 분야 성과포상금 지급 규정 고시 (고시, 시행 20260312)",
+        "법인분야 세무공무원에 대한 성과포상금 지급 규정 고시 (고시, 시행 20260312)",
+        "법인세 전자신고시 제출기한을 연장하는 서류 고시 (고시, 시행 20250201)",
+        "부가가치세 성과포상금 지급에 관한 규정 고시 (고시, 시행 20260312)",
+        "부가가치세 전자신고 시 제출기한을 연장하는 서류 고시 (고시, 시행 20250827)",
+        "부가가치세를 전자신고하는 사업자가 조기환급에 필요한 첨부서류의 제출기한 고시 (고시, 시행 20250827)",
+        "세무공무원에 대한 승소포상금 지급 규정 고시 (고시, 시행 20260303)",
+        "세무공무원에 대한 징수포상금 지급 규정 고시 (고시, 시행 20251219)",
+        "소규모 성실사업자에 대한 정기조사 면제시 적용하는 성실신고기준 고시 (고시, 시행 20240819)",
+        "소비제세 분야 세무공무원에 대한 성과포상금 지급 규정 고시 (고시, 시행 20260312)",
+        "재산분야 세무공무원에 대한 성과포상금 지급 규정 고시 (고시, 시행 20260323)",
+        "전자기록의 보전방법 등에 관한 고시 (고시, 시행 20260501)",
+        "전자송달 서류의 범위 등에 대한 고시 (고시, 시행 20261001)",
+        "전자신고 시 제출기한을 연장하는 서류 고시 (고시, 시행 20240920)",
+        "종합소득세 성과포상금 지급에 관한 규정 고시 (고시, 시행 20260312)"
+      ],
+      "admrules_note": "src/lawgokr/002_hier_국세기본법.json"
+    },
+    {
+      "root": "국제조세조정에 관한 법률",
+      "name": "국제조세조정에 관한 법률 시행령",
+      "kind": "decree",
+      "kind_name": "대통령령",
+      "law_id": "002942",
+      "mst": "283629",
+      "ef_yd": "20260227",
+      "mst_in_file": "283629",
+      "node_id": "KR:decree:002942:20260227",
+      "parent": "KR:act:000603:20260102",
+      "source_file": "asof/국제조세조정에 관한 법률/시행령.md",
+      "edition_match": true,
+      "articles": 161,
+      "articles_deleted": 0,
+      "byeolpyo": 1,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 11,
+      "amendments_5y_list": [
+        {
+          "date": "2026-02-27",
+          "mst": "283629",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-12-30",
+          "mst": "280827",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-11-28",
+          "mst": "279955",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-10-01",
+          "mst": "277597",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-02-28",
+          "mst": "269475",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-02-29",
+          "mst": "260887",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-12-29",
+          "mst": "257465",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-02-28",
+          "mst": "248233",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-12-27",
+          "mst": "246943",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-02-15",
+          "mst": "240313",
+          "type": "일부개정"
+        },
+        {
+          "date": "2021-12-28",
+          "mst": "238509",
+          "type": "타법개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 46,
+      "oldest_commit_fetched": "1995-12-30",
+      "admrules": null,
+      "admrules_note": "체계도 응답 없음(받은 체계도 13개 법률 밖)"
+    },
+    {
+      "root": "부가가치세법",
+      "name": "부가가치세법 시행령",
+      "kind": "decree",
+      "kind_name": "대통령령",
+      "law_id": "003666",
+      "mst": "283641",
+      "ef_yd": "20260401",
+      "mst_in_file": "283641",
+      "node_id": "KR:decree:003666:20260401",
+      "parent": "KR:act:001571:20260102",
+      "source_file": "asof/부가가치세법/시행령.md",
+      "edition_match": true,
+      "articles": 131,
+      "articles_deleted": 3,
+      "byeolpyo": 1,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 17,
+      "amendments_5y_list": [
+        {
+          "date": "2026-02-27",
+          "mst": "283641",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-12-30",
+          "mst": "280855",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-11-28",
+          "mst": "279953",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-10-01",
+          "mst": "277611",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-06-20",
+          "mst": "272497",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-02-28",
+          "mst": "269547",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-11-12",
+          "mst": "266375",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-05-07",
+          "mst": "262409",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-02-29",
+          "mst": "260977",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-12-26",
+          "mst": "257167",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-09-26",
+          "mst": "254953",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-05-16",
+          "mst": "251039",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-02-28",
+          "mst": "248231",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-06-30",
+          "mst": "243541",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-02-17",
+          "mst": "240667",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-02-15",
+          "mst": "240249",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-01-21",
+          "mst": "239687",
+          "type": "타법개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 100,
+      "oldest_commit_fetched": "2003-11-29",
+      "admrules": [
+        "부가가치세 영세율 적용에 관한 규정 (훈령, 시행 20250827)",
+        "부가가치세사무처리규정 (훈령, 시행 20260605)",
+        "간이과세 배제기준 (고시, 시행 20260701)",
+        "관광알선수수료명세표 고시 (고시, 시행 20250827)",
+        "봉사료를 과세표준에서 제외하고자 하는 사업자가 지켜야 할 사항 고시 (고시, 시행 20240823)",
+        "부가가치세 면제대상인 동물의 진료용역 (고시, 시행 20260101)",
+        "사업자가 지켜야 할 사항 고시 (고시, 시행 20240101)",
+        "식품의 기준 및 규격 (고시, 시행 20261120)",
+        "영세율적용사업자가 제출할 영세율적용 첨부서류 지정 고시 (고시, 시행 20240104)",
+        "영수증에 공급가액과 부가가치세액을 구분 표시하여야 하는 사업자의 기준 고시 (고시, 시행 20240201)",
+        "영수증의 서식 고시 (고시, 시행 20240201)",
+        "음식·숙박업과 서비스업에 대한 추계경정 시 적용할 입회조사기준 고시 (고시, 시행 20250827)",
+        "전자(세금)계산서 겸용서식 사용 사업자의 전산매체 제출 절차에 관한 고시 (고시, 시행 20231201)",
+        "전자상거래 등 관련 자료제출에 관한 고시 (고시, 시행 20250825)",
+        "토지와 건물 등의 가액구분이 불분명한 경우 과세표준 안분계산방법 고시 (고시, 시행 20250827)",
+        "한국표준산업분류 (고시, 시행 20240701)",
+        "항공기 제작·수리 또는 정비 관련 국내생산 곤란 원재료 확인 업무처리규정 (고시, 시행 20250421)"
+      ],
+      "admrules_note": "src/lawgokr/006_hier_부가가치세법.json"
+    },
+    {
+      "root": "조세범 처벌절차법",
+      "name": "조세범 처벌절차법 시행령",
+      "kind": "decree",
+      "kind_name": "대통령령",
+      "law_id": "004914",
+      "mst": "283663",
+      "ef_yd": "20260227",
+      "mst_in_file": "283663",
+      "node_id": "KR:decree:004914:20260227",
+      "parent": "KR:act:000641:20261002",
+      "source_file": "asof/조세범 처벌절차법/시행령.md",
+      "edition_match": true,
+      "articles": 13,
+      "articles_deleted": 0,
+      "byeolpyo": 1,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 2,
+      "amendments_5y_list": [
+        {
+          "date": "2026-02-27",
+          "mst": "283663",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-02-28",
+          "mst": "248197",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 16,
+      "oldest_commit_fetched": "1951-07-07",
+      "admrules": null,
+      "admrules_note": "체계도 응답 없음(받은 체계도 13개 법률 밖)"
+    },
+    {
+      "root": "조세특례제한법",
+      "name": "조세특례제한법",
+      "kind": "act",
+      "kind_name": "법률",
+      "law_id": "001584",
+      "mst": "284389",
+      "ef_yd": "20260918",
+      "mst_in_file": "284389",
+      "node_id": "KR:act:001584:20260918",
+      "parent": null,
+      "source_file": "asof/조세특례제한법/법률.md",
+      "edition_match": true,
+      "articles": 462,
+      "articles_deleted": 97,
+      "byeolpyo": 1,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 26,
+      "amendments_5y_list": [
+        {
+          "date": "2026-09-15",
+          "mst": "289553",
+          "type": "타법개정"
+        },
+        {
+          "date": "2026-09-08",
+          "mst": "289379",
+          "type": "타법개정"
+        },
+        {
+          "date": "2026-06-16",
+          "mst": "286937",
+          "type": "타법개정"
+        },
+        {
+          "date": "2026-06-02",
+          "mst": "286597",
+          "type": "타법개정"
+        },
+        {
+          "date": "2026-05-12",
+          "mst": "285907",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-04-21",
+          "mst": "285525",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-03-17",
+          "mst": "284389",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-12-30",
+          "mst": "281905",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-12-23",
+          "mst": "280409",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-11-11",
+          "mst": "279739",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-10-01",
+          "mst": "276147",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-03-14",
+          "mst": "269877",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-01-31",
+          "mst": "268807",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-12-31",
+          "mst": "267555",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-02-27",
+          "mst": "260831",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-02-20",
+          "mst": "260555",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-01-09",
+          "mst": "258533",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-12-31",
+          "mst": "257993",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-06-20",
+          "mst": "251949",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-06-13",
+          "mst": "251699",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-06-09",
+          "mst": "251641",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-04-11",
+          "mst": "249857",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-12-31",
+          "mst": "247473",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-01-04",
+          "mst": "238817",
+          "type": "타법개정"
+        },
+        {
+          "date": "2021-12-28",
+          "mst": "238351",
+          "type": "타법개정"
+        },
+        {
+          "date": "2021-12-28",
+          "mst": "238225",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 100,
+      "oldest_commit_fetched": "2013-05-10",
+      "admrules": [
+        "근로장려세제·자녀장려세제 사무처리규정 (훈령, 시행 20240801)",
+        "톤세제 적용 적격기업 확인서발급 사무처리 요령 (예규, 시행 20250422)",
+        "고유목적사업준비금 손금산입특례가 적용되는 조직위원회 (고시, 시행 20221206)",
+        "관세ㆍ통계통합품목분류표 (고시, 시행 20260102)",
+        "사후관리에 관한 고시 (고시, 시행 20260623)",
+        "신기술기업화사업 인정 지침 (고시, 시행 20180823)",
+        "신용회복목적회사 지정에 관한 고시 (고시, 시행 20251002)",
+        "한국표준산업분류 (고시, 시행 20240701)"
+      ],
+      "admrules_note": "src/lawgokr/009_hier_조세특례제한법.json"
+    },
+    {
+      "root": "개별소비세법",
+      "name": "개별소비세법 시행규칙",
+      "kind": "rule",
+      "kind_name": "재정경제부령",
+      "law_id": "008542",
+      "mst": "284605",
+      "ef_yd": "20260401",
+      "mst_in_file": "284605",
+      "node_id": "KR:rule:008542:20260401",
+      "parent": "KR:decree:005308:20261130",
+      "source_file": "asof/개별소비세법/시행규칙.md",
+      "edition_match": true,
+      "articles": 27,
+      "articles_deleted": 5,
+      "byeolpyo": 0,
+      "byeolpyo_deleted": 0,
+      "forms": 55,
+      "amendments_5y": 6,
+      "amendments_5y_list": [
+        {
+          "date": "2026-03-20",
+          "mst": "284605",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-01-02",
+          "mst": "282591",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-03-21",
+          "mst": "270237",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-03-22",
+          "mst": "261235",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-03-20",
+          "mst": "249095",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-03-18",
+          "mst": "241463",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 22,
+      "oldest_commit_fetched": "2008-02-27",
+      "admrules": null,
+      "admrules_note": "체계도 응답 없음(받은 체계도 13개 법률 밖)"
+    },
+    {
+      "root": "국세기본법",
+      "name": "국세기본법 시행규칙",
+      "kind": "rule",
+      "kind_name": "재정경제부령",
+      "law_id": "006741",
+      "mst": "284607",
+      "ef_yd": "20260320",
+      "mst_in_file": "284607",
+      "node_id": "KR:rule:006741:20260320",
+      "parent": "KR:decree:002884:20260701",
+      "source_file": "asof/국세기본법/시행규칙.md",
+      "edition_match": true,
+      "articles": 68,
+      "articles_deleted": 11,
+      "byeolpyo": 0,
+      "byeolpyo_deleted": 0,
+      "forms": 103,
+      "amendments_5y": 7,
+      "amendments_5y_list": [
+        {
+          "date": "2026-03-20",
+          "mst": "284607",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-01-02",
+          "mst": "282617",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-10-31",
+          "mst": "279429",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-03-21",
+          "mst": "270245",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-03-22",
+          "mst": "261239",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-03-20",
+          "mst": "249103",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-03-18",
+          "mst": "241469",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 52,
+      "oldest_commit_fetched": "1975-03-06",
+      "admrules": [
+        "과세전적부심사사무처리규정 (훈령, 시행 20250701)",
+        "홈택스 이용에 관한 규정 (고시, 시행 20260218)"
+      ],
+      "admrules_note": "src/lawgokr/002_hier_국세기본법.json"
+    },
+    {
+      "root": "상속세 및 증여세법",
+      "name": "상속세 및 증여세법 시행규칙",
+      "kind": "rule",
+      "kind_name": "재정경제부령",
+      "law_id": "007388",
+      "mst": "284609",
+      "ef_yd": "20260320",
+      "mst_in_file": "284609",
+      "node_id": "KR:rule:007388:20260320",
+      "parent": "KR:decree:003814:20261001",
+      "source_file": "asof/상속세 및 증여세법/시행규칙.md",
+      "edition_match": true,
+      "articles": 61,
+      "articles_deleted": 3,
+      "byeolpyo": 1,
+      "byeolpyo_deleted": 0,
+      "forms": 63,
+      "amendments_5y": 7,
+      "amendments_5y_list": [
+        {
+          "date": "2026-03-20",
+          "mst": "284609",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-01-02",
+          "mst": "282647",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-07-04",
+          "mst": "272739",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-03-21",
+          "mst": "270265",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-03-22",
+          "mst": "261247",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-03-20",
+          "mst": "249137",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-03-18",
+          "mst": "241477",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 42,
+      "oldest_commit_fetched": "1997-04-19",
+      "admrules": [],
+      "admrules_note": "src/lawgokr/007_hier_상속세_및_증여세법.json"
+    },
+    {
+      "root": "증권거래세법",
+      "name": "증권거래세법 시행규칙",
+      "kind": "rule",
+      "kind_name": "재정경제부령",
+      "law_id": "008301",
+      "mst": "284613",
+      "ef_yd": "20260320",
+      "mst_in_file": "284613",
+      "node_id": "KR:rule:008301:20260320",
+      "parent": "KR:decree:005027:20260102",
+      "source_file": "asof/증권거래세법/시행규칙.md",
+      "edition_match": true,
+      "articles": 7,
+      "articles_deleted": 0,
+      "byeolpyo": 0,
+      "byeolpyo_deleted": 0,
+      "forms": 8,
+      "amendments_5y": 5,
+      "amendments_5y_list": [
+        {
+          "date": "2026-03-20",
+          "mst": "284613",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-01-02",
+          "mst": "282693",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-03-21",
+          "mst": "270271",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-03-20",
+          "mst": "249143",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-03-18",
+          "mst": "241461",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 21,
+      "oldest_commit_fetched": "1979-01-04",
+      "admrules": null,
+      "admrules_note": "체계도 응답 없음(받은 체계도 13개 법률 밖)"
+    },
+    {
+      "root": "국제조세조정에 관한 법률",
+      "name": "국제조세조정에 관한 법률 시행규칙",
+      "kind": "rule",
+      "kind_name": "재정경제부령",
+      "law_id": "006780",
+      "mst": "284973",
+      "ef_yd": "20260320",
+      "mst_in_file": "284973",
+      "node_id": "KR:rule:006780:20260320",
+      "parent": "KR:decree:002942:20260227",
+      "source_file": "asof/국제조세조정에 관한 법률/시행규칙.md",
+      "edition_match": true,
+      "articles": 103,
+      "articles_deleted": 1,
+      "byeolpyo": 2,
+      "byeolpyo_deleted": 0,
+      "forms": 66,
+      "amendments_5y": 6,
+      "amendments_5y_list": [
+        {
+          "date": "2026-03-20",
+          "mst": "284973",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-01-02",
+          "mst": "282625",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-03-21",
+          "mst": "270259",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-03-22",
+          "mst": "261265",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-03-20",
+          "mst": "249107",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-03-18",
+          "mst": "241471",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 29,
+      "oldest_commit_fetched": "1996-03-30",
+      "admrules": null,
+      "admrules_note": "체계도 응답 없음(받은 체계도 13개 법률 밖)"
+    },
+    {
+      "root": "국세징수법",
+      "name": "국세징수법 시행규칙",
+      "kind": "rule",
+      "kind_name": "재정경제부령",
+      "law_id": "006742",
+      "mst": "284983",
+      "ef_yd": "20261001",
+      "mst_in_file": "284983",
+      "node_id": "KR:rule:006742:20261001",
+      "parent": "KR:decree:002891:20261001",
+      "source_file": "asof/국세징수법/시행규칙.md",
+      "edition_match": true,
+      "articles": 93,
+      "articles_deleted": 0,
+      "byeolpyo": 4,
+      "byeolpyo_deleted": 0,
+      "forms": 108,
+      "amendments_5y": 6,
+      "amendments_5y_list": [
+        {
+          "date": "2026-03-20",
+          "mst": "284983",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-01-02",
+          "mst": "282619",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-03-21",
+          "mst": "270247",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-03-22",
+          "mst": "261241",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-03-20",
+          "mst": "249105",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-03-18",
+          "mst": "241501",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 56,
+      "oldest_commit_fetched": "1951-06-22",
+      "admrules": [
+        "납부대행수수료에 대한 고시 (고시, 시행 20251202)",
+        "전문매각기관의 선정 및 예술품 등의 매각절차 규정 (고시, 시행 20260701)"
+      ],
+      "admrules_note": "src/lawgokr/003_hier_국세징수법.json"
+    },
+    {
+      "root": "세무사법",
+      "name": "세무사법 시행규칙",
+      "kind": "rule",
+      "kind_name": "재정경제부령",
+      "law_id": "007495",
+      "mst": "284985",
+      "ef_yd": "20260320",
+      "mst_in_file": "284985",
+      "node_id": "KR:rule:007495:20260320",
+      "parent": "KR:decree:003940:20261002",
+      "source_file": "asof/세무사법/시행규칙.md",
+      "edition_match": true,
+      "articles": 33,
+      "articles_deleted": 3,
+      "byeolpyo": 1,
+      "byeolpyo_deleted": 1,
+      "forms": 37,
+      "amendments_5y": 4,
+      "amendments_5y_list": [
+        {
+          "date": "2026-03-20",
+          "mst": "284985",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-01-02",
+          "mst": "282649",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-03-22",
+          "mst": "261249",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-07-04",
+          "mst": "252337",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 32,
+      "oldest_commit_fetched": "1961-11-16",
+      "admrules": null,
+      "admrules_note": "체계도 응답 없음(받은 체계도 13개 법률 밖)"
+    },
+    {
+      "root": "부가가치세법",
+      "name": "부가가치세법 시행규칙",
+      "kind": "rule",
+      "kind_name": "재정경제부령",
+      "law_id": "007289",
+      "mst": "284995",
+      "ef_yd": "20260401",
+      "mst_in_file": "284995",
+      "node_id": "KR:rule:007289:20260401",
+      "parent": "KR:decree:003666:20260401",
+      "source_file": "asof/부가가치세법/시행규칙.md",
+      "edition_match": true,
+      "articles": 85,
+      "articles_deleted": 1,
+      "byeolpyo": 4,
+      "byeolpyo_deleted": 0,
+      "forms": 62,
+      "amendments_5y": 15,
+      "amendments_5y_list": [
+        {
+          "date": "2026-03-20",
+          "mst": "284995",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-01-02",
+          "mst": "282645",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-12-30",
+          "mst": "282239",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-10-31",
+          "mst": "279437",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-07-04",
+          "mst": "272743",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-03-21",
+          "mst": "270263",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-03-22",
+          "mst": "261245",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-12-27",
+          "mst": "257459",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-10-19",
+          "mst": "255509",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-06-30",
+          "mst": "252269",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-03-20",
+          "mst": "249115",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-09-06",
+          "mst": "244619",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-07-20",
+          "mst": "243959",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-06-28",
+          "mst": "243579",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-03-18",
+          "mst": "241503",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 93,
+      "oldest_commit_fetched": "1977-03-11",
+      "admrules": [
+        "부가가치세사무처리규정 (훈령, 시행 20260605)",
+        "간이과세 배제기준 (고시, 시행 20260701)",
+        "간이과세를 적용받을 수 있는 사업 고시 (고시, 시행 20240823)",
+        "간이과세를 적용받을 수 있는 제조업 고시 (고시, 시행 20240823)",
+        "전자(세금)계산서 시스템을 구축·운영하는 사업자가 지켜야 할 사항 및 표준 인증에 관한 고시 (고시, 시행 20260831)",
+        "전자출판물에 대한 부가가치세 면세 대상 기준 고시 (고시, 시행 20241211)"
+      ],
+      "admrules_note": "src/lawgokr/006_hier_부가가치세법.json"
+    },
+    {
+      "root": "종합부동산세법",
+      "name": "종합부동산세법 시행규칙",
+      "kind": "rule",
+      "kind_name": "재정경제부령",
+      "law_id": "009967",
+      "mst": "285003",
+      "ef_yd": "20260320",
+      "mst_in_file": "285003",
+      "node_id": "KR:rule:009967:20260320",
+      "parent": "KR:decree:009968:20261203",
+      "source_file": "asof/종합부동산세법/시행규칙.md",
+      "edition_match": true,
+      "articles": 27,
+      "articles_deleted": 6,
+      "byeolpyo": 0,
+      "byeolpyo_deleted": 0,
+      "forms": 47,
+      "amendments_5y": 10,
+      "amendments_5y_list": [
+        {
+          "date": "2026-03-20",
+          "mst": "285003",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-01-02",
+          "mst": "282679",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-03-21",
+          "mst": "270267",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-09-10",
+          "mst": "265267",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-03-22",
+          "mst": "261295",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-09-27",
+          "mst": "255165",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-03-20",
+          "mst": "249129",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-09-23",
+          "mst": "244719",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-07-27",
+          "mst": "244063",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-03-18",
+          "mst": "241497",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 29,
+      "oldest_commit_fetched": "2005-05-31",
+      "admrules": [
+        "종합부동산세 사무처리규정 (훈령, 시행 20240601)"
+      ],
+      "admrules_note": "src/lawgokr/008_hier_종합부동산세법.json"
+    },
+    {
+      "root": "농어촌특별세법",
+      "name": "농어촌특별세법",
+      "kind": "act",
+      "kind_name": "법률",
+      "law_id": "001569",
+      "mst": "285905",
+      "ef_yd": "20260512",
+      "mst_in_file": "285905",
+      "node_id": "KR:act:001569:20260512",
+      "parent": null,
+      "source_file": "asof/농어촌특별세법/법률.md",
+      "edition_match": true,
+      "articles": 14,
+      "articles_deleted": 0,
+      "byeolpyo": 0,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 8,
+      "amendments_5y_list": [
+        {
+          "date": "2026-05-12",
+          "mst": "285905",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-04-21",
+          "mst": "285477",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-01-27",
+          "mst": "283037",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-12-31",
+          "mst": "267585",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-12-31",
+          "mst": "257983",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-12-31",
+          "mst": "247469",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-12-31",
+          "mst": "247461",
+          "type": "일부개정"
+        },
+        {
+          "date": "2021-12-21",
+          "mst": "237877",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 53,
+      "oldest_commit_fetched": "1994-03-24",
+      "admrules": null,
+      "admrules_note": "체계도 응답 없음(받은 체계도 13개 법률 밖)"
+    },
+    {
+      "root": "소득세법",
+      "name": "소득세법 시행규칙",
+      "kind": "rule",
+      "kind_name": "재정경제부령",
+      "law_id": "007507",
+      "mst": "286379",
+      "ef_yd": "20260701",
+      "mst_in_file": "286379",
+      "node_id": "KR:rule:007507:20260701",
+      "parent": "KR:decree:003956:20261203",
+      "source_file": "asof/소득세법/시행규칙.md",
+      "edition_match": true,
+      "articles": 195,
+      "articles_deleted": 47,
+      "byeolpyo": 7,
+      "byeolpyo_deleted": 1,
+      "forms": 247,
+      "amendments_5y": 15,
+      "amendments_5y_list": [
+        {
+          "date": "2026-05-22",
+          "mst": "286379",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-03-20",
+          "mst": "284987",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-01-02",
+          "mst": "282651",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-12-31",
+          "mst": "282409",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-06-30",
+          "mst": "272661",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-03-21",
+          "mst": "270249",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-12-31",
+          "mst": "267943",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-09-10",
+          "mst": "265265",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-03-22",
+          "mst": "261251",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-12-29",
+          "mst": "257931",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-07-03",
+          "mst": "252285",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-03-20",
+          "mst": "249117",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-12-31",
+          "mst": "247541",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-06-30",
+          "mst": "243685",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-03-18",
+          "mst": "241505",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 100,
+      "oldest_commit_fetched": "1984-11-06",
+      "admrules": [
+        "기준경비율심의회 운영규정 (훈령, 시행 20231101)",
+        "부동산가격안정심의위원회 운영규정 (훈령, 시행 20260102)",
+        "건물에 대한 취득당시 기준시가 산정 기준율 (고시, 시행 20010101)",
+        "국고채권의 발행 및 국고채전문딜러 운영에 관한 규정 (고시, 시행 20260223)",
+        "국세청장이 인터넷을 통하여 제공하는 소득공제 및 세액공제 증명서류에 관한 고시 (고시, 시행 20260921)",
+        "납세조합교부금 지급기준에 관한 고시 (고시, 시행 20250501)",
+        "본인일부부담금 산정특례에 관한 기준 (고시, 시행 20261201)",
+        "약제 급여 목록 및 급여 상한금액표 (고시, 시행 20261201)",
+        "업무용승용차 운행기록 방법에 관한 고시 (고시, 시행 20250401)",
+        "연말정산 인터넷 증빙서류에 관한 고시 (고시, 시행 20260921)",
+        "외국기업 본점 등의 공통경비 배분방법 및 제출서류에 관한 고시 (고시, 시행 20240902)",
+        "지출증빙서류의 수취특례거래 고시 (고시, 시행 20250201)",
+        "현금영수증 발급장치를 통한 지급명세서 제출에 관한 고시 (고시, 시행 20250601)"
+      ],
+      "admrules_note": "src/lawgokr/004_hier_소득세법.json"
+    },
+    {
+      "root": "지방세특례제한법",
+      "name": "지방세특례제한법",
+      "kind": "act",
+      "kind_name": "법률",
+      "law_id": "011178",
+      "mst": "286607",
+      "ef_yd": "20260602",
+      "mst_in_file": "286607",
+      "node_id": "KR:act:011178:20260602",
+      "parent": null,
+      "source_file": "asof/지방세특례제한법/법률.md",
+      "edition_match": true,
+      "articles": 267,
+      "articles_deleted": 2,
+      "byeolpyo": 0,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 28,
+      "amendments_5y_list": [
+        {
+          "date": "2026-09-08",
+          "mst": "289389",
+          "type": "타법개정"
+        },
+        {
+          "date": "2026-06-02",
+          "mst": "286607",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-12-31",
+          "mst": "282551",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-12-30",
+          "mst": "281907",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-10-01",
+          "mst": "276351",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-01-31",
+          "mst": "268889",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-01-31",
+          "mst": "268813",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-12-31",
+          "mst": "268023",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-12-31",
+          "mst": "267557",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-09-10",
+          "mst": "265195",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-02-27",
+          "mst": "260833",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-02-20",
+          "mst": "260603",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-02-20",
+          "mst": "260557",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-01-09",
+          "mst": "258543",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-12-29",
+          "mst": "257491",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-09-14",
+          "mst": "254821",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-08-16",
+          "mst": "254023",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-08-08",
+          "mst": "253489",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-06-01",
+          "mst": "251379",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-03-21",
+          "mst": "249007",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-03-14",
+          "mst": "248611",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-03-14",
+          "mst": "248609",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-03-14",
+          "mst": "248603",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-03-04",
+          "mst": "248519",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-01-11",
+          "mst": "239421",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-01-04",
+          "mst": "238819",
+          "type": "타법개정"
+        },
+        {
+          "date": "2021-12-28",
+          "mst": "238317",
+          "type": "타법개정"
+        },
+        {
+          "date": "2021-12-28",
+          "mst": "238265",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 100,
+      "oldest_commit_fetched": "2014-11-19",
+      "admrules": [
+        "조례에 따른 지방세 감면 운영기준 (훈령, 시행 20231129)",
+        "생애최초 주택 구입에 대한 취득세 감면 운영기준 (고시, 시행 20260113)",
+        "신혼부부 생애최초 주택 취득세 등 감면 운영기준 (고시, 시행 20200227)",
+        "한국표준산업분류 (고시, 시행 20240701)"
+      ],
+      "admrules_note": "src/lawgokr/012_hier_지방세특례제한법.json"
+    },
+    {
+      "root": "지방세법",
+      "name": "지방세법 시행규칙",
+      "kind": "rule",
+      "kind_name": "행정안전부령",
+      "law_id": "008334",
+      "mst": "287031",
+      "ef_yd": "20260701",
+      "mst_in_file": "287031",
+      "node_id": "KR:rule:008334:20260701",
+      "parent": "KR:decree:005077:20261203",
+      "source_file": "asof/지방세법/시행규칙.md",
+      "edition_match": true,
+      "articles": 117,
+      "articles_deleted": 3,
+      "byeolpyo": 6,
+      "byeolpyo_deleted": 0,
+      "forms": 161,
+      "amendments_5y": 17,
+      "amendments_5y_list": [
+        {
+          "date": "2026-06-15",
+          "mst": "287031",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-12-31",
+          "mst": "282705",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-10-31",
+          "mst": "279395",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-04-30",
+          "mst": "271029",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-03-31",
+          "mst": "270487",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-12-31",
+          "mst": "268025",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-05-28",
+          "mst": "262939",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-03-26",
+          "mst": "261547",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-01-22",
+          "mst": "259361",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-12-29",
+          "mst": "257963",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-06-30",
+          "mst": "252279",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-05-03",
+          "mst": "250635",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-03-28",
+          "mst": "249429",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-03-14",
+          "mst": "248901",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-06-07",
+          "mst": "242851",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-03-31",
+          "mst": "241637",
+          "type": "일부개정"
+        },
+        {
+          "date": "2021-12-31",
+          "mst": "239083",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 100,
+      "oldest_commit_fetched": "1983-05-26",
+      "admrules": [
+        "취득세 시가인정액 산정 절차 등에 관한 규정 (훈령, 시행 20240130)"
+      ],
+      "admrules_note": "src/lawgokr/011_hier_지방세법.json"
+    },
+    {
+      "root": "법인세법",
+      "name": "법인세법 시행규칙",
+      "kind": "rule",
+      "kind_name": "재정경제부령",
+      "law_id": "007229",
+      "mst": "287787",
+      "ef_yd": "20260701",
+      "mst_in_file": "287787",
+      "node_id": "KR:rule:007229:20260701",
+      "parent": "KR:decree:003608:20261203",
+      "source_file": "asof/법인세법/시행규칙.md",
+      "edition_match": true,
+      "articles": 131,
+      "articles_deleted": 25,
+      "byeolpyo": 19,
+      "byeolpyo_deleted": 7,
+      "forms": 177,
+      "amendments_5y": 12,
+      "amendments_5y_list": [
+        {
+          "date": "2026-07-01",
+          "mst": "287787",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-03-20",
+          "mst": "284993",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-01-02",
+          "mst": "282643",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-10-31",
+          "mst": "279435",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-07-04",
+          "mst": "272731",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-03-21",
+          "mst": "270235",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-11-11",
+          "mst": "266387",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-03-22",
+          "mst": "261243",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-07-03",
+          "mst": "252317",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-03-20",
+          "mst": "249113",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-12-31",
+          "mst": "247577",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-03-18",
+          "mst": "241475",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 100,
+      "oldest_commit_fetched": "1989-03-06",
+      "admrules": [
+        "서민의 금융생활 지원에 관한 규정 (고시, 시행 20260401)",
+        "업무용승용차 운행기록 방법에 관한 고시 (고시, 시행 20250401)",
+        "외국기업 본점 등의 공통경비 배분방법 및 제출서류에 관한 고시 (고시, 시행 20240902)",
+        "자동차 등록번호판 등의 기준에 관한 고시 (고시, 시행 20261128)",
+        "지출증빙서류의 수취특례거래 고시 (고시, 시행 20250201)"
+      ],
+      "admrules_note": "src/lawgokr/005_hier_법인세법.json"
+    },
+    {
+      "root": "조세특례제한법",
+      "name": "조세특례제한법 시행규칙",
+      "kind": "rule",
+      "kind_name": "기후에너지환경부령",
+      "law_id": "008218",
+      "mst": "289267",
+      "ef_yd": "20260918",
+      "mst_in_file": "289267",
+      "node_id": "KR:rule:008218:20260918",
+      "parent": "KR:decree:004920:20261203",
+      "source_file": "asof/조세특례제한법/시행규칙.md",
+      "edition_match": true,
+      "articles": 167,
+      "articles_deleted": 29,
+      "byeolpyo": 34,
+      "byeolpyo_deleted": 12,
+      "forms": 394,
+      "amendments_5y": 21,
+      "amendments_5y_list": [
+        {
+          "date": "2026-08-31",
+          "mst": "289267",
+          "type": "타법개정"
+        },
+        {
+          "date": "2026-05-22",
+          "mst": "286381",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-03-20",
+          "mst": "284611",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-01-02",
+          "mst": "282677",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-11-28",
+          "mst": "280169",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-10-31",
+          "mst": "279443",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-06-30",
+          "mst": "272663",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-03-21",
+          "mst": "270251",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-12-31",
+          "mst": "267985",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-12-03",
+          "mst": "266927",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-11-15",
+          "mst": "266507",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-03-29",
+          "mst": "261637",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-03-22",
+          "mst": "261269",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-01-05",
+          "mst": "258583",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-12-29",
+          "mst": "257961",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-08-29",
+          "mst": "254197",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-06-09",
+          "mst": "251835",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-06-07",
+          "mst": "251509",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-03-20",
+          "mst": "249125",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-12-31",
+          "mst": "247543",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-03-18",
+          "mst": "241479",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 90,
+      "oldest_commit_fetched": "1999-04-26",
+      "admrules": [
+        "근로장려세제·자녀장려세제 사무처리규정 (훈령, 시행 20240801)",
+        "혁신도시 계획기준 (훈령, 시행 20260708)",
+        "고유목적사업준비금 손금산입특례대상 문화예술단체 (고시, 시행 20010731)",
+        "기술혁신형 중소기업 인증에 관한 고시 (고시, 시행 20160518)",
+        "부가가치세 매입자 납부특례제도를 운영하는 금융회사의 지정 등에 관한 고시 (고시, 시행 20250701)",
+        "사내기술대학(원)의인정및사후관리등에관한기준 (고시, 시행 20140430)",
+        "시설재용품국내제작곤란물품추천업무처리규정 (고시, 시행 20200401)",
+        "외국사업자에 대한 부가가치세 환급관리에 관한 고시 (고시, 시행 20250601)",
+        "외국환거래규정 (고시, 시행 20261203)",
+        "직업교육훈련계약의 체결 및 운영에 관한 규정 (고시, 시행 20170417)",
+        "핵심전략기술과 그 관련 품목 및 소재·부품·장비 분야 경제안보품목등의 선정·확인·재검토 세부절차 등에 관한 고시 (고시, 시행 20261119)"
+      ],
+      "admrules_note": "src/lawgokr/009_hier_조세특례제한법.json"
+    },
+    {
+      "root": "국세기본법",
+      "name": "국세기본법",
+      "kind": "act",
+      "kind_name": "법률",
+      "law_id": "001586",
+      "mst": "289999",
+      "ef_yd": "20261002",
+      "mst_in_file": "289999",
+      "node_id": "KR:act:001586:20261002",
+      "parent": null,
+      "source_file": "asof/국세기본법/법률.md",
+      "edition_match": true,
+      "articles": 142,
+      "articles_deleted": 11,
+      "byeolpyo": 0,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 11,
+      "amendments_5y_list": [
+        {
+          "date": "2026-09-29",
+          "mst": "289999",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-08-11",
+          "mst": "288571",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-06-02",
+          "mst": "286425",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-12-23",
+          "mst": "280373",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-11-11",
+          "mst": "279813",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-10-01",
+          "mst": "276083",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-03-14",
+          "mst": "269803",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-12-31",
+          "mst": "267577",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-12-31",
+          "mst": "257977",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-12-31",
+          "mst": "247433",
+          "type": "일부개정"
+        },
+        {
+          "date": "2021-12-21",
+          "mst": "238033",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 76,
+      "oldest_commit_fetched": "1974-12-21",
+      "admrules": [
+        "과세전적부심사사무처리규정 (훈령, 시행 20250701)",
+        "국세 및 관세 관계법규 해석에 관한 업무처리지침 (훈령, 시행 20260102)",
+        "국세심판사무처리규정 (훈령, 시행 20260601)",
+        "국세청 소득표본자료 제공 운영규정 (훈령, 시행 20250710)",
+        "법인세 공제·감면 컨설팅 사무처리규정 (훈령, 시행 20250501)",
+        "(국세청) 납세자권리헌장 (고시, 시행 20180201)",
+        "홈택스 이용에 관한 규정 (고시, 시행 20260218)"
+      ],
+      "admrules_note": "src/lawgokr/002_hier_국세기본법.json"
+    },
+    {
+      "root": "지방세기본법",
+      "name": "지방세기본법",
+      "kind": "act",
+      "kind_name": "법률",
+      "law_id": "011177",
+      "mst": "290139",
+      "ef_yd": "20261002",
+      "mst_in_file": "290139",
+      "node_id": "KR:act:011177:20261002",
+      "parent": null,
+      "source_file": "asof/지방세기본법/법률.md",
+      "edition_match": true,
+      "articles": 165,
+      "articles_deleted": 0,
+      "byeolpyo": 0,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 9,
+      "amendments_5y_list": [
+        {
+          "date": "2026-09-29",
+          "mst": "290139",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-02-05",
+          "mst": "283257",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-11-11",
+          "mst": "279825",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-10-01",
+          "mst": "276347",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-12-31",
+          "mst": "268063",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-12-29",
+          "mst": "257509",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-05-04",
+          "mst": "250695",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-03-14",
+          "mst": "248747",
+          "type": "일부개정"
+        },
+        {
+          "date": "2021-12-28",
+          "mst": "238259",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 36,
+      "oldest_commit_fetched": "2010-03-31",
+      "admrules": [
+        "위택스 이용에 관한 규정 (고시, 시행 20261201)",
+        "지방세입정보통신망의 운영 및 관리 규정 (고시, 시행 20240827)"
+      ],
+      "admrules_note": "src/lawgokr/010_hier_지방세기본법.json"
+    },
+    {
+      "root": "세무사법",
+      "name": "세무사법 시행령",
+      "kind": "decree",
+      "kind_name": "대통령령",
+      "law_id": "003940",
+      "mst": "290447",
+      "ef_yd": "20261002",
+      "mst_in_file": "290447",
+      "node_id": "KR:decree:003940:20261002",
+      "parent": "KR:act:000639:20260624",
+      "source_file": "asof/세무사법/시행령.md",
+      "edition_match": true,
+      "articles": 75,
+      "articles_deleted": 11,
+      "byeolpyo": 4,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 5,
+      "amendments_5y_list": [
+        {
+          "date": "2026-09-29",
+          "mst": "290447",
+          "type": "타법개정"
+        },
+        {
+          "date": "2026-06-09",
+          "mst": "286849",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-12-30",
+          "mst": "280863",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-06-27",
+          "mst": "251997",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-10-13",
+          "mst": "244951",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 50,
+      "oldest_commit_fetched": "1961-10-20",
+      "admrules": null,
+      "admrules_note": "체계도 응답 없음(받은 체계도 13개 법률 밖)"
+    },
+    {
+      "root": "지방세기본법",
+      "name": "지방세기본법 시행령",
+      "kind": "decree",
+      "kind_name": "대통령령",
+      "law_id": "011277",
+      "mst": "290497",
+      "ef_yd": "20261002",
+      "mst_in_file": "290497",
+      "node_id": "KR:decree:011277:20261002",
+      "parent": "KR:act:011177:20261002",
+      "source_file": "asof/지방세기본법/시행령.md",
+      "edition_match": true,
+      "articles": 114,
+      "articles_deleted": 1,
+      "byeolpyo": 4,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 25,
+      "amendments_5y_list": [
+        {
+          "date": "2026-09-29",
+          "mst": "290497",
+          "type": "타법개정"
+        },
+        {
+          "date": "2026-06-02",
+          "mst": "286471",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-02-05",
+          "mst": "283263",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-10-01",
+          "mst": "277767",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-09-23",
+          "mst": "273831",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-12-31",
+          "mst": "268055",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-12-17",
+          "mst": "267137",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-12-03",
+          "mst": "266809",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-07-09",
+          "mst": "263899",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-07-02",
+          "mst": "263703",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-06-18",
+          "mst": "263159",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-03-26",
+          "mst": "261335",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-12-29",
+          "mst": "257497",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-06-07",
+          "mst": "251417",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-04-18",
+          "mst": "249931",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-04-11",
+          "mst": "249691",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-04-05",
+          "mst": "249617",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-03-14",
+          "mst": "248741",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-11-29",
+          "mst": "245595",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-06-28",
+          "mst": "243451",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-06-07",
+          "mst": "242717",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-02-18",
+          "mst": "240441",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-02-17",
+          "mst": "240579",
+          "type": "타법개정"
+        },
+        {
+          "date": "2021-12-31",
+          "mst": "238699",
+          "type": "일부개정"
+        },
+        {
+          "date": "2021-12-16",
+          "mst": "237955",
+          "type": "타법개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 82,
+      "oldest_commit_fetched": "2010-09-20",
+      "admrules": [
+        "지방세관계법규 해석민원 처리지침 (훈령, 시행 20220509)",
+        "지방세관계법 운영 예규 (예규, 시행 20230701)",
+        "위택스 이용에 관한 규정 (고시, 시행 20261201)"
+      ],
+      "admrules_note": "src/lawgokr/010_hier_지방세기본법.json"
+    },
+    {
+      "root": "지방세징수법",
+      "name": "지방세징수법",
+      "kind": "act",
+      "kind_name": "법률",
+      "law_id": "012708",
+      "mst": "290639",
+      "ef_yd": "20261002",
+      "mst_in_file": "290639",
+      "node_id": "KR:act:012708:20261002",
+      "parent": null,
+      "source_file": "asof/지방세징수법/법률.md",
+      "edition_match": true,
+      "articles": 122,
+      "articles_deleted": 5,
+      "byeolpyo": 0,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 8,
+      "amendments_5y_list": [
+        {
+          "date": "2026-03-24",
+          "mst": "290639",
+          "type": "타법개정"
+        },
+        {
+          "date": "2026-02-05",
+          "mst": "283259",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-12-31",
+          "mst": "268021",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-12-29",
+          "mst": "257513",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-07-18",
+          "mst": "252785",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-03-14",
+          "mst": "248607",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-03-04",
+          "mst": "248517",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-01-28",
+          "mst": "239761",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 21,
+      "oldest_commit_fetched": "2016-12-27",
+      "admrules": null,
+      "admrules_note": "체계도 응답 없음(받은 체계도 13개 법률 밖)"
+    },
+    {
+      "root": "국세징수법",
+      "name": "국세징수법",
+      "kind": "act",
+      "kind_name": "법률",
+      "law_id": "001585",
+      "mst": "290683",
+      "ef_yd": "20261002",
+      "mst_in_file": "290683",
+      "node_id": "KR:act:001585:20261002",
+      "parent": null,
+      "source_file": "asof/국세징수법/법률.md",
+      "edition_match": true,
+      "articles": 121,
+      "articles_deleted": 0,
+      "byeolpyo": 0,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 9,
+      "amendments_5y_list": [
+        {
+          "date": "2026-06-02",
+          "mst": "286427",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-03-24",
+          "mst": "290683",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-12-23",
+          "mst": "280377",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-12-31",
+          "mst": "267583",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-12-31",
+          "mst": "257979",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-07-18",
+          "mst": "252777",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-03-04",
+          "mst": "248481",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-12-31",
+          "mst": "247435",
+          "type": "일부개정"
+        },
+        {
+          "date": "2021-12-21",
+          "mst": "237875",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 62,
+      "oldest_commit_fetched": "1949-12-20",
+      "admrules": [],
+      "admrules_note": "src/lawgokr/003_hier_국세징수법.json"
+    },
+    {
+      "root": "조세범 처벌절차법",
+      "name": "조세범 처벌절차법",
+      "kind": "act",
+      "kind_name": "법률",
+      "law_id": "000641",
+      "mst": "290733",
+      "ef_yd": "20261002",
+      "mst_in_file": "290733",
+      "node_id": "KR:act:000641:20261002",
+      "parent": null,
+      "source_file": "asof/조세범 처벌절차법/법률.md",
+      "edition_match": true,
+      "articles": 19,
+      "articles_deleted": 0,
+      "byeolpyo": 0,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 2,
+      "amendments_5y_list": [
+        {
+          "date": "2026-08-04",
+          "mst": "290733",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-01-17",
+          "mst": "247789",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 13,
+      "oldest_commit_fetched": "1951-05-07",
+      "admrules": null,
+      "admrules_note": "체계도 응답 없음(받은 체계도 13개 법률 밖)"
+    },
+    {
+      "root": "상속세 및 증여세법",
+      "name": "상속세 및 증여세법 시행령",
+      "kind": "decree",
+      "kind_name": "대통령령",
+      "law_id": "003814",
+      "mst": "290845",
+      "ef_yd": "20261001",
+      "mst_in_file": "290845",
+      "node_id": "KR:decree:003814:20261001",
+      "parent": "KR:act:001561:20260102",
+      "source_file": "asof/상속세 및 증여세법/시행령.md",
+      "edition_match": true,
+      "articles": 132,
+      "articles_deleted": 5,
+      "byeolpyo": 1,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 20,
+      "amendments_5y_list": [
+        {
+          "date": "2026-10-01",
+          "mst": "290845",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-08-18",
+          "mst": "288887",
+          "type": "타법개정"
+        },
+        {
+          "date": "2026-02-27",
+          "mst": "283637",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-12-30",
+          "mst": "280859",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-10-01",
+          "mst": "277615",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-05-07",
+          "mst": "270991",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-02-28",
+          "mst": "269545",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-09-10",
+          "mst": "265217",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-07-23",
+          "mst": "264241",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-07-02",
+          "mst": "263665",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-05-07",
+          "mst": "262419",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-02-29",
+          "mst": "260891",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-02-28",
+          "mst": "248241",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-01-10",
+          "mst": "247645",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-12-27",
+          "mst": "246947",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-10-04",
+          "mst": "244817",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-02-17",
+          "mst": "240539",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-02-15",
+          "mst": "240237",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-01-21",
+          "mst": "239699",
+          "type": "타법개정"
+        },
+        {
+          "date": "2021-12-28",
+          "mst": "238559",
+          "type": "타법개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 86,
+      "oldest_commit_fetched": "1996-12-31",
+      "admrules": [
+        "문화유산 및 미술품 물납 심의에 관한 규정 (훈령, 시행 20261019)",
+        "법인세 사무처리규정 (훈령, 시행 20260601)",
+        "상속세 및 증여세 사무처리규정 (훈령, 시행 20260803)",
+        "서화·골동품 등 감정평가심의회 설치 및 운영규정 (훈령, 시행 20240517)",
+        "평가심의위원회 운영 규정 (훈령, 시행 20260707)",
+        "2026년 오피스텔 및 상업용 건물 기준시가 재산정 고시 (고시, 시행 20260101)",
+        "가상자산 평가를 위한 가상자산사업자 고시 (고시, 시행 20241228)",
+        "공익법인회계기준 (고시, 시행 20240405)",
+        "문화유산 물납심의위원회 구성 및 운영에 관한 규정 (고시, 시행 20260517)",
+        "물납심의위원회 구성 및 운영에 관한 규정 (고시, 시행 20240523)",
+        "한국표준산업분류 (고시, 시행 20240701)"
+      ],
+      "admrules_note": "src/lawgokr/007_hier_상속세_및_증여세법.json"
+    },
+    {
+      "root": "지방세기본법",
+      "name": "지방세기본법 시행규칙",
+      "kind": "rule",
+      "kind_name": "행정안전부령",
+      "law_id": "011312",
+      "mst": "291007",
+      "ef_yd": "20261002",
+      "mst_in_file": "291007",
+      "node_id": "KR:rule:011312:20261002",
+      "parent": "KR:decree:011277:20261002",
+      "source_file": "asof/지방세기본법/시행규칙.md",
+      "edition_match": true,
+      "articles": 58,
+      "articles_deleted": 0,
+      "byeolpyo": 2,
+      "byeolpyo_deleted": 0,
+      "forms": 447,
+      "amendments_5y": 9,
+      "amendments_5y_list": [
+        {
+          "date": "2026-10-02",
+          "mst": "291007",
+          "type": "타법개정"
+        },
+        {
+          "date": "2026-06-08",
+          "mst": "286871",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-02-05",
+          "mst": "283321",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-12-31",
+          "mst": "268069",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-12-20",
+          "mst": "267489",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-03-26",
+          "mst": "261545",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-03-14",
+          "mst": "248899",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-06-07",
+          "mst": "242869",
+          "type": "일부개정"
+        },
+        {
+          "date": "2021-12-31",
+          "mst": "239113",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 30,
+      "oldest_commit_fetched": "2010-12-23",
+      "admrules": [
+        "위택스 이용에 관한 규정 (고시, 시행 20261201)"
+      ],
+      "admrules_note": "src/lawgokr/010_hier_지방세기본법.json"
+    },
+    {
+      "root": "지방세징수법",
+      "name": "지방세징수법 시행규칙",
+      "kind": "rule",
+      "kind_name": "행정안전부령",
+      "law_id": "012839",
+      "mst": "291009",
+      "ef_yd": "20261002",
+      "mst_in_file": "291009",
+      "node_id": "KR:rule:012839:20261002",
+      "parent": "KR:decree:012834:20260205",
+      "source_file": "asof/지방세징수법/시행규칙.md",
+      "edition_match": true,
+      "articles": 88,
+      "articles_deleted": 1,
+      "byeolpyo": 1,
+      "byeolpyo_deleted": 0,
+      "forms": 106,
+      "amendments_5y": 9,
+      "amendments_5y_list": [
+        {
+          "date": "2026-10-02",
+          "mst": "291009",
+          "type": "타법개정"
+        },
+        {
+          "date": "2026-02-05",
+          "mst": "283319",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-12-31",
+          "mst": "268071",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-12-20",
+          "mst": "267491",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-03-26",
+          "mst": "261549",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-12-29",
+          "mst": "257975",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-03-31",
+          "mst": "249491",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-03-14",
+          "mst": "248903",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-03-18",
+          "mst": "241495",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 16,
+      "oldest_commit_fetched": "2017-03-28",
+      "admrules": null,
+      "admrules_note": "체계도 응답 없음(받은 체계도 13개 법률 밖)"
+    },
+    {
+      "root": "개별소비세법",
+      "name": "개별소비세법 시행령",
+      "kind": "decree",
+      "kind_name": "대통령령",
+      "law_id": "005308",
+      "mst": "292039",
+      "ef_yd": "20261130",
+      "mst_in_file": "292039",
+      "node_id": "KR:decree:005308:20261130",
+      "parent": "KR:act:001570:20260424",
+      "source_file": "asof/개별소비세법/시행령.md",
+      "edition_match": true,
+      "articles": 64,
+      "articles_deleted": 10,
+      "byeolpyo": 3,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 39,
+      "amendments_5y_list": [
+        {
+          "date": "2026-11-30",
+          "mst": "292039",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-09-30",
+          "mst": "290819",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-08-18",
+          "mst": "288847",
+          "type": "타법개정"
+        },
+        {
+          "date": "2026-07-30",
+          "mst": "288441",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-06-30",
+          "mst": "287541",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-04-30",
+          "mst": "285781",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-02-27",
+          "mst": "283645",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-01-27",
+          "mst": "282917",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-12-31",
+          "mst": "282435",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-12-30",
+          "mst": "280779",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-10-31",
+          "mst": "279307",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-10-01",
+          "mst": "277577",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-08-29",
+          "mst": "273539",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-06-30",
+          "mst": "272567",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-04-30",
+          "mst": "270985",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-02-28",
+          "mst": "269549",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-12-31",
+          "mst": "267619",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-10-31",
+          "mst": "266195",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-08-30",
+          "mst": "265041",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-06-28",
+          "mst": "263449",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-05-07",
+          "mst": "262367",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-04-30",
+          "mst": "262015",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-02-29",
+          "mst": "260981",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-12-29",
+          "mst": "257439",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-10-31",
+          "mst": "255761",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-08-31",
+          "mst": "254387",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-06-30",
+          "mst": "252213",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-05-23",
+          "mst": "251235",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-04-28",
+          "mst": "250577",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-03-14",
+          "mst": "248739",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-02-28",
+          "mst": "248235",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-12-30",
+          "mst": "247089",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-11-03",
+          "mst": "245255",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-07-29",
+          "mst": "244067",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-06-30",
+          "mst": "243543",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-06-28",
+          "mst": "243365",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-04-27",
+          "mst": "241971",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-02-15",
+          "mst": "240241",
+          "type": "일부개정"
+        },
+        {
+          "date": "2021-12-28",
+          "mst": "238375",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 92,
+      "oldest_commit_fetched": "2007-12-31",
+      "admrules": null,
+      "admrules_note": "체계도 응답 없음(받은 체계도 13개 법률 밖)"
+    },
+    {
+      "root": "법인세법",
+      "name": "법인세법 시행령",
+      "kind": "decree",
+      "kind_name": "대통령령",
+      "law_id": "003608",
+      "mst": "292121",
+      "ef_yd": "20261203",
+      "mst_in_file": "292121",
+      "node_id": "KR:decree:003608:20261203",
+      "parent": "KR:act:001563:20260701",
+      "source_file": "asof/법인세법/시행령.md",
+      "edition_match": true,
+      "articles": 269,
+      "articles_deleted": 46,
+      "byeolpyo": 4,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 29,
+      "amendments_5y_list": [
+        {
+          "date": "2026-12-01",
+          "mst": "292121",
+          "type": "타법개정"
+        },
+        {
+          "date": "2026-09-30",
+          "mst": "290843",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-02-27",
+          "mst": "283635",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-12-30",
+          "mst": "280853",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-11-28",
+          "mst": "279963",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-10-01",
+          "mst": "277607",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-02-28",
+          "mst": "269543",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-12-31",
+          "mst": "267755",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-11-12",
+          "mst": "266373",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-07-23",
+          "mst": "264239",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-07-02",
+          "mst": "263649",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-05-07",
+          "mst": "262405",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-02-29",
+          "mst": "260949",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-12-19",
+          "mst": "257099",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-12-05",
+          "mst": "256415",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-09-26",
+          "mst": "255043",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-09-26",
+          "mst": "254951",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-07-07",
+          "mst": "252417",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-02-28",
+          "mst": "248223",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-01-10",
+          "mst": "247641",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-12-31",
+          "mst": "247531",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-10-27",
+          "mst": "245089",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-08-23",
+          "mst": "244397",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-08-02",
+          "mst": "244071",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-03-08",
+          "mst": "241137",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-02-17",
+          "mst": "240663",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-02-17",
+          "mst": "240517",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-02-15",
+          "mst": "240247",
+          "type": "일부개정"
+        },
+        {
+          "date": "2021-12-28",
+          "mst": "238549",
+          "type": "타법개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 100,
+      "oldest_commit_fetched": "2010-09-20",
+      "admrules": [
+        "금융기관채권대손인정업무세칙 (세칙, 시행 20261012)",
+        "국제조세사무처리규정 (훈령, 시행 20250410)",
+        "외국법인연락사무소 현황명세서 제출의무 불이행 등에 대한 과태료 양정 및 부과ㆍ징수 규정 (훈령, 시행 20261201)",
+        "원천징수사무처리규정 (훈령, 시행 20260921)",
+        "재정경제부 소관 법령에 따른 행정처분 및 과태료의 가중처분에 관한 세부지침 (예규, 시행 20260102)",
+        "벤처투자회사 등록 및 관리규정 (고시, 시행 20260701)",
+        "보험업감독규정 (고시, 시행 20261109)",
+        "성실신고확인서 (고시, 시행 20120426)",
+        "전자기부금영수증 발급방법 등에 대한 고시 (고시, 시행 20240701)",
+        "한국표준산업분류 (고시, 시행 20240701)",
+        "현금영수증가맹점이 지켜야 할 사항 (고시, 시행 20240514)"
+      ],
+      "admrules_note": "src/lawgokr/005_hier_법인세법.json"
+    },
+    {
+      "root": "소득세법",
+      "name": "소득세법 시행령",
+      "kind": "decree",
+      "kind_name": "대통령령",
+      "law_id": "003956",
+      "mst": "292131",
+      "ef_yd": "20261203",
+      "mst_in_file": "292131",
+      "node_id": "KR:decree:003956:20261203",
+      "parent": "KR:act:001565:20260701",
+      "source_file": "asof/소득세법/시행령.md",
+      "edition_match": true,
+      "articles": 468,
+      "articles_deleted": 111,
+      "byeolpyo": 11,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 38,
+      "amendments_5y_list": [
+        {
+          "date": "2026-12-01",
+          "mst": "292131",
+          "type": "타법개정"
+        },
+        {
+          "date": "2026-09-30",
+          "mst": "290841",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-05-22",
+          "mst": "286211",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-04-23",
+          "mst": "285631",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-02-27",
+          "mst": "283631",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-01-27",
+          "mst": "282973",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-12-31",
+          "mst": "282539",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-12-30",
+          "mst": "280865",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-11-28",
+          "mst": "279961",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-10-01",
+          "mst": "277617",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-06-30",
+          "mst": "272559",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-05-07",
+          "mst": "271007",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-02-28",
+          "mst": "269541",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-12-31",
+          "mst": "267821",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-11-12",
+          "mst": "266275",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-09-10",
+          "mst": "265219",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-09-10",
+          "mst": "265247",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-07-23",
+          "mst": "264243",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-07-02",
+          "mst": "263667",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-06-25",
+          "mst": "263313",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-05-07",
+          "mst": "262425",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-02-29",
+          "mst": "260889",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-12-28",
+          "mst": "257437",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-09-26",
+          "mst": "255045",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-09-26",
+          "mst": "254955",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-07-07",
+          "mst": "252427",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-04-11",
+          "mst": "249595",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-02-28",
+          "mst": "248191",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-12-31",
+          "mst": "247489",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-10-27",
+          "mst": "245091",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-10-04",
+          "mst": "244819",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-08-02",
+          "mst": "244025",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-05-31",
+          "mst": "242735",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-03-08",
+          "mst": "241175",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-02-17",
+          "mst": "240685",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-02-17",
+          "mst": "240541",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-02-15",
+          "mst": "240311",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-01-21",
+          "mst": "239701",
+          "type": "타법개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 100,
+      "oldest_commit_fetched": "2013-02-15",
+      "admrules": [
+        "2021년 상반기 공익단체 지정 공고 (공고, 시행 20210630)",
+        "소득세사무처리규정 (훈령, 시행 20261125)",
+        "원천징수사무처리규정 (훈령, 시행 20260921)",
+        "2025년 귀속 경비율 고시 (고시, 시행 20260330)",
+        "2026년 오피스텔 및 상업용 건물 기준시가 재산정 고시 (고시, 시행 20260101)",
+        "간편장부 고시 (고시, 시행 20240719)",
+        "건물에 대한 취득당시 기준시가 산정 기준율 (고시, 시행 20010101)",
+        "국민연금 재평가율 및 연금액 조정 (고시, 시행 20260120)",
+        "국세청장이 인터넷을 통하여 제공하는 소득공제 및 세액공제 증명서류에 관한 고시 (고시, 시행 20260921)",
+        "납세조합교부금 지급기준에 관한 고시 (고시, 시행 20250501)",
+        "매입비용·임차료의 범위와 증명서류의 종류 고시 (고시, 시행 20240913)",
+        "성실신고확인서 (고시, 시행 20120426)",
+        "소득세법시행령 제16조제1항제2호의 국외근로자의 비과세급여의 범위 및 금액 (고시, 시행 20250101)",
+        "소득세법시행령 제16조제1항제2호의 재외공관 행정직원과 유사한 업무를 수행하는 사람의 범위에 관한 고시 (고시, 시행 20260102)",
+        "수입세금계산서 교부에 관한 고시 (고시, 시행 20210114)",
+        "신용카드 거래승인 대행사업자, 신용카드조회기 판매사업자 및 신용카드가맹점 가입 사업자가 지켜야 할 사항 (고시, 시행 20240201)",
+        "자료집중기관 지정 고시 (고시, 시행 20260921)",
+        "제8차 한국표준직업분류 (고시, 시행 20250101)",
+        "종합소득 과세표준확정신고 시 제출하지 아니할 수 있는 조정계산서 첨부서류의 범위 고시 (고시, 시행 20240501)",
+        "한국표준산업분류 (고시, 시행 20240701)",
+        "현금영수증가맹점이 지켜야 할 사항 (고시, 시행 20240514)"
+      ],
+      "admrules_note": "src/lawgokr/004_hier_소득세법.json"
+    },
+    {
+      "root": "종합부동산세법",
+      "name": "종합부동산세법 시행령",
+      "kind": "decree",
+      "kind_name": "대통령령",
+      "law_id": "009968",
+      "mst": "292147",
+      "ef_yd": "20261203",
+      "mst_in_file": "292147",
+      "node_id": "KR:decree:009968:20261203",
+      "parent": "KR:act:009873:20260101",
+      "source_file": "asof/종합부동산세법/시행령.md",
+      "edition_match": true,
+      "articles": 32,
+      "articles_deleted": 7,
+      "byeolpyo": 0,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 18,
+      "amendments_5y_list": [
+        {
+          "date": "2026-12-01",
+          "mst": "292147",
+          "type": "타법개정"
+        },
+        {
+          "date": "2026-09-30",
+          "mst": "290557",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-02-27",
+          "mst": "283639",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-12-30",
+          "mst": "280895",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-11-28",
+          "mst": "279951",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-02-28",
+          "mst": "269477",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-11-12",
+          "mst": "266279",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-09-10",
+          "mst": "265229",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-09-10",
+          "mst": "265213",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-06-25",
+          "mst": "263341",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-05-07",
+          "mst": "262457",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-02-29",
+          "mst": "260893",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-09-05",
+          "mst": "254355",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-07-07",
+          "mst": "252439",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-02-28",
+          "mst": "248225",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-09-23",
+          "mst": "244647",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-08-02",
+          "mst": "244073",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-02-15",
+          "mst": "240317",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 66,
+      "oldest_commit_fetched": "2005-05-31",
+      "admrules": [
+        "종합부동산세 사무처리규정 (훈령, 시행 20240601)"
+      ],
+      "admrules_note": "src/lawgokr/008_hier_종합부동산세법.json"
+    },
+    {
+      "root": "지방세법",
+      "name": "지방세법 시행령",
+      "kind": "decree",
+      "kind_name": "대통령령",
+      "law_id": "005077",
+      "mst": "292159",
+      "ef_yd": "20261203",
+      "mst_in_file": "292159",
+      "node_id": "KR:decree:005077:20261203",
+      "parent": "KR:act:001649:20260701",
+      "source_file": "asof/지방세법/시행령.md",
+      "edition_match": true,
+      "articles": 241,
+      "articles_deleted": 18,
+      "byeolpyo": 5,
+      "byeolpyo_deleted": 4,
+      "forms": 0,
+      "amendments_5y": 49,
+      "amendments_5y_list": [
+        {
+          "date": "2026-12-01",
+          "mst": "292159",
+          "type": "타법개정"
+        },
+        {
+          "date": "2026-09-30",
+          "mst": "290815",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-08-18",
+          "mst": "288831",
+          "type": "타법개정"
+        },
+        {
+          "date": "2026-06-23",
+          "mst": "287223",
+          "type": "타법개정"
+        },
+        {
+          "date": "2026-05-29",
+          "mst": "286395",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-04-21",
+          "mst": "285583",
+          "type": "타법개정"
+        },
+        {
+          "date": "2026-04-14",
+          "mst": "285497",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-12-31",
+          "mst": "282549",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-12-30",
+          "mst": "281051",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-11-25",
+          "mst": "279907",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-10-01",
+          "mst": "277769",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-08-26",
+          "mst": "273489",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-08-05",
+          "mst": "273083",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-07-31",
+          "mst": "273029",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-05-27",
+          "mst": "271283",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-04-29",
+          "mst": "270945",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-02-18",
+          "mst": "269119",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-12-31",
+          "mst": "268057",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-09-10",
+          "mst": "265233",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-07-09",
+          "mst": "263901",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-07-02",
+          "mst": "263705",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-05-28",
+          "mst": "262781",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-05-07",
+          "mst": "262581",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-05-07",
+          "mst": "262511",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-05-07",
+          "mst": "262461",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-05-07",
+          "mst": "262333",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-03-26",
+          "mst": "261339",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-01-16",
+          "mst": "258899",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-12-29",
+          "mst": "257499",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-12-19",
+          "mst": "257123",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-07-07",
+          "mst": "252445",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-06-30",
+          "mst": "252255",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-06-07",
+          "mst": "251429",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-05-30",
+          "mst": "251263",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-04-27",
+          "mst": "250543",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-04-18",
+          "mst": "249933",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-03-14",
+          "mst": "248737",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-02-28",
+          "mst": "248313",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-01-10",
+          "mst": "247681",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-11-29",
+          "mst": "245597",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-08-31",
+          "mst": "244521",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-06-30",
+          "mst": "243557",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-06-14",
+          "mst": "243251",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-04-19",
+          "mst": "241871",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-02-28",
+          "mst": "241041",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-02-17",
+          "mst": "240707",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-02-17",
+          "mst": "240581",
+          "type": "타법개정"
+        },
+        {
+          "date": "2021-12-31",
+          "mst": "238943",
+          "type": "일부개정"
+        },
+        {
+          "date": "2021-12-28",
+          "mst": "238397",
+          "type": "타법개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 100,
+      "oldest_commit_fetched": "2017-03-27",
+      "admrules": [
+        "미공시 공동주택 시가표준액 조사·산정 기준 (훈령, 시행 20230525)",
+        "지방세 시가표준액 조사·산정 기준 (훈령, 시행 20260101)",
+        "2026년 건물신축가격기준액 고시 (고시, 시행 20260601)",
+        "2026년 오피스텔 표준가격기준액 고시 (고시, 시행 20260601)",
+        "2026년 지방세 시가표준액 산정을 위한 기준가격 재산정 및 추가산정 고시 (고시, 시행 20260527)",
+        "재산세 분리과세대상 토지 타당성 평가 운영기준 (고시, 시행 20231227)",
+        "주택 취득세 중과 관련 별도세대 판단 소득기준 (고시, 시행 20220101)",
+        "지방소비세 납입관리자 지정 고시 (고시, 시행 20260201)",
+        "지방소비세 조정교부금 등 안분금액에 대한 고시 (고시, 시행 20260701)",
+        "지방자치단체의 구역변경 발생시 지방소비세액 보정방식에 대한 고시 (고시, 시행 20260121)",
+        "한국표준산업분류 (고시, 시행 20240701)"
+      ],
+      "admrules_note": "src/lawgokr/011_hier_지방세법.json"
+    },
+    {
+      "root": "교통ㆍ에너지ㆍ환경세법",
+      "name": "교통ㆍ에너지ㆍ환경세법 시행령",
+      "kind": "decree",
+      "kind_name": "대통령령",
+      "law_id": "002619",
+      "mst": "292197",
+      "ef_yd": "20261130",
+      "mst_in_file": "292197",
+      "node_id": "KR:decree:002619:20261130",
+      "parent": "KR:act:000623:20260102",
+      "source_file": "asof/교통ㆍ에너지ㆍ환경세법/시행령.md",
+      "edition_match": true,
+      "articles": 31,
+      "articles_deleted": 6,
+      "byeolpyo": 1,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 28,
+      "amendments_5y_list": [
+        {
+          "date": "2026-11-30",
+          "mst": "292197",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-09-30",
+          "mst": "290817",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-07-30",
+          "mst": "288439",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-05-29",
+          "mst": "286399",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-04-01",
+          "mst": "285301",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-02-27",
+          "mst": "283665",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-12-31",
+          "mst": "282437",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-12-30",
+          "mst": "280801",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-10-31",
+          "mst": "279305",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-10-01",
+          "mst": "277587",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-08-29",
+          "mst": "273579",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-06-30",
+          "mst": "272595",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-04-30",
+          "mst": "271033",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-02-28",
+          "mst": "269481",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-12-31",
+          "mst": "267607",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-10-31",
+          "mst": "266185",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-08-30",
+          "mst": "265043",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-06-28",
+          "mst": "263491",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-04-30",
+          "mst": "262017",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-02-29",
+          "mst": "260995",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-12-29",
+          "mst": "257441",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-10-31",
+          "mst": "255763",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-08-31",
+          "mst": "254353",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-04-28",
+          "mst": "250549",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-12-30",
+          "mst": "247091",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-06-30",
+          "mst": "243545",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-04-27",
+          "mst": "241969",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-02-15",
+          "mst": "240339",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 53,
+      "oldest_commit_fetched": "2007-02-28",
+      "admrules": null,
+      "admrules_note": "체계도 응답 없음(받은 체계도 13개 법률 밖)"
+    },
+    {
+      "root": "인지세법",
+      "name": "인지세법 시행규칙",
+      "kind": "rule",
+      "kind_name": "재정경제부령",
+      "law_id": "007895",
+      "mst": "292373",
+      "ef_yd": "20261208",
+      "mst_in_file": "292373",
+      "node_id": "KR:rule:007895:20261208",
+      "parent": "KR:decree:004530:20260102",
+      "source_file": "asof/인지세법/시행규칙.md",
+      "edition_match": true,
+      "articles": 12,
+      "articles_deleted": 3,
+      "byeolpyo": 0,
+      "byeolpyo_deleted": 0,
+      "forms": 6,
+      "amendments_5y": 4,
+      "amendments_5y_list": [
+        {
+          "date": "2026-12-08",
+          "mst": "292373",
+          "type": "타법개정"
+        },
+        {
+          "date": "2026-01-02",
+          "mst": "282665",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-10-31",
+          "mst": "279441",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-03-20",
+          "mst": "249139",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 16,
+      "oldest_commit_fetched": "1973-07-11",
+      "admrules": null,
+      "admrules_note": "체계도 응답 없음(받은 체계도 13개 법률 밖)"
+    },
+    {
+      "root": "조세특례제한법",
+      "name": "조세특례제한법 시행령",
+      "kind": "decree",
+      "kind_name": "대통령령",
+      "law_id": "004920",
+      "mst": "292453",
+      "ef_yd": "20261203",
+      "mst_in_file": "292453",
+      "node_id": "KR:decree:004920:20261203",
+      "parent": "KR:act:001584:20260918",
+      "source_file": "asof/조세특례제한법/시행령.md",
+      "edition_match": true,
+      "articles": 450,
+      "articles_deleted": 98,
+      "byeolpyo": 18,
+      "byeolpyo_deleted": 6,
+      "forms": 0,
+      "amendments_5y": 49,
+      "amendments_5y_list": [
+        {
+          "date": "2026-12-02",
+          "mst": "292453",
+          "type": "타법개정"
+        },
+        {
+          "date": "2026-12-01",
+          "mst": "292145",
+          "type": "타법개정"
+        },
+        {
+          "date": "2026-08-18",
+          "mst": "288915",
+          "type": "타법개정"
+        },
+        {
+          "date": "2026-06-23",
+          "mst": "287181",
+          "type": "타법개정"
+        },
+        {
+          "date": "2026-05-22",
+          "mst": "286209",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-05-19",
+          "mst": "286143",
+          "type": "타법개정"
+        },
+        {
+          "date": "2026-05-14",
+          "mst": "286053",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-02-27",
+          "mst": "283625",
+          "type": "일부개정"
+        },
+        {
+          "date": "2026-01-27",
+          "mst": "282999",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-12-31",
+          "mst": "282427",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-12-30",
+          "mst": "280893",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-11-28",
+          "mst": "279959",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-10-01",
+          "mst": "277625",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-08-26",
+          "mst": "273483",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-06-30",
+          "mst": "272561",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-05-07",
+          "mst": "271011",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-03-21",
+          "mst": "270055",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-02-28",
+          "mst": "269473",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-12-31",
+          "mst": "267757",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-12-24",
+          "mst": "267261",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-12-10",
+          "mst": "266965",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-11-12",
+          "mst": "266277",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-10-08",
+          "mst": "265701",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-09-10",
+          "mst": "265227",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-08-06",
+          "mst": "264739",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-07-23",
+          "mst": "264299",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-07-23",
+          "mst": "264249",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-07-02",
+          "mst": "263689",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-06-04",
+          "mst": "263021",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-05-07",
+          "mst": "262455",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-03-28",
+          "mst": "261557",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-03-26",
+          "mst": "261349",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-02-29",
+          "mst": "260947",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-12-19",
+          "mst": "257115",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-12-05",
+          "mst": "256423",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-09-26",
+          "mst": "255047",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-08-29",
+          "mst": "254187",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-07-07",
+          "mst": "252437",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-06-07",
+          "mst": "251387",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-04-11",
+          "mst": "249597",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-02-28",
+          "mst": "248221",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-12-31",
+          "mst": "247491",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-05-09",
+          "mst": "242399",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-03-25",
+          "mst": "241545",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-02-17",
+          "mst": "240699",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-02-17",
+          "mst": "240575",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-02-15",
+          "mst": "240243",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-02-15",
+          "mst": "240309",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-01-25",
+          "mst": "239777",
+          "type": "타법개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 100,
+      "oldest_commit_fetched": "2016-11-29",
+      "admrules": [
+        "국세청 「국세 체납관리단」 운영 규정 (훈령, 시행 20260306)",
+        "군 매점 면세주류 운영훈령 (훈령, 시행 20261127)",
+        "근로장려세제·자녀장려세제 사무처리규정 (훈령, 시행 20240801)",
+        "부가가치세 영세율 적용에 관한 규정 (훈령, 시행 20250827)",
+        "연구·인력개발비 세액공제 사전심사 사무처리규정 (훈령, 시행 20250501)",
+        "조세특례 심층평가 운용지침 (훈령, 시행 20260102)",
+        "조세특례 예비타당성평가 운용지침 (훈령, 시행 20260102)",
+        "톤세제 적용 적격기업 확인서발급 사무처리 요령 (예규, 시행 20250422)",
+        "근로장려금 신청자격 확인을 위한 임차주택 전세금 평가방법 고시 (고시, 시행 20260501)",
+        "근로장려금·자녀장려금 신청자격 확인을 위한 근로소득, 사업소득 또는 종교인소득 증거자료 고시 (고시, 시행 20250401)",
+        "농·임·어업용면세유 공급절차 및 면세유류판매업자의 환급(공제) 신청에 따른 감면세액의 환급절차 등 고시 (고시, 시행 20241101)",
+        "면세유 등의 관리자료 제출에 관한 고시 (고시, 시행 20240301)",
+        "부가가치세 대리납부를 운영하는 신용카드업자의 지정 등에 관한 고시 (고시, 시행 20260226)",
+        "부가가치세 매입자 납부특례제도를 운영하는 금융회사의 지정 등에 관한 고시 (고시, 시행 20250701)",
+        "상호저축은행 구조개선적립금 관리·운용 기준 (고시, 시행 20150701)",
+        "소득공제가 되는 신용카드 등 사용금액 확인 등에 대한 고시 (고시, 시행 20260921)",
+        "소득세 감면대상 성과보상기금 공제사업에 관한 규정 (고시, 시행 20260102)",
+        "신기술기업화사업 인정 지침 (고시, 시행 20180823)",
+        "연안화물선용 경유 공급 및 관리 지침 (고시, 시행 20210329)",
+        "외국사업자에 대한 부가가치세 환급관리에 관한 고시 (고시, 시행 20250601)",
+        "외국인 관광객 숙박용역에 대한 부가가치세의 특례 관련 고시 (고시, 시행 20260701)",
+        "외국인관광객 미용성형 의료용역에 대한 부가가치세의 특례 관련 고시 (고시, 시행 20200701)",
+        "외국인투자에 대한 조세감면규정 (고시, 시행 20260108)",
+        "입국경로 보세판매장 공급실적명세서 및 주류반입신고서 서식 고시 (고시, 시행 20250827)",
+        "재기중소기업인의 체납액 등에 대한 과세특례 등의 적용 범위에 관한 고시 (고시, 시행 20260102)",
+        "조세특례제한법 시행령 제111조제2항의 규정에 의한 재정경제부장관이 정하여 고시하는 법인 (고시, 시행 20260102)",
+        "조세특례제한법 시행령상 재정경제부 장관이 정하는 부가가치세가 면제되는 정부업무를 대행하는 단체인 국제경기대회 지원법에 따라 설립된 조직위원회 (고시, 시행 20260102)",
+        "첨단기술 및 제품의 범위 (고시, 시행 20251027)",
+        "한국표준산업분류 (고시, 시행 20240701)",
+        "해운업 연근해 및 원양노선의 범위에 관한 고시 (고시, 시행 20260402)"
+      ],
+      "admrules_note": "src/lawgokr/009_hier_조세특례제한법.json"
+    },
+    {
+      "root": "지방세특례제한법",
+      "name": "지방세특례제한법 시행령",
+      "kind": "decree",
+      "kind_name": "대통령령",
+      "law_id": "011278",
+      "mst": "292455",
+      "ef_yd": "20261203",
+      "mst_in_file": "292455",
+      "node_id": "KR:decree:011278:20261203",
+      "parent": "KR:act:011178:20260602",
+      "source_file": "asof/지방세특례제한법/시행령.md",
+      "edition_match": true,
+      "articles": 178,
+      "articles_deleted": 5,
+      "byeolpyo": 3,
+      "byeolpyo_deleted": 0,
+      "forms": 0,
+      "amendments_5y": 28,
+      "amendments_5y_list": [
+        {
+          "date": "2026-12-02",
+          "mst": "292455",
+          "type": "타법개정"
+        },
+        {
+          "date": "2026-12-01",
+          "mst": "292161",
+          "type": "타법개정"
+        },
+        {
+          "date": "2026-08-18",
+          "mst": "288917",
+          "type": "타법개정"
+        },
+        {
+          "date": "2026-06-23",
+          "mst": "287191",
+          "type": "타법개정"
+        },
+        {
+          "date": "2026-05-19",
+          "mst": "286147",
+          "type": "타법개정"
+        },
+        {
+          "date": "2026-02-27",
+          "mst": "283633",
+          "type": "타법개정"
+        },
+        {
+          "date": "2026-02-27",
+          "mst": "283627",
+          "type": "타법개정"
+        },
+        {
+          "date": "2026-01-27",
+          "mst": "283005",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-12-31",
+          "mst": "282547",
+          "type": "일부개정"
+        },
+        {
+          "date": "2025-12-30",
+          "mst": "281053",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-10-01",
+          "mst": "277771",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-08-26",
+          "mst": "273491",
+          "type": "타법개정"
+        },
+        {
+          "date": "2025-07-31",
+          "mst": "273031",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-12-31",
+          "mst": "268015",
+          "type": "일부개정"
+        },
+        {
+          "date": "2024-12-24",
+          "mst": "267269",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-12-10",
+          "mst": "266967",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-09-10",
+          "mst": "265235",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-07-02",
+          "mst": "263707",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-06-04",
+          "mst": "263029",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-05-07",
+          "mst": "262463",
+          "type": "타법개정"
+        },
+        {
+          "date": "2024-03-26",
+          "mst": "261351",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-12-29",
+          "mst": "257479",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-05-16",
+          "mst": "251123",
+          "type": "일부개정"
+        },
+        {
+          "date": "2023-04-11",
+          "mst": "249693",
+          "type": "타법개정"
+        },
+        {
+          "date": "2023-03-14",
+          "mst": "248733",
+          "type": "일부개정"
+        },
+        {
+          "date": "2022-12-06",
+          "mst": "245787",
+          "type": "타법개정"
+        },
+        {
+          "date": "2022-01-25",
+          "mst": "239781",
+          "type": "타법개정"
+        },
+        {
+          "date": "2021-12-31",
+          "mst": "238659",
+          "type": "일부개정"
+        }
+      ],
+      "amendments_5y_truncated": false,
+      "amendments_note": null,
+      "commits_fetched": 76,
+      "oldest_commit_fetched": "2010-09-20",
+      "admrules": [
+        "조례에 따른 지방세 감면 운영기준 (훈령, 시행 20231129)",
+        "지방세특례 심층평가 운용기준 (훈령, 시행 20231129)",
+        "지방세특례 예비타당성조사 운용기준 (훈령, 시행 20231129)",
+        "고용위기 선제대응지역 지정 고시(경상북도 포항시, 충청남도 서산시) (고시, 시행 20261119)",
+        "고용위기 선제대응지역 지정 고시(울산광역시 남구) (고시, 시행 20260708)",
+        "고용위기 선제대응지역 지정 고시(인천광역시 동구) (고시, 시행 20260416)",
+        "고용위기 선제대응지역 지정 고시(인천광역시 제물포구) (고시, 시행 20260708)",
+        "고용위기 선제대응지역 지정 고시(전남광주통합특별시 여수시) (고시, 시행 20260828)",
+        "고용위기 선제대응지역 지정 고시(전라남도 광양시) (고시, 시행 20260212)",
+        "고용위기 선제대응지역 지정 고시(충청남도 당진시) (고시, 시행 20260824)",
+        "고용위기지역 지정 고시 (고시, 시행 20240101)",
+        "지방세 감면조례 총량비율 (고시, 시행 20250101)",
+        "한국표준산업분류 (고시, 시행 20240701)"
+      ],
+      "admrules_note": "src/lawgokr/012_hier_지방세특례제한법.json"
+    }
+  ],
+  "sources": [
+    {
+      "file": "src/legalize/asof_log.tsv",
+      "role": "법제처 목록 mst·ef_yd와 legalize-kr 판 맞춤(NO_MATCH면 kr 최신판)"
+    },
+    {
+      "file": "upstream/requests/oke-lawpro-taxcus.jsonl",
+      "role": "kind:law 줄(law_name·mst·ef_yd·kind_name·domain)"
+    },
+    {
+      "file": "src/legalize/asof/<뿌리>/<종류>.md",
+      "role": "조·별표·서식 수와 법령ID(YAML)"
+    },
+    {
+      "file": "src/legalize/commits/<뿌리>__<종류>.json",
+      "role": "개정 이력(GitHub 커밋 최근 100개)"
+    },
+    {
+      "file": "src/lawgokr/002_hier_국세기본법.json",
+      "role": "법제처 체계도(행정규칙 제목)"
+    },
+    {
+      "file": "src/lawgokr/003_hier_국세징수법.json",
+      "role": "법제처 체계도(행정규칙 제목)"
+    },
+    {
+      "file": "src/lawgokr/004_hier_소득세법.json",
+      "role": "법제처 체계도(행정규칙 제목)"
+    },
+    {
+      "file": "src/lawgokr/005_hier_법인세법.json",
+      "role": "법제처 체계도(행정규칙 제목)"
+    },
+    {
+      "file": "src/lawgokr/006_hier_부가가치세법.json",
+      "role": "법제처 체계도(행정규칙 제목)"
+    },
+    {
+      "file": "src/lawgokr/007_hier_상속세_및_증여세법.json",
+      "role": "법제처 체계도(행정규칙 제목)"
+    },
+    {
+      "file": "src/lawgokr/008_hier_종합부동산세법.json",
+      "role": "법제처 체계도(행정규칙 제목)"
+    },
+    {
+      "file": "src/lawgokr/009_hier_조세특례제한법.json",
+      "role": "법제처 체계도(행정규칙 제목)"
+    },
+    {
+      "file": "src/lawgokr/010_hier_지방세기본법.json",
+      "role": "법제처 체계도(행정규칙 제목)"
+    },
+    {
+      "file": "src/lawgokr/011_hier_지방세법.json",
+      "role": "법제처 체계도(행정규칙 제목)"
+    },
+    {
+      "file": "src/lawgokr/012_hier_지방세특례제한법.json",
+      "role": "법제처 체계도(행정규칙 제목)"
+    },
+    {
+      "file": "src/lawgokr/013_hier_관세법.json",
+      "role": "법제처 체계도(행정규칙 제목)"
+    },
+    {
+      "file": "src/lawgokr/014_hier_자유무역협정의_이행을_위한_관세법의_특례에_관한_법률.json",
+      "role": "법제처 체계도(행정규칙 제목)"
+    }
+  ]
+}

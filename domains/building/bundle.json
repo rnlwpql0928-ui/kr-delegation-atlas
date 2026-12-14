@@ -1,0 +1,1063 @@
+{
+ "schema": "law-atlas-pro.bundle.v1",
+ "domain": "building",
+ "built": "2026-12-11",
+ "note": "조문 수·별표 수·5년 개정 횟수가 null인 법령은 기초 오케 수집 결과를 기다리는 중이다(counts_status). 숫자가 있는 칸은 sources의 응답 파일에서 셌다.",
+ "laws": [
+  {
+   "law_name": "건축법",
+   "abbr": null,
+   "kind": "법률",
+   "law_id": "001823",
+   "mst": "288701",
+   "ef_yd": "20261112",
+   "promulgated": "20260811",
+   "last_change_kind": "일부개정",
+   "parent_mst": null,
+   "articles": 166,
+   "byeolpyo": 0,
+   "revisions_5y": 16,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "src/lawmcp/bld_act_artlist.json",
+     "sha256": "04bbaa052d20bee46259e15c1c2cd96a981c204ec656f8ec6c475ac6b051f0fd",
+     "what": "get_article_list 조문수"
+    },
+    {
+     "file": "src/lawmcp/bld_act_cmp_5y.json",
+     "sha256": "f1de96fcf2253b883432283a605fd151b8d6c894413e57a2bec1a14a4e999c5a",
+     "what": "compare_law_versions 2021-12-11~2026-12-11 사이에_시행된_개정(공포번호 서로 다른 것 셈)"
+    }
+   ],
+   "revisions_5y_rows": [
+    {
+     "ef_yd": "20211223",
+     "no": "17733",
+     "kind": "일부개정",
+     "mst": "224635"
+    },
+    {
+     "ef_yd": "20211223",
+     "no": "17940",
+     "kind": "일부개정",
+     "mst": "230219"
+    },
+    {
+     "ef_yd": "20220101",
+     "no": "17733",
+     "kind": "일부개정",
+     "mst": "224635"
+    },
+    {
+     "ef_yd": "20220203",
+     "no": "18825",
+     "kind": "일부개정",
+     "mst": "239991"
+    },
+    {
+     "ef_yd": "20220420",
+     "no": "18508",
+     "kind": "일부개정",
+     "mst": "236303"
+    },
+    {
+     "ef_yd": "20230516",
+     "no": "19045",
+     "kind": "일부개정",
+     "mst": "245335"
+    },
+    {
+     "ef_yd": "20230611",
+     "no": "18935",
+     "kind": "일부개정",
+     "mst": "243077"
+    },
+    {
+     "ef_yd": "20240327",
+     "no": "19846",
+     "kind": "일부개정",
+     "mst": "257377"
+    },
+    {
+     "ef_yd": "20240417",
+     "no": "20037",
+     "kind": "일부개정",
+     "mst": "258773"
+    },
+    {
+     "ef_yd": "20240517",
+     "no": "19251",
+     "kind": "타법개정",
+     "mst": "248949"
+    },
+    {
+     "ef_yd": "20240517",
+     "no": "19409",
+     "kind": "타법개정",
+     "mst": "250957"
+    },
+    {
+     "ef_yd": "20240517",
+     "no": "19590",
+     "kind": "타법개정",
+     "mst": "253415"
+    },
+    {
+     "ef_yd": "20240517",
+     "no": "20194",
+     "kind": "타법개정",
+     "mst": "259629"
+    },
+    {
+     "ef_yd": "20240627",
+     "no": "20424",
+     "kind": "일부개정",
+     "mst": "261475"
+    },
+    {
+     "ef_yd": "20251001",
+     "no": "21065",
+     "kind": "타법개정",
+     "mst": "276925"
+    },
+    {
+     "ef_yd": "20260227",
+     "no": "21035",
+     "kind": "일부개정",
+     "mst": "273437"
+    },
+    {
+     "ef_yd": "20261112",
+     "no": "21880",
+     "kind": "일부개정",
+     "mst": "288701"
+    }
+   ],
+   "counts_status": "요청 중(upstream/requests/oke-lawpro-bldfire.jsonl, 기초 오케 수집기)",
+   "count_check": "본문 HTML 조문 머리표 168개(법제처 get_article_list 값 166), 별표서식 칸의 별표 0개 — 조문 수 2개 차이, 원인 미확인"
+  },
+  {
+   "law_name": "건축법 시행령",
+   "abbr": null,
+   "kind": "대통령령",
+   "law_id": "002118",
+   "mst": "291715",
+   "ef_yd": "20261112",
+   "promulgated": "20261110",
+   "last_change_kind": "일부개정",
+   "parent_mst": "288701",
+   "articles": 198,
+   "byeolpyo": 16,
+   "revisions_5y": 32,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "src/lawmcp/bld_decree_artlist.json",
+     "sha256": "e31b2e46b59fdd8b60687692343bab2a3e1506216dc2b57ad1e560caa1fa493e",
+     "what": "get_article_list 조문수"
+    },
+    {
+     "file": "src/lawmcp/bld_decree_bplist.json",
+     "sha256": "a9c7d93efab036fe5411c957c361589a5160ac26d00406cd48a40da4b989270b",
+     "what": "get_attached_form 목록(별표만 셈)"
+    },
+    {
+     "file": "src/lawmcp/bld_decree_cmp_5y.json",
+     "sha256": "b914177d03e5d684fe060e6d2983fbb90579124962a5608d4bd38017213d956a",
+     "what": "compare_law_versions 2021-12-11~2026-12-11 사이에_시행된_개정(공포번호 서로 다른 것 셈)"
+    }
+   ],
+   "revisions_5y_rows": [
+    {
+     "ef_yd": "20211223",
+     "no": "32241",
+     "kind": "일부개정",
+     "mst": "238129"
+    },
+    {
+     "ef_yd": "20211230",
+     "no": "32274",
+     "kind": "타법개정",
+     "mst": "238367"
+    },
+    {
+     "ef_yd": "20220118",
+     "no": "32344",
+     "kind": "타법개정",
+     "mst": "239555"
+    },
+    {
+     "ef_yd": "20220211",
+     "no": "31941",
+     "kind": "일부개정",
+     "mst": "234555"
+    },
+    {
+     "ef_yd": "20220211",
+     "no": "32411",
+     "kind": "타법개정",
+     "mst": "240231"
+    },
+    {
+     "ef_yd": "20220429",
+     "no": "32614",
+     "kind": "일부개정",
+     "mst": "242001"
+    },
+    {
+     "ef_yd": "20220503",
+     "no": "32102",
+     "kind": "일부개정",
+     "mst": "236629"
+    },
+    {
+     "ef_yd": "20220804",
+     "no": "32825",
+     "kind": "타법개정",
+     "mst": "244003"
+    },
+    {
+     "ef_yd": "20221201",
+     "no": "33004",
+     "kind": "타법개정",
+     "mst": "245539"
+    },
+    {
+     "ef_yd": "20221208",
+     "no": "33023",
+     "kind": "타법개정",
+     "mst": "245707"
+    },
+    {
+     "ef_yd": "20230214",
+     "no": "33249",
+     "kind": "일부개정",
+     "mst": "248097"
+    },
+    {
+     "ef_yd": "20230427",
+     "no": "33435",
+     "kind": "타법개정",
+     "mst": "250535"
+    },
+    {
+     "ef_yd": "20230516",
+     "no": "33466",
+     "kind": "일부개정",
+     "mst": "250719"
+    },
+    {
+     "ef_yd": "20230912",
+     "no": "33717",
+     "kind": "일부개정",
+     "mst": "254685"
+    },
+    {
+     "ef_yd": "20240217",
+     "no": "34223",
+     "kind": "일부개정",
+     "mst": "260537"
+    },
+    {
+     "ef_yd": "20240313",
+     "no": "33717",
+     "kind": "일부개정",
+     "mst": "254685"
+    },
+    {
+     "ef_yd": "20240327",
+     "no": "34360",
+     "kind": "일부개정",
+     "mst": "261357"
+    },
+    {
+     "ef_yd": "20240329",
+     "no": "34370",
+     "kind": "타법개정",
+     "mst": "261591"
+    },
+    {
+     "ef_yd": "20240517",
+     "no": "34488",
+     "kind": "타법개정",
+     "mst": "262383"
+    },
+    {
+     "ef_yd": "20240517",
+     "no": "34491",
+     "kind": "타법개정",
+     "mst": "262489"
+    },
+    {
+     "ef_yd": "20240618",
+     "no": "34580",
+     "kind": "일부개정",
+     "mst": "263171"
+    },
+    {
+     "ef_yd": "20240627",
+     "no": "34580",
+     "kind": "일부개정",
+     "mst": "263171"
+    },
+    {
+     "ef_yd": "20240730",
+     "no": "34785",
+     "kind": "타법개정",
+     "mst": "264483"
+    },
+    {
+     "ef_yd": "20241217",
+     "no": "35082",
+     "kind": "일부개정",
+     "mst": "267115"
+    },
+    {
+     "ef_yd": "20241219",
+     "no": "34580",
+     "kind": "일부개정",
+     "mst": "263171"
+    },
+    {
+     "ef_yd": "20250121",
+     "no": "35221",
+     "kind": "타법개정",
+     "mst": "268497"
+    },
+    {
+     "ef_yd": "20250716",
+     "no": "35449",
+     "kind": "일부개정",
+     "mst": "270657"
+    },
+    {
+     "ef_yd": "20250826",
+     "no": "35717",
+     "kind": "일부개정",
+     "mst": "273503"
+    },
+    {
+     "ef_yd": "20250828",
+     "no": "35716",
+     "kind": "타법개정",
+     "mst": "273445"
+    },
+    {
+     "ef_yd": "20251001",
+     "no": "35811",
+     "kind": "타법개정",
+     "mst": "277917"
+    },
+    {
+     "ef_yd": "20251218",
+     "no": "35082",
+     "kind": "일부개정",
+     "mst": "267115"
+    },
+    {
+     "ef_yd": "20260227",
+     "no": "35717",
+     "kind": "일부개정",
+     "mst": "273503"
+    },
+    {
+     "ef_yd": "20260728",
+     "no": "36541",
+     "kind": "일부개정",
+     "mst": "288339"
+    },
+    {
+     "ef_yd": "20260918",
+     "no": "36586",
+     "kind": "타법개정",
+     "mst": "288797"
+    },
+    {
+     "ef_yd": "20260918",
+     "no": "36587",
+     "kind": "타법개정",
+     "mst": "288849"
+    },
+    {
+     "ef_yd": "20261006",
+     "no": "36746",
+     "kind": "일부개정",
+     "mst": "290833"
+    },
+    {
+     "ef_yd": "20261112",
+     "no": "36817",
+     "kind": "일부개정",
+     "mst": "291715"
+    }
+   ]
+  },
+  {
+   "law_name": "건축법 시행규칙",
+   "abbr": null,
+   "kind": "국토교통부령",
+   "law_id": "006191",
+   "mst": "283727",
+   "ef_yd": "20260227",
+   "promulgated": "20260227",
+   "last_change_kind": "일부개정",
+   "parent_mst": "291715",
+   "articles": 89,
+   "byeolpyo": 15,
+   "revisions_5y": null,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "upstream/central_web/283727_20260227.html",
+     "sha256": "34ca7773d2aa98f77b746fc5194de1360f4966cb7621fcc47b1d5c4f2228488f",
+     "what": "조문 수 = 본문 조문 머리표(label for=Y…) 수, 별표 수 = 별표서식 칸의 서로 다른 [별표 N] 수(법제처 조회값이 있는 6개 법령에서 같은 값 확인)"
+    }
+   ],
+   "counts_status": "요청 중(upstream/requests/oke-lawpro-bldfire.jsonl, 기초 오케 수집기)"
+  },
+  {
+   "law_name": "건축물의 피난ㆍ방화구조 등의 기준에 관한 규칙",
+   "abbr": "건축물방화구조규칙",
+   "kind": "국토교통부령",
+   "law_id": "006189",
+   "mst": "291033",
+   "ef_yd": "20261006",
+   "promulgated": "20261006",
+   "last_change_kind": "일부개정",
+   "parent_mst": "291715",
+   "articles": 47,
+   "byeolpyo": 6,
+   "revisions_5y": 12,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "src/lawmcp/bld_firerule_artlist.json",
+     "sha256": "127daa46ea8028f6dd7a0fa32a5de6869a40a8c23e7365edaa6242914a0266f2",
+     "what": "get_article_list 조문수"
+    },
+    {
+     "file": "src/lawmcp/bld_firerule_bplist.json",
+     "sha256": "be1e5cfa216acaa2c454d22cdcd307b0b3d9bc02ed176791f75c11c92818a62c",
+     "what": "get_attached_form 목록(별표만 셈)"
+    },
+    {
+     "file": "src/lawmcp/bld_firerule_cmp_5y.json",
+     "sha256": "bc98d666f8bcf27ff268af0674a7e5a96524c7d06e5e625a23782098e5590795",
+     "what": "compare_law_versions 2021-12-11~2026-12-11 사이에_시행된_개정(공포번호 서로 다른 것 셈)"
+    }
+   ],
+   "revisions_5y_rows": [
+    {
+     "ef_yd": "20211223",
+     "no": "00931",
+     "kind": "일부개정",
+     "mst": "238615"
+    },
+    {
+     "ef_yd": "20220131",
+     "no": "00832",
+     "kind": "일부개정",
+     "mst": "230687"
+    },
+    {
+     "ef_yd": "20220131",
+     "no": "00931",
+     "kind": "일부개정",
+     "mst": "238615"
+    },
+    {
+     "ef_yd": "20220211",
+     "no": "00884",
+     "kind": "일부개정",
+     "mst": "235225"
+    },
+    {
+     "ef_yd": "20220211",
+     "no": "01106",
+     "kind": "일부개정",
+     "mst": "240377"
+    },
+    {
+     "ef_yd": "20220429",
+     "no": "01123",
+     "kind": "일부개정",
+     "mst": "242077"
+    },
+    {
+     "ef_yd": "20230831",
+     "no": "01247",
+     "kind": "일부개정",
+     "mst": "254597"
+    },
+    {
+     "ef_yd": "20240826",
+     "no": "01384",
+     "kind": "일부개정",
+     "mst": "265095"
+    },
+    {
+     "ef_yd": "20241115",
+     "no": "01404",
+     "kind": "일부개정",
+     "mst": "266509"
+    },
+    {
+     "ef_yd": "20241219",
+     "no": "01384",
+     "kind": "일부개정",
+     "mst": "265095"
+    },
+    {
+     "ef_yd": "20250716",
+     "no": "01483",
+     "kind": "일부개정",
+     "mst": "270911"
+    },
+    {
+     "ef_yd": "20250919",
+     "no": "01524",
+     "kind": "일부개정",
+     "mst": "273807"
+    },
+    {
+     "ef_yd": "20251031",
+     "no": "01531",
+     "kind": "타법개정",
+     "mst": "279461"
+    },
+    {
+     "ef_yd": "20261006",
+     "no": "01631",
+     "kind": "일부개정",
+     "mst": "291033"
+    }
+   ]
+  },
+  {
+   "law_name": "건축물의 설비기준 등에 관한 규칙",
+   "abbr": "건축물설비기준규칙",
+   "kind": "국토교통부령",
+   "law_id": "006188",
+   "mst": "289011",
+   "ef_yd": "20260824",
+   "promulgated": "20260824",
+   "last_change_kind": "일부개정",
+   "parent_mst": "291715",
+   "articles": 27,
+   "byeolpyo": 13,
+   "revisions_5y": null,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "upstream/central_web/289011_20260824.html",
+     "sha256": "d971ae807f0932335809c10c9e4484f55809a6eb4980076e4460ad05fa25ddf2",
+     "what": "조문 수 = 본문 조문 머리표(label for=Y…) 수, 별표 수 = 별표서식 칸의 서로 다른 [별표 N] 수(법제처 조회값이 있는 6개 법령에서 같은 값 확인)"
+    }
+   ],
+   "counts_status": "요청 중(upstream/requests/oke-lawpro-bldfire.jsonl, 기초 오케 수집기)"
+  },
+  {
+   "law_name": "건축물의 구조기준 등에 관한 규칙",
+   "abbr": "건축물구조기준규칙",
+   "kind": "국토교통부령",
+   "law_id": "006187",
+   "mst": "267091",
+   "ef_yd": "20241217",
+   "promulgated": "20241217",
+   "last_change_kind": "일부개정",
+   "parent_mst": "291715",
+   "articles": 65,
+   "byeolpyo": 13,
+   "revisions_5y": null,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "upstream/central_web/267091_20241217.html",
+     "sha256": "42afc3554ce2ff24765ec84fcb07ea8627f7ce99408de5806be337958d656754",
+     "what": "조문 수 = 본문 조문 머리표(label for=Y…) 수, 별표 수 = 별표서식 칸의 서로 다른 [별표 N] 수(법제처 조회값이 있는 6개 법령에서 같은 값 확인)"
+    }
+   ],
+   "counts_status": "요청 중(upstream/requests/oke-lawpro-bldfire.jsonl, 기초 오케 수집기)"
+  },
+  {
+   "law_name": "건축물관리법",
+   "abbr": null,
+   "kind": "법률",
+   "law_id": "013478",
+   "mst": "266691",
+   "ef_yd": "20250604",
+   "promulgated": "20241203",
+   "last_change_kind": "타법개정",
+   "parent_mst": null,
+   "articles": 61,
+   "byeolpyo": 0,
+   "revisions_5y": null,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "upstream/info/by_name/건축물관리법.json",
+     "sha256": "1fb8fd36ed05aae3be62f9135f9b7ea87489a7616c3bd569e81a9cf73c7245cd",
+     "what": "법령ID(기초 오케 get_law_info, mst 일치 확인)"
+    },
+    {
+     "file": "upstream/central_web/266691_20250604.html",
+     "sha256": "60a93370e232e327229d87e760421b3f3af9a19f1f3c56fb01f642db26439d5f",
+     "what": "조문 수 = 본문 조문 머리표(label for=Y…) 수, 별표 수 = 별표서식 칸의 서로 다른 [별표 N] 수(법제처 조회값이 있는 6개 법령에서 같은 값 확인)"
+    }
+   ],
+   "counts_status": "요청 중(upstream/requests/oke-lawpro-bldfire.jsonl, 기초 오케 수집기)"
+  },
+  {
+   "law_name": "건축물관리법 시행령",
+   "abbr": null,
+   "kind": "대통령령",
+   "law_id": "013742",
+   "mst": "289799",
+   "ef_yd": "20260922",
+   "promulgated": "20260922",
+   "last_change_kind": "일부개정",
+   "parent_mst": "266691",
+   "articles": 46,
+   "byeolpyo": 5,
+   "revisions_5y": null,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "upstream/info/by_name/건축물관리법 시행령.json",
+     "sha256": "679aed7e823fb035b66dfdf50fd0b5d36ddd30923cf236e60bcbb43766b23a43",
+     "what": "법령ID(기초 오케 get_law_info, mst 일치 확인)"
+    },
+    {
+     "file": "upstream/central_web/289799_20260922.html",
+     "sha256": "edf3dfeec96805ba4974325785ce550cfbe8ff8999cc11aa3d58bfa31e77b06e",
+     "what": "조문 수 = 본문 조문 머리표(label for=Y…) 수, 별표 수 = 별표서식 칸의 서로 다른 [별표 N] 수(법제처 조회값이 있는 6개 법령에서 같은 값 확인)"
+    }
+   ],
+   "counts_status": "요청 중(upstream/requests/oke-lawpro-bldfire.jsonl, 기초 오케 수집기)"
+  },
+  {
+   "law_name": "건축물관리법 시행규칙",
+   "abbr": null,
+   "kind": "국토교통부령",
+   "law_id": "013747",
+   "mst": "271531",
+   "ef_yd": "20250602",
+   "promulgated": "20250602",
+   "last_change_kind": "일부개정",
+   "parent_mst": "289799",
+   "articles": 28,
+   "byeolpyo": 0,
+   "revisions_5y": null,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "upstream/info/by_name/건축물관리법 시행규칙.json",
+     "sha256": "a835c6ed7bc9a48e6309635ebea7a419f6c3f73da257836c756ad44ad1804f5d",
+     "what": "법령ID(기초 오케 get_law_info, mst 일치 확인)"
+    },
+    {
+     "file": "upstream/central_web/271531_20250602.html",
+     "sha256": "d09e5be54df719c404990040b5a8ec4cf907fcc72a38a883324f67e77cff493d",
+     "what": "조문 수 = 본문 조문 머리표(label for=Y…) 수, 별표 수 = 별표서식 칸의 서로 다른 [별표 N] 수(법제처 조회값이 있는 6개 법령에서 같은 값 확인)"
+    }
+   ],
+   "counts_status": "요청 중(upstream/requests/oke-lawpro-bldfire.jsonl, 기초 오케 수집기)"
+  },
+  {
+   "law_name": "주차장법",
+   "abbr": null,
+   "kind": "법률",
+   "law_id": "001814",
+   "mst": "283743",
+   "ef_yd": "20260828",
+   "promulgated": "20260227",
+   "last_change_kind": "일부개정",
+   "parent_mst": null,
+   "articles": 71,
+   "byeolpyo": 0,
+   "revisions_5y": null,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "upstream/info/by_name/주차장법.json",
+     "sha256": "5b00289571fd509c3a2b4a7903d13bd82b38443a1186e361ff96ab1cf76b81d8",
+     "what": "법령ID(기초 오케 get_law_info, mst 일치 확인)"
+    },
+    {
+     "file": "upstream/central_web/283743_20260828.html",
+     "sha256": "72282a1f5c51002d414989caa15a8bfbd6617e5a31594c4d9dce3ffa456d1fe6",
+     "what": "조문 수 = 본문 조문 머리표(label for=Y…) 수, 별표 수 = 별표서식 칸의 서로 다른 [별표 N] 수(법제처 조회값이 있는 6개 법령에서 같은 값 확인)"
+    }
+   ],
+   "counts_status": "요청 중(upstream/requests/oke-lawpro-bldfire.jsonl, 기초 오케 수집기)"
+  },
+  {
+   "law_name": "주차장법 시행령",
+   "abbr": null,
+   "kind": "대통령령",
+   "law_id": "004946",
+   "mst": "288729",
+   "ef_yd": "20260828",
+   "promulgated": "20260825",
+   "last_change_kind": "일부개정",
+   "parent_mst": "283743",
+   "articles": 46,
+   "byeolpyo": 7,
+   "revisions_5y": null,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "upstream/central_web/288729_20260828.html",
+     "sha256": "076a8fa4deb8f562eacd5a0c7fe6ad12f76c1f368330d34b38e38b805171ca7f",
+     "what": "조문 수 = 본문 조문 머리표(label for=Y…) 수, 별표 수 = 별표서식 칸의 서로 다른 [별표 N] 수(법제처 조회값이 있는 6개 법령에서 같은 값 확인)"
+    }
+   ],
+   "counts_status": "요청 중(upstream/requests/oke-lawpro-bldfire.jsonl, 기초 오케 수집기)"
+  },
+  {
+   "law_name": "주차장법 시행규칙",
+   "abbr": null,
+   "kind": "국토교통부령",
+   "law_id": "008238",
+   "mst": "288421",
+   "ef_yd": "20260727",
+   "promulgated": "20260727",
+   "last_change_kind": "일부개정",
+   "parent_mst": "288729",
+   "articles": 54,
+   "byeolpyo": 5,
+   "revisions_5y": null,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "upstream/info/by_name/주차장법 시행규칙.json",
+     "sha256": "06f1a4fcee99e2d2b100d3605091f0b6167056331ca369f1f2d25a581b2b31ca",
+     "what": "법령ID(기초 오케 get_law_info, mst 일치 확인)"
+    },
+    {
+     "file": "upstream/central_web/288421_20260727.html",
+     "sha256": "cf1c654db19ad87d6adb3b9f8babbf438c78d9a3a4bd8086beaad2f5e345d255",
+     "what": "조문 수 = 본문 조문 머리표(label for=Y…) 수, 별표 수 = 별표서식 칸의 서로 다른 [별표 N] 수(법제처 조회값이 있는 6개 법령에서 같은 값 확인)"
+    }
+   ],
+   "counts_status": "요청 중(upstream/requests/oke-lawpro-bldfire.jsonl, 기초 오케 수집기)"
+  },
+  {
+   "law_name": "국토의 계획 및 이용에 관한 법률",
+   "abbr": "국토계획법",
+   "kind": "법률",
+   "law_id": "009294",
+   "mst": "284013",
+   "ef_yd": "20260701",
+   "promulgated": "20260305",
+   "last_change_kind": "타법개정",
+   "parent_mst": null,
+   "articles": 182,
+   "byeolpyo": 0,
+   "revisions_5y": null,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "upstream/info/by_name/국토의 계획 및 이용에 관한 법률.json",
+     "sha256": "1ab9c962cea01ba8860407616483191e65bdddc8a2e2ec60afafe8419424af10",
+     "what": "법령ID(기초 오케 get_law_info, mst 일치 확인)"
+    },
+    {
+     "file": "upstream/central_web/284013_20260701.html",
+     "sha256": "c76c07a501cbbfde6b40ac0ef7ab2f7c10be081107ba639816fdff3cec64683a",
+     "what": "조문 수 = 본문 조문 머리표(label for=Y…) 수, 별표 수 = 별표서식 칸의 서로 다른 [별표 N] 수(법제처 조회값이 있는 6개 법령에서 같은 값 확인)"
+    }
+   ],
+   "counts_status": "요청 중(upstream/requests/oke-lawpro-bldfire.jsonl, 기초 오케 수집기)"
+  },
+  {
+   "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+   "abbr": "국토계획법 시행령",
+   "kind": "대통령령",
+   "law_id": "009419",
+   "mst": "292103",
+   "ef_yd": "20261203",
+   "promulgated": "20261201",
+   "last_change_kind": "타법개정",
+   "parent_mst": "284013",
+   "articles": 189,
+   "byeolpyo": 32,
+   "revisions_5y": null,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "upstream/info/by_name/국토의 계획 및 이용에 관한 법률 시행령.json",
+     "sha256": "54f5f85f386da64cb8044266434eae6b9d1c715680db21fe68da1dc8cc87c1a2",
+     "what": "법령ID(기초 오케 get_law_info, mst 일치 확인)"
+    },
+    {
+     "file": "upstream/central_web/292103_20261203.html",
+     "sha256": "9a5355adff3c3fdd772ea9b1da53e4e9553bc30a9cab4cff03864806d4752322",
+     "what": "조문 수 = 본문 조문 머리표(label for=Y…) 수, 별표 수 = 별표서식 칸의 서로 다른 [별표 N] 수(법제처 조회값이 있는 6개 법령에서 같은 값 확인)"
+    }
+   ],
+   "counts_status": "요청 중(upstream/requests/oke-lawpro-bldfire.jsonl, 기초 오케 수집기)"
+  },
+  {
+   "law_name": "국토의 계획 및 이용에 관한 법률 시행규칙",
+   "abbr": "국토계획법 시행규칙",
+   "kind": "국토교통부령",
+   "law_id": "009469",
+   "mst": "291965",
+   "ef_yd": "20261116",
+   "promulgated": "20261116",
+   "last_change_kind": "일부개정",
+   "parent_mst": "292103",
+   "articles": 57,
+   "byeolpyo": 3,
+   "revisions_5y": null,
+   "sources": [
+    {
+     "file": "law-atlas upstream/lawgokr_all/laws_all.jsonl (읽기 전용)",
+     "what": "판 번호·시행일"
+    },
+    {
+     "file": "upstream/info/by_name/국토의 계획 및 이용에 관한 법률 시행규칙.json",
+     "sha256": "210554744469f2dfc1ce0e5a1db79619133323d0a68fcb0ff23709dbdbe78080",
+     "what": "법령ID(기초 오케 get_law_info, mst 일치 확인)"
+    },
+    {
+     "file": "upstream/central_web/291965_20261116.html",
+     "sha256": "022d7188e73fad87770053c4a22d5e428742c435e7927f7fd577d1a2a586f2f4",
+     "what": "조문 수 = 본문 조문 머리표(label for=Y…) 수, 별표 수 = 별표서식 칸의 서로 다른 [별표 N] 수(법제처 조회값이 있는 6개 법령에서 같은 값 확인)"
+    }
+   ],
+   "counts_status": "요청 중(upstream/requests/oke-lawpro-bldfire.jsonl, 기초 오케 수집기)"
+  }
+ ],
+ "admin_rules_listed": [
+  {
+   "attached_to": "건축법",
+   "title": "건축공사 감리세부기준 (고시, 시행 20240710)"
+  },
+  {
+   "attached_to": "건축법",
+   "title": "건축공사 표준계약서 (고시, 시행 20160408)"
+  },
+  {
+   "attached_to": "건축법",
+   "title": "건축구조기준 (고시, 시행 20241224)"
+  },
+  {
+   "attached_to": "건축법",
+   "title": "건축물 면적, 높이 등 세부 산정기준 (고시, 시행 20211230)"
+  },
+  {
+   "attached_to": "건축법",
+   "title": "건축물 안전영향평가 세부기준 (고시, 시행 20260424)"
+  },
+  {
+   "attached_to": "건축법",
+   "title": "건축물의 공사감리 표준계약서 (고시, 시행 20191231)"
+  },
+  {
+   "attached_to": "건축법",
+   "title": "건축물의 설계도서 작성기준 (고시, 시행 20261130)"
+  },
+  {
+   "attached_to": "건축법",
+   "title": "건축물의 설계표준계약서 (고시, 시행 20191231)"
+  },
+  {
+   "attached_to": "건축법",
+   "title": "건축자재등 품질인정 및 관리기준 (고시, 시행 20250919)"
+  },
+  {
+   "attached_to": "건축법",
+   "title": "고강도 콘크리트 기둥·보의 내화성능 관리기준 (고시, 시행 20080721)"
+  },
+  {
+   "attached_to": "건축법",
+   "title": "범죄예방 건축기준 고시 (고시, 시행 20210701)"
+  },
+  {
+   "attached_to": "건축법",
+   "title": "벽체의 차음구조 인정 및 관리기준 (고시, 시행 20230112)"
+  },
+  {
+   "attached_to": "건축법",
+   "title": "소음방지를 위한 층간 바닥충격음 차단 구조기준 (고시, 시행 20180921)"
+  },
+  {
+   "attached_to": "건축법",
+   "title": "조경기준 (고시, 시행 20220107)"
+  },
+  {
+   "attached_to": "건축법",
+   "title": "지능형건축물 인증기준 (고시, 시행 20201210)"
+  },
+  {
+   "attached_to": "건축법 시행령",
+   "title": "건축 화재안전 모니터링 전문기관 지정 (고시, 시행 20211007)"
+  },
+  {
+   "attached_to": "건축법 시행령",
+   "title": "건축구조안전 모니터링 전문기관 지정 (고시, 시행 20240201)"
+  },
+  {
+   "attached_to": "건축법 시행령",
+   "title": "건축물 면적, 높이 등 세부 산정기준 (고시, 시행 20211230)"
+  },
+  {
+   "attached_to": "건축법 시행령",
+   "title": "건축물 안전영향평가 세부기준 (고시, 시행 20260424)"
+  },
+  {
+   "attached_to": "건축법 시행령",
+   "title": "건축위원회 심의 기준 (고시, 시행 20231229)"
+  },
+  {
+   "attached_to": "건축법 시행령",
+   "title": "기숙사 건축기준 (고시, 시행 20230315)"
+  },
+  {
+   "attached_to": "건축법 시행령",
+   "title": "다중생활시설 건축기준 (고시, 시행 20210714)"
+  },
+  {
+   "attached_to": "건축법 시행령",
+   "title": "리모델링이 용이한 공동주택 기준 (고시, 시행 20181207)"
+  },
+  {
+   "attached_to": "건축법 시행령",
+   "title": "발코니 등의 구조변경절차 및 설치기준 (고시, 시행 20181207)"
+  },
+  {
+   "attached_to": "건축법 시행령",
+   "title": "방송 공동수신설비의 설치기준에 관한 고시 (고시, 시행 20260616)"
+  },
+  {
+   "attached_to": "건축법 시행령",
+   "title": "생활숙박시설 건축기준 (고시, 시행 20211102)"
+  },
+  {
+   "attached_to": "건축법 시행령",
+   "title": "생활숙박시설의 오피스텔 용도변경을 위한 화재안전성 인정기준 (고시, 시행 20250718)"
+  },
+  {
+   "attached_to": "건축법 시행령",
+   "title": "오피스텔 건축기준 (고시, 시행 20241230)"
+  },
+  {
+   "attached_to": "건축법 시행령",
+   "title": "조경기준 (고시, 시행 20220107)"
+  },
+  {
+   "attached_to": "건축법 시행령",
+   "title": "특별건축구역 운영 가이드라인 (고시, 시행 20251231)"
+  },
+  {
+   "attached_to": "건축법 시행령",
+   "title": "특수구조 건축물 대상기준 (고시, 시행 20181207)"
+  },
+  {
+   "attached_to": "건축물의 구조기준 등에 관한 규칙",
+   "title": "건축구조기준 (고시, 시행 20241224)"
+  },
+  {
+   "attached_to": "건축물의 설비기준 등에 관한 규칙",
+   "title": "물막이설비 설치 기술기준 (고시, 시행 20230825)"
+  },
+  {
+   "attached_to": "건축물의 설비기준 등에 관한 규칙",
+   "title": "지하공간 침수 방지를 위한 수방기준 (고시, 시행 20241121)"
+  },
+  {
+   "attached_to": "건축물의 피난ㆍ방화구조 등의 기준에 관한 규칙",
+   "title": "건축물의 에너지절약설계기준 (고시, 시행 20260708)"
+  },
+  {
+   "attached_to": "건축물의 피난ㆍ방화구조 등의 기준에 관한 규칙",
+   "title": "건축자재등 품질인정 및 관리기준 (고시, 시행 20250919)"
+  },
+  {
+   "attached_to": "건축물의 피난ㆍ방화구조 등의 기준에 관한 규칙",
+   "title": "건축자재등 품질인정의 시험ㆍ검사 등에 드는 비용 (고시, 시행 20260708)"
+  },
+  {
+   "attached_to": "건축물의 피난ㆍ방화구조 등의 기준에 관한 규칙",
+   "title": "고강도 콘크리트 기둥·보의 내화성능 관리기준 (고시, 시행 20080721)"
+  },
+  {
+   "attached_to": "건축물의 피난ㆍ방화구조 등의 기준에 관한 규칙",
+   "title": "벽체의 차음구조 인정 및 관리기준 (고시, 시행 20230112)"
+  },
+  {
+   "attached_to": "건축물의 피난ㆍ방화구조 등의 기준에 관한 규칙",
+   "title": "소음방지를 위한 층간 바닥충격음 차단 구조기준 (고시, 시행 20180921)"
+  },
+  {
+   "attached_to": "건축법 시행규칙",
+   "title": "건축행정시스템 운영규정 (훈령, 시행 20210218)"
+  },
+  {
+   "attached_to": "건축법 시행규칙",
+   "title": "건축공사 감리세부기준 (고시, 시행 20240710)"
+  },
+  {
+   "attached_to": "건축법 시행규칙",
+   "title": "실내건축의 구조·시공방법 등에 관한 기준 (고시, 시행 20260122)"
+  },
+  {
+   "attached_to": "건축법 시행규칙",
+   "title": "엔지니어링사업대가의 기준 (고시, 시행 20261120)"
+  },
+  {
+   "attached_to": "지능형건축물의 인증에 관한 규칙",
+   "title": "지능형건축물 인증기준 (고시, 시행 20201210)"
+  }
+ ],
+ "admin_rules_note": "법제처 체계도 응답이 단계마다 일부만 싣는다(행정규칙_수와 다를 수 있음). 전부는 요청 중.",
+ "hierarchy_source": {
+  "file": "src/lawmcp/bld_act_hier.json",
+  "sha256": "f034af31de111febe1ec6bc35a423ccbe2fee154de3b838bd4e74b71d20935ba"
+ }
+}

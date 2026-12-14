@@ -1,0 +1,106 @@
+{
+  "wave": "Wave 3 Track W3-2 (base)",
+  "updated_at": "2026-12-14T10:27:52+09:00",
+  "collector": "tools/fetch (lawpro-fetch Rust release binary, restart-safe State.last_call_unix, >=2250ms, 10-min backoff on 429)",
+  "rate_limit_compliance": {
+    "code_enforced_floor_ms": 2000,
+    "delay_ms": 2250,
+    "last_call_unix": 1797211568,
+    "paused_until": null,
+    "throttles_429_403": 0,
+    "pass2_idempotency_proof_duplicate_fetches": 0,
+    "prior_cache_overlap_refetches_in_batch": 86,
+    "refetch_scope_note": "Two distinct events with separate scopes: (1) prior_cache_overlap_refetches_in_batch=86 occurred during Batch W3-C2 Pass 2 (pc_1a2722061b4_34356) inside an isolated staging directory that omitted A/B/C1 output files on disk, causing lawpro-fetch's ledger+disk safety check to legitimately start re-fetching until cancelled at 10:26 KST; (2) pass2_idempotency_proof_duplicate_fetches=0 is the subsequent full-state checkpoint proof (pc_1a272296c2f_44200) with all 300 landed files staged on disk alongside fetch_ledger.jsonl (calls=0, skip_have=300, fail=0, exit=0)."
+  },
+  "wave3_batches": [
+    {
+      "batch": "W3-A_chain_ordin100",
+      "node": "note20u",
+      "pcompute_job_id": "pc_1a2720de0a9_43724",
+      "calls": 100,
+      "ok": 100,
+      "skip_have": 0,
+      "fail": 0,
+      "elapsed_s": 237,
+      "scope": "100 deduped chain ordinances (jobs_l3_ordin.jsonl; ordin_seq 1,266 -> 1,366)"
+    },
+    {
+      "batch": "W3-ENVFOOD-P1_priority",
+      "node": "note20u",
+      "pcompute_job_id": "pc_1a27211c8fb_5404",
+      "calls": 26,
+      "ok": 25,
+      "retry": 1,
+      "skip_have": 0,
+      "fail": 0,
+      "elapsed_s": 267,
+      "scope": "27 envfood Phase 1 lines (11 zero-HTTP SHA-256 copies from sibling kr-law-atlas repo (read-only) + 4 hier + 14 byeolpyo + 7 history MCP calls)"
+    },
+    {
+      "batch": "W3-B_chain_ordin100",
+      "node": "note20u",
+      "pcompute_job_id": "pc_1a272163171_38884",
+      "calls": 100,
+      "ok": 100,
+      "skip_have": 0,
+      "fail": 0,
+      "elapsed_s": 233,
+      "scope": "100 deduped chain ordinances (jobs_l3_ordin.jsonl; ordin_seq 1,366 -> 1,466)"
+    },
+    {
+      "batch": "W3-ENVFOOD-P2_priority",
+      "node": "note20u",
+      "pcompute_job_id": "pc_1a27219faea_36256",
+      "calls": 23,
+      "ok": 23,
+      "skip_have": 0,
+      "fail": 0,
+      "elapsed_s": 60,
+      "scope": "17 envfood Phase 2 E3 regression lines (11 historical HTMLs + 6 get_law_info + 6 lsRvsDocInfoR.do; 44/44 envfood done)"
+    },
+    {
+      "batch": "W3-C1_breadth_hier50",
+      "node": "note20u",
+      "pcompute_job_id": "pc_1a2721b3333_41684",
+      "calls": 50,
+      "ok": 50,
+      "skip_have": 0,
+      "fail": 0,
+      "elapsed_s": 311,
+      "scope": "50 deduped breadth hier (law_atlas_breadth.jsonl lines 53-102)"
+    },
+    {
+      "batch": "W3-C2_breadth_hier50",
+      "node": "note20u",
+      "pcompute_job_id": "pc_1a2722061b4_34356",
+      "pass1_calls": 50,
+      "pass1_ok": 50,
+      "pass1_fail": 0,
+      "pass1_elapsed_s": 308,
+      "scope": "50 deduped breadth hier (law_atlas_breadth.jsonl lines 103-152; Pass 1 50/50 ok; Pass 2 cancelled after 86 isolated-staging refetches)"
+    },
+    {
+      "batch": "W3-DEDUP300_idempotency_proof",
+      "node": "note20u",
+      "pcompute_job_id": "pc_1a272296c2f_44200",
+      "calls": 0,
+      "ok": 0,
+      "skip_have": 300,
+      "fail": 0,
+      "elapsed_s": 0,
+      "scope": "Restart-safe checkpoint dedup proof over all 300 Wave 3 jobs (200 ordin + 100 hier) staged on disk with ledger"
+    }
+  ],
+  "totals_after_wave3": {
+    "wave3_unique_targets_ok": 348,
+    "wave3_unique_targets_fail": 0,
+    "envfood_requests_serviced": "44/44 (100%, oke-lawpro-envfood.done.jsonl)",
+    "breadth_requests_done": "152/1624 (2 pilot ordin + 150 hier done; 1472 hier remaining)",
+    "chain_ordinances_collected": "1466/3499 (+200 in Wave 3; 2033 remaining queued)",
+    "hierarchy_files_total": 154,
+    "fetch_ledger_lines": 3272,
+    "fetch_ledger_sha256": "07ce6ec18b3a0b628a3083ddb874671b70e226b1eb99ec4f64931e6d07b9e95c",
+    "breadth_done_sha256": "a6db333b170cd316e7e62f208556166966f737880fd737e6257572e6a74291ae",
+    "envfood_done_sha256": "dc5224b47a5052c4c9861c5f3d6921cc3b4cd50be183f7d593709d10bb951cbb"
+  }
+}

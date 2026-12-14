@@ -1,0 +1,45 @@
+{
+  "all_equal": true,
+  "files": [
+    {
+      "bytes_a": 535945,
+      "bytes_b": 535945,
+      "equal": true,
+      "file": "values.jsonl",
+      "sha256_a": "283c7c2d1b97434236271e70ff6d16a34cb9084cf4488d4720757ee8a1680458",
+      "sha256_b": "283c7c2d1b97434236271e70ff6d16a34cb9084cf4488d4720757ee8a1680458"
+    },
+    {
+      "bytes_a": 100897,
+      "bytes_b": 100897,
+      "equal": true,
+      "file": "absent.jsonl",
+      "sha256_a": "4cb4d14f9c3f378353df34976613406934734492d8ee9338bb55831fcdbf7835",
+      "sha256_b": "4cb4d14f9c3f378353df34976613406934734492d8ee9338bb55831fcdbf7835"
+    },
+    {
+      "bytes_a": 20455,
+      "bytes_b": 20455,
+      "equal": true,
+      "file": "bounds.jsonl",
+      "sha256_a": "4b7ab957d2e927b4e986721607ebac6b7c1416876b06c66ba72fb090424fb044",
+      "sha256_b": "4b7ab957d2e927b4e986721607ebac6b7c1416876b06c66ba72fb090424fb044"
+    },
+    {
+      "bytes_a": 294979,
+      "bytes_b": 294979,
+      "equal": true,
+      "file": "review.jsonl",
+      "sha256_a": "1d192cbf56f2fd821e0ff6dbb2d16df30b39a79ecb60aa19c9abdf58da259124",
+      "sha256_b": "1d192cbf56f2fd821e0ff6dbb2d16df30b39a79ecb60aa19c9abdf58da259124"
+    },
+    {
+      "bytes_a": 5996,
+      "bytes_b": 5996,
+      "equal": true,
+      "file": "summary.json",
+      "sha256_a": "ba8d500b04df4334c8e144a606dc8fc0554a3038c39e45ac1ff6f89d46952229",
+      "sha256_b": "ba8d500b04df4334c8e144a606dc8fc0554a3038c39e45ac1ff6f89d46952229"
+    }
+  ]
+}

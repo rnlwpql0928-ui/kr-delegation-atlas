@@ -1,0 +1,70 @@
+{
+  "wave": "Wave 2 Track W2-1 (base)",
+  "updated_at": "2026-12-14T06:20:12+09:00",
+  "collector": "tools/fetch (lawpro-fetch Rust release binary, restart-safe State.last_call_unix, >=2250ms, 10-min backoff on 429)",
+  "rate_limit_compliance": {
+    "delay_ms": 2250,
+    "last_call_unix": 1797196777,
+    "paused_until": null,
+    "throttles_429_403": 0,
+    "duplicate_fetches": 0
+  },
+  "wave2_batches": [
+    {
+      "batch": "A_osh_phase1_and_hwp7",
+      "node": "note20u",
+      "pcompute_job_id": "pc_1a271335761_39492",
+      "calls": 28,
+      "ok": 28,
+      "skip_have": 0,
+      "fail": 0,
+      "elapsed_s": 73,
+      "scope": "15 OSH Phase 1 lines (21 MCP calls + 5 zero-HTTP SHA-256 copies from sibling kr-law-atlas repo (read-only)) + 7 ministerial/municipal numeric HWP5 files"
+    },
+    {
+      "batch": "B_osh_phase2_historical_and_reasons",
+      "node": "note20u",
+      "pcompute_job_id": "pc_1a2713b970d_22964",
+      "calls": 25,
+      "ok": 25,
+      "skip_have": 0,
+      "fail": 0,
+      "elapsed_s": 65,
+      "scope": "19 OSH Phase 2 lines (12 historical HTMLs + 6 get_law_info JSONs + 6 lsRvsDocInfoR.do HTMLs + 1 byeolpyo 32 JSON)"
+    },
+    {
+      "batch": "C_breadth_hier50_and_chain_ordin50",
+      "node": "note20u",
+      "pcompute_job_id": "pc_1a27140134c_916",
+      "pass1": {
+        "calls": 100,
+        "ok": 100,
+        "skip_have": 0,
+        "fail": 0,
+        "elapsed_s": 420
+      },
+      "pass2_dedup_proof": {
+        "calls": 0,
+        "ok": 0,
+        "skip_have": 100,
+        "fail": 0,
+        "elapsed_s": 0
+      },
+      "scope": "50 deduped breadth hier (law_atlas_breadth.jsonl lines 3-52) + 50 deduped chain ordinances (jobs_l3_ordin.jsonl)"
+    }
+  ],
+  "totals_after_wave2": {
+    "wave2_http_calls_total": 153,
+    "wave2_http_ok_total": 153,
+    "wave2_http_fail_total": 0,
+    "osh_requests_serviced": "34/34 (100%, oke-lawpro-osh.done.jsonl)",
+    "breadth_requests_done": "52/1624 (2 pilot ordin + 50 hier done; 1572 hier remaining)",
+    "chain_ordinances_collected": "1266/3499 (+50 in Wave 2; 2233 remaining queued)",
+    "hierarchy_files_total": 51,
+    "hwp_files_in_pipeline": 21,
+    "fetch_ledger_lines": 2537,
+    "fetch_ledger_sha256": "eb6a3945a7748b3de716d6bb5cd4de6a60ce66722cf49df8056d80f124e7a11d",
+    "breadth_done_sha256": "97b47a581aa27a03dd7da5502f8cdbab72ae593dec2acbd314f982e771c4d23c",
+    "osh_done_sha256": "def20553a0804c907e5de2afae1ecfe1b0ecbabd4e04f212d9332757981dd0b7"
+  }
+}

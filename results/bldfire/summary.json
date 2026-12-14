@@ -1,0 +1,83 @@
+{
+ "schema": "law-atlas-pro.bldfire.summary.v1",
+ "built": "2026-12-14",
+ "candidates": 27,
+ "human_checked_count": 0,
+ "model_reviewed_count": 27,
+ "active_fp_count": 0,
+ "active_fp_rate_pct": 0.0,
+ "resolved_former_fps": [
+  {
+   "former_id": "BF-F1-04",
+   "reason": "건축 별표 1 18. 창고시설 머리말(제2종 근린생활시설 제외) + 가. 창고(물품저장시설) 반영 → BldFire.Use.Checks.sharedStorage_b = true, sharedStorage_b_1000 = [B_WAREHOUSE]"
+  },
+  {
+   "former_id": "BF-F1-05",
+   "reason": "건축 별표 1 18. 창고시설 머리말(제2종 근린생활시설 제외) + 라. 집배송 시설 반영 → BldFire.Use.Checks.orderDelivery_b = true, orderDelivery_b_500 = [B_WAREHOUSE]"
+  },
+  {
+   "former_id": "BF-F1-06",
+   "reason": "소방 별표 4 5.다.2)(지하층 150㎡ 이상) 반영 → BldFire.Fire.parkingSuppress_covered_by_5da2 = true (일반 지하층 300㎡는 5.다.2)가 덮음)"
+  }
+ ],
+ "by_stage": {
+  "F1": 6,
+  "F2": 15,
+  "F3": 6
+ },
+ "by_type": {
+  "같은 개념 다른 말": 1,
+  "같은 용도 다른 문턱": 1,
+  "같은 용도 다른 분류": 11,
+  "범위 역전": 1,
+  "빈칸(이름 적힌 칸 없음)": 3,
+  "짝 문턱 잣대 어긋남": 1,
+  "한쪽에만 있는 용도": 3,
+  "현행 목록에 없는 법령 이름 인용": 6
+ },
+ "by_method": {
+  "기계 검사": 3,
+  "기계 검사(bfscan cites)": 6,
+  "모델 읽기": 1,
+  "증명": 17
+ },
+ "verdict_by_stage": {
+  "F1": {
+   "맞음": 6
+  },
+  "F2": {
+   "맞음": 15
+  },
+  "F3": {
+   "맞음": 6
+  }
+ },
+ "sample30": {
+  "scope": "F3_only_30_samples",
+  "note": "results/bldfire/sample30.jsonl은 F3 구조·참조 결함 전용 30표본 원문 대조(활성 F3 6건 전수 맞음 + 제외·해소 24건: old_marker 제외 10, 시행예정 MST 289319 해소 1, refs 해소 4, 부칙 제외 9 — 모두 제외맞음)이다. F1·F2·F3 전 단계 통합 1차 이종 모델 30표본 교차 검수(COS gpt-6-2-thinking xhigh 27/28 TP + AIS-Web gemini-4-neon xhigh 25/28 TP + 제외 대조 2/2 EXCL_OK → 지적 3건 원인 수정 후 최종 활성 27건 미해소 오탐 0/27)와는 별개 집계다.",
+  "by_verdict": {
+   "맞음": 6,
+   "제외맞음": 24
+  },
+  "cross_stage_dual_model_30": {
+   "pass1_active_checked": 28,
+   "pass1_excluded_controls": 2,
+   "cos_tp_fp": "27/28 TP, 1 FP (3.57%)",
+   "ais_tp_fp": "25/28 TP, 3 FP (10.71%)",
+   "excluded_controls_both_ok": 2,
+   "disputed_fixed_at_root_cause": 3,
+   "final_active_candidates": 27,
+   "final_unresolved_fp": 0
+  }
+ },
+ "regression": {
+  "cases": 13,
+  "caught": 13,
+  "caught_by_names": 11,
+  "caught_by_cites": 11,
+  "caught_by_organs": 1,
+  "caught_by_dates": 1,
+  "missed": []
+ },
+ "node_id_out_of_spec": []
+}

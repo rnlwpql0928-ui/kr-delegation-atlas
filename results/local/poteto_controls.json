@@ -1,0 +1,310 @@
+{
+  "track": "base (Track 1 / Wave 3 Track W3-2)",
+  "generated_at_kst": "2026-12-14T14:45:00+09:00",
+  "antecedent_hit_counts": {
+    "range_modules_total": 68,
+    "range_empty_modules": 0,
+    "range_values_total": 6009,
+    "range_min_values_per_module": 1,
+    "range_max_values_per_module": 206,
+    "wave3_updated_range_witnesses": {
+      "C_001649_111_aircraft_inside_length": 3,
+      "C_001649_81_1_delta_inside_length": 21,
+      "HwpTables_municipalBrokerageAll_length": 208,
+      "oldlap_job_id": "pc_1a2725e400d_1920"
+    },
+    "ordin_modules_total": 9,
+    "ordin_basis_edges_proved": 747,
+    "ordin_faults_proved": 22,
+    "ordin_fault_bearing_modules": 4,
+    "ordin_clean_modules": 5
+  },
+  "lean_negative_controls": {
+    "status": "PASS",
+    "oldlap_job_id": "pc_1a27053c0ef_42648",
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "non_destructive": true,
+    "temp_files_deleted_after_run": true,
+    "placeholder_lg_hits_in_lean": 0,
+    "forbidden_token_hits_in_lean": 0,
+    "controls_total": 4,
+    "controls_refuted": 4,
+    "cases": [
+      {
+        "id": "NC1_zoning_cap_breach",
+        "target": "LawProLocal.Gen.Range.C_009419_84_1_i1.chain (.le 50/100)",
+        "injected_value": "60/100 (60% > 50% cap)",
+        "expected": "elaboration failure (rc != 0)",
+        "observed_rc": 1,
+        "observed_error": "Tactic `decide` proved that the proposition LawPro.LocalValue.inRange LawProLocal.Gen.Range.C_009419_84_1_i1.chain ... is false"
+      },
+      {
+        "id": "NC2_tax_pm50_breach",
+        "target": "LawProLocal.Gen.Range.C_001649_111_1_of.chain (.pm 1/1 50/100)",
+        "injected_value": "160/100 (+60% > +50% cap)",
+        "expected": "elaboration failure (rc != 0)",
+        "observed_rc": 1,
+        "observed_error": "Tactic `decide` proved that the proposition LawPro.LocalValue.inRange LawProLocal.Gen.Range.C_001649_111_1_of.chain ... is false"
+      },
+      {
+        "id": "NC3_gwangjin_faults_nonempty",
+        "target": "KR.Ordin_3040000_2145180.faults (deleted 주차장법 제12조제6항)",
+        "injected_claim": "KR.Ordin_3040000_2145180.faults = []",
+        "expected": "elaboration failure (rc != 0)",
+        "observed_rc": 1,
+        "observed_error": "Tactic `decide` proved that the proposition KR.Ordin_3040000_2145180.faults = [] is false"
+      },
+      {
+        "id": "NC4_brokerage_hwp_cap_breach",
+        "target": "LawProLocal.Gen.Range.C_007292_byl1_1_1_rate.chain (.le 6/1000)",
+        "injected_value": "7/1000 (> 6/1000 cap)",
+        "expected": "elaboration failure (rc != 0)",
+        "observed_rc": 1,
+        "observed_error": "Tactic `decide` proved that the proposition LawPro.LocalValue.inRange LawProLocal.Gen.Range.C_007292_byl1_1_1_rate.chain ... is false"
+      }
+    ]
+  },
+  "wave2_hwp_negative_controls": {
+    "status": "PASS",
+    "receipt_path": "results/hwp/poteto_controls.json",
+    "receipt_sha256": "e16ea922b515c3b5a1f195bbbb1ebe623bece17938dce2e70ebe0476c570accd",
+    "oldlap_job_id": "pc_1a271d83998_34960",
+    "controls_total": 6,
+    "controls_refuted": 6
+  },
+  "wave3_lean_negative_controls": {
+    "status": "PASS",
+    "oldlap_job_id": "pc_1a2725e400d_1920",
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "non_destructive": true,
+    "temp_files_deleted_after_run": true,
+    "cleaned_temp_lake_build": true,
+    "controls_total": 2,
+    "controls_refuted": 2,
+    "cumulative_base_lean_controls_refuted": "12/12 (Wave 1: 4/4 + Wave 2 HWP: 6/6 + Wave 3 Range: 2/2)",
+    "cases": [
+      {
+        "id": "NC_W3_1_aircraft_pm50_breach",
+        "target": "LawProLocal.Gen.Range.C_001649_111_aircraft.chain (.pm 3/1000 50/100)",
+        "injected_value": "5/1000 (0.5% > 0.45% upper cap)",
+        "expected": "elaboration failure (rc != 0)",
+        "observed_rc": 1,
+        "observed_error": "Tactic `decide` proved that the proposition LawPro.LocalValue.inRange LawProLocal.Gen.Range.C_001649_111_aircraft.chain ... is false"
+      },
+      {
+        "id": "NC_W3_2_tax81_delta_breach",
+        "target": "LawProLocal.Gen.Range.C_001649_81_1_delta.chain (.le 50/100)",
+        "injected_value": "60/100 (60% > 50% cap)",
+        "expected": "elaboration failure (rc != 0)",
+        "observed_rc": 1,
+        "observed_error": "Tactic `decide` proved that the proposition LawPro.LocalValue.inRange LawProLocal.Gen.Range.C_001649_81_1_delta.chain ... is false"
+      }
+    ]
+  },
+  "rust_property_tests": {
+    "status": "PASS",
+    "zero_external_proptest_deps": true,
+    "all_crate_roots_forbid_unsafe": true,
+    "forbid_unsafe_crate_roots_count": 12,
+    "unified_ci_note20u_job_id": "pc_1a2731242e2_41780",
+    "total_tests_passed": 172,
+    "total_tests_failed": 0,
+    "crates": {
+      "tools/fetch": {
+        "note20u_job_id": "pc_1a2731242e2_41780",
+        "forbid_unsafe_code": true,
+        "fmt_check": "PASS",
+        "clippy_D_warnings": "PASS",
+        "tests_passed": 45,
+        "tests_failed": 0,
+        "restart_pacing_test": "fake_run::restart_respects_pacing_from_persisted_state + restart_at_subsecond_boundary_respects_full_2250ms_pacing + restart_with_legacy_whole_second_state_uses_conservative_fallback",
+        "file_sha256": "a5471f725a38a3319d8df93f63c2169ea51630089be54c58aa091a402ed3f763"
+      },
+      "tools/local/chains": {
+        "note20u_job_id": "pc_1a2731242e2_41780",
+        "forbid_unsafe_code": true,
+        "fmt_check": "PASS",
+        "clippy_D_warnings": "PASS",
+        "tests_passed": 30,
+        "tests_failed": 0
+      },
+      "tools/local/ordin": {
+        "note20u_job_id": "pc_1a2731242e2_41780",
+        "forbid_unsafe_code": true,
+        "fmt_check": "PASS",
+        "clippy_D_warnings": "PASS",
+        "tests_passed": 46,
+        "tests_failed": 0,
+        "property_test": "range::tests::prop_bounds_oracle_and_site_boundary_invariant",
+        "seed": "0x5EED_CAFE_1214",
+        "generated_cases": 1600,
+        "boundary_invariant_added": "valid_ordin_site enforces KR:ordin:<7-digit non-zero lg_code>:<digits ordin_id>:<8-digit ef_yd>",
+        "positive_control": "strict `<` mutant disagrees at exact boundary 50/100 <= 50/100; placeholder 0000000 rejected in gen_ranges_with_bounds",
+        "file_sha256": "53d2fcf6455f37481c9f056019a74ac3e5f9baf9ef1dba51daf4291829798208",
+        "moved_regression_test": "resolve::tests::moved_vs_deleted_states_preserved (W3-F4: NodeState::Moved -> resolve_reason='moved', verified live on 1,466 ordinances pc_1a272f2230f_4676)",
+        "wave4_n5_f4_tests": [
+          "cite::tests::n5_short_link_fragment_context_preserves_surrounding_clause",
+          "cite::tests::n5_malformed_gangnam_citation_reveals_full_typo",
+          "cite::tests::prop_evidence_context_utf8_verbatim_and_min_context (seed=0x4E35_C0DE_2026, 500 cases)",
+          "resolve::tests::moved_vs_deleted_states_preserved",
+          "resolve::tests::f4_build_edges_distinguishes_moved_from_deleted_with_context"
+        ]
+      },
+      "tools/local/values": {
+        "note20u_job_id": "pc_1a2731242e2_41780",
+        "forbid_unsafe_code": true,
+        "vendored_ordin_forbid_unsafe_code": true,
+        "fmt_check": "PASS",
+        "clippy_D_warnings": "PASS",
+        "tests_passed": 38,
+        "tests_failed": 0,
+        "wave3_regression_test": "tax_haphan_classified_as_add_and_heavy_base_still_excluded (합한/합하여/합하는 -> op=add while preserving is_heavy_base guard above has_add)",
+        "property_tests": [
+          {
+            "name": "prop_tax_exemption_heavy_glued_and_standard_oracle",
+            "seed": "0xBA5E_FA11_2026",
+            "generated_cases": 1400,
+            "positive_control": "replacing 중과기준세율의 with 표준세율의 flips empty -> matched op=of",
+            "file_sha256": "fad47629d377b5ad0ca2ed6c04e750121387020b860a18855f65dca33cec6f8a"
+          },
+          {
+            "name": "prop_parking_surcharge_excludes_penalty_and_annex",
+            "seed": "0x9A8C_0018_1492",
+            "generated_cases": 800,
+            "positive_control": "과징금 체납액 100분의 5 -> empty while 주차요금의 4배 가산금 -> matched times_of_fee",
+            "file_sha256": "fad47629d377b5ad0ca2ed6c04e750121387020b860a18855f65dca33cec6f8a"
+          },
+          {
+            "name": "pipeline::prop_tests::prop_zoning_title_and_exception_para_oracle",
+            "seed": "0x2026_1214_A1B2",
+            "generated_cases": 720,
+            "positive_control": "removing exception keyword 취락지구 flips zoning_article false -> true",
+            "file_sha256": "84ea940f73d90d403b1d5d740ba0790844540a4fdf9bbf9cd3af58ae184cf3e1"
+          }
+        ]
+      },
+      "tools/hwp": {
+        "note20u_job_id": "pc_1a2731242e2_41780",
+        "forbid_unsafe_code": true,
+        "fmt_check": "PASS",
+        "clippy_D_warnings": "PASS",
+        "tests_passed": 13,
+        "tests_failed": 0,
+        "property_tests": "120 seeded numeric/compound-KRW/unit-banner/HWP5-HWPX cases + 4 Wave 2 blind-audit W2-AD-01..04 regressions",
+        "file_sha256": "033ed51cb3c5afdbdbb05118e87edcdd7935f5e76f2498c98756194561442ddd"
+      }
+    },
+    "clean_clone_without_upstream_verified": true
+  },
+  "lauren_review_3arm_replay": {
+    "same_command": "lawpro-ordin index + parse --central work_in/central_map.jsonl + cites (note20u pc_1a26ff3a590_20868)",
+    "arm_a_pre_amendment_detected": {
+      "pairs": 7,
+      "all_caught": true,
+      "old_seqs": [
+        "1663233",
+        "1754465",
+        "2122295",
+        "2116749",
+        "2161129",
+        "1927741",
+        "1914637"
+      ],
+      "excluded_alias_drop_pairs": [
+        "2188585"
+      ]
+    },
+    "arm_b_amended_control_cleared": {
+      "pairs": 7,
+      "all_cleared_to_zero": true,
+      "new_seqs": [
+        "2032883",
+        "2121231",
+        "2170951",
+        "2171799",
+        "2186997",
+        "2188371",
+        "2192611"
+      ]
+    },
+    "arm_c_near_miss_fp_rejected": {
+      "total_active_neighbor_ok_edges": 540,
+      "total_near_miss_fp_faults": 0,
+      "targets": {
+        "KR:act:001814:20260828#12-1": {
+          "label": "주차장법 제12조제1항 (active neighbor of deleted #12-6)",
+          "ok_edges": 235,
+          "fp_faults": 0,
+          "sample_docs": [
+            "KR:ordin:3000000:2080095:20251219",
+            "KR:ordin:3010000:2080500:20260325",
+            "KR:ordin:3020000:2079214:20261001"
+          ]
+        },
+        "KR:decree:004946:20260828#17": {
+          "label": "주차장법 시행령 제17조 (active neighbor of missing #17-2)",
+          "ok_edges": 56,
+          "fp_faults": 0,
+          "sample_docs": [
+            "KR:ordin:3020000:2079214:20261001",
+            "KR:ordin:3110000:2079661:20270101",
+            "KR:ordin:3210000:2141611:20250313"
+          ]
+        },
+        "KR:act:001823:20261112#61-1": {
+          "label": "건축법 제61조제1항 (active replacement of deleted 영 제86조제1항)",
+          "ok_edges": 79,
+          "fp_faults": 0,
+          "sample_docs": [
+            "KR:ordin:3400000:2060637:20260408",
+            "KR:ordin:3480000:2219466:20261110",
+            "KR:ordin:3730000:2101809:20251030"
+          ]
+        },
+        "KR:decree:002118:20261112#86-2": {
+          "label": "건축법 시행령 제86조제2항 (active neighbor of deleted #86-1)",
+          "ok_edges": 6,
+          "fp_faults": 0,
+          "sample_docs": [
+            "KR:ordin:4500000:2031332:20260415",
+            "KR:ordin:4721000:2222161:20251113",
+            "KR:ordin:5240000:2059258:20260903"
+          ]
+        },
+        "KR:decree:009419:20261203#84-1": {
+          "label": "국토계획법 시행령 제84조제1항 (active neighbor of deleted #84_2-3)",
+          "ok_edges": 137,
+          "fp_faults": 0,
+          "sample_docs": [
+            "KR:ordin:3820000:2149163:20250925",
+            "KR:ordin:3830000:2087598:20260331",
+            "KR:ordin:3860000:2068941:20260706"
+          ]
+        },
+        "KR:act:001814:20260828#12_2": {
+          "label": "주차장법 제12조의2 (active parent of L6-01 missing #12_2-2)",
+          "ok_edges": 27,
+          "fp_faults": 0,
+          "sample_docs": [
+            "KR:ordin:3900000:2158445:20261116",
+            "KR:ordin:3970000:2007263:20260813",
+            "KR:ordin:3980000:2038358:20260406"
+          ]
+        }
+      }
+    }
+  },
+  "no_comments_audit": {
+    "files_checked": [
+      "tools/local/ordin/src/range.rs",
+      "tools/local/values/src/text.rs",
+      "tools/local/values/src/pipeline.rs",
+      "tools/local/values/tests/fragments.rs",
+      "tools/hwp/src/table.rs",
+      "lean/local/LawProLocal/Range.lean",
+      "lean/local/LawProLocal/Hwp.lean"
+    ],
+    "todo_fixme_hack_workaround_hits": 0,
+    "status": "PASS"
+  }
+}

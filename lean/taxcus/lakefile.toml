@@ -1,0 +1,9 @@
+name = "TaxCus"
+defaultTargets = ["TaxCus"]
+
+[[require]]
+name = "LawKr"
+path = "../common"
+
+[[lean_lib]]
+name = "TaxCus"

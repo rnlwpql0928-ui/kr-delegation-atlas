@@ -1,0 +1,18 @@
+[package]
+name = "oshscan"
+version = "0.1.0"
+edition = "2021"
+description = "Deterministic HTML parser and structural/reference candidate detector for N2 산업안전보건법 chain (non-legal mechanical check)"
+publish = false
+
+[lib]
+path = "src/lib.rs"
+
+[[bin]]
+name = "oshscan"
+path = "src/main.rs"
+
+[dependencies]
+
+[profile.release]
+debug = false

@@ -1,0 +1,18 @@
+﻿건축법 시행령 별표 1 분류,소방시설법 시행령 별표 2 분류,Lean 상수
+2.가 아파트,1.가 아파트등,B_APT→F_APT
+2.나 연립주택,1.나 연립주택,B_ROW→F_ROW
+2.다 다세대주택,1.다 다세대주택,B_MULTI→F_MULTI
+3. 제1종 근린생활시설,2. 근린생활시설,B_GEUN1→F_GEUN
+4. 제2종 근린생활시설,2. 근린생활시설,B_GEUN2→F_GEUN
+5. 문화 및 집회시설,3. 문화 및 집회시설,B_CULT→F_CULT
+6. 종교시설,4. 종교시설,B_REL→F_REL
+7. 판매시설,5. 판매시설,B_SALE→F_SALE
+10. 교육연구시설,8. 교육연구시설,B_EDU→F_EDU
+12. 수련시설,10. 수련시설,B_TRAIN→F_TRAIN
+13. 운동시설,11. 운동시설,B_SPORT→F_SPORT
+14. 업무시설,12. 업무시설,B_OFFICE→F_OFFICE
+15. 숙박시설,13. 숙박시설,B_LODGE→F_LODGE
+16. 위락시설,14. 위락시설,B_AMUSE→F_AMUSE
+17. 공장,15. 공장,B_FACT→F_FACT
+18. 창고시설,16. 창고시설,B_WAREHOUSE→F_WAREHOUSE
+20. 자동차 관련 시설,18. 항공기 및 자동차 관련 시설,B_CAR→F_CAR

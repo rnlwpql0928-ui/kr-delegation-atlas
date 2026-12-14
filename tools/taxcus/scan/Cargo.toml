@@ -1,0 +1,18 @@
+[package]
+name = "taxcus-scan"
+version = "0.1.0"
+edition = "2021"
+description = "세무·관세 법령 묶음 지도(T0)와 구조·참조 결함 후보(T2)를 만드는 도구"
+publish = false
+
+[lib]
+name = "taxcus_scan"
+path = "src/lib.rs"
+
+[[bin]]
+name = "taxcus-scan"
+path = "src/main.rs"
+
+[dependencies]
+serde_json = { version = "1", features = ["preserve_order"] }
+regex = "1"

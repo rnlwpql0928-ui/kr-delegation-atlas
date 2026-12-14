@@ -1,0 +1,15 @@
+[package]
+name = "lawpro-hwp"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "Deterministic HWP5 (OLE2/BodyText) and HWPX (ZIP/XML) attached-table parser and Lean 4 generator for kr-delegation-atlas"
+publish = false
+
+[workspace]
+
+[dependencies]
+flate2 = { version = "1", default-features = false, features = ["rust_backend"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+sha2 = "0.10"

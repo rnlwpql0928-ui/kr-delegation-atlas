@@ -1,0 +1,1203 @@
+<!DOCTYPE html>
+<html lang="ko">
+ <head>
+  <script type="text/javascript">
+    $(document).ready(function () {
+        fn_law();
+    });
+</script> 
+ </head>
+ <body>
+  <input type="hidden" id="lsNm" name="lsNm" value="자본시장과 금융투자업에 관한 법률 시행규칙" /> 
+  <input type="hidden" id="lsId" name="lsId" value="010820" /> 
+  <input type="hidden" id="lsiSeq" name="lsiSeq" value="291415" /> 
+  <input type="hidden" id="ancYd" name="ancYd" value="20261020" /> 
+  <input type="hidden" id="efYd" name="efYd" value="20261020" /> 
+  <input type="hidden" id="ancNo" name="ancNo" value="02165" /> 
+  <input type="hidden" id="lsBdyChrCls" name="lsBdyChrCls" value="010202" /> 
+  <input type="hidden" id="lumIsConOrdin" value="" /> 
+  <input type="hidden" id="nwYnValue" value="Y" /> 
+  <input type="hidden" id="hstLnkDpYn" value="0" /> 
+  <script type="text/javascript">
+$(document).ready(function(){
+	fn_law(); // 구 이미지 치환
+
+	var isEtc = $("#viewWrap").hasClass("casePop");
+
+	// 조 트리 1depth 호출
+	//법령비교 아니고 본문 외 조회가 아닐때
+	if($("#asideLawNm").length > 0 && !isEtc){
+		if(isEng !== "Y"){
+			fSelectJoListAncInfoPTree('liBgcolorSpanJo','999','Y','291415','20261020','','','','');
+		}else{
+			fSelectJoList('liBgcolorSpanJo', '1', 'Y', '291415');
+		}
+	}
+
+});
+
+function fileLayer(temp){
+	var tempStr = $("#hwptext"+temp).attr("value");
+	if(tempStr.length > 32){
+ 		$("#hwptext"+temp).css("width", "80%").css("text-overflow", "ellipsis").css("overflow","hidden").css("white-space","nowrap");
+ 		$("#hwpxtext"+temp).css("width", "80%").css("text-overflow", "ellipsis").css("overflow","hidden").css("white-space","nowrap");
+ 		$("#pdftext"+temp).css("width", "80%").css("text-overflow", "ellipsis").css("overflow","hidden").css("white-space","nowrap");
+ 	}
+
+ 	$(".byl_pop").css("display","none");
+
+ 	//레이어높이값
+ 	var height = $("#fileSaveLayer"+temp).height();
+ 	//본문 제일 하단 위치값 
+	var pagePos = document.querySelector('#center');
+	pagePos = pagePos.getBoundingClientRect().bottom;
+	//레이어버튼위치값
+	var layPos =document.querySelector('#imgPos'+temp);
+	layPos = layPos.getBoundingClientRect().bottom;
+	var lay_pop = $('#fileSaveLayer'+temp);
+	var pos = $('#imgPos'+temp).position();
+	
+	if(pagePos > height+layPos){ //레이어가 잘리지 않을 때 
+		lay_pop.css('top', (pos.top)+25 + 'px');
+		lay_pop.css('left', '250px')
+	}else{ //레이어가 잘릴 때
+		lay_pop.css('top', ((pos.top)-height)+ 'px');
+		lay_pop.css('left', (pos.left)+25+'px');
+	}
+	document.getElementById("fileSaveLayer"+temp).style.display="block";
+}
+
+function copyToClipBoard(temp2){
+	var content = document.getElementById('textarea'+temp2);
+	content.select();
+	document.execCommand('copy');
+	alert("주소가 클립보드에 저장되었습니다.");
+	content.setSelectionRange(0,0);
+}
+
+function delLayer(temp){
+	document.getElementById("fileSaveLayer"+temp).style.display="none";
+}
+var isDark = document.body.classList.contains("dark");
+fn_darkImage(isDark);
+
+new MutationObserver(function(){
+	if (document.body.classList.contains('dark')) return;
+	$('iframe[src*="viewer/skin/"]').each(function (){
+		this.src = this.src.replace('viewer/skin/', 'viewer/skin_light/');
+	});
+}).observe(document.body, {childList:true, subtree:true, attributes:true, attributeFilter:['src']});
+</script> 
+  <div id="contentBody" class="scr_ctrl contentBody"> 
+   <div id="sideCenter" class="cont_area sideCenter" style="width: 1635px; opacity: 1;"> 
+    <!-- 연혁법령 안내문구 --> 
+    <!-- 법령명 --> 
+    <div id="conTop" class="cont_top conTop"> 
+     <a id="top"></a> 
+     <!-- 국민신문고 연결배너 출력 --> 
+     <h2> 자본시장과 금융투자업에 관한 법률 시행규칙 <span>( 약칭: 자본시장법 시행규칙 )</span> </h2> 
+     <div class="ct_sub"> 
+      <span> [시행 2026. 10. 20.] [총리령 제2165호, 2026. 10. 20., 일부개정] </span> 
+     </div> 
+    </div> 
+    <!-- 소관부처 --> 
+    <div id="conScroll" class="scr_area conScroll" style="overflow-y: auto; height: 561px; width: 1635px;"> 
+     <div class="cont_subtit"> 
+      <p> <a title="팝업으로 이동" onclick="cptOfiPop('http://www.fsc.go.kr'); return false;" href="#AJAX" target="_blank"> <span title="http://www.fsc.go.kr" style="cursor: pointer;"> 금융위원회 </span> (<span title="" style="cursor: pointer;">자본시장과-투자매매중개업, 증권발행</span>), 02-2100-2651 </a> </p> 
+      <p> <a title="팝업으로 이동" onclick="cptOfiPop('http://www.fsc.go.kr'); return false;" href="#AJAX" target="_blank"> <span title="http://www.fsc.go.kr" style="cursor: pointer;"> 금융위원회 </span> (<span title="" style="cursor: pointer;">자본시장과-파생상품</span>), 02-2100-2654 </a> </p> 
+      <p> <a title="팝업으로 이동" onclick="cptOfiPop('http://www.fsc.go.kr'); return false;" href="#AJAX" target="_blank"> <span title="http://www.fsc.go.kr" style="cursor: pointer;"> 금융위원회 </span> (<span title="" style="cursor: pointer;">자산운용과-집합투자, 신탁, 투자일임, 투자자문</span>), 02-2100-2661 </a> </p> 
+      <p> <a title="팝업으로 이동" onclick="cptOfiPop('http://www.fsc.go.kr'); return false;" href="#AJAX" target="_blank"> <span title="http://www.fsc.go.kr" style="cursor: pointer;"> 금융위원회 </span> (<span title="" style="cursor: pointer;">공정시장과-사업보고서, 상장회사특례, 불공정거래</span>), 02-2100-2681 </a> </p> 
+     </div> 
+     <!-- 조문정보 --> 
+     <a name="J1:0" id="J1:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0001', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000100" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="1:0:000100:100113693" /> <span class="bl"><label for="Y000100"> 제1조(목적) </label> </span> 이 규칙은 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439331','ALLJO','');" href="javascript:;">「자본시장과 금융투자업에 관한 법률」</a> 및 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439333','ALLJO','');" href="javascript:;">같은 법 시행령</a>에서 위임된 사항과 그 시행에 관하여 필요한 사항을 규정함을 목적으로 한다. </p> 
+      </div> 
+     </div> 
+     <a name="J1:2" id="J1:2"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0001', '02' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000102" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="1:2:000102:100113695" /> <span class="bl"><label for="Y000102"> 제1조의2(금융투자업의 적용배제) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439339','ALLJO','');" href="javascript:;">「자본시장과 금융투자업에 관한 법률 시행령」</a>(이하 “영”이라 한다) <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439335','JO','');" href="javascript:;">제7조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439337','JO','');" href="javascript:;">제1항</a><a title="팝업으로 이동" class="link sfon4" onclick="javascript:fncLsLawPop('1035439501','JO','');" href="javascript:;">제4호</a>에서 “총리령으로 정하는 발행요건 등”이란 해당 파생결합증권의 발행인이 전문투자자일 것을 말한다. </p>
+       <p class="pty1_de2"> <span class="sfon">[본조신설 2013. 8. 29.]</span> </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J2:0" id="J2:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0002', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '010820', '291415', '100113697', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+       <li><a href="javascript:;" onclick="joDelegatePop('291415', '0002', '00', '010102');return false; " style="text-decoration: none;" title="위임행정규칙 팝업으로 이동"> <img src="/LSW/assets/images/viewer/btn-haeng.svg" alt="위임행정규칙버튼" /> </a></li> 
+       <li><a href="javascript:;" onclick="openCtlInfoList('291415', '010820', '0002', '00');return false;" style="text-decoration: none;" title="관련규정 팝업으로 이동"> <img src="/LSW/assets/images/viewer/btn-gyu.svg" alt="관련규제버튼" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000200" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="2:0:000200:100113697" /> <span class="bl"><label for="Y000200"> 제2조(인가심사기간에 넣지 않는 기간) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440257','ALLJO','');" href="javascript:;">「자본시장과 금융투자업에 관한 법률」</a>(이하 “법”이라 한다) <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440305','JO','');" href="javascript:;">제13조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440273','JO','');" href="javascript:;">제3항</a>에서 “총리령으로 정하는 기간”이란 다음 각 호의 어느 하나에 해당하는 기간을 말한다. <span class="sfon">&lt;개정 2011. 2. 7., 2021. 12. 9., 2026. 10. 20.&gt;</span> </p>
+       <p class="pty1_de2_1"> </p> 
+       <p class="pty1_de2h">1. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440265','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440267','JO','');" href="javascript:;">제12조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439495','JO','');" href="javascript:;">제2항</a> 각 호의 요건을 충족하는지를 확인하기 위하여 다른 기관 등으로부터 필요한 자료를 제공받는 데에 걸리는 기간 </p> 
+       <p class="pty1_de2h">2. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440307','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440309','JO','');" href="javascript:;">제13조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440311','JO','');" href="javascript:;">제2항</a> 후단에 따라 인가신청서 흠결의 보완을 요구한 경우에는 그 보완기간 </p> 
+       <p class="pty1_de2h">3. 금융투자업인가를 받으려는 자, 금융투자업인가를 받으려는 자의 대주주(<a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439497','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439499','JO','');" href="javascript:;">제12조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440301','JO','');" href="javascript:;">제2항</a><a title="팝업으로 이동" class="link sfon4" onclick="javascript:fncLsLawPop('1035440269','JO','');" href="javascript:;">제6호</a><a title="팝업으로 이동" class="link sfon5" onclick="javascript:fncLsLawPop('1035440271','JO','');" href="javascript:;">가목</a>에 따른 대주주를 말한다. 이하 같다) 또는 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439491','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439493','JO','');" href="javascript:;">제12조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440259','JO','');" href="javascript:;">제2항</a><a title="팝업으로 이동" class="link sfon4" onclick="javascript:fncLsLawPop('1035440261','JO','');" href="javascript:;">제1호</a><a title="팝업으로 이동" class="link sfon5" onclick="javascript:fncLsLawPop('1035440263','JO','');" href="javascript:;">나목</a>에 따른 외국 금융투자업자(이하 “외국 금융투자업자”라 한다)를 상대로 형사소송 절차가 진행되고 있거나 금융위원회, 공정거래위원회, 국세청, 공소청, 중대범죄수사청 또는 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440303','ALLJO','');" href="javascript:;">「금융위원회의 설치 등에 관한 법률」</a>에 따른 금융감독원(이하 “금융감독원”이라 한다) 등(외국 금융투자업자인 경우에는 이들에 준하는 본국의 감독기관 등을 포함한다)에 의한 조사ㆍ검사 등의 절차가 진행되고 있고, 그 소송이나 조사ㆍ검사 등의 내용이 인가심사에 중대한 영향을 미칠 수 있다고 인정되는 경우에는 소송이나 조사ㆍ검사 등과 관련하여 <a href="#AJAX" title="팝업으로 이동" class="delegatedAdmRul_link" onclick="javascript:joDelegatePop('291415','0002','00','010102','DEG','금융위원회가 정하여 고시하는','24325');">금융위원회가 정하여 고시하는</a> 기간 </p> 
+       <p class="pty1_de2"> <span class="sfon">[제목개정 2021. 12. 9.]</span> </p> 
+       <div class="rule_area"> 
+        <div class="btn_rule"> 
+         <a href="javascript:viewDelegatedAdmRul('000200', '291415', '0002', '00', '010102')"><img id="delegatedAdmRul_img_000200" src="/LSW/assets/images/viewer/btn_adminRuleOpen.svg" title="위임행정규칙" alt="위임행정규칙" /></a> 
+        </div> 
+        <div id="delegated_000200" class="rule_box" style="display: none;"></div> 
+       </div> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J2:2" id="J2:2"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0002', '02' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '010820', '291415', '100113699', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+       <li><a href="javascript:;" onclick="joDelegatePop('291415', '0002', '02', '010102');return false; " style="text-decoration: none;" title="위임행정규칙 팝업으로 이동"> <img src="/LSW/assets/images/viewer/btn-haeng.svg" alt="위임행정규칙버튼" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000202" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="2:2:000202:100113699" /> <span class="bl"><label for="Y000202"> 제2조의2(업무 단위 추가등록 검토기간에 넣지 않는 기간) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440315','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440285','JO','');" href="javascript:;">제16조의2</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440287','JO','');" href="javascript:;">제7항</a>에서 “총리령으로 정하는 기간”이란 다음 각 호의 어느 하나에 해당하는 기간을 말한다. <span class="sfon">&lt;개정 2026. 10. 20.&gt;</span> </p>
+       <p class="pty1_de2_1"> </p> 
+       <p class="pty1_de2h">1. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440279','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440281','JO','');" href="javascript:;">제12조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440283','JO','');" href="javascript:;">제2항</a> 각 호(같은 항 제3호 및 제6호는 제외한다)의 요건을 충족하는지를 확인하기 위해 다른 기관 등으로부터 필요한 자료를 제공받는 데에 걸리는 기간 </p> 
+       <p class="pty1_de2h">2. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440275','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440313','JO','');" href="javascript:;">제16조의2</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440277','JO','');" href="javascript:;">제3항</a> 후단에 따른 등록신청서 흠결의 보완을 요구한 경우에는 그 보완기간 </p> 
+       <p class="pty1_de2h">3. 금융투자업 업무 단위를 추가등록하려는 자를 상대로 형사소송 절차가 진행되고 있거나 금융위원회, 공정거래위원회, 국세청, 공소청, 중대범죄수사청 또는 금융감독원 등에 의한 조사ㆍ검사 등의 절차가 진행되고 있고, 그 소송이나 조사ㆍ검사 등의 내용이 인가심사에 중대한 영향을 미칠 수 있다고 인정되는 경우에는 소송이나 조사ㆍ검사 등과 관련하여 금융위원회가 정하여 고시하는 기간 </p> 
+       <p class="pty1_de2"> <span class="sfon">[본조신설 2021. 12. 9.]</span> </p> 
+       <div class="rule_area"> 
+        <div class="btn_rule"> 
+         <a href="javascript:viewDelegatedAdmRul('000202', '291415', '0002', '02', '010102')"><img id="delegatedAdmRul_img_000202" src="/LSW/assets/images/viewer/btn_adminRuleOpen.svg" title="위임행정규칙" alt="위임행정규칙" /></a> 
+        </div> 
+        <div id="delegated_000202" class="rule_box" style="display: none;"></div> 
+       </div> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J3:0" id="J3:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0003', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '010820', '291415', '100113701', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+       <li><a href="javascript:;" onclick="joDelegatePop('291415', '0003', '00', '010102');return false; " style="text-decoration: none;" title="위임행정규칙 팝업으로 이동"> <img src="/LSW/assets/images/viewer/btn-haeng.svg" alt="위임행정규칙버튼" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000300" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="3:0:000300:100113701" /> <span class="bl"><label for="Y000300"> 제3조(예비인가심사기간에 넣지 않는 기간) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440317','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440289','JO','');" href="javascript:;">제14조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440291','JO','');" href="javascript:;">제3항</a>에서 “총리령으로 정하는 기간”이란 다음 각 호의 어느 하나에 해당하는 기간을 말한다. <span class="sfon">&lt;개정 2011. 2. 7., 2021. 12. 9., 2026. 10. 20.&gt;</span> </p>
+       <p class="pty1_de2_1"> </p> 
+       <p class="pty1_de2h">1. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440295','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440297','JO','');" href="javascript:;">제12조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440323','JO','');" href="javascript:;">제2항</a> 각 호의 요건을 충족하는지를 확인하기 위하여 다른 기관 등으로부터 필요한 자료를 제공받는 데에 걸리는 기간 </p> 
+       <p class="pty1_de2h">2. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440319','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440321','JO','');" href="javascript:;">제14조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440293','JO','');" href="javascript:;">제2항</a> 후단에 따른 예비인가신청서 흠결의 보완을 요구한 경우에는 그 보완기간 </p> 
+       <p class="pty1_de2h">3. 예비인가를 받으려는 자, 예비인가를 받으려는 자의 대주주 또는 외국 금융투자업자를 상대로 형사소송 절차가 진행되고 있거나 금융위원회, 공정거래위원회, 국세청, 공소청, 중대범죄수사청 또는 금융감독원 등(외국 금융투자업자인 경우에는 이들에 준하는 본국의 감독기관 등을 포함한다)에 의한 조사ㆍ검사 등의 절차가 진행되고 있고, 그 소송이나 조사ㆍ검사 등의 내용이 예비인가심사에 중대한 영향을 미칠 수 있다고 인정되는 경우에는 소송이나 조사ㆍ검사 등과 관련하여 금융위원회가 정하여 고시하는 기간 </p> 
+       <p class="pty1_de2"> <span class="sfon">[제목개정 2021. 12. 9.]</span> </p> 
+       <div class="rule_area"> 
+        <div class="btn_rule"> 
+         <a href="javascript:viewDelegatedAdmRul('000300', '291415', '0003', '00', '010102')"><img id="delegatedAdmRul_img_000300" src="/LSW/assets/images/viewer/btn_adminRuleOpen.svg" title="위임행정규칙" alt="위임행정규칙" /></a> 
+        </div> 
+        <div id="delegated_000300" class="rule_box" style="display: none;"></div> 
+       </div> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J4:0" id="J4:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0004', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '010820', '291415', '100113703', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+       <li><a href="javascript:;" onclick="joDelegatePop('291415', '0004', '00', '010102');return false; " style="text-decoration: none;" title="위임행정규칙 팝업으로 이동"> <img src="/LSW/assets/images/viewer/btn-haeng.svg" alt="위임행정규칙버튼" /> </a></li> 
+       <li><a href="javascript:;" onclick="openCtlInfoList('291415', '010820', '0004', '00');return false;" style="text-decoration: none;" title="관련규정 팝업으로 이동"> <img src="/LSW/assets/images/viewer/btn-gyu.svg" alt="관련규제버튼" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000400" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="4:0:000400:100113703" /> <span class="bl"><label for="Y000400"> 제4조(등록검토기간에 넣지 않는 기간) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440329','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440347','JO','');" href="javascript:;">제19조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440331','JO','');" href="javascript:;">제3항</a>에서 “총리령으로 정하는 기간”이란 다음 각 호의 어느 하나에 해당하는 기간을 말한다. <span class="sfon">&lt;개정 2011. 2. 7., 2021. 12. 9., 2026. 10. 20.&gt;</span> </p>
+       <p class="pty1_de2_1"> </p> 
+       <p class="pty1_de2h">1. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440343','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440345','JO','');" href="javascript:;">제18조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440327','JO','');" href="javascript:;">제2항</a> 각 호의 요건을 충족하는지를 확인하기 위하여 다른 기관 등으로부터 필요한 자료를 제공받는 데에 걸리는 기간 </p> 
+       <p class="pty1_de2h">2. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440299','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440325','JO','');" href="javascript:;">제19조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440341','JO','');" href="javascript:;">제2항</a> 후단에 따른 등록신청서 흠결의 보완을 요구한 경우에는 그 보완기간 </p> 
+       <p class="pty1_de2h">3. 금융투자업등록을 하려는 자, 금융투자업등록을 하려는 자의 대주주, <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440333','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440335','JO','');" href="javascript:;">제18조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440349','JO','');" href="javascript:;">제2항</a><a title="팝업으로 이동" class="link sfon4" onclick="javascript:fncLsLawPop('1035440351','JO','');" href="javascript:;">제1호</a> 각 목 외의 부분 단서에 따른 외국 투자자문업자(이하 “외국 투자자문업자”라 한다) 또는 같은 호 각 목 외의 부분 단서에 따른 외국 투자일임업자(이하 “외국 투자일임업자”라 한다)를 상대로 형사소송 절차가 진행되고 있거나 금융위원회, 공정거래위원회, 국세청, 공소청, 중대범죄수사청 또는 금융감독원 등(외국 투자자문업자 또는 외국 투자일임업자인 경우에는 이들에 준하는 본국의 감독기관 등을 포함한다)에 의한 조사ㆍ검사 등의 절차가 진행되고 있고, 그 소송이나 조사ㆍ검사 등의 내용이 등록검토에 중대한 영향을 미칠 수 있다고 인정되는 경우에는 소송이나 조사ㆍ검사 등과 관련하여 <a href="#AJAX" title="팝업으로 이동" class="delegatedAdmRul_link" onclick="javascript:joDelegatePop('291415','0004','00','010102','DEG','금융위원회가 정하여 고시하는','24331');">금융위원회가 정하여 고시하는</a> 기간 </p> 
+       <p class="pty1_de2"> <span class="sfon">[제목개정 2021. 12. 9.]</span> </p> 
+       <div class="rule_area"> 
+        <div class="btn_rule"> 
+         <a href="javascript:viewDelegatedAdmRul('000400', '291415', '0004', '00', '010102')"><img id="delegatedAdmRul_img_000400" src="/LSW/assets/images/viewer/btn_adminRuleOpen.svg" title="위임행정규칙" alt="위임행정규칙" /></a> 
+        </div> 
+        <div id="delegated_000400" class="rule_box" style="display: none;"></div> 
+       </div> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J5:0" id="J5:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0005', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li><a href="javascript:;" onclick="openCtlInfoList('291415', '010820', '0005', '00');return false;" style="text-decoration: none;" title="관련규정 팝업으로 이동"> <img src="/LSW/assets/images/viewer/btn-gyu.svg" alt="관련규제버튼" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000500" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="5:0:000500:100113705" /> <span class="bl"><label for="Y000500"> 제5조(재무건전성 유지) </label> </span> ① <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439517','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439519','JO','');" href="javascript:;">제30조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439523','JO','');" href="javascript:;">제1항</a><a title="팝업으로 이동" class="link sfon4" onclick="javascript:fncLsLawPop('1035439521','JO','');" href="javascript:;">제1호</a>에서 “총리령으로 정하는 금액”이란 다음 각 호의 사항에 해당하는 금액을 말한다. </p>
+       <p class="pty1_de2h">1. 유동자산에 설정한 대손충당금 </p> 
+       <p class="pty1_de2h">2. 후순위 차입금 </p> 
+       <p class="pty1_de2h">3. 금융리스 부채 </p> 
+       <p class="pty1_de2h">4. 자산평가이익 </p> 
+       <p class="pty1_de2h">5. 제1호부터 제4호까지에서 규정한 사항 외에 자본적 성격을 가지는 부채 등 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439513','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439511','JO','');" href="javascript:;">제30조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439515','JO','');" href="javascript:;">제1항</a>에 따른 영업용순자본(이하 “영업용순자본”이라 한다)에 포함시킬 필요가 있다고 <a href="#AJAX" title="팝업으로 이동" class="delegatedAdmRul_link_not" onclick="javascript:joDelegatePop('291415','0005','00','010102','NOT','금융위원회가 정하여 고시하는','37829');">금융위원회가 정하여 고시하는</a> 사항 </p> 
+       <p class="pty1_de2_1">② <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439503','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439505','JO','');" href="javascript:;">제30조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439507','JO','');" href="javascript:;">제1항</a><a title="팝업으로 이동" class="link sfon4" onclick="javascript:fncLsLawPop('1035439509','JO','');" href="javascript:;">제2호</a>에서 “총리령으로 정하는 자산”이란 다음 각 호의 사항에 해당하는 금액을 말한다. </p> 
+       <p class="pty1_de2h">1. 선급금 </p> 
+       <p class="pty1_de2h">2. 선급비용 </p> 
+       <p class="pty1_de2h">3. 선급법인세 </p> 
+       <p class="pty1_de2h">4. 자산평가손실 </p> 
+       <p class="pty1_de2h">5. 제1호부터 제4호까지에서 규정한 사항 외에 단기간 내에 유동화가 곤란한 자산 등 영업용순자본에서 제외할 필요가 있다고 <a href="#AJAX" title="팝업으로 이동" class="delegatedAdmRul_link_not" onclick="javascript:joDelegatePop('291415','0005','00','010102','NOT','금융위원회가 정하여 고시하는','37831');">금융위원회가 정하여 고시하는</a> 사항 </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J6:0" id="J6:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0006', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '010820', '291415', '100113707', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+       <li><a href="javascript:;" onclick="openCtlInfoList('291415', '010820', '0006', '00');return false;" style="text-decoration: none;" title="관련규정 팝업으로 이동"> <img src="/LSW/assets/images/viewer/btn-gyu.svg" alt="관련규제버튼" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000600" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="6:0:000600:100113707" /> <span class="bl"><label for="Y000600"> 제6조(회계기간 등) </label> </span> ① <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440145','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440121','JO','');" href="javascript:;">제32조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440123','JO','');" href="javascript:;">제1항</a><a title="팝업으로 이동" class="link sfon4" onclick="javascript:fncLsLawPop('1035440143','JO','');" href="javascript:;">제1호</a>(<a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440125','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440127','JO','');" href="javascript:;">제350조</a> 및 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440129','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440139','JO','');" href="javascript:;">제357조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440133','JO','');" href="javascript:;">제2항</a>에서 준용하는 경우를 포함한다)에서 “총리령으로 정하는 기간”이란 정관에서 정하는 기간을 말한다. <span class="sfon">&lt;개정 2021. 12. 9.&gt;</span> </p>
+       <p class="pty1_de2_1">② <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440141','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440135','JO','');" href="javascript:;">제32조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440137','JO','');" href="javascript:;">제1항</a><a title="팝업으로 이동" class="link sfon4" onclick="javascript:fncLsLawPop('1035440131','JO','');" href="javascript:;">제2호</a>에서 “총리령으로 정하는 투자자재산”이란 다음 각 호의 투자자재산을 말한다. </p> 
+       <p class="pty1_de2h">1. 투자자가 예탁한 재산 </p> 
+       <p class="pty1_de2h">2. 집합투자재산 </p> 
+       <p class="pty1_de2h">3. 제1호 및 제2호에서 규정한 사항 외에 고유재산, 신탁재산 및 제1호ㆍ제2호의 재산과 명확히 구분하여 회계처리할 필요가 있는 것으로서 <a href="#AJAX" title="팝업으로 이동" class="delegatedAdmRul_link_not" onclick="javascript:joDelegatePop('291415','0006','00','010102','NOT','금융위원회가 정하여 고시하는','37341');">금융위원회가 정하여 고시하는</a> 투자자재산 </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J7:0" id="J7:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0007', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000700" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="7:0:000700:100113709" /> <span class="bl"><label for="Y000700"> 제7조(등록검토기간에 넣지 아니하는 기간) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439537','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439539','JO','');" href="javascript:;">제51조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439541','JO','');" href="javascript:;">제6항</a>에서 “총리령으로 정하는 기간”이란 다음 각 호의 어느 하나에 해당하는 기간을 말한다. </p>
+       <p class="pty1_de2_1"> </p> 
+       <p class="pty1_de2h">1. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439531','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439533','JO','');" href="javascript:;">제51조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439535','JO','');" href="javascript:;">제1항</a> 각 호의 요건을 충족하는지를 확인하기 위하여 다른 기관 등으로부터 필요한 자료를 제공받는 데에 걸리는 기간 </p> 
+       <p class="pty1_de2h">2. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439525','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439527','JO','');" href="javascript:;">제51조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439529','JO','');" href="javascript:;">제5항</a> 후단에 따른 등록신청서 흠결의 보완을 요구한 경우에는 그 보완기간 </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J7:2" id="J7:2"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0007', '02' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000702" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="7:2:000702:100113711" /> <span class="bl"><label for="Y000702"> 제7조의2(소유증권을 예탁하지 아니하여도 되는 경우) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439543','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439545','JO','');" href="javascript:;">제63조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439547','JO','');" href="javascript:;">제2항</a><a title="팝업으로 이동" class="link sfon4" onclick="javascript:fncLsLawPop('1035439549','JO','');" href="javascript:;">제4호</a>에서 “총리령으로 정하는 경우”란 다음 각 호의 어느 하나에 해당하는 경우를 말한다. </p>
+       <p class="pty1_de2_1"> </p> 
+       <p class="pty1_de2h">1. 해당 증권이 투자계약증권인 경우 </p> 
+       <p class="pty1_de2h">2. 해당 증권이 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439551','ALLJO','');" href="javascript:;">「상법」</a>에 따른 합자회사ㆍ유한책임회사ㆍ합자조합ㆍ익명조합의 출자지분이 표시된 것인 경우. 다만, 집합투자증권은 제외한다. </p> 
+       <p class="pty1_de2h">3. 해당 증권이 발행일부터 만기가 3일 이내에 도래하는 어음인 경우 </p> 
+       <p class="pty1_de2"> <span class="sfon">[본조신설 2013. 8. 29.]</span> </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J7:3" id="J7:3"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0007', '03' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '010820', '291415', '100113713', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000703" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="7:3:000703:100113713" /> <span class="bl"><label for="Y000703"> 제7조의3(최선집행기준이 적용되지 아니하는 거래) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440247','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440249','JO','');" href="javascript:;">제66조의2</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440225','JO','');" href="javascript:;">제1항</a><a title="팝업으로 이동" class="link sfon4" onclick="javascript:fncLsLawPop('1035440227','JO','');" href="javascript:;">제3호</a> 각 목 외의 부분에서 “총리령으로 정하는 금융투자상품”이란 다음 각 호의 어느 하나에 해당하는 금융투자상품을 말한다. <span class="sfon">&lt;개정 2025. 6. 2.&gt;</span> </p>
+       <p class="pty1_de2_1"> </p> 
+       <p class="pty1_de2h">1. 채무증권 </p> 
+       <p class="pty1_de2h">2. 지분증권(주권 및 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440233','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440235','JO','');" href="javascript:;">제7조의3</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440253','JO','');" href="javascript:;">제1항</a><a title="팝업으로 이동" class="link sfon4" onclick="javascript:fncLsLawPop('1035440237','JO','');" href="javascript:;">제2호</a>에 해당하는 지분증권은 제외한다) </p> 
+       <p class="pty1_de2h">3. 수익증권(<a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440245','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440239','JO','');" href="javascript:;">제7조의3</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440255','JO','');" href="javascript:;">제1항</a><a title="팝업으로 이동" class="link sfon4" onclick="javascript:fncLsLawPop('1035440241','JO','');" href="javascript:;">제2호</a>에 해당하는 수익증권은 제외한다) </p> 
+       <p class="pty1_de2h">4. 투자계약증권 </p> 
+       <p class="pty1_de2h">5. 파생결합증권(<a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440243','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440229','JO','');" href="javascript:;">제7조의3</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440251','JO','');" href="javascript:;">제1항</a><a title="팝업으로 이동" class="link sfon4" onclick="javascript:fncLsLawPop('1035440231','JO','');" href="javascript:;">제3호</a>에 해당하는 파생결합증권은 제외한다) </p> 
+       <p class="pty1_de2h">6. 증권예탁증권(주권과 관련된 증권예탁증권은 제외한다) </p> 
+       <p class="pty1_de2h">7. 장내파생상품 </p> 
+       <p class="pty1_de2"> <span class="sfon">[본조신설 2013. 8. 29.]</span> </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J7:4" id="J7:4"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0007', '04' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000704" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="7:4:000704:100113715" /> <span class="bl"><label for="Y000704"> 제7조의4(지정검토기간에 넣지 아니하는 기간) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439569','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439559','JO','');" href="javascript:;">제77조의3</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439561','JO','');" href="javascript:;">제5항</a>에서 “지정신청서 흠결의 보완기간 등 총리령으로 정하는 기간”이란 다음 각 호의 기간을 말한다. </p>
+       <p class="pty1_de2_1"> </p> 
+       <p class="pty1_de2h">1. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439563','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439565','JO','');" href="javascript:;">제77조의2</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439567','JO','');" href="javascript:;">제1항</a> 각 호의 기준을 충족하는지를 확인하기 위하여 다른 기관 등으로부터 필요한 자료를 제공받는 데에 걸리는 기간 </p> 
+       <p class="pty1_de2h">2. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439553','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439555','JO','');" href="javascript:;">제77조의3</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439557','JO','');" href="javascript:;">제4항</a> 후단에 따라 지정신청서 흠결의 보완을 요구한 경우에는 그 보완기간 </p> 
+       <p class="pty1_de2"> <span class="sfon">[본조신설 2013. 8. 29.]</span> </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J7:5" id="J7:5"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0007', '05' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '010820', '291415', '100113717', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000705" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="7:5:000705:100113717" /> <span class="bl"><label for="Y000705"> 제7조의5(신용공여의 범위) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439571','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439573','JO','');" href="javascript:;">제77조의5</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439575','JO','');" href="javascript:;">제2항</a><a title="팝업으로 이동" class="link sfon4" onclick="javascript:fncLsLawPop('1035439577','JO','');" href="javascript:;">제2호</a>에서 “총리령으로 정하는 기간”이란 1년을 말한다. <span class="sfon">&lt;개정 2015. 1. 6.&gt;</span> </p>
+       <p class="pty1_de2"> <span class="sfon">[본조신설 2013. 8. 29.]</span> </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J8:0" id="J8:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0008', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '010820', '291415', '100113719', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000800" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="8:0:000800:100113719" /> <span class="bl"><label for="Y000800"> 제8조(주식소유 제한의 예외) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439591','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439593','JO','');" href="javascript:;">제78조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439595','JO','');" href="javascript:;">제6항</a><a title="팝업으로 이동" class="link sfon4" onclick="javascript:fncLsLawPop('1035439597','JO','');" href="javascript:;">제2호</a>에서 “총리령으로 정하는 금융기관, 금융투자업관계기관”이란 다음 각 호의 기관을 말한다. </p>
+       <p class="pty1_de2_1"> </p> 
+       <p class="pty1_de2h">1. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439581','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439583','JO','');" href="javascript:;">제10조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439585','JO','');" href="javascript:;">제2항</a> 각 호의 어느 하나에 해당하는 금융기관 </p> 
+       <p class="pty1_de2h">2. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439587','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439589','JO','');" href="javascript:;">제283조</a>에 따라 설립된 한국금융투자협회 </p> 
+       <p class="pty1_de2h">3. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439599','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439579','JO','');" href="javascript:;">제294조</a>에 따라 설립된 한국예탁결제원(이하 “예탁결제원”이라 한다) </p> 
+       <p class="pty1_de2"> <span class="sfon">[전문개정 2013. 8. 29.]</span> </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J9:0" id="J9:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0009', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li><a href="javascript:;" onclick="openCtlInfoList('291415', '010820', '0009', '00');return false;" style="text-decoration: none;" title="관련규정 팝업으로 이동"> <img src="/LSW/assets/images/viewer/btn-gyu.svg" alt="관련규제버튼" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y000900" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="9:0:000900:100113721" /> <span class="bl"><label for="Y000900"> 제9조(자산배분명세 등에 관한 장부 및 서류 등) </label> </span> ① 투자신탁의 집합투자업자는 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439609','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439611','JO','');" href="javascript:;">제80조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439613','JO','');" href="javascript:;">제3항</a> 후단에 따라 투자대상자산의 취득ㆍ처분 등의 업무를 수행하기 전에 취득ㆍ처분 등을 하려는 투자대상자산에 대하여 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439601','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439603','JO','');" href="javascript:;">제9조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439605','JO','');" href="javascript:;">제18항</a><a title="팝업으로 이동" class="link sfon4" onclick="javascript:fncLsLawPop('1035439607','JO','');" href="javascript:;">제1호</a>에 따른 투자신탁(이하 “투자신탁”이라 한다)의 재산(이하 “투자신탁재산”이라 한다)별로 주문금액, 가격, 수량 등을 기재한 취득ㆍ처분 등의 주문서와 투자신탁재산별로 배분내용을 기재한 자산배분명세서를 작성하여야 한다. 취득ㆍ처분 등의 주문 또는 배분내용을 정정하는 경우에도 같다. </p>
+       <p class="pty1_de2_1">② 집합투자업자의 준법감시인(<a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440015','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440013','JO','');" href="javascript:;">제28조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440017','JO','');" href="javascript:;">제2항</a>에 따른 준법감시인을 말한다)은 제1항에 따라 작성한 취득ㆍ처분 등의 주문서와 자산배분명세서의 적정성 및 그 이행여부를 확인하여야 한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J10:0" id="J10:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0010', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li><a href="javascript:;" onclick="joDelegatePop('291415', '0010', '00', '010102');return false; " style="text-decoration: none;" title="위임행정규칙 팝업으로 이동"> <img src="/LSW/assets/images/viewer/btn-haeng.svg" alt="위임행정규칙버튼" /> </a></li> 
+       <li><a href="javascript:;" onclick="openCtlInfoList('291415', '010820', '0010', '00');return false;" style="text-decoration: none;" title="관련규정 팝업으로 이동"> <img src="/LSW/assets/images/viewer/btn-gyu.svg" alt="관련규제버튼" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001000" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="10:0:001000:100113723" /> <span class="bl"><label for="Y001000"> 제10조(자산배분방법 등) </label> </span> ① 투자신탁의 집합투자업자는 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439627','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439629','JO','');" href="javascript:;">제80조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439631','JO','');" href="javascript:;">제3항</a>에 따라 취득ㆍ처분 등의 결과를 투자신탁재산별로 배분하는 경우에는 다음 각 호의 기준에 따라야 한다. </p>
+       <p class="pty1_de2h">1. 취득ㆍ처분 등을 한 투자대상자산을 균등한 가격으로 배분할 것 </p> 
+       <p class="pty1_de2h">2. 취득ㆍ처분 등을 한 투자대상자산의 수량이 취득ㆍ처분 등의 주문 수량에 미달하는 경우에는 미리 정한 자산배분명세에 따라 배분할 것 </p> 
+       <p class="pty1_de2_1">② 투자신탁의 집합투자업자는 자산배분명세에 관한 사항을 정하는 경우에는 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439615','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439617','JO','');" href="javascript:;">제238조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439619','JO','');" href="javascript:;">제2항</a>에 따른 평가위원회의 의결을 거쳐 다음 각 호의 기준에 따라 정하여야 한다. </p> 
+       <p class="pty1_de2h">1. 특정 수익자 또는 특정 투자신탁재산에 유리하거나 불리하지 아니할 것 </p> 
+       <p class="pty1_de2h">2. 투자신탁재산별 취득ㆍ처분 등의 주문서와 자산배분명세가 전산으로 기록ㆍ유지될 것 </p> 
+       <p class="pty1_de2_1">③ 투자신탁의 집합투자업자는 제2항에 따라 정한 자산배분명세에 관한 사항을 인터넷 홈페이지 등을 이용하여 공시하여야 한다. </p> 
+       <p class="pty1_de2_1">④ 투자신탁의 집합투자업자는 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439621','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439623','JO','');" href="javascript:;">제80조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439625','JO','');" href="javascript:;">제3항</a>에 따른 투자대상자산의 취득ㆍ처분 등의 업무를 하는 경우에는 집합투자재산의 운용을 담당하는 직원과 투자대상자산의 취득ㆍ처분 등의 실행업무를 담당하는 직원을 구분하여야 한다. 다만, 다음 각 호의 어느 하나에 해당하는 경우는 제외한다. </p> 
+       <p class="pty1_de2h">1. 증권에 관하여 그 종류에 따라 다수 종목의 가격수준을 종합적으로 표시하는 지수의 변화에 연동하여 운용하는 것을 목표로 하는 집합투자기구의 집합투자재산을 취득ㆍ처분 등을 하는 경우 </p> 
+       <p class="pty1_de2h">2. 제1호에서 규정한 사항 외에 <a href="#AJAX" title="팝업으로 이동" class="delegatedAdmRul_link" onclick="javascript:joDelegatePop('291415','0010','00','010102','DEG','금융위원회가 정하여 고시하는','16909');">금융위원회가 정하여 고시하는</a> 경우 </p> 
+       <div class="rule_area"> 
+        <div class="btn_rule"> 
+         <a href="javascript:viewDelegatedAdmRul('001000', '291415', '0010', '00', '010102')"><img id="delegatedAdmRul_img_001000" src="/LSW/assets/images/viewer/btn_adminRuleOpen.svg" title="위임행정규칙" alt="위임행정규칙" /></a> 
+        </div> 
+        <div id="delegated_001000" class="rule_box" style="display: none;"></div> 
+       </div> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J10:2" id="J10:2"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0010', '02' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001002" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="10:2:001002:100113725" /> <span class="bl"><label for="Y001002"> 제10조의2(자산운용 한도 제한의 예외) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439633','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439635','JO','');" href="javascript:;">제80조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439637','JO','');" href="javascript:;">제1항</a><a title="팝업으로 이동" class="link sfon4" onclick="javascript:fncLsLawPop('1035439639','JO','');" href="javascript:;">제2호</a><a title="팝업으로 이동" class="link sfon5" onclick="javascript:fncLsLawPop('1035439641','JO','');" href="javascript:;">바목</a>에서 “투자자 보호 등을 고려하여 총리령으로 정하는 국가”란 중화인민공화국을 말한다. </p>
+       <p class="pty1_de2"> <span class="sfon">[본조신설 2015. 10. 23.]</span> </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J11:0" id="J11:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0011', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li><a href="javascript:;" onclick="openCtlInfoList('291415', '010820', '0011', '00');return false;" style="text-decoration: none;" title="관련규정 팝업으로 이동"> <img src="/LSW/assets/images/viewer/btn-gyu.svg" alt="관련규제버튼" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001100" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="11:0:001100:100113727" /> <span class="bl"><label for="Y001100"> 제11조(국내 연락책임자의 요건) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439679','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439681','JO','');" href="javascript:;">제100조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439683','JO','');" href="javascript:;">제2항</a>에서 “총리령으로 정하는 요건에 해당하는 연락책임자”란 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439643','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439645','JO','');" href="javascript:;">제100조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439647','JO','');" href="javascript:;">제1항</a>에 따른 역외투자자문업자 또는 역외투자일임업자의 대리인으로서 다음 각 호의 어느 하나에 해당하는 자를 말한다. </p>
+       <p class="pty1_de2_1"> </p> 
+       <p class="pty1_de2h">1. 다음 각 목의 어느 하나에 해당하는 금융기관 </p> 
+       <p class="pty1_de3">가. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439665','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439667','JO','');" href="javascript:;">제22조</a><a title="팝업으로 이동" class="link sfon4" onclick="javascript:fncLsLawPop('1035439669','JO','');" href="javascript:;">제1호</a>에 따른 은행 <span class="sfon"></span></p> 
+       <p class="pty1_de3">나. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439677','ALLJO','');" href="javascript:;">「한국산업은행법」</a>에 따른 한국산업은행 <span class="sfon"></span></p> 
+       <p class="pty1_de3">다. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439689','ALLJO','');" href="javascript:;">「한국수출입은행법」</a>에 따른 한국수출입은행 <span class="sfon"></span></p> 
+       <p class="pty1_de3">라. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439657','ALLJO','');" href="javascript:;">「중소기업은행법」</a>에 따른 중소기업은행 <span class="sfon"></span></p> 
+       <p class="pty1_de3">마. 금융투자업자(<a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440021','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440019','JO','');" href="javascript:;">제22조</a>에 따른 겸영금융투자업자는 제외한다) <span class="sfon"></span></p> 
+       <p class="pty1_de3">바. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439671','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439673','JO','');" href="javascript:;">제324조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439675','JO','');" href="javascript:;">제1항</a>에 따라 인가를 받은 증권금융회사(이하 “증권금융회사”라 한다) <span class="sfon"></span></p> 
+       <p class="pty1_de3">사. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439649','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439651','JO','');" href="javascript:;">제336조</a>에 따른 종합금융회사 <span class="sfon"></span></p> 
+       <p class="pty1_de3">아. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439655','ALLJO','');" href="javascript:;">「상호저축은행법」</a>에 따른 상호저축은행 <span class="sfon"></span></p> 
+       <p class="pty1_de2h">2. 다음 각 목의 어느 하나에 해당하는 자 </p> 
+       <p class="pty1_de3">가. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439653','ALLJO','');" href="javascript:;">「변호사법」</a>에 따른 법무법인 <span class="sfon"></span></p> 
+       <p class="pty1_de3">나. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439687','ALLJO','');" href="javascript:;">「변호사법」</a>에 따른 법무법인(유한) <span class="sfon"></span></p> 
+       <p class="pty1_de3">다. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439661','ALLJO','');" href="javascript:;">「변호사법」</a>에 따른 법무조합 <span class="sfon"></span></p> 
+       <p class="pty1_de3">라. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439663','ALLJO','');" href="javascript:;">「변호사법」</a>에 따른 법무법인으로서 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439659','ALLJO','');" href="javascript:;">「소득세법」</a>에 따라 공동사업장으로 등록된 경우에는 그 공동사업장에 소속된 변호사 <span class="sfon"></span></p> 
+       <p class="pty1_de2h">3. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439685','ALLJO','');" href="javascript:;">「공인회계사법」</a>에 따른 회계법인 </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J11:2" id="J11:2"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0011', '02' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '010820', '291415', '100113729', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+       <li><a href="javascript:;" onclick="joDelegatePop('291415', '0011', '02', '010102');return false; " style="text-decoration: none;" title="위임행정규칙 팝업으로 이동"> <img src="/LSW/assets/images/viewer/btn-haeng.svg" alt="위임행정규칙버튼" /> </a></li> 
+       <li><a href="javascript:;" onclick="openCtlInfoList('291415', '010820', '0011', '02');return false;" style="text-decoration: none;" title="관련규정 팝업으로 이동"> <img src="/LSW/assets/images/viewer/btn-gyu.svg" alt="관련규제버튼" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001102" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="11:2:001102:100113729" /> <span class="bl"><label for="Y001102"> 제11조의2(등록검토기간에 넣지 않는 기간) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440337','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440359','JO','');" href="javascript:;">제117조의4</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440339','JO','');" href="javascript:;">제5항</a>에서 “등록신청서 흠결의 보완기간 등 총리령으로 정하는 기간”이란 다음 각 호의 어느 하나에 해당하는 기간을 말한다. <span class="sfon">&lt;개정 2021. 12. 9., 2026. 10. 20.&gt;</span> </p>
+       <p class="pty1_de2_1"> </p> 
+       <p class="pty1_de2h">1. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440353','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440355','JO','');" href="javascript:;">제117조의4</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440357','JO','');" href="javascript:;">제2항</a> 각 호의 요건을 충족하는지를 확인하기 위하여 다른 기관 등으로부터 필요한 자료를 제공받는 데에 걸리는 기간 </p> 
+       <p class="pty1_de2h">2. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440361','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440363','JO','');" href="javascript:;">제117조의4</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440365','JO','');" href="javascript:;">제4항</a> 후단에 따른 등록신청서 흠결의 보완을 요구한 경우에는 그 보완기간 </p> 
+       <p class="pty1_de2h">3. 온라인소액투자중개업자 등록을 하려는 자, 온라인소액투자중개업자 등록을 하려는 자의 대주주 또는 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440367','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440369','JO','');" href="javascript:;">제117조의4</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440371','JO','');" href="javascript:;">제2항</a><a title="팝업으로 이동" class="link sfon4" onclick="javascript:fncLsLawPop('1035440373','JO','');" href="javascript:;">제1호</a><a title="팝업으로 이동" class="link sfon5" onclick="javascript:fncLsLawPop('1035440381','JO','');" href="javascript:;">나목</a>에 따른 외국 온라인소액투자중개업자(이하 이 조에서 “외국 온라인소액투자중개업자”라 한다)를 상대로 형사소송 절차가 진행되고 있거나 금융위원회, 공정거래위원회, 국세청, 공소청, 중대범죄수사청 또는 금융감독원 등(외국 온라인소액투자중개업자인 경우에는 이들에 준하는 본국의 감독기관 등을 포함한다)에 의한 조사ㆍ검사 등의 절차가 진행되고 있고, 그 소송이나 조사ㆍ검사 등의 내용이 등록검토에 중대한 영향을 미칠 수 있다고 인정되는 경우에는 소송이나 조사ㆍ검사 등과 관련하여 금융위원회가 정하여 고시하는 기간 </p> 
+       <p class="pty1_de2"> <span class="sfon">[본조신설 2016. 1. 25.]<br />[제목개정 2021. 12. 9.]</span> </p> 
+       <div class="rule_area"> 
+        <div class="btn_rule"> 
+         <a href="javascript:viewDelegatedAdmRul('001102', '291415', '0011', '02', '010102')"><img id="delegatedAdmRul_img_001102" src="/LSW/assets/images/viewer/btn_adminRuleOpen.svg" title="위임행정규칙" alt="위임행정규칙" /></a> 
+        </div> 
+        <div id="delegated_001102" class="rule_box" style="display: none;"></div> 
+       </div> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J12:0" id="J12:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0012', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '010820', '291415', '100113731', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+       <li><a href="javascript:;" onclick="joDelegatePop('291415', '0012', '00', '010102');return false; " style="text-decoration: none;" title="위임행정규칙 팝업으로 이동"> <img src="/LSW/assets/images/viewer/btn-haeng.svg" alt="위임행정규칙버튼" /> </a></li> 
+       <li><a href="javascript:;" onclick="openCtlInfoList('291415', '010820', '0012', '00');return false;" style="text-decoration: none;" title="관련규정 팝업으로 이동"> <img src="/LSW/assets/images/viewer/btn-gyu.svg" alt="관련규제버튼" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001200" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="12:0:001200:100113731" /> <span class="bl"><label for="Y001200"> 제12조(신고의 효력발생시기) </label> </span> ① <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440195','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440155','JO','');" href="javascript:;">제120조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440147','JO','');" href="javascript:;">제1항</a>에 따른 증권신고의 효력발생시기는 그 증권신고서가 수리된 날부터 다음 각 호의 기간이 경과한 날로 한다. <span class="sfon">&lt;개정 2013. 8. 29.&gt;</span> </p>
+       <p class="pty1_de2h">1. 채무증권의 모집 또는 매출인 경우에는 7일. 다만, 다음 각 목의 어느 하나에 해당하는 채무증권인 경우에는 5일 </p> 
+       <p class="pty1_de3">가. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440217','ALLJO','');" href="javascript:;">「담보부사채신탁법」</a>에 따라 발행되는 담보부사채 <span class="sfon"></span></p> 
+       <p class="pty1_de3">나. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440185','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440173','JO','');" href="javascript:;">제362조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440165','JO','');" href="javascript:;">제8항</a>에 따른 보증사채권 <span class="sfon"></span></p> 
+       <p class="pty1_de3">다. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440151','ALLJO','');" href="javascript:;">「자산유동화에 관한 법률」</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440213','JO','');" href="javascript:;">제3조</a>에 따른 자산유동화계획에 따라 발행되는 사채권 <span class="sfon"></span></p> 
+       <p class="pty1_de3">라. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440211','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440189','JO','');" href="javascript:;">제119조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440179','JO','');" href="javascript:;">제2항</a>에 따른 일괄신고서에 의하여 모집 또는 매출되는 채무증권 <span class="sfon"></span></p> 
+       <p class="pty1_de2h">2. 지분증권의 모집 또는 매출인 경우에는 15일. 다만, 주권상장법인[법 제9조제18항제2호에 따른 투자회사(이하 “투자회사”라 한다)는 제외한다]의 주식의 모집 또는 매출인 경우에는 10일, 주주 또는 제3자에게 배정하는 방식의 주식(투자회사의 주식은 제외한다)의 모집 또는 매출인 경우에는 7일 </p> 
+       <p class="pty1_de2h">3. 증권시장에 상장된 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440181','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440167','JO','');" href="javascript:;">제230조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440215','JO','');" href="javascript:;">제1항</a>에 따른 환매금지형집합투자기구(이하 “환매금지형집합투자기구”라 한다)의 집합투자증권의 모집 또는 매출인 경우에는 10일, 주주 등 출자자 또는 수익자에게 배정하는 방식의 환매금지형집합투자기구의 집합투자증권의 모집 또는 매출인 경우에는 7일 </p> 
+       <p class="pty1_de2h">4. 제1호부터 제3호까지에 해당하는 증권의 모집 또는 매출 외의 경우에는 15일 </p> 
+       <p class="pty1_de2_1">② 다음 각 호의 어느 하나에 해당하는 경우에는 제1항 각 호에도 불구하고 각각 다음 각 호에서 정하는 날에 해당 증권신고의 효력이 발생한다. 다만, 다음 각 호에서 정하는 날이 제1항 각 호에서 정하는 날 이전인 경우에는 제1항 각 호에 따른다. <span class="sfon">&lt;개정 2019. 10. 21.&gt;</span> </p> 
+       <p class="pty1_de2h">1. 모집가액, 매출가액, 발행이자율 및 이와 관련된 사항의 변경으로 인하여 정정신고서를 제출하는 경우에는 그 정정신고서가 수리된 날부터 3일이 지난 날 </p> 
+       <p class="pty1_de2h">2. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440159','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440153','JO','');" href="javascript:;">제182조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440193','JO','');" href="javascript:;">제1항</a>에 따라 등록된 사항을 변경하기 위하여 정정신고서를 제출하는 경우에는 그 정정신고서가 수리된 다음 날(집합투자기구만 해당한다) </p> 
+       <p class="pty1_de2_1">③ 금융위원회는 다음 각 호의 어느 하나에 해당하여 증권신고의 효력발생시기를 앞당길 필요가 있는 경우에는 제1항 각 호 및 제2항 각 호에 따른 기간을 단축하여 효력발생시기를 따로 정하여 <a href="#AJAX" title="팝업으로 이동" class="delegatedAdmRul_link" onclick="javascript:joDelegatePop('291415','0012','00','010102','DEG','고시할 수 있다','590');">고시할 수 있다</a>. <span class="sfon">&lt;개정 2021. 12. 9.&gt;</span> </p> 
+       <p class="pty1_de2h">1. 해당 증권신고서의 내용이 이미 일반인에게 널리 알려져 있거나 쉽게 이해될 수 있을 것 </p> 
+       <p class="pty1_de2h">2. 해당 증권의 발행인이 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440187','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440175','JO','');" href="javascript:;">제119조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440177','JO','');" href="javascript:;">제1항</a> 각 호의 어느 하나에 해당하는 법률에 따라 직접 설립되었거나 국가ㆍ지방자치단체로부터 업무감독을 받는 자 또는 <a href="#AJAX" title="팝업으로 이동" class="delegatedAdmRul_link" onclick="javascript:joDelegatePop('291415','0012','00','010102','DEG','금융위원회가 정하여 고시하는','3757');">금융위원회가 정하여 고시하는</a> 국제기구 또는 단체로서 이미 일반인에게 그 공공성을 널리 인정받고 있을 것 </p> 
+       <p class="pty1_de2h">3. 그 밖에 투자자 보호 또는 건전한 거래질서 유지를 위해 증권신고의 효력발생시기를 단축할 필요가 있다고 <a href="#AJAX" title="팝업으로 이동" class="delegatedAdmRul_link" onclick="javascript:joDelegatePop('291415','0012','00','010102','DEG','금융위원회가 정하여 고시하는','24363');">금융위원회가 정하여 고시하는</a> 경우 </p> 
+       <p class="pty1_de2_1">④ 금융위원회는 증권의 발행인이 다음 각 호의 어느 하나에 해당하여 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440199','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440157','JO','');" href="javascript:;">제120조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440149','JO','');" href="javascript:;">제1항</a>에 따른 증권신고(<a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440183','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440169','JO','');" href="javascript:;">제122조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440171','JO','');" href="javascript:;">제1항</a> 또는 <a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440207','JO','');" href="javascript:;">제3항</a>에 따른 정정신고를 포함한다)의 효력발생시기를 투자자 보호 또는 건전한 거래질서를 위하여 연장할 필요가 있는 경우에는 제1항 각 호 및 제2항 각 호에 따른 기간에서 3일을 연장할 수 있다. 다만, 제1항제1호가목ㆍ나목 또는 라목에 해당하는 채무증권을 모집 또는 매출하는 경우와 주권비상장법인이 증권시장에 상장하기 위하여 지분증권을 모집 또는 매출하는 경우에는 그러하지 아니하다. <span class="sfon">&lt;신설 2012. 3. 2., 2018. 11. 1.&gt;</span> </p> 
+       <p class="pty1_de2h">1. 최근 사업연도의 재무제표에 대한 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440191','ALLJO','');" href="javascript:;">「주식회사 등의 외부감사에 관한 법률」</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440219','JO','');" href="javascript:;">제2조</a><a title="팝업으로 이동" class="link sfon4" onclick="javascript:fncLsLawPop('1035440203','JO','');" href="javascript:;">제7호</a>에 따른 감사인의 감사의견이 적정의견이 아닌 경우 </p> 
+       <p class="pty1_de2h">2. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440209','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440163','JO','');" href="javascript:;">제159조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440201','JO','');" href="javascript:;">제1항</a> 본문에 따른 사업보고서 제출대상법인(이하 “사업보고서 제출대상법인”이라 한다)이 제출한 최근 사업연도의 사업보고서 또는 반기ㆍ분기보고서상 자본금 전액이 잠식된 경우 </p> 
+       <p class="pty1_de2h">3. 사업보고서 제출대상법인이 사업보고서, 반기보고서 또는 분기보고서를 법정기한 내에 제출하지 아니한 경우 </p> 
+       <p class="pty1_de2h">4. 그 밖에 투자자 보호 또는 건전한 거래질서를 위하여 증권신고의 효력발생시기를 연장할 필요가 있다고 <a href="#AJAX" title="팝업으로 이동" class="delegatedAdmRul_link_not" onclick="javascript:joDelegatePop('291415','0012','00','010102','NOT','금융위원회가 정하여 고시하는','37343');">금융위원회가 정하여 고시하는</a> 경우 </p> 
+       <p class="pty1_de2_1">⑤ 제1항부터 제4항까지의 규정에 따른 기간에는 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440205','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440161','JO','');" href="javascript:;">제153조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440197','JO','');" href="javascript:;">제1항</a> 각 호에 해당하는 날을 산입하지 아니한다. 다만, 집합투자증권의 경우에는 그러하지 아니하다. <span class="sfon">&lt;신설 2012. 3. 2.&gt;</span> </p> 
+       <div class="rule_area"> 
+        <div class="btn_rule"> 
+         <a href="javascript:viewDelegatedAdmRul('001200', '291415', '0012', '00', '010102')"><img id="delegatedAdmRul_img_001200" src="/LSW/assets/images/viewer/btn_adminRuleOpen.svg" title="위임행정규칙" alt="위임행정규칙" /></a> 
+        </div> 
+        <div id="delegated_001200" class="rule_box" style="display: none;"></div> 
+       </div> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J13:0" id="J13:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0013', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li><a href="javascript:;" onclick="openCtlInfoList('291415', '010820', '0013', '00');return false;" style="text-decoration: none;" title="관련규정 팝업으로 이동"> <img src="/LSW/assets/images/viewer/btn-gyu.svg" alt="관련규제버튼" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001300" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="13:0:001300:100113733" /> <span class="bl"><label for="Y001300"> 제13조(투자설명서의 비치ㆍ공람 등) </label> </span> ① <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439691','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439693','JO','');" href="javascript:;">제123조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439705','JO','');" href="javascript:;">제1항</a> 및 <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440221','JO','');" href="javascript:;">같은 조</a> <a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440223','JO','');" href="javascript:;">제3항</a> 각 호 외의 부분 본문에서 “총리령으로 정하는 장소”란 각각 다음 각 호의 장소를 말한다. </p>
+       <p class="pty1_de2h">1. 해당 증권의 발행인의 본점 </p> 
+       <p class="pty1_de2h">2. 금융위원회 </p> 
+       <p class="pty1_de2h">3. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439701','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439703','JO','');" href="javascript:;">제373조</a>에 따라 설립된 한국거래소(이하 “거래소”라 한다) </p> 
+       <p class="pty1_de2h">4. 청약사무를 취급하는 장소 </p> 
+       <p class="pty1_de2_1">② <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439707','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439695','JO','');" href="javascript:;">제123조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439697','JO','');" href="javascript:;">제3항</a><a title="팝업으로 이동" class="link sfon4" onclick="javascript:fncLsLawPop('1035439699','JO','');" href="javascript:;">제1호</a>에서 “총리령으로 정하는 기간”이란 1년을 말한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J14:0" id="J14:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0014', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '010820', '291415', '100113735', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+       <li><a href="javascript:;" onclick="openCtlInfoList('291415', '010820', '0014', '00');return false;" style="text-decoration: none;" title="관련규정 팝업으로 이동"> <img src="/LSW/assets/images/viewer/btn-gyu.svg" alt="관련규제버튼" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001400" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="14:0:001400:100113735" /> <span class="bl"><label for="Y001400"> 제14조(공개매수대상 주식등의 수의 산정방법) </label> </span> ① <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439725','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439721','JO','');" href="javascript:;">제133조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439723','JO','');" href="javascript:;">제1항</a>에 따른 주식등(이하 “주식등”이라 한다)의 공개매수 여부를 판단할 때 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439715','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439717','JO','');" href="javascript:;">제133조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439719','JO','');" href="javascript:;">제3항</a>에 따른 주식등의 수는 다음 각 호의 구분에 따라 계산한 수로 한다. </p>
+       <p class="pty1_de2h">1. 주권인 경우：그 주식의 수 </p> 
+       <p class="pty1_de2h">2. 신주인수권이 표시된 것인 경우：신주인수권의 목적인 주식의 수(신주인수권의 목적인 주식의 발행가액총액 및 발행가격이 표시되어 있는 경우에는 해당 발행가액총액을 해당 발행가격으로 나누어 얻은 수를 말한다) </p> 
+       <p class="pty1_de2h">3. 전환사채권인 경우：권면액을 전환에 의하여 발행할 주식의 발행가격으로 나누어 얻은 수. 이 경우 1 미만의 단수는 계산하지 아니한다. </p> 
+       <p class="pty1_de2h">4. 신주인수권부사채권인 경우：신주인수권의 목적인 주식의 수 </p> 
+       <p class="pty1_de2h">5. 교환사채권인 경우：다음 각 목의 어느 하나에 해당하는 수 </p> 
+       <p class="pty1_de3">가. 교환대상 증권이 제1호부터 제4호까지, 제6호 및 제7호에 따른 증권인 경우에는 교환대상 증권별로 제1호부터 제4호까지, 제6호 및 제7호에서 정하는 수 <span class="sfon"></span></p> 
+       <p class="pty1_de3">나. 교환대상 증권이 교환사채권인 경우에는 교환대상이 되는 교환사채권을 기준으로 하여 교환대상 증권별로 제1호부터 제4호까지, 제6호 및 제7호에서 정하는 수 <span class="sfon"></span></p> 
+       <p class="pty1_de2h">6. 파생결합증권인 경우：다음 각 목의 어느 하나에 해당하는 수 </p> 
+       <p class="pty1_de3">가. 기초자산이 되는 증권이 제1호부터 제5호까지 및 제7호에 따른 증권인 경우에는 기초자산이 되는 증권별로 제1호부터 제5호까지 및 제7호에서 정하는 수 <span class="sfon"></span></p> 
+       <p class="pty1_de3">나. 기초자산이 되는 증권이 파생결합증권인 경우에는 기초자산이 되는 파생결합증권을 기준으로 하여 기초자산이 되는 증권별로 제1호부터 제5호까지 및 제7호에서 정하는 수 <span class="sfon"></span></p> 
+       <p class="pty1_de2h">7. 증권예탁증권인 경우：그 기초가 되는 증권별로 제1호부터 제6호까지에서 정하는 수 </p> 
+       <p class="pty1_de2_1">② 주식등의 공개매수 여부를 판단할 때 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439709','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439711','JO','');" href="javascript:;">제133조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439713','JO','');" href="javascript:;">제3항</a>에 따른 주식등의 총수는 의결권 있는 발행주식 총수(자기주식을 포함한다)와 해당 매수등(<a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440023','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440027','JO','');" href="javascript:;">제133조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440025','JO','');" href="javascript:;">제2항</a>에 따른 매수등을 말한다. 이하 같다)을 한 후에 본인과 그 특별관계자(<a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439709','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439711','JO','');" href="javascript:;">제133조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439713','JO','');" href="javascript:;">제3항</a>에 따른 특별관계자를 말한다. 이하 같다)가 보유(<a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439709','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439711','JO','');" href="javascript:;">제133조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439713','JO','');" href="javascript:;">제3항</a>에 따른 보유를 말한다. 이하 같다)하는 주식등[주권, 교환사채권의 교환대상이 되는 주권, 파생결합증권의 기초자산이 되는 주권 및 증권예탁증권의 기초가 되는 주권은 제외한다]의 수를 합하여 계산한 수로 한다. <span class="sfon">&lt;개정 2017. 3. 31.&gt;</span> </p> 
+       <p class="pty1_de2_1">③ 주식매수선택권을 부여받은 경우에는 제1항에 따른 주식등의 수와 제2항에 따른 주식등의 총수에 해당 주식매수선택권의 행사에 따라 매수할 의결권 있는 주식을 각각 더한다. 다만, 자기주식을 대상으로 하는 주식매수선택권의 경우에는 제2항에 따른 주식등의 총수에 더하지 아니한다. <span class="sfon">&lt;개정 2017. 3. 31.&gt;</span> </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J15:0" id="J15:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0015', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li><a href="javascript:;" onclick="openCtlInfoList('291415', '010820', '0015', '00');return false;" style="text-decoration: none;" title="관련규정 팝업으로 이동"> <img src="/LSW/assets/images/viewer/btn-gyu.svg" alt="관련규제버튼" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001500" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="15:0:001500:100113737" /> <span class="bl"><label for="Y001500"> 제15조(정정신고서의 제출) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439727','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439729','JO','');" href="javascript:;">제136조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439731','JO','');" href="javascript:;">제3항</a> 본문에서 “총리령으로 정하는 경우”란 다음 각 호의 어느 하나에 해당하는 경우를 말한다. </p>
+       <p class="pty1_de2_1"> </p> 
+       <p class="pty1_de2h">1. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439733','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439735','JO','');" href="javascript:;">제134조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439737','JO','');" href="javascript:;">제2항</a>에 따른 공개매수신고서(이하 “공개매수신고서”라 한다)의 기재나 표시내용이 불분명하여 그 공개매수신고서를 이용하는 자로 하여금 중대한 오해를 일으킬 수 있는 내용이 있는 경우 </p> 
+       <p class="pty1_de2h">2. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439739','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439741','JO','');" href="javascript:;">제134조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439743','JO','');" href="javascript:;">제2항</a>에 따른 공개매수자(이하 “공개매수자”라 한다)에게 불리한 정보를 생략하거나 유리한 정보만을 강조하는 등 과장되게 표현된 경우 </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J16:0" id="J16:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0016', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li><a href="javascript:;" onclick="openCtlInfoList('291415', '010820', '0016', '00');return false;" style="text-decoration: none;" title="관련규정 팝업으로 이동"> <img src="/LSW/assets/images/viewer/btn-gyu.svg" alt="관련규제버튼" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001600" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="16:0:001600:100113739" /> <span class="bl"><label for="Y001600"> 제16조(공개매수설명서) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439751','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439753','JO','');" href="javascript:;">제137조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439755','JO','');" href="javascript:;">제1항</a> 전단에서 “총리령으로 정하는 장소”란 다음 각 호의 장소를 말한다. </p>
+       <p class="pty1_de2_1"> </p> 
+       <p class="pty1_de2h">1. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439745','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439747','JO','');" href="javascript:;">제133조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439749','JO','');" href="javascript:;">제2항</a>에 따른 공개매수사무취급자의 본점과 지점, 그 밖의 영업소 </p> 
+       <p class="pty1_de2h">2. 금융위원회 </p> 
+       <p class="pty1_de2h">3. 거래소 </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J17:0" id="J17:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0017', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '010820', '291415', '100113741', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+       <li><a href="javascript:;" onclick="openCtlInfoList('291415', '010820', '0017', '00');return false;" style="text-decoration: none;" title="관련규정 팝업으로 이동"> <img src="/LSW/assets/images/viewer/btn-gyu.svg" alt="관련규제버튼" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001700" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="17:0:001700:100113741" /> <span class="bl"><label for="Y001700"> 제17조(대량보유 주식등의 수의 산정방법) </label> </span> ① 주식등의 대량보유 여부를 판단할 때 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439767','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439757','JO','');" href="javascript:;">제147조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439759','JO','');" href="javascript:;">제1항</a>에 따른 주식등의 수는 다음 각 호의 구분에 따라 계산한 수로 한다. </p>
+       <p class="pty1_de2h">1. 주권인 경우：그 주식의 수 </p> 
+       <p class="pty1_de2h">2. 신주인수권이 표시된 것인 경우：신주인수권의 목적인 주식의 수(신주인수권의 목적인 주식의 발행가액총액 및 발행가격이 표시되어 있는 경우에는 해당 발행가액총액을 해당 발행가격으로 나누어 얻은 수를 말한다) </p> 
+       <p class="pty1_de2h">3. 전환사채권인 경우：권면액을 전환에 의하여 발행할 주식의 발행가격으로 나누어 얻은 수. 이 경우 1 미만의 단수는 계산하지 아니한다. </p> 
+       <p class="pty1_de2h">4. 신주인수권부사채권인 경우：신주인수권의 목적인 주식의 수 </p> 
+       <p class="pty1_de2h">5. 교환사채권인 경우：다음 각 목의 어느 하나에 해당하는 수 </p> 
+       <p class="pty1_de3">가. 교환대상 증권이 제1호부터 제4호까지, 제6호 및 제7호에 따른 증권인 경우에는 교환대상 증권별로 제1호부터 제4호까지, 제6호 및 제7호에서 정하는 수 <span class="sfon"></span></p> 
+       <p class="pty1_de3">나. 교환대상 증권이 교환사채권인 경우에는 교환대상이 되는 교환사채권을 기준으로 하여 교환대상 증권별로 제1호부터 제4호까지, 제6호 및 제7호에서 정하는 수 <span class="sfon"></span></p> 
+       <p class="pty1_de2h">6. 파생결합증권인 경우：다음 각 목의 어느 하나에 해당하는 수 </p> 
+       <p class="pty1_de3">가. 기초자산이 되는 증권이 제1호부터 제5호까지 및 제7호에 따른 증권인 경우에는 기초자산이 되는 증권별로 제1호부터 제5호까지 및 제7호에서 정하는 수 <span class="sfon"></span></p> 
+       <p class="pty1_de3">나. 기초자산이 되는 증권이 파생결합증권인 경우에는 기초자산이 되는 파생결합증권을 기준으로 하여 기초자산이 되는 증권별로 제1호부터 제5호까지 및 제7호에서 정하는 수 <span class="sfon"></span></p> 
+       <p class="pty1_de2h">7. 증권예탁증권인 경우：그 기초가 되는 증권별로 제1호부터 제6호까지에서 정하는 수 </p> 
+       <p class="pty1_de2_1">② 주식등의 대량보유 여부를 판단할 때 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439761','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439763','JO','');" href="javascript:;">제147조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439765','JO','');" href="javascript:;">제1항</a>에 따른 주식등의 총수는 의결권 있는 발행주식 총수(자기주식을 포함한다)와 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439761','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439763','JO','');" href="javascript:;">제147조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439765','JO','');" href="javascript:;">제1항</a>에 따른 대량보유를 하게 된 날에 본인과 그 특별관계자가 보유하는 주식등[주권, 교환사채권의 교환대상이 되는 주권, 파생결합증권의 기초자산이 되는 주권 및 증권예탁증권의 기초가 되는 주권은 제외한다]의 수를 합하여 계산한 수로 한다. <span class="sfon">&lt;개정 2017. 3. 31.&gt;</span> </p> 
+       <p class="pty1_de2_1">③ 주식매수선택권을 부여받은 경우에는 제1항에 따른 주식등의 수와 제2항에 따른 주식등의 총수에 해당 주식매수선택권의 행사에 따라 매수할 의결권 있는 주식을 각각 더한다. 다만, 자기주식을 대상으로 하는 주식매수선택권의 경우에는 제2항에 따른 주식등의 총수에 더하지 아니한다. <span class="sfon">&lt;개정 2017. 3. 31.&gt;</span> </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J18:0" id="J18:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0018', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001800" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="18:0:001800:100113743" /> <span class="bl"><label for="Y001800"> 제18조(위임장 용지 및 참고서류의 비치장소) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439769','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439771','JO','');" href="javascript:;">제153조</a>에서 “총리령으로 정하는 장소”란 다음 각 호의 장소를 말한다. </p>
+       <p class="pty1_de2_1"> </p> 
+       <p class="pty1_de2h">1. 주권상장법인의 본점과 지점, 그 밖의 영업소 </p> 
+       <p class="pty1_de2h">2. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439773','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439775','JO','');" href="javascript:;">제365조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439777','JO','');" href="javascript:;">제1항</a>에 따라 등록을 한 명의개서대행회사 </p> 
+       <p class="pty1_de2h">3. 금융위원회 </p> 
+       <p class="pty1_de2h">4. 거래소 </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J19:0" id="J19:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0019', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y001900" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="19:0:001900:100113745" /> <span class="bl"><label for="Y001900"> 제19조(등록검토기간에 넣지 아니하는 기간) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439791','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439793','JO','');" href="javascript:;">제182조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439795','JO','');" href="javascript:;">제5항</a>에서 “총리령으로 정하는 기간”이란 다음 각 호의 기간을 말한다. </p>
+       <p class="pty1_de2_1"> </p> 
+       <p class="pty1_de2h">1. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439785','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439787','JO','');" href="javascript:;">제182조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439789','JO','');" href="javascript:;">제2항</a> 각 호의 요건을 충족하는지를 확인하기 위하여 다른 기관 등으로부터 필요한 자료를 제공받는 데에 걸리는 기간 </p> 
+       <p class="pty1_de2h">2. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439779','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439781','JO','');" href="javascript:;">제182조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439783','JO','');" href="javascript:;">제4항</a> 후단에 따른 등록신청서 흠결의 보완을 요구한 경우에는 그 보완기간 </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J20:0" id="J20:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0020', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li><a href="javascript:;" onclick="openCtlInfoList('291415', '010820', '0020', '00');return false;" style="text-decoration: none;" title="관련규정 팝업으로 이동"> <img src="/LSW/assets/images/viewer/btn-gyu.svg" alt="관련규제버튼" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y002000" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="20:0:002000:100113747" /> <span class="bl"><label for="Y002000"> 제20조(서면의결 참고자료의 송부) </label> </span> ① 예탁결제원은 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439797','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439807','JO','');" href="javascript:;">제220조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439799','JO','');" href="javascript:;">제3항</a>에 따라 수익자에게 다음 각 호의 자료를 보내야 한다. </p>
+       <p class="pty1_de2h">1. 수익자총회의 목적사항이 신탁계약 변경에 관한 사항인 경우에는 그 변경의 목적과 내용이 기재된 자료 </p> 
+       <p class="pty1_de2h">2. 수익자총회의 목적사항이 합병에 관한 사항인 경우에는 합병의 목적ㆍ경위와 합병계약서의 주요내용이 기재된 자료 및 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439801','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439803','JO','');" href="javascript:;">제193조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439805','JO','');" href="javascript:;">제4항</a> 각 호의 서류 </p> 
+       <p class="pty1_de2_1">② 제1항 각 호의 사항 중 이미 관보ㆍ신문 등에 공고된 내용에 대하여는 공고된 관보ㆍ신문의 명칭과 일자를 자료에 표기하는 방법으로 그 기재를 갈음할 수 있다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J21:0" id="J21:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0021', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '010820', '291415', '100113749', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+       <li><a href="javascript:;" onclick="openCtlInfoList('291415', '010820', '0021', '00');return false;" style="text-decoration: none;" title="관련규정 팝업으로 이동"> <img src="/LSW/assets/images/viewer/btn-gyu.svg" alt="관련규제버튼" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y002100" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="21:0:002100:100113749" /> <span class="bl"><label for="Y002100"> 제21조(청산 재산목록 등의 작성기간) </label> </span> 청산인은 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440059','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440061','JO','');" href="javascript:;">제203조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440057','JO','');" href="javascript:;">제1항</a>에 따라 재산목록과 재무상태표를 작성하여 청산인으로 취임한 날부터 15일 이내에 청산인회에 제출해야 한다. <span class="sfon">&lt;개정 2021. 10. 22.&gt;</span> </p> 
+      </div> 
+     </div> 
+     <a name="J22:0" id="J22:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0022', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li><a href="javascript:;" onclick="openCtlInfoList('291415', '010820', '0022', '00');return false;" style="text-decoration: none;" title="관련규정 팝업으로 이동"> <img src="/LSW/assets/images/viewer/btn-gyu.svg" alt="관련규제버튼" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y002200" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="22:0:002200:100113751" /> <span class="bl"><label for="Y002200"> 제22조(상장지수집합투자기구의 상장폐지) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439809','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439811','JO','');" href="javascript:;">제250조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439813','JO','');" href="javascript:;">제3항</a> 전단에서 “총리령으로 정하는 기간”이란 10일을 말한다. </p> 
+      </div> 
+     </div> 
+     <a name="J23:0" id="J23:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0023', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y002300" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="23:0:002300:100113753" /> <span class="bl"><label for="Y002300"> 제23조(환매청구방법) </label> </span> ① 투자자는 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439815','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439817','JO','');" href="javascript:;">제235조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439819','JO','');" href="javascript:;">제2항</a> 단서에 따라 집합투자업자 또는 그 집합투자업자가 해당 집합투자증권을 판매한 투자매매업자 또는 투자중개업자와 협의하여 결정한 다른 투자매매업자 또는 투자중개업자를 통하여 환매를 청구할 수 있다. </p>
+       <p class="pty1_de2_1">② 집합투자업자는 제1항에 따른 투자자의 환매청구에 응하는 데에 필요한 범위에서 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439821','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439823','JO','');" href="javascript:;">제235조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439825','JO','');" href="javascript:;">제2항</a>에 따른 해산등으로 인하여 환매청구에 응할 수 없는 투자매매업자 또는 투자중개업자의 인력, 전산설비 등의 물적 설비 및 투자자에 관한 정보 등을 사용할 수 있다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J24:0" id="J24:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0024', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '010820', '291415', '100113755', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+       <li><a href="javascript:;" onclick="openCtlInfoList('291415', '010820', '0024', '00');return false;" style="text-decoration: none;" title="관련규정 팝업으로 이동"> <img src="/LSW/assets/images/viewer/btn-gyu.svg" alt="관련규제버튼" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y002400" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="24:0:002400:100113755" /> <span class="bl"><label for="Y002400"> 제24조(신탁업자의 확인 등) </label> </span> ① 신탁업자는 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440111','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440093','JO','');" href="javascript:;">제247조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440119','JO','');" href="javascript:;">제1항</a> 및 <a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440065','JO','');" href="javascript:;">제2항</a>에 따라 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440113','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440085','JO','');" href="javascript:;">제247조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440115','JO','');" href="javascript:;">제5항</a><a title="팝업으로 이동" class="link sfon4" onclick="javascript:fncLsLawPop('1035440095','JO','');" href="javascript:;">제1호부터 제6호</a>까지 및 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440117','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440063','JO','');" href="javascript:;">제269조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440099','JO','');" href="javascript:;">제4항</a><a title="팝업으로 이동" class="link sfon4" onclick="javascript:fncLsLawPop('1035440071','JO','');" href="javascript:;">제2호</a>의 사항에 대해서는 지체 없이, <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440077','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440109','JO','');" href="javascript:;">제269조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440083','JO','');" href="javascript:;">제4항</a><a title="팝업으로 이동" class="link sfon4" onclick="javascript:fncLsLawPop('1035440091','JO','');" href="javascript:;">제1호</a>의 사항에 대해서는 매분기 말일을 기준으로 확인해야 하며, 확인 결과 법령 등에 위반된 사실이 있을 때에는 집합투자업자(투자회사의 법인이사인 집합투자업자는 제외한다)에 대하여 그 위반의 시정을 요구하거나 투자회사의 감독이사에게 그 위반의 사실을 지체 없이 보고해야 한다. <span class="sfon">&lt;개정 2021. 10. 22.&gt;</span> </p>
+       <p class="pty1_de2_1">② 신탁업자는 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440075','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440105','JO','');" href="javascript:;">제247조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440081','JO','');" href="javascript:;">제5항</a><a title="팝업으로 이동" class="link sfon4" onclick="javascript:fncLsLawPop('1035440089','JO','');" href="javascript:;">제5호</a>에 따른 기준가격 산정이 적정한지를 확인할 때 투자신탁이나 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440097','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440073','JO','');" href="javascript:;">제9조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440101','JO','');" href="javascript:;">제18항</a><a title="팝업으로 이동" class="link sfon4" onclick="javascript:fncLsLawPop('1035440079','JO','');" href="javascript:;">제6호</a>에 따른 투자익명조합의 집합투자업자 또는 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440087','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440067','JO','');" href="javascript:;">제182조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440103','JO','');" href="javascript:;">제1항</a>에 따른 투자회사등이 산정한 기준가격과 신탁업자가 산정한 기준가격의 편차가 1,000분의 3 이내인 경우에는 그 기준가격이 적정하게 산정된 것으로 보며, 그 편차가 1,000분의 3을 초과하는 경우에는 지체 없이 집합투자업자(투자회사의 법인이사인 집합투자업자는 제외한다)에게 시정을 요구하거나 투자회사의 감독이사에게 보고하여야 한다. </p> 
+       <p class="pty1_de2_1">③ 집합투자업자(투자회사의 법인이사인 집합투자업자는 제외한다) 또는 투자회사의 감독이사는 제2항에 따라 시정요구 또는 보고를 받은 경우에는 그 사실을 해당 집합투자증권을 판매한 투자매매업자 또는 투자중개업자를 통하여 투자자에게 개별통지(투자자가 전자우편을 통하여 받는다는 의사표시를 한 경우에는 전자우편을 통한 통지를 포함한다)하여야 하며, 집합투자업자, 투자매매업자ㆍ투자중개업자 및 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440069','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440107','JO','');" href="javascript:;">제283조</a>에 따라 설립된 한국금융투자협회의 인터넷 홈페이지 등을 이용하여 공시하여야 한다. </p> 
+       <p class="pty1_de2_1">④ 집합투자업자(투자회사의 법인이사인 집합투자업자는 제외한다) 또는 투자회사의 감독이사는 제3항에도 불구하고 다음 각 호의 어느 하나에 해당하는 경우에는 투자매매업자 또는 투자중개업자를 통하여 투자자에게 개별통지하지 아니할 수 있다. </p> 
+       <p class="pty1_de2h">1. 투자자가 통지에 대하여 미리 거부의 의사표시를 한 경우 </p> 
+       <p class="pty1_de2h">2. 투자자가 그 집합투자기구의 집합투자증권에 대한 추가매수나 환매청구를 하지 아니한 경우 </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J24:2" id="J24:2"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0024', '02' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '010820', '291415', '100113757', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+       <li><a href="javascript:;" onclick="joDelegatePop('291415', '0024', '02', '010102');return false; " style="text-decoration: none;" title="위임행정규칙 팝업으로 이동"> <img src="/LSW/assets/images/viewer/btn-haeng.svg" alt="위임행정규칙버튼" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y002402" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="24:2:002402:100113757" /> <span class="bl"><label for="Y002402"> 제24조의2(등록검토기간에 넣지 않는 기간) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440375','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440383','JO','');" href="javascript:;">제249조의3</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440377','JO','');" href="javascript:;">제5항</a>에서 “등록신청서 흠결의 보완기간 등 총리령으로 정하는 기간”이란 다음 각 호의 어느 하나에 해당하는 기간을 말한다. <span class="sfon">&lt;개정 2021. 10. 22., 2021. 12. 9., 2026. 10. 20.&gt;</span> </p>
+       <p class="pty1_de2_1"> </p> 
+       <p class="pty1_de2h">1. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440389','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440423','JO','');" href="javascript:;">제249조의3</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440425','JO','');" href="javascript:;">제2항</a> 각 호의 요건을 충족하는지를 확인하기 위하여 다른 기관 등으로부터 필요한 자료를 제공받는 데에 걸리는 기간 </p> 
+       <p class="pty1_de2h">2. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440427','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440391','JO','');" href="javascript:;">제249조의3</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440429','JO','');" href="javascript:;">제4항</a> 후단에 따른 등록신청서 흠결의 보완을 요구한 경우에는 그 보완기간 </p> 
+       <p class="pty1_de2h">3. 일반 사모집합투자업 등록을 하려는 자, 일반 사모집합투자업 등록을 하려는 자의 대주주 또는 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440379','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440385','JO','');" href="javascript:;">제249조의3</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440421','JO','');" href="javascript:;">제2항</a><a title="팝업으로 이동" class="link sfon4" onclick="javascript:fncLsLawPop('1035440387','JO','');" href="javascript:;">제1호</a> 나목에 따른 외국 집합투자업자(이하 이 조에서 “외국 집합투자업자”라 한다)를 상대로 형사소송 절차가 진행되고 있거나 금융위원회, 공정거래위원회, 국세청, 공소청, 중대범죄수사청 또는 금융감독원 등(외국 집합투자업자인 경우에는 이들에 준하는 본국의 감독기관 등을 포함한다)에 의한 조사ㆍ검사 등의 절차가 진행되고 있고, 그 소송이나 조사ㆍ검사 등의 내용이 등록검토에 중대한 영향을 미칠 수 있다고 인정되는 경우에는 소송이나 조사ㆍ검사 등과 관련하여 금융위원회가 정하여 고시하는 기간 </p> 
+       <p class="pty1_de2"> <span class="sfon">[본조신설 2015. 10. 23.]<br />[제목개정 2021. 12. 9.]</span> </p> 
+       <div class="rule_area"> 
+        <div class="btn_rule"> 
+         <a href="javascript:viewDelegatedAdmRul('002402', '291415', '0024', '02', '010102')"><img id="delegatedAdmRul_img_002402" src="/LSW/assets/images/viewer/btn_adminRuleOpen.svg" title="위임행정규칙" alt="위임행정규칙" /></a> 
+        </div> 
+        <div id="delegated_002402" class="rule_box" style="display: none;"></div> 
+       </div> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J24:3" id="J24:3"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0024', '03' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y002403" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="24:3:002403:100113759" /> <span class="bl"><label for="Y002403"> 제24조의3(등록검토기간에 넣지 아니하는 기간) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439839','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439841','JO','');" href="javascript:;">제249조의15</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439843','JO','');" href="javascript:;">제4항</a>에서 “등록신청서 흠결의 보완기간 등 총리령으로 정하는 기간”이란 다음 각 호의 어느 하나에 해당하는 기간을 말한다. </p>
+       <p class="pty1_de2_1"> </p> 
+       <p class="pty1_de2h">1. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439833','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439835','JO','');" href="javascript:;">제249조의15</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439837','JO','');" href="javascript:;">제1항</a> 각 호의 요건을 충족하는지를 확인하기 위하여 다른 기관 등으로부터 필요한 자료를 제공받는 데에 걸리는 기간 </p> 
+       <p class="pty1_de2h">2. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439827','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439829','JO','');" href="javascript:;">제249조의15</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439831','JO','');" href="javascript:;">제3항</a> 후단에 따른 등록신청서 흠결의 보완을 요구한 경우에는 그 보완기간 </p> 
+       <p class="pty1_de2h">3. 업무집행사원으로 등록하려는 자를 상대로 형사소송 절차가 진행되고 있고, 그 소송의 내용이 등록검토에 중대한 영향을 미칠 수 있다고 인정되는 경우에는 그 소송의 절차가 끝날 때까지의 기간 </p> 
+       <p class="pty1_de2"> <span class="sfon">[본조신설 2015. 10. 23.]</span> </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J25:0" id="J25:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0025', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y002500" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="25:0:002500:100113761" /> <span class="bl"><label for="Y002500"> 제25조(등록검토기간에 넣지 아니하는 기간) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439851','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439853','JO','');" href="javascript:;">제254조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439861','JO','');" href="javascript:;">제5항</a>에서 “총리령으로 정하는 기간”이란 다음 각 호의 기간을 말한다. </p>
+       <p class="pty1_de2_1"> </p> 
+       <p class="pty1_de2h">1. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439855','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439857','JO','');" href="javascript:;">제254조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439859','JO','');" href="javascript:;">제2항</a> 각 호의 요건을 충족하는지를 확인하기 위하여 다른 기관 등으로부터 필요한 자료를 제공받는 데에 걸리는 기간 </p> 
+       <p class="pty1_de2h">2. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439845','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439847','JO','');" href="javascript:;">제254조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439849','JO','');" href="javascript:;">제4항</a> 후단에 따른 등록신청서 흠결의 보완을 요구한 경우에는 그 보완기간 </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J26:0" id="J26:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0026', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y002600" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="26:0:002600:100113763" /> <span class="bl"><label for="Y002600"> 제26조(등록검토기간에 넣지 아니하는 기간) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439875','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439877','JO','');" href="javascript:;">제258조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439879','JO','');" href="javascript:;">제5항</a>에서 “총리령으로 정하는 기간”이란 다음 각 호의 기간을 말한다. </p>
+       <p class="pty1_de2_1"> </p> 
+       <p class="pty1_de2h">1. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439869','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439871','JO','');" href="javascript:;">제258조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439873','JO','');" href="javascript:;">제2항</a> 각 호의 요건을 충족하는지를 확인하기 위하여 다른 기관 등으로부터 필요한 자료를 제공받는 데에 걸리는 기간 </p> 
+       <p class="pty1_de2h">2. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439863','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439865','JO','');" href="javascript:;">제258조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439867','JO','');" href="javascript:;">제4항</a> 후단에 따른 등록신청서 흠결의 보완을 요구한 경우에는 그 보완기간 </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J27:0" id="J27:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0027', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li><a href="javascript:;" onclick="openCtlInfoList('291415', '010820', '0027', '00');return false;" style="text-decoration: none;" title="관련규정 팝업으로 이동"> <img src="/LSW/assets/images/viewer/btn-gyu.svg" alt="관련규제버튼" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y002700" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="27:0:002700:100113765" /> <span class="bl"><label for="Y002700"> 제27조(등록검토기간에 넣지 아니하는 기간) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439881','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439883','JO','');" href="javascript:;">제263조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439885','JO','');" href="javascript:;">제5항</a>에서 “총리령으로 정하는 기간”이란 다음 각 호의 기간을 말한다. </p>
+       <p class="pty1_de2_1"> </p> 
+       <p class="pty1_de2h">1. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439893','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439895','JO','');" href="javascript:;">제263조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439897','JO','');" href="javascript:;">제2항</a> 각 호의 요건을 충족하는지를 확인하기 위하여 다른 기관 등으로부터 필요한 자료를 제공받는 데에 걸리는 기간 </p> 
+       <p class="pty1_de2h">2. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439887','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439889','JO','');" href="javascript:;">제263조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439891','JO','');" href="javascript:;">제4항</a> 후단에 따른 등록신청서 흠결의 보완을 요구한 경우에는 그 보완기간 </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J28:0" id="J28:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0028', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '010820', '291415', '100113767', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y002800" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="28:0:002800:100113767" /> <span class="bl"><label for="Y002800"> 제28조(외국 집합투자증권 판매적격 요건) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440047','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440049','JO','');" href="javascript:;">제301조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440053','JO','');" href="javascript:;">제1항</a><a title="팝업으로 이동" class="link sfon4" onclick="javascript:fncLsLawPop('1035440055','JO','');" href="javascript:;">제2호</a><a title="팝업으로 이동" class="link sfon5" onclick="javascript:fncLsLawPop('1035440051','JO','');" href="javascript:;">가목</a>에서 “총리령으로 정하는 국가”란 중화인민공화국을 말한다. </p>
+       <p class="pty1_de2"> <span class="sfon">[본조신설 2021. 8. 11.]</span> </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J28:2" id="J28:2"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0028', '02' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '010820', '291415', '100113769', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y002802" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="28:2:002802:100113769" /> <span class="bl"><label for="Y002802"> 제28조의2 </label> </span> <input type="hidden" id="delJo100113769" value="삭제" /> 삭제 <span class="sfon">&lt;2015. 10. 23.&gt;</span> </p> 
+      </div> 
+     </div> 
+     <a name="J29:0" id="J29:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0029', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li><a href="javascript:;" onclick="openCtlInfoList('291415', '010820', '0029', '00');return false;" style="text-decoration: none;" title="관련규정 팝업으로 이동"> <img src="/LSW/assets/images/viewer/btn-gyu.svg" alt="관련규제버튼" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y002900" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="29:0:002900:100113771" /> <span class="bl"><label for="Y002900"> 제29조(예탁자계좌부의 기재사항) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439899','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439901','JO','');" href="javascript:;">제309조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439903','JO','');" href="javascript:;">제3항</a><a title="팝업으로 이동" class="link sfon4" onclick="javascript:fncLsLawPop('1035439905','JO','');" href="javascript:;">제3호</a>에서 “총리령으로 정하는 사항”이란 다음 각 호의 사항을 말한다. </p>
+       <p class="pty1_de2_1"> </p> 
+       <p class="pty1_de2h">1. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439907','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439909','JO','');" href="javascript:;">제309조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439911','JO','');" href="javascript:;">제3항</a><a title="팝업으로 이동" class="link sfon4" onclick="javascript:fncLsLawPop('1035439913','JO','');" href="javascript:;">제2호</a>에 따른 예탁증권등(이하 “예탁증권등”이라 한다) 수량의 증감원인 </p> 
+       <p class="pty1_de2h">2. 예탁증권등을 질권의 목적으로 하는 경우에는 질권자의 성명과 주소 </p> 
+       <p class="pty1_de2h">3. 예탁증권등이 신탁재산인 경우에는 신탁재산이라는 표시 </p> 
+       <p class="pty1_de2h">4. 예탁증권등의 처분이 제한되는 경우에는 그에 관한 사항 </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J30:0" id="J30:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0030', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li><a href="javascript:;" onclick="openCtlInfoList('291415', '010820', '0030', '00');return false;" style="text-decoration: none;" title="관련규정 팝업으로 이동"> <img src="/LSW/assets/images/viewer/btn-gyu.svg" alt="관련규제버튼" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y003000" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="30:0:003000:100113773" /> <span class="bl"><label for="Y003000"> 제30조(투자자계좌부의 기재사항) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439915','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439917','JO','');" href="javascript:;">제310조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439919','JO','');" href="javascript:;">제1항</a><a title="팝업으로 이동" class="link sfon4" onclick="javascript:fncLsLawPop('1035439921','JO','');" href="javascript:;">제3호</a>에서 “총리령으로 정하는 사항”이란 다음 각 호의 사항을 말한다. </p>
+       <p class="pty1_de2_1"> </p> 
+       <p class="pty1_de2h">1. 예탁증권등 수량의 증감원인 </p> 
+       <p class="pty1_de2h">2. 예탁증권등을 질권의 목적으로 하는 경우에는 질권자의 성명과 주소 </p> 
+       <p class="pty1_de2h">3. 예탁증권등이 신탁재산인 경우에는 신탁재산이라는 표시 </p> 
+       <p class="pty1_de2h">4. 예탁증권등의 처분이 제한되는 경우에는 그에 관한 사항 </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J31:0" id="J31:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0031', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '010820', '291415', '100113775', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y003100" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="31:0:003100:100113775" /> <span class="bl"><label for="Y003100"> 제31조(투자자예탁증권등 반환 등의 제한) </label> </span> ① 예탁결제원은 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439923','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439925','JO','');" href="javascript:;">제312조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439927','JO','');" href="javascript:;">제3항</a>에 따라 투자자 예탁분의 반환 또는 계좌 간 대체를 제한하는 경우에는 그 내용을 미리 공고하여야 한다. <span class="sfon">&lt;개정 2013. 8. 29.&gt;</span> </p>
+       <p class="pty1_de2_1">② 예탁결제원은 금융위원회가 인정하는 경우에는 예탁증권등의 종류별로 투자자 예탁분의 반환 또는 계좌 간 대체를 제한할 수 있다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J32:0" id="J32:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0032', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y003200" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="32:0:003200:100113777" /> <span class="bl"><label for="Y003200"> 제32조(실질주주증명서의 발행) </label> </span> ① 예탁결제원은 <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439929','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439931','JO','');" href="javascript:;">제318조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439933','JO','');" href="javascript:;">제1항</a>에 따라 실질주주증명서의 발행신청을 받은 경우에는 예탁자의 자기소유분에 대하여는 예탁자계좌부에 의하여, 투자자 예탁분에 대하여는 해당 예탁자가 예탁결제원에 통지한 투자자계좌부에 의하여 실질주주증명서를 발행하여야 한다. </p>
+       <p class="pty1_de2_1">② 제1항에 따른 실질주주증명서에는 다음 각 호의 사항을 기재하여야 한다. </p> 
+       <p class="pty1_de2h">1. 실질주주의 성명이나 명칭과 주소 </p> 
+       <p class="pty1_de2h">2. 소유주식의 종류와 수 </p> 
+       <p class="pty1_de2h">3. 행사하려는 주주권의 내용 </p> 
+       <p class="pty1_de2h">4. 주주권 행사기간 </p> 
+       <p class="pty1_de2_1">③ 예탁결제원이 실질주주증명서를 발행하는 경우에는 제2항제4호에 따른 주주권 행사기간 동안 해당 주식의 처분이 제한된다는 뜻을 예탁자의 자기소유분에 대하여는 예탁결제원이 해당 예탁자의 예탁자계좌부상에, 투자자 예탁분에 대하여는 예탁자가 해당 투자자의 투자자계좌부상에 각각 표시하여야 하며, 그 주주권 행사기간 만료 전에 실질주주증명서를 반환하는 때에는 처분이 제한된다는 뜻의 표시를 말소하여야 한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J33:0" id="J33:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0033', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y003300" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="33:0:003300:100113779" /> <span class="bl"><label for="Y003300"> 제33조(실질수익자증명서의 발행) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439935','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439937','JO','');" href="javascript:;">제319조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439939','JO','');" href="javascript:;">제8항</a>에 따른 실질수익자증명서의 발행에 관하여는 <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439941','JO','');" href="javascript:;">제32조</a>를 준용한다. 이 경우 “실질주주증명서”는 “실질수익자증명서”로, “실질주주”는 “실질수익자”로, “주식”은 “투자신탁의 수익증권”으로, “주주권”은 “투자신탁의 수익권”으로 본다. </p> 
+      </div> 
+     </div> 
+     <a name="J34:0" id="J34:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0034', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li><a href="javascript:;" onclick="openCtlInfoList('291415', '010820', '0034', '00');return false;" style="text-decoration: none;" title="관련규정 팝업으로 이동"> <img src="/LSW/assets/images/viewer/btn-gyu.svg" alt="관련규제버튼" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y003400" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="34:0:003400:100113781" /> <span class="bl"><label for="Y003400"> 제34조(예탁결제원에 대한 통지사항) </label> </span> ① <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439943','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439945','JO','');" href="javascript:;">제323조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439947','JO','');" href="javascript:;">제1항</a>에서 “총리령으로 정하는 사항”이란 다음 각 호의 사항을 말한다. </p>
+       <p class="pty1_de2h">1. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439955','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439957','JO','');" href="javascript:;">제294조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439959','JO','');" href="javascript:;">제1항</a>에 따른 증권등(이하 이 조에서 “증권등”이라 한다)의 발행 회차, 권종 및 번호 </p> 
+       <p class="pty1_de2h">2. 발행가액총액 </p> 
+       <p class="pty1_de2h">3. 발행 조건 </p> 
+       <p class="pty1_de2h">4. 제1호부터 제3호까지에서 규정한 사항 외에 증권등의 발행 정보와 관련하여 예탁결제원이 필요하다고 인정하여 요청하는 사항 </p> 
+       <p class="pty1_de2_1">② <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439949','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439951','JO','');" href="javascript:;">제323조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439953','JO','');" href="javascript:;">제2항</a>에서 “총리령으로 정하는 사항”이란 다음 각 호의 사항을 말한다. </p> 
+       <p class="pty1_de2h">1. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439961','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439963','JO','');" href="javascript:;">제323조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439965','JO','');" href="javascript:;">제2항</a>에 따른 사고신고(이하 이 항에서 “사고신고”라 한다)가 접수된 증권등의 발행 회차, 권종 및 번호 </p> 
+       <p class="pty1_de2h">2. 사고신고를 한 자의 성명 및 주소 </p> 
+       <p class="pty1_de2h">3. 제1호 및 제2호에서 규정한 사항 외에 증권등의 사고정보와 관련하여 예탁결제원이 필요하다고 인정하여 요청하는 사항 </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J34:2" id="J34:2"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0034', '02' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '010820', '291415', '100113783', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y003402" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="34:2:003402:100113783" /> <span class="bl"><label for="Y003402"> 제34조의2(인가심사기간에 넣지 아니하는 기간) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440435','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440395','JO','');" href="javascript:;">제323조의4</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440437','JO','');" href="javascript:;">제3항</a>에서 “인가신청서 흠결의 보완기간 등 총리령으로 정하는 기간”이란 다음 각 호의 어느 하나에 해당하는 기간을 말한다. <span class="sfon">&lt;개정 2026. 10. 20.&gt;</span> </p>
+       <p class="pty1_de2_1"> </p> 
+       <p class="pty1_de2h">1. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440439','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440397','JO','');" href="javascript:;">제323조의3</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440399','JO','');" href="javascript:;">제2항</a> 각 호의 요건을 충족하는지를 확인하기 위하여 다른 기관 등으로부터 필요한 자료를 제공받는 데에 걸리는 기간 </p> 
+       <p class="pty1_de2h">2. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440431','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440433','JO','');" href="javascript:;">제323조의4</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440393','JO','');" href="javascript:;">제2항</a> 후단에 따라 인가신청서 흠결의 보완을 요구한 경우에는 그 보완기간 </p> 
+       <p class="pty1_de2h">3. 금융투자상품거래청산업인가를 받으려는 자, 금융투자상품거래청산업인가를 받으려는 자의 대주주를 상대로 형사소송 절차가 진행되고 있거나 금융위원회, 공정거래위원회, 국세청, 공소청, 중대범죄수사청 또는 금융감독원 등에 의한 조사ㆍ검사 등의 절차가 진행되고 있고, 그 소송이나 조사ㆍ검사 등의 내용이 인가심사에 중대한 영향을 미칠 수 있다고 인정되는 경우에는 그 소송이나 조사ㆍ검사 등의 절차가 끝날 때까지의 기간 </p> 
+       <p class="pty1_de2"> <span class="sfon">[본조신설 2013. 7. 5.]</span> </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J34:3" id="J34:3"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0034', '03' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '010820', '291415', '100113785', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y003403" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="34:3:003403:100113785" /> <span class="bl"><label for="Y003403"> 제34조의3(예비인가심사기간에 넣지 아니하는 기간) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440441','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440401','JO','');" href="javascript:;">제323조의5</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440443','JO','');" href="javascript:;">제3항</a>에서 “예비인가신청과 관련된 흠결의 보완기간 등 총리령으로 정하는 기간”이란 다음 각 호의 어느 하나에 해당하는 기간을 말한다. <span class="sfon">&lt;개정 2026. 10. 20.&gt;</span> </p>
+       <p class="pty1_de2_1"> </p> 
+       <p class="pty1_de2h">1. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440445','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440403','JO','');" href="javascript:;">제323조의3</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440447','JO','');" href="javascript:;">제2항</a> 각 호의 요건을 충족하는지를 확인하기 위하여 다른 기관 등으로부터 필요한 자료를 제공받는 데에 걸리는 기간 </p> 
+       <p class="pty1_de2h">2. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440449','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440405','JO','');" href="javascript:;">제323조의5</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440407','JO','');" href="javascript:;">제2항</a> 후단에 따라 예비인가신청서 흠결의 보완을 요구한 경우에는 그 보완기간 </p> 
+       <p class="pty1_de2h">3. 예비인가를 받으려는 자, 예비인가를 받으려는 자의 대주주를 상대로 형사소송 절차가 진행되고 있거나 금융위원회, 공정거래위원회, 국세청, 공소청, 중대범죄수사청 또는 금융감독원 등에 의한 조사ㆍ검사 등의 절차가 진행되고 있고, 그 소송이나 조사ㆍ검사 등의 내용이 예비인가심사에 중대한 영향을 미칠 수 있다고 인정되는 경우에는 그 소송이나 조사ㆍ검사 등의 절차가 끝날 때까지의 기간 </p> 
+       <p class="pty1_de2"> <span class="sfon">[본조신설 2013. 7. 5.]</span> </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J34:4" id="J34:4"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0034', '04' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li><a href="javascript:;" onclick="openCtlInfoList('291415', '010820', '0034', '04');return false;" style="text-decoration: none;" title="관련규정 팝업으로 이동"> <img src="/LSW/assets/images/viewer/btn-gyu.svg" alt="관련규제버튼" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y003404" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="34:4:003404:100113787" /> <span class="bl"><label for="Y003404"> 제34조의4(금융투자상품거래청산회사의 보고사항) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439967','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439969','JO','');" href="javascript:;">제318조의9</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439971','JO','');" href="javascript:;">제4항</a>에서 “총리령으로 정하는 사항”이란 다음 각 호의 어느 하나에 해당하는 사항을 말한다. </p>
+       <p class="pty1_de2_1"> </p> 
+       <p class="pty1_de2h">1. 청산대상업자(<a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440043','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440029','JO','');" href="javascript:;">제9조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440045','JO','');" href="javascript:;">제25항</a>에 따른 청산대상업자를 말한다. 이하 같다)가 금융투자상품거래청산회사(<a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440037','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440033','JO','');" href="javascript:;">제323조의3</a>에 따라 금융투자상품거래청산업의 인가를 받은 자를 말한다)에 결제를 이행하지 아니한 사항 </p> 
+       <p class="pty1_de2h">2. 청산대상업자가 청산업무규정(<a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440035','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440039','JO','');" href="javascript:;">제323조의11</a>에 따른 청산업무규정을 말한다. 이하 같다)에서 정하는 청산증거금 또는 손해배상공동기금을 납부하지 아니한 사항 </p> 
+       <p class="pty1_de2h">3. 청산대상업자의 재무상태가 청산업무규정에서 정하는 청산대상업자의 가입요건 또는 유지요건에 미달하게 된 사항 </p> 
+       <p class="pty1_de2h">4. 청산대상업자가 청산업무규정에서 정하는 미결제약정의 보유한도를 위반한 사항 </p> 
+       <p class="pty1_de2"> <span class="sfon">[본조신설 2013. 7. 5.]</span> </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J34:5" id="J34:5"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0034', '05' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y003405" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="34:5:003405:100113789" /> <span class="bl"><label for="Y003405"> 제34조의5(주식소유 제한의 예외) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439973','ALLJO','');" href="javascript:;">영</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439975','JO','');" href="javascript:;">제318조의10</a><a title="팝업으로 이동" class="link sfon4" onclick="javascript:fncLsLawPop('1035439977','JO','');" href="javascript:;">제4호</a>에서 “총리령으로 정하는 금융기관 또는 금융투자업관계기관”이란 다음 각 호의 어느 하나에 해당하는 기관을 말한다. </p>
+       <p class="pty1_de2_1"> </p> 
+       <p class="pty1_de2h">1. 예탁결제원 </p> 
+       <p class="pty1_de2h">2. 증권금융회사 </p> 
+       <p class="pty1_de2"> <span class="sfon">[본조신설 2013. 7. 5.]</span> </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J35:0" id="J35:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0035', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '010820', '291415', '100113791', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y003500" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="35:0:003500:100113791" /> <span class="bl"><label for="Y003500"> 제35조(인가심사기간에 넣지 아니하는 기간) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440459','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440419','JO','');" href="javascript:;">제324조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440461','JO','');" href="javascript:;">제5항</a>에서 “총리령으로 정하는 기간”이란 다음 각 호의 어느 하나에 해당하는 기간을 말한다. <span class="sfon">&lt;개정 2026. 10. 20.&gt;</span> </p>
+       <p class="pty1_de2_1"> </p> 
+       <p class="pty1_de2h">1. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440451','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440409','JO','');" href="javascript:;">제324조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440453','JO','');" href="javascript:;">제1항</a>에 따른 인가를 받으려는 자의 대주주를 상대로 형사소송 절차가 진행되고 있거나 금융위원회, 공정거래위원회, 국세청, 공소청, 중대범죄수사청 또는 금융감독원 등에 의한 조사ㆍ검사 등의 절차가 진행되고 있고, 그 소송이나 조사ㆍ검사 등의 내용이 인가심사에 중대한 영향을 미칠 수 있다고 인정되는 경우에는 그 소송 또는 조사ㆍ검사 등의 절차가 끝날 때까지의 기간 </p> 
+       <p class="pty1_de2h">2. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440415','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440417','JO','');" href="javascript:;">제324조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440457','JO','');" href="javascript:;">제2항</a> 각 호의 요건을 충족하는지를 확인하기 위하여 다른 기관 등으로부터 필요한 자료를 제공받는 데에 걸리는 기간 </p> 
+       <p class="pty1_de2h">3. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440455','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440411','JO','');" href="javascript:;">제324조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440413','JO','');" href="javascript:;">제4항</a> 후단에 따른 인가신청서 흠결의 보완을 요구한 경우에는 그 보완기간 </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J36:0" id="J36:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0036', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y003600" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="36:0:003600:100113793" /> <span class="bl"><label for="Y003600"> 제36조(금융투자업자 자금의 예탁 등) </label> </span> ① <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439989','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439991','JO','');" href="javascript:;">제330조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439993','JO','');" href="javascript:;">제1항</a>에서 “총리령으로 정하는 자”란 다음 각 호의 자를 말한다. </p>
+       <p class="pty1_de2h">1. 국가 또는 지방자치단체 </p> 
+       <p class="pty1_de2h">2. 법률에 따라 설립된 기금 및 그 기금을 관리ㆍ운용하는 법인 </p> 
+       <p class="pty1_de2h">3. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439979','ALLJO','');" href="javascript:;">「보험업법」</a>에 따른 보험회사(이하 “보험회사”라 한다) </p> 
+       <p class="pty1_de2h">4. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439987','ALLJO','');" href="javascript:;">「근로자복지기본법」</a>에 따른 우리사주조합 </p> 
+       <p class="pty1_de2h">5. 금융투자업자에 거래 계좌를 개설한 자 </p> 
+       <p class="pty1_de2_1">② <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439981','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439983','JO','');" href="javascript:;">제330조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439985','JO','');" href="javascript:;">제2항</a>에서 “총리령으로 정하는 방법”이란 1년 이내에 만기가 도래하는 어음을 발행하는 방법을 말한다. </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J36:2" id="J36:2"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0036', '02' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '010820', '291415', '100113795', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y003602" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="36:2:003602:100113795" /> <span class="bl"><label for="Y003602"> 제36조의2(인가심사기간에 넣지 아니하는 기간) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440501','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440463','JO','');" href="javascript:;">제335조의4</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440465','JO','');" href="javascript:;">제3항</a>에서 “인가신청서 흠결의 보완기간 등 총리령으로 정하는 기간”이란 다음 각 호의 기간을 말한다. <span class="sfon">&lt;개정 2026. 10. 20.&gt;</span> </p>
+       <p class="pty1_de2_1"> </p> 
+       <p class="pty1_de2h">1. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440509','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440511','JO','');" href="javascript:;">제335조의3</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440467','JO','');" href="javascript:;">제2항</a> 각 호의 요건을 충족하는지를 확인하기 위하여 다른 기관 등으로부터 필요한 자료를 제공받는 데에 걸리는 기간 </p> 
+       <p class="pty1_de2h">2. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440503','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440505','JO','');" href="javascript:;">제335조의4</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440507','JO','');" href="javascript:;">제2항</a> 후단에 따라 인가신청서 흠결의 보완을 요구한 경우에는 그 보완기간 </p> 
+       <p class="pty1_de2h">3. 신용평가업인가를 받으려는 자 또는 신용평가업인가를 받으려는 자의 대주주를 상대로 형사소송 절차가 진행되고 있거나 금융위원회, 공정거래위원회, 국세청, 공소청, 중대범죄수사청 또는 금융감독원 등에 의한 조사ㆍ검사 등의 절차가 진행되고 있고, 그 소송이나 조사ㆍ검사 등의 내용이 인가심사에 중대한 영향을 미칠 수 있다고 인정되는 경우에는 그 소송이나 조사ㆍ검사 등의 절차가 끝날 때까지의 기간 </p> 
+       <p class="pty1_de2"> <span class="sfon">[본조신설 2013. 8. 29.]</span> </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J36:3" id="J36:3"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0036', '03' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '010820', '291415', '100113797', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y003603" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="36:3:003603:100113797" /> <span class="bl"><label for="Y003603"> 제36조의3(예비인가심사기간에 넣지 아니하는 기간) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440469','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440471','JO','');" href="javascript:;">제335조의5</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440513','JO','');" href="javascript:;">제3항</a>에서 “예비인가신청과 관련된 흠결의 보완기간 등 총리령으로 정하는 기간”이란 다음 각 호의 기간을 말한다. <span class="sfon">&lt;개정 2026. 10. 20.&gt;</span> </p>
+       <p class="pty1_de2_1"> </p> 
+       <p class="pty1_de2h">1. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440475','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440477','JO','');" href="javascript:;">제335조의3</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440519','JO','');" href="javascript:;">제2항</a> 각 호의 요건을 충족하는지를 확인하기 위하여 다른 기관 등으로부터 필요한 자료를 제공받는 데에 걸리는 기간 </p> 
+       <p class="pty1_de2h">2. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440515','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440473','JO','');" href="javascript:;">제335조의5</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440517','JO','');" href="javascript:;">제2항</a> 후단에 따라 예비인가신청서 흠결의 보완을 요구한 경우에는 그 보완기간 </p> 
+       <p class="pty1_de2h">3. 예비인가를 받으려는 자 또는 예비인가를 받으려는 자의 대주주를 상대로 형사소송 절차가 진행되고 있거나 금융위원회, 공정거래위원회, 국세청, 공소청, 중대범죄수사청 또는 금융감독원 등에 의한 조사ㆍ검사 등의 절차가 진행되고 있고, 그 소송이나 조사ㆍ검사 등의 내용이 예비인가심사에 중대한 영향을 미칠 수 있다고 인정되는 경우에는 그 소송이나 조사ㆍ검사 등의 절차가 끝날 때까지의 기간 </p> 
+       <p class="pty1_de2"> <span class="sfon">[본조신설 2013. 8. 29.]</span> </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J37:0" id="J37:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0037', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '010820', '291415', '100113799', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y003700" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="37:0:003700:100113799" /> <span class="bl"><label for="Y003700"> 제37조(인가심사기간에 넣지 아니하는 기간) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440527','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440529','JO','');" href="javascript:;">제355조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440531','JO','');" href="javascript:;">제5항</a>에서 “총리령으로 정하는 기간”이란 다음 각 호의 어느 하나에 해당하는 기간을 말한다. <span class="sfon">&lt;개정 2026. 10. 20.&gt;</span> </p>
+       <p class="pty1_de2_1"> </p> 
+       <p class="pty1_de2h">1. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440483','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440485','JO','');" href="javascript:;">제355조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440523','JO','');" href="javascript:;">제1항</a>에 따른 인가를 받으려는 자의 대주주를 상대로 형사소송 절차가 진행되고 있거나 금융위원회, 공정거래위원회, 국세청, 공소청, 중대범죄수사청 또는 금융감독원 등에 의한 조사ㆍ검사 등의 절차가 진행되고 있고, 그 소송이나 조사ㆍ검사 등의 내용이 인가심사에 중대한 영향을 미칠 수 있다고 인정되는 경우에는 그 소송 또는 조사ㆍ검사 등의 절차가 끝날 때까지의 기간 </p> 
+       <p class="pty1_de2h">2. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440479','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440481','JO','');" href="javascript:;">제355조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440521','JO','');" href="javascript:;">제2항</a> 각 호의 요건을 충족하는지를 확인하기 위하여 다른 기관 등으로부터 필요한 자료를 제공받는 데에 걸리는 기간 </p> 
+       <p class="pty1_de2h">3. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440487','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440489','JO','');" href="javascript:;">제355조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440525','JO','');" href="javascript:;">제4항</a> 후단에 따른 인가신청서 흠결의 보완을 요구한 경우에는 그 보완기간 </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J38:0" id="J38:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0038', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '010820', '291415', '100113801', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+       <li><a href="javascript:;" onclick="joDelegatePop('291415', '0038', '00', '010102');return false; " style="text-decoration: none;" title="위임행정규칙 팝업으로 이동"> <img src="/LSW/assets/images/viewer/btn-haeng.svg" alt="위임행정규칙버튼" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y003800" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="38:0:003800:100113801" /> <span class="bl"><label for="Y003800"> 제38조(인가심사기간에 넣지 않는 기간) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440545','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440497','JO','');" href="javascript:;">제360조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440547','JO','');" href="javascript:;">제5항</a>에서 “총리령으로 정하는 기간”이란 다음 각 호의 어느 하나에 해당하는 기간을 말한다. <span class="sfon">&lt;개정 2021. 12. 9., 2026. 10. 20.&gt;</span> </p>
+       <p class="pty1_de2_1"> </p> 
+       <p class="pty1_de2h">1. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440543','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440493','JO','');" href="javascript:;">제360조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440495','JO','');" href="javascript:;">제1항</a>에 따른 인가를 받으려는 자 또는 그 인가를 받으려는 자의 대주주를 상대로 형사소송 절차가 진행되고 있거나 금융위원회, 공정거래위원회, 국세청, 공소청, 중대범죄수사청 또는 금융감독원 등에 의한 조사ㆍ검사 등의 절차가 진행되고 있고, 그 소송이나 조사ㆍ검사 등의 내용이 인가심사에 중대한 영향을 미칠 수 있다고 인정되는 경우에는 소송이나 조사ㆍ검사 등과 관련하여 금융위원회가 정하여 고시하는 기간 </p> 
+       <p class="pty1_de2h">2. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440537','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440539','JO','');" href="javascript:;">제360조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440541','JO','');" href="javascript:;">제2항</a> 각 호의 요건을 충족하는지를 확인하기 위하여 다른 기관 등으로부터 필요한 자료를 제공받는 데에 걸리는 기간 </p> 
+       <p class="pty1_de2h">3. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440533','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440491','JO','');" href="javascript:;">제360조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440535','JO','');" href="javascript:;">제4항</a> 후단에 따른 인가신청서 흠결의 보완을 요구한 경우에는 그 보완기간 </p> 
+       <p class="pty1_de2"> <span class="sfon">[제목개정 2021. 12. 9.]</span> </p> 
+       <div class="rule_area"> 
+        <div class="btn_rule"> 
+         <a href="javascript:viewDelegatedAdmRul('003800', '291415', '0038', '00', '010102')"><img id="delegatedAdmRul_img_003800" src="/LSW/assets/images/viewer/btn_adminRuleOpen.svg" title="위임행정규칙" alt="위임행정규칙" /></a> 
+        </div> 
+        <div id="delegated_003800" class="rule_box" style="display: none;"></div> 
+       </div> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J39:0" id="J39:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0039', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y003900" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="39:0:003900:100113803" /> <span class="bl"><label for="Y003900"> 제39조(등록검토기간에 넣지 아니하는 기간) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035439995','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035439997','JO','');" href="javascript:;">제365조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035439999','JO','');" href="javascript:;">제5항</a>에서 “총리령으로 정하는 기간”이란 다음 각 호의 어느 하나에 해당하는 기간을 말한다. </p>
+       <p class="pty1_de2_1"> </p> 
+       <p class="pty1_de2h">1. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440001','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440003','JO','');" href="javascript:;">제365조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440005','JO','');" href="javascript:;">제2항</a> 각 호의 요건을 충족하는지를 확인하기 위하여 다른 기관 등으로부터 필요한 자료를 제공받는 데에 걸리는 기간 </p> 
+       <p class="pty1_de2h">2. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440007','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440009','JO','');" href="javascript:;">제365조</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440011','JO','');" href="javascript:;">제4항</a> 후단에 따른 등록신청서 흠결의 보완을 요구한 경우에는 그 보완기간 </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J40:0" id="J40:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0040', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '010820', '291415', '100113805', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y004000" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="40:0:004000:100113805" /> <span class="bl"><label for="Y004000"> 제40조(허가심사기간에 넣지 아니하는 기간) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440589','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440591','JO','');" href="javascript:;">제373조의3</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440593','JO','');" href="javascript:;">제3항</a>에서 “허가신청서 흠결의 보완기간 등 총리령으로 정하는 기간”이란 다음 각 호의 기간을 말한다. <span class="sfon">&lt;개정 2026. 10. 20.&gt;</span> </p>
+       <p class="pty1_de2_1"> </p> 
+       <p class="pty1_de2h">1. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440583','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440585','JO','');" href="javascript:;">제373조의2</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440587','JO','');" href="javascript:;">제2항</a> 각 호의 요건을 충족하는지를 확인하기 위하여 다른 기관 등으로부터 필요한 자료를 제공받는 데에 걸리는 기간 </p> 
+       <p class="pty1_de2h">2. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440499','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440581','JO','');" href="javascript:;">제373조의3</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440549','JO','');" href="javascript:;">제2항</a> 후단에 따라 허가신청서 흠결의 보완을 요구한 경우에는 그 보완기간 </p> 
+       <p class="pty1_de2h">3. 거래소허가를 받으려는 자 또는 거래소허가를 받으려는 자의 대주주를 상대로 형사소송 절차가 진행되고 있거나 금융위원회, 공정거래위원회, 국세청, 공소청, 중대범죄수사청 또는 금융감독원 등에 의한 조사ㆍ검사 등의 절차가 진행되고 있고, 그 소송이나 조사ㆍ검사 등의 내용이 허가심사에 중대한 영향을 미칠 수 있다고 인정되는 경우에는 그 소송이나 조사ㆍ검사 등의 절차가 끝날 때까지의 기간 </p> 
+       <p class="pty1_de2"> <span class="sfon">[본조신설 2013. 8. 29.]</span> </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <a name="J41:0" id="J41:0"></a> 
+     <div class="pgroup"> 
+      <ul class="lawico01"> 
+       <li> <a title="조문체계도 팝업으로 이동" style="text-decoration: none;" onclick="joStmdPop('291415', '0041', '00' );return false; " href="#AJAX"> <img alt="조문체계도버튼" src="/LSW/assets/images/viewer/btn-pan.svg" /> </a> </li> 
+       <li> <a title="연혁 팝업으로 이동" style="text-decoration: none;" onclick="fJoHstShow(this, '010820', '291415', '100113807', '010202');return false;" href="#AJAX"> <img alt="연혁" src="/LSW/assets/images/viewer/btn-yeon.svg" /> </a></li> 
+      </ul> 
+      <div class="lawcon"> 
+       <p class="pty1_p4"> <input name="joNoList" id="Y004100" style="vertical-align: middle;" onclick="getJoSelectLayer(this,'');" type="checkbox" value="41:0:004100:100113807" /> <span class="bl"><label for="Y004100"> 제41조(예비허가심사기간에 넣지 아니하는 기간) </label> </span> <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440601','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440603','JO','');" href="javascript:;">제373조의4</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440605','JO','');" href="javascript:;">제3항</a>에서 “예비허가신청과 관련된 흠결의 보완기간 등 총리령으로 정하는 기간”이란 다음 각 호의 기간을 말한다. <span class="sfon">&lt;개정 2026. 10. 20.&gt;</span> </p>
+       <p class="pty1_de2_1"> </p> 
+       <p class="pty1_de2h">1. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440607','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440551','JO','');" href="javascript:;">제373조의2</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440553','JO','');" href="javascript:;">제2항</a> 각 호의 요건을 충족하는지를 확인하기 위하여 다른 기관 등으로부터 필요한 자료를 제공받는 데에 걸리는 기간 </p> 
+       <p class="pty1_de2h">2. <a title="팝업으로 이동" class="link sfon1" onclick="javascript:fncLsLawPop('1035440595','ALLJO','');" href="javascript:;">법</a> <a title="팝업으로 이동" class="link sfon2" onclick="javascript:fncLsLawPop('1035440597','JO','');" href="javascript:;">제373조의4</a><a title="팝업으로 이동" class="link sfon3" onclick="javascript:fncLsLawPop('1035440599','JO','');" href="javascript:;">제2항</a> 후단에 따라 예비허가신청서 흠결의 보완을 요구한 경우에는 그 보완기간 </p> 
+       <p class="pty1_de2h">3. 예비허가를 받으려는 자 또는 예비허가를 받으려는 자의 대주주를 상대로 형사소송 절차가 진행되고 있거나 금융위원회, 공정거래위원회, 국세청, 공소청, 중대범죄수사청 또는 금융감독원 등에 의한 조사ㆍ검사 등의 절차가 진행되고 있고, 그 소송이나 조사ㆍ검사 등의 내용이 예비허가심사에 중대한 영향을 미칠 수 있다고 인정되는 경우에는 그 소송이나 조사ㆍ검사 등의 절차가 끝날 때까지의 기간 </p> 
+       <p class="pty1_de2"> <span class="sfon">[본조신설 2013. 8. 29.]</span> </p> 
+       <p></p> 
+      </div> 
+     </div> 
+     <!-- 조문정보 --> 
+     <!-- 부칙 영역 끝 --> 
+     <br /> 
+     <div id="arDivArea"> 
+      <a name="arArea"></a> 
+      <a name="J13092399" id="J13092399"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <a class="nun" onclick="arView('ar13092399','<총리령 제885호, 2008. 8. 4.>'); return false;" href="#AJAX"> <img id="ar13092399btn" style="vertical-align: middle;" alt="부칙 <총리령 제885호, 2008. 8. 4.>조문목록 접기" src="/LSW/assets/images/viewer/brn-fold.svg" /> </a> <input name="arInf" id="chk13092399" style="vertical-align: middle;" type="checkbox" alt="부칙 <총리령 제885호, 2008. 8. 4.>체크박스 " value="13092399" /> <a class="nun" onclick="arView('ar13092399','<총리령 제885호, 2008. 8. 4.>'); return false;" href="#AJAX"> <label for="chk13092399"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;총리령 제885호, 2008. 8. 4.&gt;</span> </a> <a class="nun" onclick="arView('ar13092399','<총리령 제885호, 2008. 8. 4.>');return false;" href="#AJAX"> <img id="ar13092399MrBtn" style="vertical-align: middle;" alt="부칙 <총리령 제885호, 2008. 8. 4.>보기" src="/LSW/images/button/btn_more_bu.gif" /> </a> </p> 
+       <p class="pty3_dep1"><span class="bl">제1조(시행일)</span> 이 규칙은 2009년 2월 4일부터 시행한다.</p>
+       <div id="ar13092399">
+        <p class="pty3_dep1"><span class="bl">제2조(폐지법령)</span> 다음 각 호의 법령을 각각 폐지한다.</p>
+        <p class="pty3_dep2"> 1. 「증권거래법 시행규칙」</p>
+        <p class="pty3_dep2"> 2. 「선물거래법 시행규칙」</p>
+        <p class="pty3_dep2"> 3. 「간접투자자산 운용업법 시행규칙」</p>
+        <p class="pty3_dep1"><span class="bl">제3조(일반적 경과조치)</span> ① 이 규칙 시행 당시 종전의 「증권거래법 시행규칙」, 종전의 「선물거래법 시행규칙」, 종전의 「간접투자자산 운용업법 시행규칙」에 따라 금융위원회, 증권선물위원회 또는 금융감독원장이 행한 승인, 그 밖의 행위는 이 규칙에 따라 금융위원회, 증권선물위원회 또는 금융감독원장이 행한 행위로 본다.</p>
+        <p class="pty3_dep2"> ② 이 규칙 시행 당시 종전의 「증권거래법 시행규칙」, 종전의 「선물거래법 시행규칙」, 종전의 「간접투자자산 운용업법 시행규칙」에 따라 금융위원회, 증권선물위원회 또는 금융감독원장에 대하여 행한 보고, 그 밖의 행위는 이 규칙에 따라 금융위원회, 증권선물위원회 또는 금융감독원장에 대하여 행한 행위로 본다.</p>
+        <p class="pty3_dep1"><span class="bl">제4조(간접투자기구 등에 관한 경과조치)</span> ① 이 규칙 시행 당시 종전의 「간접투자자산 운용업법」에 따라 설정 또는 설립된 투자신탁(보험회사가 설정한 특별계정은 제외한다) 및 투자회사에 대하여는 종전의 「간접투자자산 운용업법 시행규칙」에 따른다.</p>
+        <p class="pty3_dep2"> ② 이 규칙 시행 당시 종전의 「간접투자자산 운용업법」에 따라 금융위원회에 신고된 외국간접투자증권에 관하여는 종전의 「간접투자자산 운용업법 시행규칙」에 따른다.</p>
+        <p class="pty3_dep2"> ③ 재정경제부령 제374호 간접투자자산운용업법시행규칙 부칙 제2조 단서에 따른 증권투자신탁및 증권투자회사에 대하여는 종전의 「증권투자신탁업법 시행규칙」 또는 종전의 「증권투자회사법 시행규칙」에 따른다.</p>
+        <p class="pty3_dep1"><span class="bl">제5조(다른 법령의 개정)</span> ① 보험업법 시행규칙 일부를 다음과 같이 개정한다.</p>
+        <p class="pty3_dep2"> 제37조제1호 중 “「증권거래법」”을 “「자본시장과 금융투자업에 관한 법률」”로 한다.</p>
+        <p class="pty3_dep2"> ② 신용정보의 이용 및 보호에 관한 법률 시행규칙 일부를 다음과 같이 개정한다.</p>
+        <p class="pty3_dep2"> 제2조제5항제5호 중 “「간접투자자산 운용업법」 제155조의 규정에 의한”을 “「자본시장과 금융투자업에 관한 법률」 제263조에 따른”으로 한다.</p>
+        <p class="pty3_dep2"> ③ 여신전문금융업법 시행규칙 일부를 다음과 같이 개정한다.</p>
+        <p class="pty3_dep2"> 제8조제1항제2호 및 제3호 중 “한국증권거래소”를 각각 “한국거래소”로 한다.</p>
+        <p class="pty3_dep2"> ④ 화재로인한재해보상과보험가입에관한법률시행규칙 일부를 다음과 같이 개정한다.</p>
+        <p class="pty3_dep2"> 제2조의2제1항제2호 중 “증권거래법에 의한”을 “「자본시장과 금융투자업에 관한 법률」에 따른”으로 한다.</p>
+        <p class="pty3_dep1"><span class="bl">제6조(다른 법령과의 관계)</span> 이 규칙 시행 당시 다른 법령에서 종전의 「증권거래법 시행규칙」, 종전의 「선물거래법 시행규칙」, 종전의 「간접투자자산 운용업법 시행규칙」 또는 그 규정을 인용하고 있는 경우에는 이 규칙 중 그에 해당하는 규정이 있는 때에는 종전의 규정을 갈음하여 이 규칙 또는 이 규칙의 해당 규정을 인용한 것으로 본다.</p>
+       </div> 
+      </div> 
+      <a name="J13092401" id="J13092401"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <img id="ar13092401btn" style="vertical-align: middle;" alt="부칙<총리령 제949호, 2011. 2. 7.>조문목록 없음" src="/LSW/assets/images/viewer/ico-dot.svg" /> <input name="arInf" id="chk13092401" style="vertical-align: middle;" type="checkbox" alt="부칙 <총리령 제949호, 2011. 2. 7.>체크박스 " value="13092401" /> <a class="nun" onclick="arView('ar13092401','<총리령 제949호, 2011. 2. 7.>'); return false;" href="#AJAX"> <label for="chk13092401"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;총리령 제949호, 2011. 2. 7.&gt;</span> </a> </p> 
+       <p class="pty3_dep1">이 규칙은 공포한 날부터 시행한다. 다만, 제6조제1항제1호 단서의 개정규정은 2013년 4월 1일부터 시행한다.</p> 
+      </div> 
+      <a name="J13092403" id="J13092403"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <a class="nun" onclick="arView('ar13092403','<총리령 제973호, 2012. 3. 2.>'); return false;" href="#AJAX"> <img id="ar13092403btn" style="vertical-align: middle;" alt="부칙 <총리령 제973호, 2012. 3. 2.>조문목록 접기" src="/LSW/assets/images/viewer/brn-fold.svg" /> </a> <input name="arInf" id="chk13092403" style="vertical-align: middle;" type="checkbox" alt="부칙 <총리령 제973호, 2012. 3. 2.>체크박스 " value="13092403" /> <a class="nun" onclick="arView('ar13092403','<총리령 제973호, 2012. 3. 2.>'); return false;" href="#AJAX"> <label for="chk13092403"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;총리령 제973호, 2012. 3. 2.&gt;</span> </a> <a class="nun" onclick="arView('ar13092403','<총리령 제973호, 2012. 3. 2.>');return false;" href="#AJAX"> <img id="ar13092403MrBtn" style="vertical-align: middle;" alt="부칙 <총리령 제973호, 2012. 3. 2.>보기" src="/LSW/images/button/btn_more_bu.gif" /> </a> </p> 
+       <p class="pty3_dep1"><span class="bl">제1조(시행일)</span> 이 규칙은 공포한 날부터 시행한다.</p>
+       <div id="ar13092403">
+        <p class="pty3_dep1"><span class="bl">제2조(증권신고의 효력발생기간 연장 등에 관한 적용례)</span> 제12조제4항 및 제5항의 개정규정은 이 규칙 시행 후 최초의 증권신고(법 제122조제1항 또는 제3항에 따른 정정신고를 포함한다)부터 적용한다.</p>
+       </div> 
+      </div> 
+      <a name="J13092405" id="J13092405"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <img id="ar13092405btn" style="vertical-align: middle;" alt="부칙<총리령 제1028호, 2013. 7. 5.>조문목록 없음" src="/LSW/assets/images/viewer/ico-dot.svg" /> <input name="arInf" id="chk13092405" style="vertical-align: middle;" type="checkbox" alt="부칙 <총리령 제1028호, 2013. 7. 5.>체크박스 " value="13092405" /> <a class="nun" onclick="arView('ar13092405','<총리령 제1028호, 2013. 7. 5.>'); return false;" href="#AJAX"> <label for="chk13092405"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;총리령 제1028호, 2013. 7. 5.&gt;</span> </a> </p> 
+       <p class="pty3_dep1">이 규칙은 2013년 7월 6일부터 시행한다.</p> 
+      </div> 
+      <a name="J13092407" id="J13092407"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <img id="ar13092407btn" style="vertical-align: middle;" alt="부칙<총리령 제1031호, 2013. 8. 29.>조문목록 없음" src="/LSW/assets/images/viewer/ico-dot.svg" /> <input name="arInf" id="chk13092407" style="vertical-align: middle;" type="checkbox" alt="부칙 <총리령 제1031호, 2013. 8. 29.>체크박스 " value="13092407" /> <a class="nun" onclick="arView('ar13092407','<총리령 제1031호, 2013. 8. 29.>'); return false;" href="#AJAX"> <label for="chk13092407"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;총리령 제1031호, 2013. 8. 29.&gt;</span> </a> </p> 
+       <p class="pty3_dep1">이 규칙은 2013년 8월 29일부터 시행한다.</p> 
+      </div> 
+      <a name="J13092409" id="J13092409"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <img id="ar13092409btn" style="vertical-align: middle;" alt="부칙<총리령 제1119호, 2015. 1. 6.>조문목록 없음" src="/LSW/assets/images/viewer/ico-dot.svg" /> <input name="arInf" id="chk13092409" style="vertical-align: middle;" type="checkbox" alt="부칙 <총리령 제1119호, 2015. 1. 6.>체크박스 " value="13092409" /> <a class="nun" onclick="arView('ar13092409','<총리령 제1119호, 2015. 1. 6.>'); return false;" href="#AJAX"> <label for="chk13092409"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;총리령 제1119호, 2015. 1. 6.&gt;</span> </a> </p> 
+       <p class="pty3_dep1">이 규칙은 공포한 날부터 시행한다.</p> 
+      </div> 
+      <a name="J13092411" id="J13092411"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <img id="ar13092411btn" style="vertical-align: middle;" alt="부칙<총리령 제1200호, 2015. 10. 23.>조문목록 없음" src="/LSW/assets/images/viewer/ico-dot.svg" /> <input name="arInf" id="chk13092411" style="vertical-align: middle;" type="checkbox" alt="부칙 <총리령 제1200호, 2015. 10. 23.>체크박스 " value="13092411" /> <a class="nun" onclick="arView('ar13092411','<총리령 제1200호, 2015. 10. 23.>'); return false;" href="#AJAX"> <label for="chk13092411"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;총리령 제1200호, 2015. 10. 23.&gt;</span> </a> </p> 
+       <p class="pty3_dep1">이 규칙은 2015년 10월 25일부터 시행한다.</p> 
+      </div> 
+      <a name="J13092413" id="J13092413"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <img id="ar13092413btn" style="vertical-align: middle;" alt="부칙<총리령 제1248호, 2016. 1. 25.>조문목록 없음" src="/LSW/assets/images/viewer/ico-dot.svg" /> <input name="arInf" id="chk13092413" style="vertical-align: middle;" type="checkbox" alt="부칙 <총리령 제1248호, 2016. 1. 25.>체크박스 " value="13092413" /> <a class="nun" onclick="arView('ar13092413','<총리령 제1248호, 2016. 1. 25.>'); return false;" href="#AJAX"> <label for="chk13092413"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;총리령 제1248호, 2016. 1. 25.&gt;</span> </a> </p> 
+       <p class="pty3_dep1">이 규칙은 공포한 날부터 시행한다.</p> 
+      </div> 
+      <a name="J13092415" id="J13092415"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <img id="ar13092415btn" style="vertical-align: middle;" alt="부칙<총리령 제1384호, 2017. 3. 31.>조문목록 없음" src="/LSW/assets/images/viewer/ico-dot.svg" /> <input name="arInf" id="chk13092415" style="vertical-align: middle;" type="checkbox" alt="부칙 <총리령 제1384호, 2017. 3. 31.>체크박스 " value="13092415" /> <a class="nun" onclick="arView('ar13092415','<총리령 제1384호, 2017. 3. 31.>'); return false;" href="#AJAX"> <label for="chk13092415"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;총리령 제1384호, 2017. 3. 31.&gt;</span> </a> </p> 
+       <p class="pty3_dep1">이 규칙은 2017년 3월 31일부터 시행한다.</p> 
+      </div> 
+      <a name="J13092417" id="J13092417"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <a class="nun" onclick="arView('ar13092417','<총리령 제1497호,  2018. 11. 1.>'); return false;" href="#AJAX"> <img id="ar13092417btn" style="vertical-align: middle;" alt="부칙 <총리령 제1497호,  2018. 11. 1.>조문목록 접기" src="/LSW/assets/images/viewer/brn-fold.svg" /> </a> <input name="arInf" id="chk13092417" style="vertical-align: middle;" type="checkbox" alt="부칙 <총리령 제1497호,  2018. 11. 1.>체크박스 " value="13092417" /> <a class="nun" onclick="arView('ar13092417','<총리령 제1497호,  2018. 11. 1.>'); return false;" href="#AJAX"> <label for="chk13092417"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;총리령 제1497호, 2018. 11. 1.&gt;</span> </a> <a class="nun" onclick="fncArLawPop('주식회사 등의 외부감사에 관한 법률 시행규칙', '20181101', '01497');" href="#AJAX"> <span class="sfon">(주식회사 등의 외부감사에 관한 법률 시행규칙) </span> </a> <a class="nun" onclick="arView('ar13092417','<총리령 제1497호,  2018. 11. 1.>');return false;" href="#AJAX"> <img id="ar13092417MrBtn" style="vertical-align: middle;" alt="부칙 <총리령 제1497호,  2018. 11. 1.>보기" src="/LSW/images/button/btn_more_bu.gif" /> </a> </p> 
+       <p class="pty3_dep1"><span class="bl">제1조(시행일)</span> 이 규칙은 2018년 11월 1일부터 시행한다.</p>
+       <div id="ar13092417">
+        <p class="pty3_dep1"><span class="bl">제2조부터 제6조까지</span> 생략</p>
+        <p class="pty3_dep1"><span class="bl">제7조(다른 법령의 개정)</span> 자본시장과 금융투자업에 관한 법률 시행규칙 일부를 다음과 같이 개정한다.</p>
+        <p class="pty3_dep2"> 제6조제1항제1호 단서 중 “「주식회사의 외부감사에 관한 법률」 제13조제1항제1호”를 “「주식회사 등의 외부감사에 관한 법률」 제5조제1항제1호”로 하고, 제12조제4항제1호 중 “「주식회사의 외부감사에 관한 법률」 제3조제1항”을 “「주식회사 등의 외부감사에 관한 법률」 제2조제7호”로 한다.</p>
+       </div> 
+      </div> 
+      <a name="J13092419" id="J13092419"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <img id="ar13092419btn" style="vertical-align: middle;" alt="부칙<총리령 제1568호, 2019. 10. 21.>조문목록 없음" src="/LSW/assets/images/viewer/ico-dot.svg" /> <input name="arInf" id="chk13092419" style="vertical-align: middle;" type="checkbox" alt="부칙 <총리령 제1568호, 2019. 10. 21.>체크박스 " value="13092419" /> <a class="nun" onclick="arView('ar13092419','<총리령 제1568호, 2019. 10. 21.>'); return false;" href="#AJAX"> <label for="chk13092419"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;총리령 제1568호, 2019. 10. 21.&gt;</span> </a> </p> 
+       <p class="pty3_dep1">이 규칙은 공포한 날부터 시행한다.</p> 
+      </div> 
+      <a name="J13092421" id="J13092421"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <img id="ar13092421btn" style="vertical-align: middle;" alt="부칙<총리령 제1722호,  2021. 8. 11.>조문목록 없음" src="/LSW/assets/images/viewer/ico-dot.svg" /> <input name="arInf" id="chk13092421" style="vertical-align: middle;" type="checkbox" alt="부칙 <총리령 제1722호,  2021. 8. 11.>체크박스 " value="13092421" /> <a class="nun" onclick="arView('ar13092421','<총리령 제1722호,  2021. 8. 11.>'); return false;" href="#AJAX"> <label for="chk13092421"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;총리령 제1722호, 2021. 8. 11.&gt;</span> </a> </p> 
+       <p class="pty3_dep1">이 규칙은 공포 후 15일이 경과한 날부터 시행한다.</p> 
+      </div> 
+      <a name="J13092423" id="J13092423"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <img id="ar13092423btn" style="vertical-align: middle;" alt="부칙<총리령 제1751호,  2021. 10. 22.>조문목록 없음" src="/LSW/assets/images/viewer/ico-dot.svg" /> <input name="arInf" id="chk13092423" style="vertical-align: middle;" type="checkbox" alt="부칙 <총리령 제1751호,  2021. 10. 22.>체크박스 " value="13092423" /> <a class="nun" onclick="arView('ar13092423','<총리령 제1751호,  2021. 10. 22.>'); return false;" href="#AJAX"> <label for="chk13092423"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;총리령 제1751호, 2021. 10. 22.&gt;</span> </a> </p> 
+       <p class="pty3_dep1">이 규칙은 공포한 날부터 시행한다.</p> 
+      </div> 
+      <a name="J13092425" id="J13092425"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <a class="nun" onclick="arView('ar13092425','<총리령 제1756호,  2021. 12. 9.>'); return false;" href="#AJAX"> <img id="ar13092425btn" style="vertical-align: middle;" alt="부칙 <총리령 제1756호,  2021. 12. 9.>조문목록 접기" src="/LSW/assets/images/viewer/brn-fold.svg" /> </a> <input name="arInf" id="chk13092425" style="vertical-align: middle;" type="checkbox" alt="부칙 <총리령 제1756호,  2021. 12. 9.>체크박스 " value="13092425" /> <a class="nun" onclick="arView('ar13092425','<총리령 제1756호,  2021. 12. 9.>'); return false;" href="#AJAX"> <label for="chk13092425"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;총리령 제1756호, 2021. 12. 9.&gt;</span> </a> <a class="nun" onclick="arView('ar13092425','<총리령 제1756호,  2021. 12. 9.>');return false;" href="#AJAX"> <img id="ar13092425MrBtn" style="vertical-align: middle;" alt="부칙 <총리령 제1756호,  2021. 12. 9.>보기" src="/LSW/images/button/btn_more_bu.gif" /> </a> </p> 
+       <p class="pty3_dep1"><span class="bl">제1조(시행일)</span> 이 규칙은 2021년 12월 9일부터 시행한다.</p>
+       <div id="ar13092425">
+        <p class="pty3_dep1"><span class="bl">제2조(증권신고서 효력발생시기의 단축에 관한 적용례)</span> 제12조제3항제3호의 개정규정은 이 규칙 시행 이후 법 제120조제1항에 따른 증권신고를 하는 경우부터 적용한다.</p>
+        <p class="pty3_dep1"><span class="bl">제3조(금융투자업의 회계기간에 관한 경과조치)</span> 이 규칙 시행 당시 정관에서 회계기간을 정하고 있지 않은 금융투자업의 회계기간에 관하여는 제6조제1항의 개정규정에도 불구하고 종전의 규정에 따른다. 다만, 해당 금융투자업자는 이 규칙 시행 이후 1년 이내에 회계기간에 관한 사항을 정관에 규정해야 한다.</p>
+       </div> 
+      </div> 
+      <a name="J13092427" id="J13092427"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <img id="ar13092427btn" style="vertical-align: middle;" alt="부칙<총리령 제2034호,  2025. 6. 2.>조문목록 없음" src="/LSW/assets/images/viewer/ico-dot.svg" /> <input name="arInf" id="chk13092427" style="vertical-align: middle;" type="checkbox" alt="부칙 <총리령 제2034호,  2025. 6. 2.>체크박스 " value="13092427" /> <a class="nun" onclick="arView('ar13092427','<총리령 제2034호,  2025. 6. 2.>'); return false;" href="#AJAX"> <label for="chk13092427"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;총리령 제2034호, 2025. 6. 2.&gt;</span> </a> </p> 
+       <p class="pty3_dep1">이 규칙은 공포한 날부터 시행한다.</p> 
+      </div> 
+      <a name="J13092429" id="J13092429"></a> 
+      <div class="pgroup"> 
+       <p class="pty3" style="margin-bottom: -1px;"> <img id="ar13092429btn" style="vertical-align: middle;" alt="부칙<총리령 제2165호,  2026. 10. 20.>조문목록 없음" src="/LSW/assets/images/viewer/ico-dot.svg" /> <input name="arInf" id="chk13092429" style="vertical-align: middle;" type="checkbox" alt="부칙 <총리령 제2165호,  2026. 10. 20.>체크박스 " value="13092429" /> <a class="nun" onclick="arView('ar13092429','<총리령 제2165호,  2026. 10. 20.>'); return false;" href="#AJAX"> <label for="chk13092429"> <span class="bl"> 부      칙</span> </label> <span class="sfon">&lt;총리령 제2165호, 2026. 10. 20.&gt;</span> </a> </p> 
+       <p class="pty3_dep1">이 규칙은 공포한 날부터 시행한다.</p> 
+      </div> 
+     </div> 
+     <!-- 부칙 영역 끝 --> 
+     <!-- 별표 서식 시작 --> 
+     <!-- 별표 서식 끝 --> 
+    </div> 
+   </div> 
+  </div> 
+ </body>
+</html>

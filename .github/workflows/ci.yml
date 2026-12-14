@@ -1,0 +1,427 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  hygiene:
+    name: Hygiene & Neutrality Scan
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check secrets, personal paths, neutrality, and Lean forbidden tokens
+        shell: python
+        run: |
+          import os, pathlib, re, sys
+
+          root = pathlib.Path(".")
+          skip_top = {".git", ".lake", ".spearhead", "upstream", "target", "sub"}
+          skip_parts = {".lake", "target", "node_modules", ".git"}
+          exts = {
+              ".md", ".rs", ".lean", ".toml", ".json", ".jsonl", ".csv",
+              ".sh", ".ps1", ".yml", ".yaml", ".txt", ".html", ".css", ".js", ".ts", ".py",
+          }
+          names = {"pre-commit", "lean-toolchain", ".gitignore", ".gitattributes", "LICENSE-MIT", "LICENSE-CC0-1.0"}
+
+          concl_words = [
+              "\uc704\ubc18\uc774\ub2e4",
+              "\ubd88\ubc95\uc774\ub2e4",
+              "\uc801\ubc95\ud558\ub2e4",
+              "\uc704\ubc95\uc774\ub2e4",
+          ]
+          concl_rx = re.compile("(" + "|".join(concl_words) + ")")
+          path_rx = re.compile(
+              r"(?i)([A-Z]:[/\\]Users[/\\][^/\s\"'<>]+|/Users/[^/\s\"'<>]+|/home/[^/\s\"'<>]+)"
+          )
+          drive_rx = re.compile(r"(?<![A-Za-z])[A-Z]:[/\\](?!Windows[/\\]System32)")
+          email_rx = re.compile(r"[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}")
+          secret_rx = re.compile(
+              r"(?i)(ghp_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{20,}|sk-[A-Za-z0-9]{20,}"
+              r"|AIza[0-9A-Za-z_-]{35}|AKIA[0-9A-Z]{16}|-----BEGIN [A-Z ]*PRIVATE KEY-----)"
+          )
+          lean_forb_rx = re.compile(
+              r"\b(sorry|sorryAx|admit|axiom|unsafe|native_decide|ofReduceBool|implemented_by)\b"
+          )
+          dotenv_rx = re.compile(r"(?i)(^|[/\\])\.env(\.|$)")
+          internal_common = [
+              "\uc624\ucf00",
+              "\ucf54\ub514",
+              "\ubc1c\uc8fc\ubb38",
+              "\uc6cc\ucee4",
+              r"\b" + "old" + r"lap\b",
+              r"\b" + "note" + r"20u\b",
+              r"\bpc_[0-9a-f]{6,}\b",
+              r"\." + "spear" + "head/",
+          ]
+          internal_site_rx = re.compile("(" + "|".join(internal_common) + ")", re.I)
+          internal_doc_rx = re.compile(
+              "(" + "|".join(internal_common + ["up" + "stream/", "PUBLISH_" + "APPROVED", "STEERING" + r"\.md", "release_" + "staging"]) + ")", re.I
+          )
+
+          def check_public_doc_surface(rel_posix: str) -> bool:
+              if rel_posix in {"README.md", "CONTRIBUTING.md", "LICENSE-MIT", "LICENSE-CC0-1.0"}:
+                  return True
+              return rel_posix.startswith(("docs/", "spec/")) and rel_posix.endswith(".md")
+
+          errors = []
+          if os.environ.get("GITHUB_ACTIONS") == "true":
+              for priv in (".spearhead", "upstream", "sub"):
+                  if (root / priv).exists():
+                      errors.append(f"[PRIVATE_DIR_IN_CI] {priv}")
+              for p0 in sorted(root.glob("00_*.md")):
+                  errors.append(f"[PRIVATE_FILE_IN_CI] {p0.name}")
+
+          def check_drive_surface(rel_posix: str) -> bool:
+              return True
+          scanned = 0
+          for dirpath, dirnames, filenames in os.walk(root):
+              rel_dir = os.path.relpath(dirpath, root)
+              parts = [] if rel_dir == "." else rel_dir.split(os.sep)
+              if parts and parts[0] in skip_top:
+                  dirnames[:] = []
+                  continue
+              dirnames[:] = [d for d in dirnames if d not in skip_parts]
+              for fn in filenames:
+                  p = pathlib.Path(dirpath) / fn
+                  rel = p.relative_to(root).as_posix()
+                  if dotenv_rx.search(rel):
+                      errors.append(f"[DOTENV] {rel}")
+                  if p.suffix.lower() not in exts and fn not in names:
+                      continue
+                  if rel == ".github/workflows/ci.yml":
+                      continue
+                  if p.parent == root and fn.startswith("00_") and fn.endswith(".md"):
+                      continue
+                  scanned += 1
+                  text = p.read_text(encoding="utf-8", errors="replace")
+                  for i, line in enumerate(text.splitlines(), 1):
+                      if path_rx.search(line):
+                          errors.append(f"[PERSONAL_PATH] {rel}:{i}")
+                      if check_drive_surface(rel) and drive_rx.search(line):
+                          errors.append(f"[DRIVE_PATH] {rel}:{i}")
+                      if email_rx.search(line):
+                          errors.append(f"[EMAIL] {rel}:{i}")
+                      if secret_rx.search(line):
+                          errors.append(f"[SECRET] {rel}:{i}")
+                      if concl_rx.search(line) and not rel.startswith("tools/sitegen/"):
+                          errors.append(f"[LEGAL_CONCLUSION] {rel}:{i}")
+                      if check_public_doc_surface(rel) and internal_doc_rx.search(line):
+                          errors.append(f"[INTERNAL_JARGON_DOC] {rel}:{i}")
+                      if rel.startswith("site/") and internal_site_rx.search(line):
+                          errors.append(f"[INTERNAL_JARGON_SITE] {rel}:{i}")
+                      if p.suffix.lower() == ".lean" and lean_forb_rx.search(line):
+                          errors.append(f"[LEAN_FORBIDDEN] {rel}:{i}")
+
+          print(f"Scanned {scanned} publishable files; errors={len(errors)}")
+          for e in errors[:50]:
+              print(e)
+          sys.exit(1 if errors else 0)
+
+  rust:
+    name: Rust fmt, clippy & tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          components: rustfmt, clippy
+      - name: 'Enforce #![forbid(unsafe_code)] on every tools/ crate & target root'
+        shell: python
+        run: |
+          import json, pathlib, shutil, subprocess, sys
+
+          def strip_rust_comments(src: str) -> str:
+              out = []
+              i, n, depth = 0, len(src), 0
+              in_str = False
+              while i < n:
+                  c = src[i]
+                  nxt = src[i + 1] if i + 1 < n else ""
+                  if depth > 0:
+                      if c == "/" and nxt == "*":
+                          depth += 1; i += 2
+                      elif c == "*" and nxt == "/":
+                          depth -= 1; i += 2
+                      else:
+                          if c == "\n":
+                              out.append("\n")
+                          i += 1
+                  elif in_str:
+                      out.append(c)
+                      if c == "\\" and i + 1 < n:
+                          out.append(nxt); i += 2
+                      else:
+                          if c == '"':
+                              in_str = False
+                          i += 1
+                  else:
+                      if c == "/" and nxt == "*":
+                          depth = 1; i += 2
+                      elif c == "/" and nxt == "/":
+                          while i < n and src[i] != "\n":
+                              i += 1
+                      else:
+                          if c == '"':
+                              in_str = True
+                          out.append(c); i += 1
+              return "".join(out)
+
+          roots = set()
+          cargo_bin = shutil.which("cargo")
+          for manifest in sorted(pathlib.Path("tools").rglob("Cargo.toml")):
+              if "target" in manifest.parts:
+                  continue
+              if cargo_bin:
+                  res = subprocess.run(
+                      [cargo_bin, "metadata", "--no-deps", "--format-version", "1", "--manifest-path", str(manifest)],
+                      capture_output=True, text=True, check=True,
+                  )
+                  meta = json.loads(res.stdout)
+                  for pkg in meta.get("packages", []):
+                      for tgt in pkg.get("targets", []):
+                          if any(k in ("lib", "bin", "cdylib", "rlib", "staticlib", "proc-macro") for k in tgt.get("kind", [])):
+                              roots.add(pathlib.Path(tgt["src_path"]).resolve())
+              else:
+                  src_dir = manifest.parent / "src"
+                  for name in ("lib.rs", "main.rs"):
+                      if (src_dir / name).is_file():
+                          roots.add((src_dir / name).resolve())
+                  bin_dir = src_dir / "bin"
+                  if bin_dir.is_dir():
+                      for b in bin_dir.glob("*.rs"):
+                          roots.add(b.resolve())
+
+          missing = []
+          for r in sorted(roots):
+              cleaned = strip_rust_comments(r.read_text(encoding="utf-8", errors="replace"))
+              if not any(line.strip() == "#![forbid(unsafe_code)]" for line in cleaned.splitlines()):
+                  missing.append(r.as_posix())
+          print(f"Checked {len(roots)} crate target roots; missing_forbid_unsafe={len(missing)}")
+          for m in missing:
+              print(f"[MISSING_FORBID_UNSAFE] {m}")
+          sys.exit(1 if missing else 0)
+      - name: Run fmt, clippy (-D warnings), and tests across all tools/ crates
+        env:
+          RUSTFLAGS: "-F unsafe-code"
+        shell: bash
+        run: |
+          set -euo pipefail
+          mapfile -t manifests < <(find tools -name Cargo.toml -not -path '*/vendor/*' -not -path '*/target/*' | sort)
+          echo "Found ${#manifests[@]} Rust crates"
+          for m in "${manifests[@]}"; do
+            echo "=== Testing $m ==="
+            cargo fmt --manifest-path "$m" -- --check
+            cargo clippy --manifest-path "$m" --all-targets -- -D warnings
+            cargo test --manifest-path "$m"
+          done
+
+  lean:
+    name: Unified Lean 4.35 Build & Kernel Axiom Audit
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install elan & pinned Lean toolchain
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          TOOLCHAIN=$(tr -d '\r\n' < lean/lean-toolchain)
+          "$HOME/.elan/bin/elan" toolchain install "$TOOLCHAIN"
+      - name: Verify pinned Lean 4.35.0 toolchain, exact 7-library targets & zero Mathlib
+        shell: bash
+        run: |
+          set -euo pipefail
+          TOOLCHAIN=$(tr -d '\r\n' < lean/lean-toolchain)
+          test "$TOOLCHAIN" = "leanprover/lean4:v4.35.0"
+          if grep -iE '(mathlib|\[\[require\]\])' lean/lakefile.toml; then
+            echo "Disallowed dependency in lean/lakefile.toml"
+            exit 1
+          fi
+          python3 - <<'PY'
+          import pathlib, tomllib
+          expected = ["LawKr", "TaxCus", "BldFire", "Housing", "LawProLocal", "Osh", "EnvFood"]
+          cfg = tomllib.loads(pathlib.Path("lean/lakefile.toml").read_text(encoding="utf-8"))
+          actual = cfg.get("defaultTargets", [])
+          assert actual == expected, f"defaultTargets mismatch: {actual} != {expected}"
+          print("LEAN_TARGETS_OK=", actual)
+          PY
+      - name: Unified 2-pass deterministic lake build & 100% CoreM Lean.collectAxioms check
+        shell: bash
+        run: |
+          set -euo pipefail
+          cd lean
+          lake --version
+          EXPECTED_LIBS=(LawKr TaxCus BldFire Housing LawProLocal Osh EnvFood)
+          run_clean_build() {
+            local out_manifest="$1"
+            rm -rf .lake/build
+            lake --no-cache --no-ansi --rehash build 2>&1 | tee /tmp/lake_build.log
+            if grep -iE '\bwarning:' /tmp/lake_build.log; then
+              echo "Lean build warnings detected"
+              exit 1
+            fi
+            for lib in "${EXPECTED_LIBS[@]}"; do
+              test -f ".lake/build/lib/lean/${lib}.olean"
+            done
+            (cd .lake/build/lib/lean && find . -name '*.olean' -type f | LC_ALL=C sort | xargs sha256sum) > "$out_manifest"
+          }
+          run_clean_build /tmp/olean_manifest_1.txt
+          python3 - <<'PY'
+          import pathlib, tomllib
+          cfg = tomllib.loads(pathlib.Path("lakefile.toml").read_text(encoding="utf-8"))
+          libs = cfg.get("defaultTargets", [])
+          imports = "\n".join(f"import {lib}" for lib in libs)
+          roots = ", ".join(f"`{lib}" for lib in libs)
+          src = f"""import Lean
+          {imports}
+
+          open Lean
+
+          #eval show CoreM Unit from do
+            let env ← getEnv
+            let allowed : List Name := [`propext, `Classical.choice, `Quot.sound]
+            let roots : List Name := [{roots}]
+            let decls : Array (Name × Name × Bool × Bool) := env.constants.fold (init := #[]) fun acc declName cinfo =>
+              if declName.isInternal then acc
+              else
+                match env.getModuleIdxFor? declName with
+                | some modIdx =>
+                  let modName := env.header.moduleNames[modIdx.toNat]!
+                  let root := modName.getRoot
+                  if !roots.contains root then acc
+                  else
+                    match cinfo with
+                    | .thmInfo _ => acc.push (root, declName, true, false)
+                    | .defnInfo _ => acc.push (root, declName, false, false)
+                    | .opaqueInfo _ => acc.push (root, declName, false, false)
+                    | .axiomInfo _ => acc.push (root, declName, false, true)
+                    | _ => acc
+                | none => acc
+            let mut bad : Array (Name × List Name) := #[]
+            let mut customAxioms : Array Name := #[]
+            let mut thmCount : Nat := 0
+            for (_, declName, isThm, isAx) in decls do
+              if isThm then thmCount := thmCount + 1
+              if isAx then customAxioms := customAxioms.push declName
+              let axs ← Lean.collectAxioms declName
+              let nonStd := axs.toList.filter (fun a => !allowed.contains a)
+              if !nonStd.isEmpty then
+                bad := bad.push (declName, nonStd)
+            IO.println s!"KERNEL_AUDIT_TOTAL_DECLS={{decls.size}} THMS={{thmCount}} CUSTOM_AXIOMS={{customAxioms.size}} NONSTANDARD={{bad.size}}"
+            if thmCount == 0 then
+              throwError "Zero audited theorems across workspace!"
+            for r in roots do
+              let c := (decls.filter (fun p => p.1 == r && p.2.2.1)).size
+              IO.println s!"KERNEL_LIB_THMS {{r}}={{c}}"
+              if c == 0 then
+                throwError s!"Zero audited theorems in library {{r}}!"
+            if customAxioms.size > 0 then
+              throwError s!"Found custom axioms: {{customAxioms}}"
+            if bad.size > 0 then
+              throwError "Found non-standard axioms!"
+          """
+          pathlib.Path("_ci_axiom_check.lean").write_text(src, encoding="utf-8")
+          PY
+          lake env lean _ci_axiom_check.lean
+          rm -f _ci_axiom_check.lean
+          run_clean_build /tmp/olean_manifest_2.txt
+          diff -u /tmp/olean_manifest_1.txt /tmp/olean_manifest_2.txt
+          echo "DOUBLE_BUILD_MATCH=True"
+
+  site:
+    name: Static 2D Learning Map Determinism & Provenance Check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+      - name: Build sitegen, verify double-gen determinism, and run sitegen check
+        shell: bash
+        run: |
+          set -euo pipefail
+          cargo build --release --manifest-path tools/sitegen/Cargo.toml
+          SITEGEN="tools/sitegen/target/release/sitegen"
+          "$SITEGEN" build --root . --out /tmp/site_a
+          "$SITEGEN" build --root . --out /tmp/site_b
+          diff -ru /tmp/site_a /tmp/site_b
+          diff -ru site /tmp/site_a
+          "$SITEGEN" check --root . --out /tmp/site_a
+          python3 - <<'PY'
+          import json, pathlib, re, sys
+          sha_rx = re.compile(r"^[0-9a-f]{64}$")
+          m = json.loads(pathlib.Path("/tmp/site_a/data/map.json").read_text(encoding="utf-8"))
+          arts = m.get("articles", {})
+          vals = arts.values() if isinstance(arts, dict) else arts
+          bad_q = sum(
+              1 for a in vals
+              if isinstance(a, dict)
+              and a.get("quote", "").strip()
+              and not sha_rx.fullmatch(a.get("source_sha256", ""))
+          )
+          b = json.loads(pathlib.Path("/tmp/site_a/data/build.json").read_text(encoding="utf-8"))
+          paths = [i["path"] for i in b.get("inputs", [])]
+          dup = len(paths) - len(set(paths))
+          print(f"BAD_QUOTES_NO_SHA={bad_q} DUP_INPUTS={dup}")
+          sys.exit(1 if (bad_q or dup) else 0)
+          PY
+          python3 - <<'PY'
+          import hashlib, json, pathlib, posixpath, re
+          R, T, H, E = pathlib.Path('.'), ('domains/', 'results/', 'lean/', 'spec/', 'tools/'), re.compile(r'^[0-9a-f]{64}$'), []
+          def norm_rel(raw):
+            p = (raw or '').strip().replace('\\', '/')
+            if not p or p.startswith(('http://', 'https://')): return ''
+            if p.startswith('/') or re.match(r'^[A-Za-z]:', p): return '__ABS__:' + p
+            p = p.split(':', 1)[0].strip()
+            if not p: return ''
+            parts = [seg for seg in p.split('/') if seg and seg != '.']
+            if '..' in parts: return '__TRAV__:' + p
+            return posixpath.normpath('/'.join(parts)) if parts else ''
+          def chk(o, raw_p, s):
+            s_val = (s or '').strip() if isinstance(s, str) else ('' if s is None else str(s))
+            if s_val and not H.fullmatch(s_val): E.append(f'{o}->bad_sha({s_val[:20]})'); return
+            raw_s = (raw_p or '').strip().replace('\\', '/')
+            if raw_s.startswith(('http://', 'https://')): return
+            p = norm_rel(raw_p)
+            if p.startswith(('__ABS__:', '__TRAV__:')): E.append(f'{o}->bad_path({raw_p})'); return
+            if not p:
+              if s_val: E.append(f'{o}->empty_path_with_sha'); return
+              return
+            if p.lower().startswith(T):
+              fp = R / p
+              if not s_val or not fp.is_file() or fp.is_symlink() or hashlib.sha256(fp.read_bytes()).hexdigest() != s_val:
+                E.append(f'{o}->{p}')
+          [chk('build.json', x.get('path'), x.get('sha256')) for x in json.loads(pathlib.Path('/tmp/site_a/data/build.json').read_text(encoding='utf-8'))['inputs']]
+          [chk(m, e.get('path') or e.get('file'), e.get('sha256')) for m in R.glob('domains/*/sources/manifest.json') for d in [json.loads(m.read_text(encoding='utf-8'))] for e in d.get('files', []) + d.get('excerpts', [])]
+          [chk(s, e['source'].get('file'), e['source'].get('sha256')) for s in R.glob('domains/*/study.json') for e in json.loads(s.read_text(encoding='utf-8')).get('exams', []) if isinstance(e.get('source'), dict)]
+          for u in sorted({*R.glob('results/**/upper_numbers.jsonl'), *R.glob('results/**/candidates*.jsonl')}):
+            for l in u.read_text(encoding='utf-8').splitlines():
+              if not l.strip(): continue
+              r = json.loads(l)
+              top_sha = r.get('source_sha256') or r.get('sha256')
+              top_paths = [r.get(k) for k in ('source_ref', 'source', 'file', 'source_file') if r.get(k)]
+              if top_paths:
+                for tp in top_paths: chk(u, tp, top_sha)
+              elif top_sha:
+                chk(u, '', top_sha)
+              for e in (r.get('evidence') if isinstance(r.get('evidence'), list) else []):
+                if isinstance(e, dict):
+                  e_sha = e.get('sha256') or e.get('source_sha256')
+                  e_paths = [e.get(k) for k in ('source_ref', 'source', 'file', 'source_file') if e.get(k)]
+                  if e_paths:
+                    for ep in e_paths: chk(u, ep, e_sha)
+                  elif e_sha:
+                    chk(u, '', e_sha)
+          assert not E, f'STALE_SHA={len(E)}: {E[:5]}'; print('TRACKED_DISK_SHA_OK STALE_SHA=0')
+          PY

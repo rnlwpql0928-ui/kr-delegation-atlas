@@ -1,0 +1,68 @@
+{
+  "schema": "law-atlas-pro.envfood.scan-summary.v1",
+  "today": 20261214,
+  "candidates": 12,
+  "by_kind": {
+    "deleted_target": 2,
+    "malformed_ref": 1,
+    "missing_target": 5,
+    "orphan_delegation": 4
+  },
+  "by_file": {
+    "대기환경보전법/286741_20261210.html": 3,
+    "대기환경보전법시행규칙/292735_20261210.html": 4,
+    "식품위생법시행규칙/289161_20260901.html": 2,
+    "폐기물관리법/279797_20261112.html": 2,
+    "폐기물관리법시행규칙/291947_20261210.html": 1
+  },
+  "ref_stats": {
+    "total": 4832,
+    "resolved": 4133,
+    "unresolved_abbrev": 0,
+    "external_skipped": 690,
+    "buchik_skipped": 4,
+    "in_quote_skipped": 5,
+    "old_law_skipped": 0
+  },
+  "ci_job_id_note20u": "pc_1a27314a396_11012",
+  "scan_job_id": "pc_1a2728b33f2_50256",
+  "dual_family_audit": {
+    "cos_job_id": "08dbe9eb-429a-44d7-9d4d-d05702488c0b",
+    "cos_model": "gpt-6-2-thinking (xhigh)",
+    "ais_job_id": "20261214014818-e20d5c",
+    "ais_model": "gemini-4-neon (High, AIS-Web, truncated=false)",
+    "sample_size": 30,
+    "active_audited": 12,
+    "controls_audited": 18,
+    "cos_tp": 12,
+    "cos_fp": 0,
+    "cos_tn": 18,
+    "cos_fn": 0,
+    "cos_unclear": 0,
+    "ais_tp": 12,
+    "ais_fp": 0,
+    "ais_tn": 18,
+    "ais_fn": 0,
+    "ais_unclear": 0,
+    "active_fp_rate": 0.0,
+    "overall_fp_rate": 0.0,
+    "gcp_vertex_calls": 0
+  },
+  "audit_identity_receipt": {
+    "matched_with_sample30_active": 12,
+    "total_active_candidates": 12,
+    "all_12_match": true,
+    "matched_fields": [
+      "id",
+      "node_id",
+      "kind",
+      "source_sha256"
+    ],
+    "candidates_only_fields": [
+      "target_node_id"
+    ],
+    "note": "최종 candidates.jsonl 12건과 sample30.jsonl 활성 12건은 양쪽 파일에 공통 수록된 4개 필드(id/candidate_id, node_id, kind, source_sha256)에서 12/12 완전 일치함. target_node_id는 candidates.jsonl에만 수록됨.",
+    "candidates_jsonl_sha256": "dcad5245362e8f5a335ded3b6b645ecc802e5667aba8fee9e97d6bbb6f1ddd91",
+    "sample30_jsonl_sha256": "21fb2bea0cbd76b12eb00b50df3d49b74ca81d719c0b196288d0dc605e1648b0"
+  }
+}

@@ -1,0 +1,208 @@
+{
+  "agency_names_checked": [
+    {
+      "mentions": 1,
+      "name": "공동부",
+      "status": "excluded"
+    },
+    {
+      "mentions": 2,
+      "name": "과학기술정보통신부",
+      "status": "current"
+    },
+    {
+      "mentions": 1,
+      "name": "국가데이터처",
+      "status": "current"
+    },
+    {
+      "mentions": 1,
+      "name": "국가보훈부",
+      "status": "current"
+    },
+    {
+      "mentions": 1,
+      "name": "국가유산청",
+      "status": "current"
+    },
+    {
+      "mentions": 4,
+      "name": "국방부",
+      "status": "current"
+    },
+    {
+      "mentions": 2,
+      "name": "국세청",
+      "status": "current"
+    },
+    {
+      "mentions": 1830,
+      "name": "국토교통부",
+      "status": "current"
+    },
+    {
+      "mentions": 1,
+      "name": "국토부",
+      "status": "excluded"
+    },
+    {
+      "mentions": 2,
+      "name": "기상청",
+      "status": "current"
+    },
+    {
+      "mentions": 13,
+      "name": "기후에너지환경부",
+      "status": "current"
+    },
+    {
+      "mentions": 1,
+      "name": "농림축산식품부",
+      "status": "current"
+    },
+    {
+      "mentions": 1,
+      "name": "문화체육관광부",
+      "status": "current"
+    },
+    {
+      "mentions": 12,
+      "name": "법무부",
+      "status": "current"
+    },
+    {
+      "mentions": 5,
+      "name": "보건복지부",
+      "status": "current"
+    },
+    {
+      "mentions": 1,
+      "name": "부구청",
+      "status": "excluded"
+    },
+    {
+      "mentions": 4,
+      "name": "산업통상부",
+      "status": "current"
+    },
+    {
+      "mentions": 2,
+      "name": "성평등가족부",
+      "status": "current"
+    },
+    {
+      "mentions": 2,
+      "name": "소방본부",
+      "status": "excluded"
+    },
+    {
+      "mentions": 3,
+      "name": "시ㆍ도경찰청",
+      "status": "excluded"
+    },
+    {
+      "mentions": 2,
+      "name": "자치구청",
+      "status": "excluded"
+    },
+    {
+      "mentions": 7,
+      "name": "재정경제부",
+      "status": "current"
+    },
+    {
+      "mentions": 4,
+      "name": "주무부",
+      "status": "excluded"
+    },
+    {
+      "mentions": 1,
+      "name": "행정안전부",
+      "status": "current"
+    },
+    {
+      "mentions": 1,
+      "name": "행정중심복합도시건설청",
+      "status": "current"
+    }
+  ],
+  "candidates_total": 50,
+  "candidates_with_note_by_kind": {},
+  "counts_by_family": {
+    "공공주택특별법": {
+      "missing_target": 12,
+      "orphan_delegation": 9,
+      "stale_date": 1
+    },
+    "공동주택관리법": {
+      "orphan_delegation": 1
+    },
+    "공인중개사법": {
+      "deleted_target": 1
+    },
+    "도시및주거환경정비법": {
+      "orphan_delegation": 3
+    },
+    "민간임대주택에관한특별법": {
+      "orphan_delegation": 3
+    },
+    "부동산거래신고등에관한법률": {
+      "orphan_delegation": 7
+    },
+    "재건축초과이익환수에관한법률": {
+      "stale_date": 1
+    },
+    "주택법": {
+      "orphan_delegation": 7,
+      "stale_date": 5
+    }
+  },
+  "counts_by_kind": {
+    "deleted_target": 1,
+    "missing_target": 12,
+    "number_words": 0,
+    "orphan_delegation": 30,
+    "stale_agency": 0,
+    "stale_date": 7
+  },
+  "delegations_checked": 1267,
+  "delegations_matched_by_parent_ref": 2,
+  "delegations_matched_by_title": 8,
+  "delegations_parenthetical_skipped": 8,
+  "files": 34,
+  "gov_org_law": {
+    "body_tokens": 58,
+    "file": "정부조직법/법률.md",
+    "시행일자": "2026-10-02"
+  },
+  "method": "기계 검사",
+  "notes": [
+    "본칙만 본다: `## 부칙` 줄부터 끝까지 뺀다.",
+    "references.total은 범위를 펼친 뒤 개수. external_skipped = quoted_law + other_law + gateun_skipped.",
+    "「…」 바로 뒤 인용은 missing/deleted 검사에서 뺀다. 다만 묶음 안 법령이면 위임 인용(orphan_delegation)에는 센다.",
+    "orphan_delegation은 '정하'(발주 문구)와 '정한'(넓힌 문구, target에 표시)을 모두 본다.",
+    "범위(부터…까지) 중간 번호는 없음만 보고 삭제는 보지 않는다.",
+    "references.old_law_skipped: `종전의 「…」`·`종전의 제N조` 구와 거기에 및·또는으로 나란히 이어진 맨 인용(옛 법령을 일부러 가리킴). external_skipped에 넣지 않는다.",
+    "앞 인용 바로 뒤 괄호 안 인용은 괄호가 닫힌 뒤 앞 인용 목록을 끊지 않는다. `(제M조…에서 준용하는 경우를 포함한다)`는 앞 인용과 같은 법령으로 본다.",
+    "note '바깥 법령 뒤 「같은 법」 없이 이어진 인용': 같은 문장 앞에 바깥 법령 인용이 있고 접속어 뒤 맨 `제N조`를 이 문서로 푼 후보. 원문을 사람이 볼 것.",
+    "stale_agency: 정부조직법 본칙에 없는 이름. former = 부칙에만 나옴, unknown = 어디에도 없음. 지방·본부·지부·교육청·사무처 꼴, `ㆍ`로 묶은 이름(시ㆍ도경찰청), 구청·경찰청(지방) 꼴은 excluded. 정부조직법 본칙에 있으면 먼저 current. `X부령 제N호`(번호로 가리킨 옛 부령)는 이름으로 세지 않는다.",
+    "후보는 기계 검사 결과일 뿐 법적 결론이 아니다(human_checked false)."
+  ],
+  "parser_check_vs_bundle": [],
+  "references": {
+    "buchik_skipped": 8,
+    "external_skipped": 3472,
+    "gateun_skipped": 430,
+    "in_quote_skipped": 53,
+    "old_law_skipped": 16,
+    "other_law": 79,
+    "quoted_law": 2963,
+    "resolved": 7630,
+    "total": 11179,
+    "unresolved_abbrev": 0
+  },
+  "today": 20261213,
+  "tool": "hrefs",
+  "unresolved_abbrev_by_file": {},
+  "version": "0.1.0"
+}

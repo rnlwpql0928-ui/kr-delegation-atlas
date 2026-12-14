@@ -1,0 +1,217 @@
+{
+  "track": "bldfire",
+  "schema_version": "poteto-controls-v1",
+  "generated_at_kst": "2026-12-14T02:05:30+09:00",
+  "baseline_lean_build": {
+    "node": "oldlap",
+    "pcompute_job_id": "pc_1a2705b8333_38132",
+    "lean_version": "v4.35.0",
+    "lean_file_count": 11,
+    "build1_sec": 43.99,
+    "build2_sec": 48.76,
+    "warnings": 0,
+    "forbidden_tokens": 0,
+    "double_build_match": true,
+    "olean_count": 11,
+    "olean_manifest_sha256": "5c0e66e23e5adac9f6cc1b3907475097ad510e4e1119fb5ff9534d31e398dbf1",
+    "axioms_theorems_checked": 32,
+    "axioms_standard_only": true,
+    "ad07_order_delivery_flag0_included": true
+  },
+  "lean_anti_vacuous_controls": {
+    "node": "oldlap",
+    "workspace": "lawpro_bldfire_lean2",
+    "pcompute_job_id": "pc_1a2705b8333_38132",
+    "elapsed_ms": 134000,
+    "method": "non-destructive lake env lean against rebuilt oleans using ephemeral %TEMP% .lean files deleted in finally (zero writes inside lean/bldfire/)",
+    "antecedent_hit_check": {
+      "exit_code": 0,
+      "upper_cov": {
+        "rows": 21,
+        "cat_hits": 21,
+        "within_hits": 21
+      },
+      "upper_far": {
+        "rows": 21,
+        "lo_some_hits": 21,
+        "within_hits": 21,
+        "lo_le_hi_hits": 21
+      },
+      "use_proved_agree_true": {
+        "theorem_count": 15,
+        "nonvacuous_count": 15,
+        "both_sides_singleton_hits": 229,
+        "total_representative_envs": 229
+      },
+      "use_proved_agree_false": {
+        "theorem_count": 12,
+        "nonvacuous_count": 12,
+        "both_sides_singleton_hits": 210,
+        "total_representative_envs": 210,
+        "order_delivery_representative_envs": 10
+      },
+      "use_all_count": 31,
+      "install_rows_count": 24,
+      "install_bundle_representative_envs": [5, 5, 14, 9, 18, 18, 7, 5, 5, 10],
+      "install_bundle_envs_total": 96,
+      "install_bundle_envs_min": 5
+    },
+    "negative_controls": [
+      {
+        "id": "NC1",
+        "target_module": "BldFire.Upper.Numbers",
+        "target_theorem": "cov_within",
+        "mutation": "Mutate covDecree zone 1 hi := 71 (> covLaw 주거지역 max 70)",
+        "observed_flip": false,
+        "expected_exit": 1,
+        "observed_exit": 1,
+        "kernel_rejection_error": "error: Tactic `decide` proved that the proposition covDecree_bad.all (within covLaw) = true is false",
+        "pass": true
+      },
+      {
+        "id": "NC2",
+        "target_module": "BldFire.Use.Checks",
+        "target_theorem": "retail_agree",
+        "mutation": "Mutate retail.f threshold from 1000 to 500 (A .lt 500 / A .ge 500) so [500, 1000) diverges between B_GEUN1 and F_SALE",
+        "observed_flip": false,
+        "expected_exit": 1,
+        "observed_exit": 1,
+        "kernel_rejection_error": "error: Tactic `decide` proved that the proposition retail_bad.agrees bmap = true is false",
+        "pass": true
+      },
+      {
+        "id": "NC3",
+        "target_module": "BldFire.Fire.Install",
+        "target_theorem": "parkingAlarm_pair",
+        "mutation": "Mutate alarmEmergency5 cond to A 0 .lt 199 creating a coverage hole at 199 against detector15 (A 0 .ge 200)",
+        "observed_flip": false,
+        "expected_exit": 1,
+        "observed_exit": 1,
+        "kernel_rejection_error": "error: Tactic `decide` proved that the proposition checkAll (conds [alarm_bad, detector15]) exactlyOne = true is false",
+        "pass": true
+      },
+      {
+        "id": "NC4",
+        "target_module": "BldFire.Upper.Numbers",
+        "target_theorem": "hazard_ordin_cap_le_law",
+        "mutation": "Mutate hazardFineOrdinCap.value to 5000001 (> hazardFineLaw.value 5000000)",
+        "observed_flip": false,
+        "expected_exit": 1,
+        "observed_exit": 1,
+        "kernel_rejection_error": "error: Tactic `decide` proved that the proposition fine_bad.value <= hazardFineLaw.value is false",
+        "pass": true
+      },
+      {
+        "id": "NC5",
+        "target_module": "BldFire.Use.Checks",
+        "target_theorem": "orderDelivery_b_unreg",
+        "mutation": "Assert unregistered (flag 0 = false) 200m2 orderDelivery classifies as B_GEUN2 instead of B_WAREHOUSE (AD-07 statutory registration precondition guard)",
+        "observed_flip": false,
+        "expected_exit": 1,
+        "observed_exit": 1,
+        "kernel_rejection_error": "error: Tactic `decide` proved that the proposition orderDelivery.bAt { vals := [200], flags := [false] } = [B_GEUN2] is false",
+        "pass": true
+      }
+    ],
+    "negative_controls_passed": 5,
+    "negative_controls_total": 5
+  },
+  "rust_property_and_boundary_verification": {
+    "node": "note20u",
+    "pcompute_job_id": "pc_1a2704a6f84_24276",
+    "quotes_refresh_job_id": "pc_1a27050122f_55252",
+    "elapsed_ms": 8193,
+    "crate": "tools/bldfire",
+    "cargo_fmt_check_exit": 0,
+    "cargo_clippy_all_targets_deny_warnings_exit": 0,
+    "cargo_test_exit": 0,
+    "tests_passed": 43,
+    "tests_failed": 0,
+    "tests_ignored": 0,
+    "bfscan_quotes_tables": {
+      "tuples": 103,
+      "quote_ok": 103,
+      "quote_fail": 0,
+      "numbers_found": 63,
+      "numbers_missing": 0,
+      "errors": 0
+    },
+    "bfscan_quotes_install": {
+      "tuples": 24,
+      "quote_ok": 24,
+      "quote_fail": 0,
+      "numbers_found": 20,
+      "numbers_inherited": 4,
+      "numbers_missing": 0,
+      "errors": 0
+    },
+    "breakdown": {
+      "cites_tests": 10,
+      "cli": 7,
+      "lib_tests": 20,
+      "property_tests": 6
+    },
+    "seeded_property_suites": [
+      {
+        "test": "cites_coordinated_old_marker_and_retro_property",
+        "seeds": 200,
+        "oracle": "Coordinated old-law lists inherit old_marker; retro-exception headings tag 기존특례; plain unquoted unknown cites stay unmarked"
+      },
+      {
+        "test": "cites_property_shrunk_seed_catches_injected_defect",
+        "positive_control": true,
+        "oracle": "Shrunk seed verifies plain unmarked expired cite is detected with old_marker=None"
+      },
+      {
+        "test": "refs_branch_range_and_notes_disambiguation_property",
+        "seeds": 200,
+        "oracle": "Interior branch numbers inside [lo, hi] are included; Notes definitions and reverse exceptions emit zero dangling flags"
+      },
+      {
+        "test": "refs_property_shrunk_seed_catches_trailing_branch_and_dangling",
+        "positive_control": true,
+        "oracle": "Shrunk seed catches trailing branch after hi and missing dangling target"
+      },
+      {
+        "test": "organs_and_dates_3arm_property",
+        "seeds": 200,
+        "oracle": "Organ omission caught on old/cleared on amended; past review dates caught while amendment tags and past-action modifiers rejected; valid_date rejects impossible calendar dates (20260230, 20250229, 20261301) and accepts leap 20240229"
+      }
+    ],
+    "inverted_pyramid_entry_hardening": [
+      "tools/bldfire/src/names.rs: valid_date now validates real Gregorian calendar bounds via is_leap_year and days_in_month at CLI/TSV entry",
+      "tools/bldfire/src/dates.rs: calendar extraction now enforces days_in_month(y, m) instead of 1..=31"
+    ]
+  },
+  "lauren_review_three_arm_replay": {
+    "test": "tools/bldfire/tests/property_tests.rs::lauren_review_f4_three_arm_replay",
+    "node": "note20u",
+    "pcompute_job_id": "pc_1a2704a6f84_24276",
+    "arm_a_pre_amendment_defects": {
+      "cases_total": 13,
+      "cases_caught": 13,
+      "missed": []
+    },
+    "arm_b_amended_controls": {
+      "cases_total": 13,
+      "cases_cleared": 13,
+      "false_hits": 0
+    },
+    "arm_c_near_miss_fp_controls": {
+      "controls_tested": 4,
+      "false_positives": 0,
+      "controls": [
+        "Coordinated old-law list (종전의 A 및 B)",
+        "Existing-building retro-exception heading (제3조 기존건축물에 대한 특례)",
+        "Amendment history tag (<개정 2020. 1. 1.>) with past-action modifier (2022년 12월 1일 당시)",
+        "Complete organ enumeration including 통합특별시장"
+      ]
+    }
+  },
+  "no_comments_audit": {
+    "files_scanned": 10,
+    "pattern": "TODO|FIXME|HACK|XXX|WORKAROUND|TEMP|KLUDGE|for now|temporary",
+    "stale_or_excuse_hits": 0,
+    "ignored_tests": 0
+  }
+}

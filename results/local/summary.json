@@ -1,0 +1,276 @@
+{
+  "track": "base (Track 1 / Wave 2 W2-1 + Wave 3 W3-2 — Base / Local Ordinances, HWP5/HWPX Tables & Single Serialized law.go.kr Collector)",
+  "wave": "Wave 4",
+  "generated_at_kst": "2026-12-14T18:55:00+09:00",
+  "corpus": {
+    "central_web_html_count": 174,
+    "ordin_seq_priority_collected": 1466,
+    "ordin_seq_parsed": 1457,
+    "ordin_seq_remaining_backlog": 2033,
+    "ordin_seq_total_planned": 3499,
+    "breadth_hier_done": 152,
+    "breadth_hier_total": 1624,
+    "hierarchy_files_total": 154,
+    "envfood_requests_done": "44/44",
+    "envfood_requests_done_sha256": "dc5224b47a5052c4c9861c5f3d6921cc3b4cd50be183f7d593709d10bb951cbb",
+    "fetch_ledger_lines": 3272,
+    "fetch_ledger_sha256": "07ce6ec18b3a0b628a3083ddb874671b70e226b1eb99ec4f64931e6d07b9e95c",
+    "collector_wave3_checkpoint_sha256": "fe7245012f6328a53009694b16415c3627fff8ac3c1d6e51fac95568848b9d4f",
+    "ordin_byl_brokerage_hwp_files": 14,
+    "hwp_corpus_total_files": 21,
+    "hwp_corpus_total_cells": 888,
+    "hwp_corpus_unparsed_cells": 0,
+    "hwp_summary_sha256": "ee7eb2a785d988c7824ae8a927079095bac108717e95e075352d62cd6c9e0a63",
+    "brokerage_16_sido_coverage": {
+      "parsed_hwp_table": 13,
+      "statutory_reference_only": 3,
+      "total_sido": 16,
+      "extracted_cells_wave1_legacy": 204,
+      "extracted_cells_wave2_hwp_complete": 208
+    },
+    "l6_prior_versions_fetched": 46,
+    "brokerage_16sido_summary_sha256": "d0561a517505f89e204a81838438e4cffabbff1fffe6a1540b05337dce8a41af"
+  },
+  "l5_numeric_verification": {
+    "unified_bounds_count": 84,
+    "unified_values_count": 6009,
+    "inside_values_proved": 6009,
+    "outside_values_proved": 0,
+    "active_range_lean_modules": 68,
+    "values_w3_1466_extracted": 5803,
+    "values_w3_1466_kept_in_l5": 5775,
+    "values_w3_1466_skipped_unmapped_direct_tax": 28,
+    "wave3_delta_values_added": 3,
+    "wave3_updated_range_modules": [
+      "C_001649_111_aircraft (inside=3, +1)",
+      "C_001649_81_1_delta (inside=21, +2)"
+    ],
+    "parking_001814_9_2_clean_values": 206,
+    "parking_001814_9_2_ordinances": 151,
+    "parking_v2_to_v3_filtered_penalty_and_annex": 37,
+    "danger_fine_16sido_extracted": 30,
+    "brokerage_hwp_13sido_range_cells": 204,
+    "brokerage_hwp_13sido_hwptables_cells": 208,
+    "placeholder_lg_code_hits": 0,
+    "bounds_spec_ids_valid_count": 84,
+    "bounds_uniform_quote_sha256_count": 84,
+    "bounds_source_sha256_count": 84,
+    "note": "All 6,009 unified Range values proved inside statutory bounds (inside=6,009, outside=0) across 68 Lean 4 Range.C_* modules, plus 208 municipal brokerage HWP5/HWPX cells proved <= ministerial caps in LawProLocal.Gen.HwpTables. Wave 3 fixed 합한/합하여/합하는 -> op=add (with is_heavy_base guard preserved) and expanded priority-chain extraction from 1,216 to 1,466 ordinances (+3 values, 0 parking FP, 0 placeholder 0000000).",
+    "l5_bounds_sha256": "9cc7c7f0c0ec70f51d52780634263c8e01d2dc7d477ff95f7d7d888e6f0cc668",
+    "l5_values_sha256": "d2df9c49c6e69a9666630d262dd1c2245148714c10c65d70b6d5e67bb60f61b8",
+    "l5_values_wave3_expanded_sha256": "d2df9c49c6e69a9666630d262dd1c2245148714c10c65d70b6d5e67bb60f61b8"
+  },
+  "structural_citation_candidates": {
+    "total_unique_candidates": 642,
+    "wave3_delta_candidates_added": 30,
+    "distinct_ordinances": 385,
+    "by_reason": {
+      "deleted": 343,
+      "moved": 2,
+      "no_article": 30,
+      "no_subpath": 267
+    },
+    "lean_kernel_proved_ordinances": 9,
+    "lean_kernel_proved_faults": 22,
+    "candidates_verified_sha256": "a367b0f825cf661ede99bf7076d866c93d87d32a7ce410aae483dbb6833e13e5",
+    "model_reviewed_count": 30,
+    "model_reviewed_tp_count": 29,
+    "model_reviewed_fp_count": 1,
+    "human_verified_count": 0,
+    "kernel_verified_count": 22,
+    "short_quotes_le10_chars": 0,
+    "verbatim_quote_context_verified_count": 642
+  },
+  "sample30_cross_check": {
+    "sample_size": 30,
+    "tp": 29,
+    "fp": 1,
+    "fp_rate_pct": 3.33,
+    "gate_status": "PASS",
+    "cos_job_id": "0b377c44-7191-4c2e-9f3e-3a87a65f0c44",
+    "ais_job_id": "20261213145839-1640ca",
+    "receipt_sha256": "09584610d937fac890f7fe5d8b53b346b687b136b991aaf96a26a9b99439e268",
+    "model_verified_count": 30,
+    "human_verified_count": 0,
+    "note": "Wave 1 stratified 30-ordinance numeric audit: 1/30 FP (S22 = 3.33% <= 5.0% PASS); AD-01 fix in values v3 subsequently eliminated S22 and 32 과징금 체납액 rows at root cause."
+  },
+  "sample30_hwp_cross_check": {
+    "sample_size": 30,
+    "tp": 30,
+    "fp": 0,
+    "fp_rate_pct": 0.0,
+    "gate_status": "PASS",
+    "gcp_vertex_calls": 0,
+    "cos_job_ids": [
+      "fb27f7df-b0de-43fe-b360-16482aef2a31",
+      "ab5d8c61-e397-47a0-b3a6-59c0a32094ad"
+    ],
+    "ais_job_id": "20261213211429-d90413",
+    "receipt_path": "results/hwp/sample30_verification.json",
+    "receipt_sha256": "a851a90ab3ab38a935c08649fa6eccb2551b0792178bf999b729b38db531d847",
+    "model_reviewed_count": 30,
+    "human_checked_count": 0
+  },
+  "sample30_wave3_delta_cross_check": {
+    "sample_size": 30,
+    "scope": "Full census of all +30 newly added Wave 3 ordinance_basis candidates (612 -> 642)",
+    "per_reviewer_raw": {
+      "reviewer_1_gpt_6_2_thinking": {
+        "model": "gpt-6-2-thinking",
+        "effort": "xhigh",
+        "raw_tp": 26,
+        "raw_fp": 4,
+        "raw_fp_rate_pct": 13.33,
+        "raw_flagged_fp_ids": [
+          "D07",
+          "D09",
+          "D12",
+          "D14"
+        ],
+        "raw_flag_breakdown": "D07/D09 flagged for deleted->moved sub-label on empty relocated stub, D12 flagged fail-closed due to packet excerpt truncation lacking adjacent Art.61..Art.62 text, D14 flagged for parser split on malformed municipal citation"
+      },
+      "reviewer_2_gemini_4_neon": {
+        "model": "gemini-4-neon",
+        "think": "Extra High",
+        "raw_tp": 29,
+        "raw_fp": 1,
+        "raw_fp_rate_pct": 3.33,
+        "raw_flagged_fp_ids": [
+          "D14"
+        ],
+        "raw_flag_breakdown": "D14 flagged for parser split on malformed municipal citation 제7조제2조제3항"
+      }
+    },
+    "tp": 29,
+    "fp": 1,
+    "reconciled_tp": 29,
+    "reconciled_fp": 1,
+    "confirmed_fp_ids": [
+      "D14"
+    ],
+    "fp_rate_pct": 3.33,
+    "reconciled_fp_rate_pct": 3.33,
+    "reconciliation_method": "Raw-HTML adjudication on D07/D09/D12 plus W3-F4 NodeState::Moved parser fix (pc_1a272f2230f_4676) separating D07/D09 as resolve_reason='moved'",
+    "pending_independent_or_human_recheck_ids": [
+      "D07",
+      "D09",
+      "D12"
+    ],
+    "gate_status": "PASS",
+    "gcp_vertex_calls": 0,
+    "cos_job_id": "493f876f-4e3e-4db6-ad38-27e7b2c9f23b",
+    "ais_job_id": "20261214013838-98f899",
+    "receipt_path": "results/local/sample30_wave3_delta_verification.json",
+    "receipt_sha256": "4150582d7d49802be904ff87bc60c1aeee5c894b3201916b085ff6a9a8bbd711",
+    "model_reviewed_count": 30,
+    "human_verified_count": 0,
+    "note": "Per-reviewer raw rates: Reviewer 1 [gpt-6-2-thinking] raw 26/30 TP, 4/30 FP (13.33%, flagging D07/D09 deleted->moved sub-label, D12 excerpt truncation, D14 parser split) x Reviewer 2 [gemini-4-neon] raw 29/30 TP, 1/30 FP (3.33%, D14) -> reconciled 29/30 TP, 1/30 FP (3.33% <= 5.0% PASS) after raw-HTML adjudication + W3-F4 NodeState::Moved fix (pc_1a272f2230f_4676). All 30 rows carry model_reviewed=true and explicit sample30_verdict in candidates_verified.jsonl, with human_verified=0 (642/642 false) and D07/D09/D12 explicitly marked pending independent/human re-check."
+  },
+  "l6_historical_regression": {
+    "probed_pairs": 46,
+    "verified_pass_count": 7,
+    "excluded_alias_drop_count": 1,
+    "text_change_guard_applied": true,
+    "gate_status": "PASS",
+    "receipt_sha256": "8aaa4585d83248a51c73839790edccee47587afac9dd9cde9b77d2a94c9b7e3c"
+  },
+  "rust_crates_verified": {
+    "unified_ci_node": "note20u",
+    "unified_ci_job_id": "pc_1a2731242e2_41780",
+    "all_crate_roots_forbid_unsafe": true,
+    "forbid_unsafe_crate_roots_count": 12,
+    "tools/fetch": {
+      "node": "note20u",
+      "job_id": "pc_1a2731242e2_41780",
+      "forbid_unsafe_code": true,
+      "fmt": "PASS",
+      "clippy_D_warnings": "PASS",
+      "tests_passed": 45,
+      "tests_failed": 0
+    },
+    "tools/local/chains": {
+      "node": "note20u",
+      "job_id": "pc_1a2731242e2_41780",
+      "forbid_unsafe_code": true,
+      "fmt": "PASS",
+      "clippy_D_warnings": "PASS",
+      "tests_passed": 30,
+      "tests_failed": 0
+    },
+    "tools/local/ordin": {
+      "node": "note20u",
+      "job_id": "pc_1a2731242e2_41780",
+      "forbid_unsafe_code": true,
+      "fmt": "PASS",
+      "clippy_D_warnings": "PASS",
+      "tests_passed": 46,
+      "tests_failed": 0
+    },
+    "tools/local/values": {
+      "node": "note20u",
+      "job_id": "pc_1a2731242e2_41780",
+      "forbid_unsafe_code": true,
+      "vendored_ordin_forbid_unsafe_code": true,
+      "fmt": "PASS",
+      "clippy_D_warnings": "PASS",
+      "tests_passed": 38,
+      "tests_failed": 0
+    },
+    "tools/hwp": {
+      "node": "note20u",
+      "job_id": "pc_1a2731242e2_41780",
+      "forbid_unsafe_code": true,
+      "fmt": "PASS",
+      "clippy_D_warnings": "PASS",
+      "tests_passed": 13,
+      "tests_failed": 0
+    },
+    "total_tests_passed": 172,
+    "total_tests_failed": 0,
+    "clean_clone_without_upstream_verified": true
+  },
+  "lean_local_build": {
+    "status": "PASS",
+    "wave": "Wave 3",
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "common_dependency": "path = \"../common\" (synced with kr-law-atlas)",
+    "build_job_id": "pc_1a2725e400d_1920",
+    "single_exit0_double_build_axioms_negctrl": true,
+    "cleaned_temp_lake_build": true,
+    "lean_files_local": 97,
+    "lean_files_common": 5,
+    "lake_jobs": 102,
+    "theorems_count": 789,
+    "examples_count": 17,
+    "warnings": 0,
+    "forbidden_token_hits": 0,
+    "placeholder_lg_hits": 0,
+    "olean_count": 97,
+    "double_build_match": true,
+    "double_build_manifest_sha256": "ea31ca2e9690974b2a848444b7bf39e41511d6a83241d5f7419e3809ff94e497",
+    "build1_elapsed_sec": 150.7,
+    "build2_elapsed_sec": 142.2,
+    "axioms_theorems_checked": 20,
+    "axioms_exit_code": 0,
+    "axioms_standard_only": true,
+    "nonstandard_axioms": 0,
+    "witnesses_verified": {
+      "aircraft_inside": 3,
+      "tax81_delta_inside": 21,
+      "municipal_brokerage_hwp": 208
+    },
+    "negative_controls_refuted_wave3": 2,
+    "negative_controls_refuted_cumulative": 12,
+    "double_gen_job_id": "pc_1a272303ea0_29948",
+    "double_gen_match": true,
+    "generated_range_modules": 68,
+    "generated_ordinance_modules": 9,
+    "generated_central_modules": 15,
+    "generated_hwp_modules": 2
+  },
+  "poteto_controls": {
+    "status": "PASS",
+    "receipt_path": "results/local/poteto_controls.json",
+    "receipt_sha256": "e69e5a0c35b4176e7adeee74d8d351aacae711bd49a5ee937d063a5dd94d0d33"
+  }
+}

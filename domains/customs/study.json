@@ -1,0 +1,5425 @@
+{
+ "schema": "law-atlas-pro.taxcus.study.v1",
+ "domain": "customs",
+ "as_of": "2026-12-11",
+ "node_format": "KR:{act|decree|rule}:{법령ID}:{ef_yd}#{조}[-{항}]; 조 「제103조의20」=103_20; ef_yd는 upstream/requests/oke-lawpro-taxcus.jsonl의 kind:law 줄(mst로 맞춤)",
+ "note": "조문·경로·원문 인용만 담음. quote·evidence_quote는 file의 line 줄에 그대로 있는 15어절 이하 구간. 선(edges)은 한 마디의 조문 원문이 다른 마디의 낱말을 담은 경우만.",
+ "exams": [
+  {
+   "exam": "관세사",
+   "round": "제1차",
+   "byeol": {
+    "file": "src/lawgokr/031_byeol_관세사법령_1.json",
+    "law": "관세사법 시행령",
+    "ef_yd": "20261002",
+    "byeol": "별표 1",
+    "title": "관세사 시험과목(제5조제1항 관련)"
+   },
+   "subjects": [
+    {
+     "subject": "1. 내국소비세법",
+     "quote": "  1. 내국소비세법(「부가가치세법」·「개별소비세법」·「주세법」에 한한다)",
+     "source": {
+      "file": "src/lawgokr/031_byeol_관세사법령_1.json",
+      "byeol": "별표 1",
+      "line": [
+       8
+      ]
+     },
+     "laws": [
+      {
+       "law_name": "부가가치세법",
+       "node": "KR:act:001571:20260102",
+       "quote": "  1. 내국소비세법(「부가가치세법」·「개별소비세법」·「주세법」에 한한다)",
+       "source": {
+        "file": "src/lawgokr/031_byeol_관세사법령_1.json",
+        "byeol": "별표 1",
+        "line": [
+         8
+        ]
+       },
+       "md": "src/legalize/asof/부가가치세법/법률.md"
+      },
+      {
+       "law_name": "개별소비세법",
+       "node": "KR:act:001570:20260424",
+       "quote": "  1. 내국소비세법(「부가가치세법」·「개별소비세법」·「주세법」에 한한다)",
+       "source": {
+        "file": "src/lawgokr/031_byeol_관세사법령_1.json",
+        "byeol": "별표 1",
+        "line": [
+         8
+        ]
+       },
+       "md": "src/legalize/asof/개별소비세법/법률.md"
+      },
+      {
+       "law_name": "주세법",
+       "node": "KR:act:001566:20250101",
+       "quote": "  1. 내국소비세법(「부가가치세법」·「개별소비세법」·「주세법」에 한한다)",
+       "source": {
+        "file": "src/lawgokr/031_byeol_관세사법령_1.json",
+        "byeol": "별표 1",
+        "line": [
+         8
+        ]
+       },
+       "md": "src/legalize/asof/주세법/법률.md"
+      }
+     ]
+    },
+    {
+     "subject": "2. 관세법개론",
+     "quote": "  2. 관세법개론(「자유무역협정의 이행을 위한 관세법의 특례에 관한 법률」을\n  포함한다)",
+     "source": {
+      "file": "src/lawgokr/031_byeol_관세사법령_1.json",
+      "byeol": "별표 1",
+      "line": [
+       9,
+       10
+      ]
+     },
+     "laws": [
+      {
+       "law_name": "관세법",
+       "node": "KR:act:001556:20261002",
+       "quote": "  2. 관세법개론(「자유무역협정의 이행을 위한 관세법의 특례에 관한 법률」을\n  포함한다)",
+       "source": {
+        "file": "src/lawgokr/031_byeol_관세사법령_1.json",
+        "byeol": "별표 1",
+        "line": [
+         9,
+         10
+        ]
+       },
+       "md": "src/legalize/asof/관세법/법률.md",
+       "named_in": "과목명(「」 없음)"
+      },
+      {
+       "law_name": "자유무역협정의 이행을 위한 관세법의 특례에 관한 법률",
+       "node": "KR:act:010097:20260102",
+       "quote": "  2. 관세법개론(「자유무역협정의 이행을 위한 관세법의 특례에 관한 법률」을\n  포함한다)",
+       "source": {
+        "file": "src/lawgokr/031_byeol_관세사법령_1.json",
+        "byeol": "별표 1",
+        "line": [
+         9,
+         10
+        ]
+       },
+       "md": "src/legalize/asof/자유무역협정의 이행을 위한 관세법의 특례에 관한 법률/법률.md"
+      }
+     ]
+    },
+    {
+     "subject": "3. 회계학",
+     "quote": "  3. 회계학(회계원리와 회계이론에 한한다)",
+     "source": {
+      "file": "src/lawgokr/031_byeol_관세사법령_1.json",
+      "byeol": "별표 1",
+      "line": [
+       11
+      ]
+     },
+     "laws": []
+    },
+    {
+     "subject": "4. 무역영어",
+     "quote": "  4. 무역영어",
+     "source": {
+      "file": "src/lawgokr/031_byeol_관세사법령_1.json",
+      "byeol": "별표 1",
+      "line": [
+       12
+      ]
+     },
+     "laws": []
+    }
+   ]
+  },
+  {
+   "exam": "관세사",
+   "round": "제2차",
+   "byeol": {
+    "file": "src/lawgokr/031_byeol_관세사법령_1.json",
+    "law": "관세사법 시행령",
+    "ef_yd": "20261002",
+    "byeol": "별표 1",
+    "title": "관세사 시험과목(제5조제1항 관련)"
+   },
+   "subjects": [
+    {
+     "subject": "1. 「관세법」",
+     "quote": "  1. 「관세법」(관세평가는 제외하며, 「수출용원재료에 대한 관세 등 환급에 관\n  한 특례법」을 포함한다)",
+     "source": {
+      "file": "src/lawgokr/031_byeol_관세사법령_1.json",
+      "byeol": "별표 1",
+      "line": [
+       15,
+       16
+      ]
+     },
+     "laws": [
+      {
+       "law_name": "관세법",
+       "node": "KR:act:001556:20261002",
+       "quote": "  1. 「관세법」(관세평가는 제외하며, 「수출용원재료에 대한 관세 등 환급에 관\n  한 특례법」을 포함한다)",
+       "source": {
+        "file": "src/lawgokr/031_byeol_관세사법령_1.json",
+        "byeol": "별표 1",
+        "line": [
+         15,
+         16
+        ]
+       },
+       "md": "src/legalize/asof/관세법/법률.md"
+      },
+      {
+       "law_name": "수출용원재료에 대한 관세 등 환급에 관한 특례법",
+       "node": "KR:act:000592:20260102",
+       "quote": "  1. 「관세법」(관세평가는 제외하며, 「수출용원재료에 대한 관세 등 환급에 관\n  한 특례법」을 포함한다)",
+       "source": {
+        "file": "src/lawgokr/031_byeol_관세사법령_1.json",
+        "byeol": "별표 1",
+        "line": [
+         15,
+         16
+        ]
+       },
+       "md": "src/legalize/asof/수출용 원재료에 대한 관세 등 환급에 관한 특례법/법률.md"
+      }
+     ]
+    },
+    {
+     "subject": "2. 관세율표 및 상품학",
+     "quote": "  2. 관세율표 및 상품학",
+     "source": {
+      "file": "src/lawgokr/031_byeol_관세사법령_1.json",
+      "byeol": "별표 1",
+      "line": [
+       17
+      ]
+     },
+     "laws": []
+    },
+    {
+     "subject": "3. 관세평가",
+     "quote": "  3. 관세평가",
+     "source": {
+      "file": "src/lawgokr/031_byeol_관세사법령_1.json",
+      "byeol": "별표 1",
+      "line": [
+       18
+      ]
+     },
+     "laws": []
+    },
+    {
+     "subject": "4. 무역실무",
+     "quote": "  4. 무역실무(「대외무역법」 및 「외국환거래법」을 포함한다)",
+     "source": {
+      "file": "src/lawgokr/031_byeol_관세사법령_1.json",
+      "byeol": "별표 1",
+      "line": [
+       19
+      ]
+     },
+     "laws": [
+      {
+       "law_name": "대외무역법",
+       "node": null,
+       "quote": "  4. 무역실무(「대외무역법」 및 「외국환거래법」을 포함한다)",
+       "source": {
+        "file": "src/lawgokr/031_byeol_관세사법령_1.json",
+        "byeol": "별표 1",
+        "line": [
+         19
+        ]
+       },
+       "why": "로컬 법령 본문 없음(src/legalize/asof에 해당 법령 폴더 없음)"
+      },
+      {
+       "law_name": "외국환거래법",
+       "node": null,
+       "quote": "  4. 무역실무(「대외무역법」 및 「외국환거래법」을 포함한다)",
+       "source": {
+        "file": "src/lawgokr/031_byeol_관세사법령_1.json",
+        "byeol": "별표 1",
+        "line": [
+         19
+        ]
+       },
+       "why": "로컬 법령 본문 없음(src/legalize/asof에 해당 법령 폴더 없음)"
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "notice": {
+  "y2026": {
+   "status": "찾음",
+   "title": "2026년도 제43회 관세사 국가자격시험 시행계획 공고(공고 제2025-215호)",
+   "url": "https://www.q-net.or.kr/crf002.do?fileName=2026%EB%85%84%EB%8F%84+%EC%A0%9C43%ED%9A%8C+%EA%B4%80%EC%84%B8%EC%82%AC+%EC%9E%90%EA%B2%A9%EC%8B%9C%ED%97%98+%EC%8B%9C%ED%96%89%EA%B3%84%ED%9A%8D+%EA%B3%B5%EA%B3%A0_%EC%B5%9C%EC%A2%85.pdf&filePath=impl_noti%2F24_2026_01&gId=24&gSite=L&href=0&id=crf00201s01",
+   "file": "src/web/qnet_customs_2026_notice.pdf",
+   "text_file": "src/web/qnet_customs_2026_notice_p1-3_raw.txt",
+   "quotes": [
+    {
+     "line": 95,
+     "text": "4. 시험과목 및 시험시간"
+    },
+    {
+     "line": 107,
+     "text": "시험과목"
+    },
+    {
+     "line": 108,
+     "text": " 관세법개론 (자유무역협정의 이행을 위한 관세법의 특례에 관한 법률을 포함한다)"
+    },
+    {
+     "line": 109,
+     "text": " 무역영어  내국소비세법"
+    },
+    {
+     "line": 110,
+     "text": "(부가가치세법 ․개별소비세법 ․ 주세법에 한함)  회계학"
+    },
+    {
+     "line": 111,
+     "text": "(회계원리와 회계이론에 한함)"
+    },
+    {
+     "line": 125,
+     "text": " 관세법 시험과목"
+    },
+    {
+     "line": 126,
+     "text": "(관세평가는 제외, 수출용원재료에 대한 관세 등 환급에 관한 특례법을 포함한다)  관세율표 및 상품학"
+    },
+    {
+     "line": 127,
+     "text": " 관세평가  무역실무"
+    },
+    {
+     "line": 128,
+     "text": "(대외무역법 및 외국환거래법을 포함한다)"
+    }
+   ],
+   "compare": {
+    "byeol_laws_absent_in_notice_text": [],
+    "method": "별표 법령 이름(공백 제거)이 공고 시험과목 칸 글자(공백 제거)에 들어 있는지 기계 대조"
+   }
+  },
+  "y2027": "못 찾음",
+  "y2027_tried": [
+   "https://q-net.or.kr/man004.do?gId=22&gSite=L&id=man00401s01&inMain=footer&notiType=10 (세무사 공지 목록: 2027 시행계획 공고 없음)",
+   "https://q-net.or.kr/man004.do?gId=24&gSite=L&id=man00401s01&inMain=footer&notiType=10 (관세사 공지 목록: 2027 시행계획 공고 없음)",
+   "https://www.q-net.or.kr/man004.do?id=man00402&gSite=L&gId=22&BOARD_ID=Q001&notiType=10&ARTL_SEQ=5282729 (2027년도 국가전문자격시험 시행일정 사전 재공고, 첨부 hwp는 열지 않음)",
+   "https://www.q-net.or.kr/crf002.do?id=crf00201&gSite=L&gId=22 (세무사 시행공고 쪽: 2026 공고만 보임)",
+   "https://www.q-net.or.kr/crf002.do?id=crf00201&gSite=L&gId=24 (관세사 시행공고 쪽: 2026·2027 글자 없음)",
+   "Exa 검색: src/web/exa_semusa_2027.txt, src/web/exa_customs_2027.txt"
+  ]
+ },
+ "outline": [
+  {
+   "law_name": "부가가치세법",
+   "node": "KR:act:001571:20260102",
+   "file": "src/legalize/asof/부가가치세법/법률.md",
+   "ef_yd_from": "upstream/requests/oke-lawpro-taxcus.jsonl (mst=276117, mst)",
+   "article_count": 85,
+   "parts": [
+    {
+     "level": 2,
+     "heading": "제1장 총칙",
+     "line": 20,
+     "articles": [
+      {
+       "article": "제1조",
+       "title": "목적",
+       "node": "KR:act:001571:20260102#1",
+       "line": 22
+      },
+      {
+       "article": "제2조",
+       "title": "정의",
+       "node": "KR:act:001571:20260102#2",
+       "line": 26
+      },
+      {
+       "article": "제3조",
+       "title": "납세의무자",
+       "node": "KR:act:001571:20260102#3",
+       "line": 40
+      },
+      {
+       "article": "제3조의2",
+       "title": "신탁 관련 제2차 납세의무 및 물적납세의무",
+       "node": "KR:act:001571:20260102#3_2",
+       "line": 59
+      },
+      {
+       "article": "제4조",
+       "title": "과세대상",
+       "node": "KR:act:001571:20260102#4",
+       "line": 70
+      },
+      {
+       "article": "제5조",
+       "title": "과세기간",
+       "node": "KR:act:001571:20260102#5",
+       "line": 77
+      },
+      {
+       "article": "제6조",
+       "title": "납세지",
+       "node": "KR:act:001571:20260102#6",
+       "line": 116
+      },
+      {
+       "article": "제7조",
+       "title": "과세 관할",
+       "node": "KR:act:001571:20260102#7",
+       "line": 133
+      },
+      {
+       "article": "제8조",
+       "title": "사업자등록",
+       "node": "KR:act:001571:20260102#8",
+       "line": 139
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "heading": "제2장 과세거래",
+     "line": 173,
+     "articles": []
+    },
+    {
+     "level": 3,
+     "heading": "제1절 과세대상 거래",
+     "line": 175,
+     "articles": [
+      {
+       "article": "제9조",
+       "title": "재화의 공급",
+       "node": "KR:act:001571:20260102#9",
+       "line": 177
+      },
+      {
+       "article": "제10조",
+       "title": "재화 공급의 특례",
+       "node": "KR:act:001571:20260102#10",
+       "line": 183
+      },
+      {
+       "article": "제11조",
+       "title": "용역의 공급",
+       "node": "KR:act:001571:20260102#11",
+       "line": 223
+      },
+      {
+       "article": "제12조",
+       "title": "용역 공급의 특례",
+       "node": "KR:act:001571:20260102#12",
+       "line": 232
+      },
+      {
+       "article": "제13조",
+       "title": "재화의 수입",
+       "node": "KR:act:001571:20260102#13",
+       "line": 242
+      },
+      {
+       "article": "제14조",
+       "title": "부수 재화 및 부수 용역의 공급",
+       "node": "KR:act:001571:20260102#14",
+       "line": 249
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "heading": "제2절 공급시기와 공급장소",
+     "line": 261,
+     "articles": [
+      {
+       "article": "제15조",
+       "title": "재화의 공급시기",
+       "node": "KR:act:001571:20260102#15",
+       "line": 263
+      },
+      {
+       "article": "제16조",
+       "title": "용역의 공급시기",
+       "node": "KR:act:001571:20260102#16",
+       "line": 273
+      },
+      {
+       "article": "제17조",
+       "title": "재화 및 용역의 공급시기의 특례",
+       "node": "KR:act:001571:20260102#17",
+       "line": 282
+      },
+      {
+       "article": "제18조",
+       "title": "재화의 수입시기",
+       "node": "KR:act:001571:20260102#18",
+       "line": 295
+      },
+      {
+       "article": "제19조",
+       "title": "재화의 공급장소",
+       "node": "KR:act:001571:20260102#19",
+       "line": 299
+      },
+      {
+       "article": "제20조",
+       "title": "용역의 공급장소",
+       "node": "KR:act:001571:20260102#20",
+       "line": 308
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "heading": "제3장 영세율과 면세",
+     "line": 318,
+     "articles": []
+    },
+    {
+     "level": 3,
+     "heading": "제1절 영세율의 적용",
+     "line": 320,
+     "articles": [
+      {
+       "article": "제21조",
+       "title": "재화의 수출",
+       "node": "KR:act:001571:20260102#21",
+       "line": 322
+      },
+      {
+       "article": "제22조",
+       "title": "용역의 국외공급",
+       "node": "KR:act:001571:20260102#22",
+       "line": 332
+      },
+      {
+       "article": "제23조",
+       "title": "외국항행용역의 공급",
+       "node": "KR:act:001571:20260102#23",
+       "line": 336
+      },
+      {
+       "article": "제24조",
+       "title": "외화 획득 재화 또는 용역의 공급 등",
+       "node": "KR:act:001571:20260102#24",
+       "line": 344
+      },
+      {
+       "article": "제25조",
+       "title": "영세율에 대한 상호주의 적용",
+       "node": "KR:act:001571:20260102#25",
+       "line": 354
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "heading": "제2절 면세",
+     "line": 362,
+     "articles": [
+      {
+       "article": "제26조",
+       "title": "재화 또는 용역의 공급에 대한 면세",
+       "node": "KR:act:001571:20260102#26",
+       "line": 364
+      },
+      {
+       "article": "제27조",
+       "title": "재화의 수입에 대한 면세",
+       "node": "KR:act:001571:20260102#27",
+       "line": 395
+      },
+      {
+       "article": "제28조",
+       "title": "면세의 포기",
+       "node": "KR:act:001571:20260102#28",
+       "line": 415
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "heading": "제4장 과세표준과 세액의 계산",
+     "line": 428,
+     "articles": []
+    },
+    {
+     "level": 3,
+     "heading": "제1절 과세표준과 세율",
+     "line": 430,
+     "articles": [
+      {
+       "article": "제29조",
+       "title": "과세표준",
+       "node": "KR:act:001571:20260102#29",
+       "line": 432
+      },
+      {
+       "article": "제30조",
+       "title": "세율",
+       "node": "KR:act:001571:20260102#30",
+       "line": 483
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "heading": "제2절 거래징수와 세금계산서",
+     "line": 487,
+     "articles": [
+      {
+       "article": "제31조",
+       "title": "거래징수",
+       "node": "KR:act:001571:20260102#31",
+       "line": 489
+      },
+      {
+       "article": "제32조",
+       "title": "세금계산서 등",
+       "node": "KR:act:001571:20260102#32",
+       "line": 493
+      },
+      {
+       "article": "제33조",
+       "title": "세금계산서 발급의무의 면제 등",
+       "node": "KR:act:001571:20260102#33",
+       "line": 517
+      },
+      {
+       "article": "제34조",
+       "title": "세금계산서 발급시기",
+       "node": "KR:act:001571:20260102#34",
+       "line": 523
+      },
+      {
+       "article": "제34조의2",
+       "title": "매입자발행세금계산서에 따른 매입세액 공제 특례",
+       "node": "KR:act:001571:20260102#34_2",
+       "line": 535
+      },
+      {
+       "article": "제35조",
+       "title": "수입세금계산서",
+       "node": "KR:act:001571:20260102#35",
+       "line": 543
+      },
+      {
+       "article": "제36조",
+       "title": "영수증 등",
+       "node": "KR:act:001571:20260102#36",
+       "line": 566
+      },
+      {
+       "article": "제36조의2",
+       "title": "간이과세자의 영수증 발급 적용기간",
+       "node": "KR:act:001571:20260102#36_2",
+       "line": 585
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "heading": "제3절 납부세액 등",
+     "line": 593,
+     "articles": [
+      {
+       "article": "제37조",
+       "title": "납부세액 등의 계산",
+       "node": "KR:act:001571:20260102#37",
+       "line": 595
+      },
+      {
+       "article": "제38조",
+       "title": "공제하는 매입세액",
+       "node": "KR:act:001571:20260102#38",
+       "line": 619
+      },
+      {
+       "article": "제39조",
+       "title": "공제하지 아니하는 매입세액",
+       "node": "KR:act:001571:20260102#39",
+       "line": 630
+      },
+      {
+       "article": "제40조",
+       "title": "공통매입세액의 안분",
+       "node": "KR:act:001571:20260102#40",
+       "line": 645
+      },
+      {
+       "article": "제41조",
+       "title": "공통매입세액 재계산",
+       "node": "KR:act:001571:20260102#41",
+       "line": 649
+      },
+      {
+       "article": "제42조",
+       "title": "면세농산물등 의제매입세액 공제특례",
+       "node": "KR:act:001571:20260102#42",
+       "line": 653
+      },
+      {
+       "article": "제43조",
+       "title": "면세사업등을 위한 감가상각자산의 과세사업 전환 시 매입세액공제 특례",
+       "node": "KR:act:001571:20260102#43",
+       "line": 713
+      },
+      {
+       "article": "제44조",
+       "title": "일반과세자로 변경 시 재고품등에 대한 매입세액 공제특례",
+       "node": "KR:act:001571:20260102#44",
+       "line": 717
+      },
+      {
+       "article": "제45조",
+       "title": "대손세액의 공제특례",
+       "node": "KR:act:001571:20260102#45",
+       "line": 723
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "heading": "제4절 세액공제",
+     "line": 737,
+     "articles": [
+      {
+       "article": "제46조",
+       "title": "신용카드 등의 사용에 따른 세액공제 등",
+       "node": "KR:act:001571:20260102#46",
+       "line": 739
+      },
+      {
+       "article": "제47조",
+       "title": "전자세금계산서 발급 전송에 대한 세액공제 특례",
+       "node": "KR:act:001571:20260102#47",
+       "line": 766
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "heading": "제5장 신고와 납부 등",
+     "line": 774,
+     "articles": []
+    },
+    {
+     "level": 3,
+     "heading": "제1절 신고와 납부",
+     "line": 776,
+     "articles": [
+      {
+       "article": "제48조",
+       "title": "예정신고와 납부",
+       "node": "KR:act:001571:20260102#48",
+       "line": 778
+      },
+      {
+       "article": "제49조",
+       "title": "확정신고와 납부",
+       "node": "KR:act:001571:20260102#49",
+       "line": 810
+      },
+      {
+       "article": "제50조",
+       "title": "재화의 수입에 대한 신고ㆍ납부",
+       "node": "KR:act:001571:20260102#50",
+       "line": 820
+      },
+      {
+       "article": "제50조의2",
+       "title": "재화의 수입에 대한 부가가치세 납부의 유예",
+       "node": "KR:act:001571:20260102#50_2",
+       "line": 824
+      },
+      {
+       "article": "제51조",
+       "title": "주사업장 총괄 납부",
+       "node": "KR:act:001571:20260102#51",
+       "line": 834
+      },
+      {
+       "article": "제52조",
+       "title": "대리납부",
+       "node": "KR:act:001571:20260102#52",
+       "line": 840
+      },
+      {
+       "article": "제52조의2",
+       "title": "신탁 관련 제2차 납세의무 등에 대한 납부 특례",
+       "node": "KR:act:001571:20260102#52_2",
+       "line": 853
+      },
+      {
+       "article": "제53조",
+       "title": "국외사업자의 용역등 공급에 관한 특례",
+       "node": "KR:act:001571:20260102#53",
+       "line": 878
+      },
+      {
+       "article": "제53조의2",
+       "title": "전자적 용역을 공급하는 국외사업자의 사업자등록 및 납부 등에 관한 특례",
+       "node": "KR:act:001571:20260102#53_2",
+       "line": 889
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "heading": "제2절 제출서류 등",
+     "line": 921,
+     "articles": [
+      {
+       "article": "제54조",
+       "title": "세금계산서합계표의 제출",
+       "node": "KR:act:001571:20260102#54",
+       "line": 923
+      },
+      {
+       "article": "제55조",
+       "title": "현금매출명세서 등의 제출",
+       "node": "KR:act:001571:20260102#55",
+       "line": 943
+      },
+      {
+       "article": "제56조",
+       "title": "영세율 첨부서류의 제출",
+       "node": "KR:act:001571:20260102#56",
+       "line": 956
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "heading": "제6장 결정ㆍ경정ㆍ징수와 환급",
+     "line": 964,
+     "articles": []
+    },
+    {
+     "level": 3,
+     "heading": "제1절 결정 등",
+     "line": 966,
+     "articles": [
+      {
+       "article": "제57조",
+       "title": "결정과 경정",
+       "node": "KR:act:001571:20260102#57",
+       "line": 968
+      },
+      {
+       "article": "제57조의2",
+       "title": "수시부과의 결정",
+       "node": "KR:act:001571:20260102#57_2",
+       "line": 985
+      },
+      {
+       "article": "제58조",
+       "title": "징수",
+       "node": "KR:act:001571:20260102#58",
+       "line": 996
+      },
+      {
+       "article": "제58조의2",
+       "title": "신탁재산에 대한 강제징수의 특례",
+       "node": "KR:act:001571:20260102#58_2",
+       "line": 1006
+      },
+      {
+       "article": "제59조",
+       "title": "환급",
+       "node": "KR:act:001571:20260102#59",
+       "line": 1010
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "heading": "제2절 가산세",
+     "line": 1020,
+     "articles": [
+      {
+       "article": "제60조",
+       "title": "가산세",
+       "node": "KR:act:001571:20260102#60",
+       "line": 1022
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "heading": "제7장 간이과세",
+     "line": 1080,
+     "articles": [
+      {
+       "article": "제61조",
+       "title": "간이과세의 적용 범위",
+       "node": "KR:act:001571:20260102#61",
+       "line": 1082
+      },
+      {
+       "article": "제62조",
+       "title": "간이과세와 일반과세의 적용기간",
+       "node": "KR:act:001571:20260102#62",
+       "line": 1101
+      },
+      {
+       "article": "제63조",
+       "title": "간이과세자의 과세표준과 세액",
+       "node": "KR:act:001571:20260102#63",
+       "line": 1109
+      },
+      {
+       "article": "제64조",
+       "title": "간이과세자로 변경되는 경우의 재고품 등 매입세액 가산",
+       "node": "KR:act:001571:20260102#64",
+       "line": 1145
+      },
+      {
+       "article": "제65조",
+       "title": null,
+       "node": "KR:act:001571:20260102#65",
+       "line": 1149
+      },
+      {
+       "article": "제66조",
+       "title": "예정부과와 납부",
+       "node": "KR:act:001571:20260102#66",
+       "line": 1153
+      },
+      {
+       "article": "제67조",
+       "title": "간이과세자의 신고와 납부",
+       "node": "KR:act:001571:20260102#67",
+       "line": 1171
+      },
+      {
+       "article": "제68조",
+       "title": "간이과세자에 대한 결정ㆍ경정과 징수",
+       "node": "KR:act:001571:20260102#68",
+       "line": 1179
+      },
+      {
+       "article": "제68조의2",
+       "title": "간이과세자에 대한 가산세",
+       "node": "KR:act:001571:20260102#68_2",
+       "line": 1189
+      },
+      {
+       "article": "제69조",
+       "title": "간이과세자에 대한 납부의무의 면제",
+       "node": "KR:act:001571:20260102#69",
+       "line": 1214
+      },
+      {
+       "article": "제70조",
+       "title": "간이과세의 포기 및 재적용",
+       "node": "KR:act:001571:20260102#70",
+       "line": 1228
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "heading": "제8장 보칙",
+     "line": 1243,
+     "articles": [
+      {
+       "article": "제71조",
+       "title": "장부의 작성ㆍ보관",
+       "node": "KR:act:001571:20260102#71",
+       "line": 1245
+      },
+      {
+       "article": "제72조",
+       "title": "부가가치세의 세액 등에 관한 특례",
+       "node": "KR:act:001571:20260102#72",
+       "line": 1255
+      },
+      {
+       "article": "제73조",
+       "title": "납세관리인",
+       "node": "KR:act:001571:20260102#73",
+       "line": 1261
+      },
+      {
+       "article": "제74조",
+       "title": "질문ㆍ조사",
+       "node": "KR:act:001571:20260102#74",
+       "line": 1272
+      },
+      {
+       "article": "제75조",
+       "title": "자료제출",
+       "node": "KR:act:001571:20260102#75",
+       "line": 1282
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "heading": "제9장 벌칙 <신설 2018.12.31>",
+     "line": 1295,
+     "articles": [
+      {
+       "article": "제76조",
+       "title": "과태료",
+       "node": "KR:act:001571:20260102#76",
+       "line": 1297
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "law_name": "개별소비세법",
+   "node": "KR:act:001570:20260424",
+   "file": "src/legalize/asof/개별소비세법/법률.md",
+   "ef_yd_from": "upstream/requests/oke-lawpro-taxcus.jsonl (mst=280345, mst)",
+   "article_count": 40,
+   "parts": [
+    {
+     "level": null,
+     "heading": null,
+     "line": null,
+     "articles": [
+      {
+       "article": "제1조",
+       "title": "과세대상과 세율",
+       "node": "KR:act:001570:20260424#1",
+       "line": 26
+      },
+      {
+       "article": "제1조의2",
+       "title": "잠정세율",
+       "node": "KR:act:001570:20260424#1_2",
+       "line": 134
+      },
+      {
+       "article": "제2조",
+       "title": "비과세",
+       "node": "KR:act:001570:20260424#2",
+       "line": 146
+      },
+      {
+       "article": "제3조",
+       "title": "납세의무자",
+       "node": "KR:act:001570:20260424#3",
+       "line": 155
+      },
+      {
+       "article": "제4조",
+       "title": "과세시기",
+       "node": "KR:act:001570:20260424#4",
+       "line": 167
+      },
+      {
+       "article": "제5조",
+       "title": "제조로 보는 경우",
+       "node": "KR:act:001570:20260424#5",
+       "line": 176
+      },
+      {
+       "article": "제6조",
+       "title": "반출 등으로 보는 경우",
+       "node": "KR:act:001570:20260424#6",
+       "line": 186
+      },
+      {
+       "article": "제7조",
+       "title": "유흥음식요금을 전액 받은 것으로 보는 경우",
+       "node": "KR:act:001570:20260424#7",
+       "line": 198
+      },
+      {
+       "article": "제8조",
+       "title": "과세표준",
+       "node": "KR:act:001570:20260424#8",
+       "line": 202
+      },
+      {
+       "article": "제9조",
+       "title": "과세표준의 신고",
+       "node": "KR:act:001570:20260424#9",
+       "line": 218
+      },
+      {
+       "article": "제10조",
+       "title": "납부",
+       "node": "KR:act:001570:20260424#10",
+       "line": 239
+      },
+      {
+       "article": "제10조의2",
+       "title": "총괄납부",
+       "node": "KR:act:001570:20260424#10_2",
+       "line": 254
+      },
+      {
+       "article": "제10조의3",
+       "title": "사업자 단위 신고ㆍ납부",
+       "node": "KR:act:001570:20260424#10_3",
+       "line": 260
+      },
+      {
+       "article": "제10조의4",
+       "title": "미납세반출 후 반입지에서 판매 또는 반출한 물품의 신고ㆍ납부 특례",
+       "node": "KR:act:001570:20260424#10_4",
+       "line": 264
+      },
+      {
+       "article": "제10조의5",
+       "title": "저유소에서의 서로 다른 유류의 혼합 등에 대한 특례",
+       "node": "KR:act:001570:20260424#10_5",
+       "line": 268
+      },
+      {
+       "article": "제11조",
+       "title": "결정ㆍ경정결정 및 재경정",
+       "node": "KR:act:001570:20260424#11",
+       "line": 276
+      },
+      {
+       "article": "제12조",
+       "title": "수시부과",
+       "node": "KR:act:001570:20260424#12",
+       "line": 288
+      },
+      {
+       "article": "제13조",
+       "title": null,
+       "node": "KR:act:001570:20260424#13",
+       "line": 292
+      },
+      {
+       "article": "제14조",
+       "title": "미납세반출",
+       "node": "KR:act:001570:20260424#14",
+       "line": 296
+      },
+      {
+       "article": "제15조",
+       "title": "수출 및 군납 면세",
+       "node": "KR:act:001570:20260424#15",
+       "line": 315
+      },
+      {
+       "article": "제16조",
+       "title": "외교관 면세",
+       "node": "KR:act:001570:20260424#16",
+       "line": 330
+      },
+      {
+       "article": "제17조",
+       "title": "외국인전용판매장 면세",
+       "node": "KR:act:001570:20260424#17",
+       "line": 346
+      },
+      {
+       "article": "제18조",
+       "title": "조건부면세",
+       "node": "KR:act:001570:20260424#18",
+       "line": 362
+      },
+      {
+       "article": "제19조",
+       "title": "무조건 면세",
+       "node": "KR:act:001570:20260424#19",
+       "line": 396
+      },
+      {
+       "article": "제19조의2",
+       "title": "입장행위의 면세",
+       "node": "KR:act:001570:20260424#19_2",
+       "line": 417
+      },
+      {
+       "article": "제19조의3",
+       "title": "유흥음식행위의 면세",
+       "node": "KR:act:001570:20260424#19_3",
+       "line": 425
+      },
+      {
+       "article": "제20조",
+       "title": "세액의 공제와 환급",
+       "node": "KR:act:001570:20260424#20",
+       "line": 429
+      },
+      {
+       "article": "제20조의2",
+       "title": "가정용부탄 등에 대한 개별소비세 환급 특례",
+       "node": "KR:act:001570:20260424#20_2",
+       "line": 453
+      },
+      {
+       "article": "제20조의3",
+       "title": "담배에 대한 미납세반출, 면제와 세액의 공제 및 환급에 관한 특례",
+       "node": "KR:act:001570:20260424#20_3",
+       "line": 497
+      },
+      {
+       "article": "제21조",
+       "title": "개업ㆍ폐업 등의 신고",
+       "node": "KR:act:001570:20260424#21",
+       "line": 513
+      },
+      {
+       "article": "제22조",
+       "title": "폐업으로 보지 아니하는 경우",
+       "node": "KR:act:001570:20260424#22",
+       "line": 527
+      },
+      {
+       "article": "제23조",
+       "title": "장부 기록의 의무",
+       "node": "KR:act:001570:20260424#23",
+       "line": 531
+      },
+      {
+       "article": "제23조의2",
+       "title": "영수증의 발급",
+       "node": "KR:act:001570:20260424#23_2",
+       "line": 539
+      },
+      {
+       "article": "제23조의3",
+       "title": "금전등록기의 설치",
+       "node": "KR:act:001570:20260424#23_3",
+       "line": 543
+      },
+      {
+       "article": "제24조",
+       "title": "권리ㆍ의무의 승계",
+       "node": "KR:act:001570:20260424#24",
+       "line": 549
+      },
+      {
+       "article": "제25조",
+       "title": "명령 사항 등",
+       "node": "KR:act:001570:20260424#25",
+       "line": 560
+      },
+      {
+       "article": "제26조",
+       "title": "질문검사권",
+       "node": "KR:act:001570:20260424#26",
+       "line": 574
+      },
+      {
+       "article": "제27조",
+       "title": "영업정지 및 허가취소의 요구",
+       "node": "KR:act:001570:20260424#27",
+       "line": 589
+      },
+      {
+       "article": "제28조",
+       "title": "개별소비세의 사무 관할",
+       "node": "KR:act:001570:20260424#28",
+       "line": 599
+      },
+      {
+       "article": "제29조",
+       "title": "과태료",
+       "node": "KR:act:001570:20260424#29",
+       "line": 603
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "law_name": "주세법",
+   "node": "KR:act:001566:20250101",
+   "file": "src/legalize/asof/주세법/법률.md",
+   "ef_yd_from": "upstream/requests/oke-lawpro-taxcus.jsonl (mst=267559, mst)",
+   "article_count": 27,
+   "parts": [
+    {
+     "level": 2,
+     "heading": "제1장 총칙",
+     "line": 26,
+     "articles": [
+      {
+       "article": "제1조",
+       "title": "목적",
+       "node": "KR:act:001566:20250101#1",
+       "line": 28
+      },
+      {
+       "article": "제2조",
+       "title": "정의",
+       "node": "KR:act:001566:20250101#2",
+       "line": 32
+      },
+      {
+       "article": "제3조",
+       "title": "납세의무자",
+       "node": "KR:act:001566:20250101#3",
+       "line": 63
+      },
+      {
+       "article": "제4조",
+       "title": "과세대상",
+       "node": "KR:act:001566:20250101#4",
+       "line": 70
+      },
+      {
+       "article": "제5조",
+       "title": "주류의 종류",
+       "node": "KR:act:001566:20250101#5",
+       "line": 74
+      },
+      {
+       "article": "제6조",
+       "title": "주류의 규격",
+       "node": "KR:act:001566:20250101#6",
+       "line": 95
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "heading": "제2장 과세표준과 세율",
+     "line": 105,
+     "articles": [
+      {
+       "article": "제7조",
+       "title": "과세표준",
+       "node": "KR:act:001566:20250101#7",
+       "line": 107
+      },
+      {
+       "article": "제8조",
+       "title": "세율",
+       "node": "KR:act:001566:20250101#8",
+       "line": 123
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "heading": "제3장 신고와 납부",
+     "line": 141,
+     "articles": [
+      {
+       "article": "제9조",
+       "title": "과세표준 등의 신고",
+       "node": "KR:act:001566:20250101#9",
+       "line": 143
+      },
+      {
+       "article": "제10조",
+       "title": "납부",
+       "node": "KR:act:001566:20250101#10",
+       "line": 151
+      },
+      {
+       "article": "제11조",
+       "title": "납부기한",
+       "node": "KR:act:001566:20250101#11",
+       "line": 157
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "heading": "제4장 결정ㆍ경정과 징수 및 환급",
+     "line": 163,
+     "articles": [
+      {
+       "article": "제12조",
+       "title": "결정 및 경정",
+       "node": "KR:act:001566:20250101#12",
+       "line": 165
+      },
+      {
+       "article": "제13조",
+       "title": "주세의 징수",
+       "node": "KR:act:001566:20250101#13",
+       "line": 179
+      },
+      {
+       "article": "제14조",
+       "title": "수입 주류에 대한 과세",
+       "node": "KR:act:001566:20250101#14",
+       "line": 183
+      },
+      {
+       "article": "제15조",
+       "title": "반출된 것으로 보는 경우",
+       "node": "KR:act:001566:20250101#15",
+       "line": 187
+      },
+      {
+       "article": "제16조",
+       "title": "담보 미제공 등의 주세 징수",
+       "node": "KR:act:001566:20250101#16",
+       "line": 196
+      },
+      {
+       "article": "제17조",
+       "title": "미납세 반출 등",
+       "node": "KR:act:001566:20250101#17",
+       "line": 200
+      },
+      {
+       "article": "제18조",
+       "title": "환입 주류에 대한 세액공제 및 환급",
+       "node": "KR:act:001566:20250101#18",
+       "line": 217
+      },
+      {
+       "article": "제19조",
+       "title": "원료용 주류에 대한 세액공제 및 환급",
+       "node": "KR:act:001566:20250101#19",
+       "line": 229
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "heading": "제5장 면세",
+     "line": 241,
+     "articles": [
+      {
+       "article": "제20조",
+       "title": "면세",
+       "node": "KR:act:001566:20250101#20",
+       "line": 243
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "heading": "제6장 납세의 담보 등",
+     "line": 273,
+     "articles": [
+      {
+       "article": "제21조",
+       "title": "주세의 담보 및 보증",
+       "node": "KR:act:001566:20250101#21",
+       "line": 275
+      },
+      {
+       "article": "제22조",
+       "title": "납세보증주류의 주세 충당",
+       "node": "KR:act:001566:20250101#22",
+       "line": 279
+      },
+      {
+       "article": "제23조",
+       "title": "납세보증주류의 보존",
+       "node": "KR:act:001566:20250101#23",
+       "line": 283
+      },
+      {
+       "article": "제24조",
+       "title": "「국세징수법」의 준용",
+       "node": "KR:act:001566:20250101#24",
+       "line": 287
+      },
+      {
+       "article": "제25조",
+       "title": "질문ㆍ조사",
+       "node": "KR:act:001566:20250101#25",
+       "line": 291
+      },
+      {
+       "article": "제26조",
+       "title": "주류 제조 위탁 관련 적용",
+       "node": "KR:act:001566:20250101#26",
+       "line": 297
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "heading": "제7장 벌칙",
+     "line": 306,
+     "articles": [
+      {
+       "article": "제27조",
+       "title": "과태료",
+       "node": "KR:act:001566:20250101#27",
+       "line": 308
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "law_name": "관세법",
+   "node": "KR:act:001556:20261002",
+   "file": "src/legalize/asof/관세법/법률.md",
+   "ef_yd_from": "upstream/requests/oke-lawpro-taxcus.jsonl (mst=290673, mst)",
+   "article_count": 424,
+   "parts": [
+    {
+     "level": 2,
+     "heading": "제1장 총칙 <개정 2010.12.30>",
+     "line": 26,
+     "articles": []
+    },
+    {
+     "level": 3,
+     "heading": "제1절 통칙 <개정 2010.12.30>",
+     "line": 28,
+     "articles": [
+      {
+       "article": "제1조",
+       "title": "목적",
+       "node": "KR:act:001556:20261002#1",
+       "line": 30
+      },
+      {
+       "article": "제2조",
+       "title": "정의",
+       "node": "KR:act:001556:20261002#2",
+       "line": 34
+      },
+      {
+       "article": "제3조",
+       "title": "관세징수의 우선",
+       "node": "KR:act:001556:20261002#3",
+       "line": 70
+      },
+      {
+       "article": "제4조",
+       "title": "내국세등의 부과ㆍ징수",
+       "node": "KR:act:001556:20261002#4",
+       "line": 76
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "heading": "제2절 법 적용의 원칙 등",
+     "line": 86,
+     "articles": [
+      {
+       "article": "제5조",
+       "title": "법 해석의 기준과 소급과세의 금지",
+       "node": "KR:act:001556:20261002#5",
+       "line": 88
+      },
+      {
+       "article": "제6조",
+       "title": "신의성실",
+       "node": "KR:act:001556:20261002#6",
+       "line": 98
+      },
+      {
+       "article": "제7조",
+       "title": "세관공무원 재량의 한계",
+       "node": "KR:act:001556:20261002#7",
+       "line": 102
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "heading": "제3절 기간과 기한",
+     "line": 106,
+     "articles": [
+      {
+       "article": "제8조",
+       "title": "기간 및 기한의 계산",
+       "node": "KR:act:001556:20261002#8",
+       "line": 108
+      },
+      {
+       "article": "제9조",
+       "title": "관세의 납부기한 등",
+       "node": "KR:act:001556:20261002#9",
+       "line": 123
+      },
+      {
+       "article": "제10조",
+       "title": "천재지변 등으로 인한 기한의 연장",
+       "node": "KR:act:001556:20261002#10",
+       "line": 137
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "heading": "제4절 서류의 송달 등",
+     "line": 141,
+     "articles": [
+      {
+       "article": "제11조",
+       "title": "납부고지서의 송달",
+       "node": "KR:act:001556:20261002#11",
+       "line": 143
+      },
+      {
+       "article": "제12조",
+       "title": "장부 등의 보관",
+       "node": "KR:act:001556:20261002#12",
+       "line": 160
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "heading": "제5절 삭제 <2008.12.26>",
+     "line": 168,
+     "articles": [
+      {
+       "article": "제13조",
+       "title": null,
+       "node": "KR:act:001556:20261002#13",
+       "line": 170
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "heading": "제2장 과세가격과 관세의 부과ㆍ징수 등",
+     "line": 174,
+     "articles": []
+    },
+    {
+     "level": 3,
+     "heading": "제1절 통칙 <개정 2010.12.30>",
+     "line": 176,
+     "articles": [
+      {
+       "article": "제14조",
+       "title": "과세물건",
+       "node": "KR:act:001556:20261002#14",
+       "line": 178
+      },
+      {
+       "article": "제15조",
+       "title": "과세표준",
+       "node": "KR:act:001556:20261002#15",
+       "line": 182
+      },
+      {
+       "article": "제16조",
+       "title": "과세물건 확정의 시기",
+       "node": "KR:act:001556:20261002#16",
+       "line": 186
+      },
+      {
+       "article": "제17조",
+       "title": "적용 법령",
+       "node": "KR:act:001556:20261002#17",
+       "line": 202
+      },
+      {
+       "article": "제18조",
+       "title": "과세환율",
+       "node": "KR:act:001556:20261002#18",
+       "line": 209
+      },
+      {
+       "article": "제19조",
+       "title": "납세의무자",
+       "node": "KR:act:001556:20261002#19",
+       "line": 213
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "heading": "제2절 납세의무의 소멸 등",
+     "line": 266,
+     "articles": [
+      {
+       "article": "제20조",
+       "title": "납부의무의 소멸",
+       "node": "KR:act:001556:20261002#20",
+       "line": 268
+      },
+      {
+       "article": "제21조",
+       "title": "관세부과의 제척기간",
+       "node": "KR:act:001556:20261002#21",
+       "line": 277
+      },
+      {
+       "article": "제22조",
+       "title": "관세징수권 등의 소멸시효",
+       "node": "KR:act:001556:20261002#22",
+       "line": 302
+      },
+      {
+       "article": "제23조",
+       "title": "시효의 중단 및 정지",
+       "node": "KR:act:001556:20261002#23",
+       "line": 313
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "heading": "제3절 납세담보",
+     "line": 334,
+     "articles": [
+      {
+       "article": "제24조",
+       "title": "담보의 종류 등",
+       "node": "KR:act:001556:20261002#24",
+       "line": 336
+      },
+      {
+       "article": "제25조",
+       "title": "담보의 관세충당",
+       "node": "KR:act:001556:20261002#25",
+       "line": 354
+      },
+      {
+       "article": "제26조",
+       "title": "담보 등이 없는 경우의 관세징수",
+       "node": "KR:act:001556:20261002#26",
+       "line": 362
+      },
+      {
+       "article": "제26조의2",
+       "title": "담보의 해제",
+       "node": "KR:act:001556:20261002#26_2",
+       "line": 368
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "heading": "제4절 과세가격의 신고 및 결정",
+     "line": 372,
+     "articles": []
+    },
+    {
+     "level": 4,
+     "heading": "제1관 가격신고 등",
+     "line": 374,
+     "articles": [
+      {
+       "article": "제27조",
+       "title": "가격신고",
+       "node": "KR:act:001556:20261002#27",
+       "line": 376
+      },
+      {
+       "article": "제28조",
+       "title": "잠정가격의 신고 등",
+       "node": "KR:act:001556:20261002#28",
+       "line": 384
+      },
+      {
+       "article": "제29조",
+       "title": "가격조사 보고 등",
+       "node": "KR:act:001556:20261002#29",
+       "line": 394
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "heading": "제2관 과세가격의 결정",
+     "line": 403,
+     "articles": [
+      {
+       "article": "제30조",
+       "title": "과세가격 결정의 원칙",
+       "node": "KR:act:001556:20261002#30",
+       "line": 405
+      },
+      {
+       "article": "제31조",
+       "title": "동종ㆍ동질물품의 거래가격을 기초로 한 과세가격의 결정",
+       "node": "KR:act:001556:20261002#31",
+       "line": 438
+      },
+      {
+       "article": "제32조",
+       "title": "유사물품의 거래가격을 기초로 한 과세가격의 결정",
+       "node": "KR:act:001556:20261002#32",
+       "line": 449
+      },
+      {
+       "article": "제33조",
+       "title": "국내판매가격을 기초로 한 과세가격의 결정",
+       "node": "KR:act:001556:20261002#33",
+       "line": 457
+      },
+      {
+       "article": "제34조",
+       "title": "산정가격을 기초로 한 과세가격의 결정",
+       "node": "KR:act:001556:20261002#34",
+       "line": 473
+      },
+      {
+       "article": "제35조",
+       "title": "합리적 기준에 따른 과세가격의 결정",
+       "node": "KR:act:001556:20261002#35",
+       "line": 483
+      },
+      {
+       "article": "제36조",
+       "title": "과세가격 결정방법 등의 통보",
+       "node": "KR:act:001556:20261002#36",
+       "line": 489
+      },
+      {
+       "article": "제37조",
+       "title": "과세가격 결정방법의 사전심사",
+       "node": "KR:act:001556:20261002#37",
+       "line": 493
+      },
+      {
+       "article": "제37조의2",
+       "title": "관세의 과세가격 결정방법과 국세의 정상가격 산출방법의 사전조정",
+       "node": "KR:act:001556:20261002#37_2",
+       "line": 511
+      },
+      {
+       "article": "제37조의3",
+       "title": "관세의 부과 등을 위한 정보제공",
+       "node": "KR:act:001556:20261002#37_3",
+       "line": 523
+      },
+      {
+       "article": "제37조의4",
+       "title": "특수관계자의 수입물품 과세가격결정자료등 제출",
+       "node": "KR:act:001556:20261002#37_4",
+       "line": 527
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "heading": "제5절 부과와 징수",
+     "line": 546,
+     "articles": []
+    },
+    {
+     "level": 4,
+     "heading": "제1관 세액의 확정",
+     "line": 548,
+     "articles": [
+      {
+       "article": "제38조",
+       "title": "신고납부",
+       "node": "KR:act:001556:20261002#38",
+       "line": 550
+      },
+      {
+       "article": "제38조의2",
+       "title": "보정",
+       "node": "KR:act:001556:20261002#38_2",
+       "line": 566
+      },
+      {
+       "article": "제38조의3",
+       "title": "수정 및 경정",
+       "node": "KR:act:001556:20261002#38_3",
+       "line": 583
+      },
+      {
+       "article": "제38조의4",
+       "title": "수입물품의 과세가격 조정에 따른 경정",
+       "node": "KR:act:001556:20261002#38_4",
+       "line": 597
+      },
+      {
+       "article": "제38조의5",
+       "title": "경정청구서 등 우편제출에 따른 특례",
+       "node": "KR:act:001556:20261002#38_5",
+       "line": 611
+      },
+      {
+       "article": "제39조",
+       "title": "부과고지",
+       "node": "KR:act:001556:20261002#39",
+       "line": 615
+      },
+      {
+       "article": "제40조",
+       "title": "징수금액의 최저한",
+       "node": "KR:act:001556:20261002#40",
+       "line": 630
+      },
+      {
+       "article": "제41조",
+       "title": null,
+       "node": "KR:act:001556:20261002#41",
+       "line": 634
+      },
+      {
+       "article": "제42조",
+       "title": "가산세",
+       "node": "KR:act:001556:20261002#42",
+       "line": 638
+      },
+      {
+       "article": "제42조의2",
+       "title": "가산세의 감면",
+       "node": "KR:act:001556:20261002#42_2",
+       "line": 664
+      },
+      {
+       "article": "제43조",
+       "title": "관세의 현장 수납",
+       "node": "KR:act:001556:20261002#43",
+       "line": 685
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "heading": "제2관 강제징수 등 <개정 2018.12.31, 2020.12.22>",
+     "line": 698,
+     "articles": [
+      {
+       "article": "제43조의2",
+       "title": "압류ㆍ매각의 유예",
+       "node": "KR:act:001556:20261002#43_2",
+       "line": 700
+      },
+      {
+       "article": "제44조",
+       "title": "체납자료의 제공",
+       "node": "KR:act:001556:20261002#44",
+       "line": 734
+      },
+      {
+       "article": "제45조",
+       "title": "관세체납정리위원회",
+       "node": "KR:act:001556:20261002#45",
+       "line": 745
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "heading": "제3관 관세환급금의 환급 등 <개정 2013.1.1>",
+     "line": 751,
+     "articles": [
+      {
+       "article": "제46조",
+       "title": "관세환급금의 환급",
+       "node": "KR:act:001556:20261002#46",
+       "line": 753
+      },
+      {
+       "article": "제47조",
+       "title": "과다환급관세의 징수",
+       "node": "KR:act:001556:20261002#47",
+       "line": 763
+      },
+      {
+       "article": "제48조",
+       "title": "관세환급가산금",
+       "node": "KR:act:001556:20261002#48",
+       "line": 769
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "heading": "제3장 세율 및 품목 분류 <개정 2010.12.30>",
+     "line": 773,
+     "articles": []
+    },
+    {
+     "level": 3,
+     "heading": "제1절 통칙 <개정 2010.12.30>",
+     "line": 775,
+     "articles": [
+      {
+       "article": "제49조",
+       "title": "세율의 종류",
+       "node": "KR:act:001556:20261002#49",
+       "line": 777
+      },
+      {
+       "article": "제50조",
+       "title": "세율 적용의 우선순위",
+       "node": "KR:act:001556:20261002#50",
+       "line": 785
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "heading": "제2절 세율의 조정",
+     "line": 802,
+     "articles": []
+    },
+    {
+     "level": 4,
+     "heading": "제1관 덤핑방지관세",
+     "line": 804,
+     "articles": [
+      {
+       "article": "제51조",
+       "title": "덤핑방지관세의 부과대상",
+       "node": "KR:act:001556:20261002#51",
+       "line": 806
+      },
+      {
+       "article": "제52조",
+       "title": "덤핑 및 실질적 피해등의 조사",
+       "node": "KR:act:001556:20261002#52",
+       "line": 813
+      },
+      {
+       "article": "제53조",
+       "title": "덤핑방지관세를 부과하기 전의 잠정조치",
+       "node": "KR:act:001556:20261002#53",
+       "line": 819
+      },
+      {
+       "article": "제54조",
+       "title": "덤핑방지관세와 관련된 약속의 제의",
+       "node": "KR:act:001556:20261002#54",
+       "line": 837
+      },
+      {
+       "article": "제55조",
+       "title": "덤핑방지관세의 부과 시기",
+       "node": "KR:act:001556:20261002#55",
+       "line": 843
+      },
+      {
+       "article": "제56조",
+       "title": "덤핑방지관세에 대한 재심사 등",
+       "node": "KR:act:001556:20261002#56",
+       "line": 847
+      },
+      {
+       "article": "제56조의2",
+       "title": "우회덤핑 물품에 대한 덤핑방지관세의 부과",
+       "node": "KR:act:001556:20261002#56_2",
+       "line": 860
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "heading": "제2관 상계관세",
+     "line": 873,
+     "articles": [
+      {
+       "article": "제57조",
+       "title": "상계관세의 부과대상",
+       "node": "KR:act:001556:20261002#57",
+       "line": 875
+      },
+      {
+       "article": "제58조",
+       "title": "보조금등의 지급과 실질적 피해등의 조사",
+       "node": "KR:act:001556:20261002#58",
+       "line": 882
+      },
+      {
+       "article": "제59조",
+       "title": "상계관세를 부과하기 전의 잠정조치",
+       "node": "KR:act:001556:20261002#59",
+       "line": 888
+      },
+      {
+       "article": "제60조",
+       "title": "상계관세와 관련된 약속의 제의",
+       "node": "KR:act:001556:20261002#60",
+       "line": 900
+      },
+      {
+       "article": "제61조",
+       "title": "상계관세의 부과 시기",
+       "node": "KR:act:001556:20261002#61",
+       "line": 906
+      },
+      {
+       "article": "제62조",
+       "title": "상계관세에 대한 재심사 등",
+       "node": "KR:act:001556:20261002#62",
+       "line": 910
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "heading": "제3관 보복관세",
+     "line": 923,
+     "articles": [
+      {
+       "article": "제63조",
+       "title": "보복관세의 부과대상",
+       "node": "KR:act:001556:20261002#63",
+       "line": 925
+      },
+      {
+       "article": "제64조",
+       "title": "보복관세의 부과에 관한 협의",
+       "node": "KR:act:001556:20261002#64",
+       "line": 934
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "heading": "제4관 긴급관세",
+     "line": 938,
+     "articles": [
+      {
+       "article": "제65조",
+       "title": "긴급관세의 부과대상 등",
+       "node": "KR:act:001556:20261002#65",
+       "line": 940
+      },
+      {
+       "article": "제66조",
+       "title": "잠정긴급관세의 부과 등",
+       "node": "KR:act:001556:20261002#66",
+       "line": 956
+      },
+      {
+       "article": "제67조",
+       "title": "긴급관세에 대한 재심사 등",
+       "node": "KR:act:001556:20261002#67",
+       "line": 964
+      },
+      {
+       "article": "제67조의2",
+       "title": "특정국물품 긴급관세의 부과",
+       "node": "KR:act:001556:20261002#67_2",
+       "line": 968
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "heading": "제5관 농림축산물에 대한 특별긴급관세",
+     "line": 989,
+     "articles": [
+      {
+       "article": "제68조",
+       "title": "농림축산물에 대한 특별긴급관세",
+       "node": "KR:act:001556:20261002#68",
+       "line": 991
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "heading": "제6관 조정관세",
+     "line": 997,
+     "articles": [
+      {
+       "article": "제69조",
+       "title": "조정관세의 부과대상",
+       "node": "KR:act:001556:20261002#69",
+       "line": 999
+      },
+      {
+       "article": "제70조",
+       "title": "조정관세의 적용 세율 등",
+       "node": "KR:act:001556:20261002#70",
+       "line": 1008
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "heading": "제7관 할당관세",
+     "line": 1014,
+     "articles": [
+      {
+       "article": "제71조",
+       "title": "할당관세",
+       "node": "KR:act:001556:20261002#71",
+       "line": 1016
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "heading": "제8관 계절관세",
+     "line": 1030,
+     "articles": [
+      {
+       "article": "제72조",
+       "title": "계절관세",
+       "node": "KR:act:001556:20261002#72",
+       "line": 1032
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "heading": "제9관 국제협력관세",
+     "line": 1038,
+     "articles": [
+      {
+       "article": "제73조",
+       "title": "국제협력관세",
+       "node": "KR:act:001556:20261002#73",
+       "line": 1040
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "heading": "제10관 편익관세",
+     "line": 1048,
+     "articles": [
+      {
+       "article": "제74조",
+       "title": "편익관세의 적용기준 등",
+       "node": "KR:act:001556:20261002#74",
+       "line": 1050
+      },
+      {
+       "article": "제75조",
+       "title": "편익관세의 적용 정지 등",
+       "node": "KR:act:001556:20261002#75",
+       "line": 1056
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "heading": "제11관 일반특혜관세",
+     "line": 1063,
+     "articles": [
+      {
+       "article": "제76조",
+       "title": "일반특혜관세의 적용기준",
+       "node": "KR:act:001556:20261002#76",
+       "line": 1065
+      },
+      {
+       "article": "제77조",
+       "title": "일반특혜관세의 적용 정지 등",
+       "node": "KR:act:001556:20261002#77",
+       "line": 1075
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "heading": "제12관 관세양허에 대한 조치 등",
+     "line": 1081,
+     "articles": [
+      {
+       "article": "제78조",
+       "title": "양허의 철회 및 수정",
+       "node": "KR:act:001556:20261002#78",
+       "line": 1083
+      },
+      {
+       "article": "제79조",
+       "title": "대항조치",
+       "node": "KR:act:001556:20261002#79",
+       "line": 1094
+      },
+      {
+       "article": "제80조",
+       "title": "양허 및 철회의 효력",
+       "node": "KR:act:001556:20261002#80",
+       "line": 1105
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "heading": "제3절 세율의 적용 등",
+     "line": 1111,
+     "articles": [
+      {
+       "article": "제81조",
+       "title": "간이세율의 적용",
+       "node": "KR:act:001556:20261002#81",
+       "line": 1113
+      },
+      {
+       "article": "제82조",
+       "title": "합의에 따른 세율 적용",
+       "node": "KR:act:001556:20261002#82",
+       "line": 1128
+      },
+      {
+       "article": "제83조",
+       "title": "용도세율의 적용",
+       "node": "KR:act:001556:20261002#83",
+       "line": 1134
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "heading": "제4절 품목분류",
+     "line": 1145,
+     "articles": [
+      {
+       "article": "제84조",
+       "title": "품목분류체계의 수정",
+       "node": "KR:act:001556:20261002#84",
+       "line": 1147
+      },
+      {
+       "article": "제85조",
+       "title": "품목분류의 적용기준 등",
+       "node": "KR:act:001556:20261002#85",
+       "line": 1155
+      },
+      {
+       "article": "제86조",
+       "title": "특정물품에 적용될 품목분류의 사전심사",
+       "node": "KR:act:001556:20261002#86",
+       "line": 1170
+      },
+      {
+       "article": "제87조",
+       "title": "특정물품에 적용되는 품목분류의 변경 및 적용",
+       "node": "KR:act:001556:20261002#87",
+       "line": 1197
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "heading": "제4장 감면ㆍ환급 및 분할납부 등",
+     "line": 1216,
+     "articles": []
+    },
+    {
+     "level": 3,
+     "heading": "제1절 감면 <개정 2010.12.30>",
+     "line": 1218,
+     "articles": [
+      {
+       "article": "제88조",
+       "title": "외교관용 물품 등의 면세",
+       "node": "KR:act:001556:20261002#88",
+       "line": 1220
+      },
+      {
+       "article": "제89조",
+       "title": "세율불균형물품의 면세",
+       "node": "KR:act:001556:20261002#89",
+       "line": 1235
+      },
+      {
+       "article": "제90조",
+       "title": "학술연구용품의 감면",
+       "node": "KR:act:001556:20261002#90",
+       "line": 1276
+      },
+      {
+       "article": "제91조",
+       "title": "종교용품, 자선용품, 장애인용품 등의 면세",
+       "node": "KR:act:001556:20261002#91",
+       "line": 1287
+      },
+      {
+       "article": "제92조",
+       "title": "정부용품 등의 면세",
+       "node": "KR:act:001556:20261002#92",
+       "line": 1298
+      },
+      {
+       "article": "제93조",
+       "title": "특정물품의 면세 등",
+       "node": "KR:act:001556:20261002#93",
+       "line": 1312
+      },
+      {
+       "article": "제94조",
+       "title": "소액물품 등의 면세",
+       "node": "KR:act:001556:20261002#94",
+       "line": 1336
+      },
+      {
+       "article": "제95조",
+       "title": "환경오염방지물품 등에 대한 감면",
+       "node": "KR:act:001556:20261002#95",
+       "line": 1345
+      },
+      {
+       "article": "제96조",
+       "title": "여행자 휴대품 및 이사물품 등의 감면",
+       "node": "KR:act:001556:20261002#96",
+       "line": 1355
+      },
+      {
+       "article": "제97조",
+       "title": "재수출면세",
+       "node": "KR:act:001556:20261002#97",
+       "line": 1365
+      },
+      {
+       "article": "제98조",
+       "title": "재수출 감면",
+       "node": "KR:act:001556:20261002#98",
+       "line": 1381
+      },
+      {
+       "article": "제99조",
+       "title": "재수입면세",
+       "node": "KR:act:001556:20261002#99",
+       "line": 1393
+      },
+      {
+       "article": "제100조",
+       "title": "손상물품에 대한 감면",
+       "node": "KR:act:001556:20261002#100",
+       "line": 1405
+      },
+      {
+       "article": "제101조",
+       "title": "해외임가공물품 등의 감면",
+       "node": "KR:act:001556:20261002#101",
+       "line": 1411
+      },
+      {
+       "article": "제102조",
+       "title": "관세감면물품의 사후관리",
+       "node": "KR:act:001556:20261002#102",
+       "line": 1424
+      },
+      {
+       "article": "제103조",
+       "title": "관세감면물품의 용도 외 사용",
+       "node": "KR:act:001556:20261002#103",
+       "line": 1433
+      },
+      {
+       "article": "제104조",
+       "title": null,
+       "node": "KR:act:001556:20261002#104",
+       "line": 1441
+      },
+      {
+       "article": "제105조",
+       "title": "시설대여업자에 대한 감면 등",
+       "node": "KR:act:001556:20261002#105",
+       "line": 1445
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "heading": "제2절 환급 및 분할납부 등",
+     "line": 1451,
+     "articles": [
+      {
+       "article": "제106조",
+       "title": "계약 내용과 다른 물품 등에 대한 관세 환급",
+       "node": "KR:act:001556:20261002#106",
+       "line": 1453
+      },
+      {
+       "article": "제106조의2",
+       "title": "수입한 상태 그대로 수출되는 자가사용물품 등에 대한 관세 환급",
+       "node": "KR:act:001556:20261002#106_2",
+       "line": 1473
+      },
+      {
+       "article": "제107조",
+       "title": "관세의 분할납부",
+       "node": "KR:act:001556:20261002#107",
+       "line": 1488
+      },
+      {
+       "article": "제108조",
+       "title": "담보 제공 및 사후관리",
+       "node": "KR:act:001556:20261002#108",
+       "line": 1521
+      },
+      {
+       "article": "제109조",
+       "title": "다른 법령 등에 따른 감면물품의 관세징수",
+       "node": "KR:act:001556:20261002#109",
+       "line": 1531
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "heading": "제5장 납세자의 권리 및 불복절차",
+     "line": 1537,
+     "articles": []
+    },
+    {
+     "level": 3,
+     "heading": "제1절 납세자의 권리",
+     "line": 1539,
+     "articles": [
+      {
+       "article": "제110조",
+       "title": "납세자권리헌장의 제정 및 교부",
+       "node": "KR:act:001556:20261002#110",
+       "line": 1541
+      },
+      {
+       "article": "제110조의2",
+       "title": "통합조사의 원칙",
+       "node": "KR:act:001556:20261002#110_2",
+       "line": 1553
+      },
+      {
+       "article": "제110조의3",
+       "title": "관세조사 대상자 선정",
+       "node": "KR:act:001556:20261002#110_3",
+       "line": 1557
+      },
+      {
+       "article": "제111조",
+       "title": "관세조사권 남용 금지",
+       "node": "KR:act:001556:20261002#111",
+       "line": 1576
+      },
+      {
+       "article": "제112조",
+       "title": "관세조사의 경우 조력을 받을 권리",
+       "node": "KR:act:001556:20261002#112",
+       "line": 1588
+      },
+      {
+       "article": "제113조",
+       "title": "납세자의 성실성 추정 등",
+       "node": "KR:act:001556:20261002#113",
+       "line": 1592
+      },
+      {
+       "article": "제114조",
+       "title": "관세조사의 사전통지와 연기신청",
+       "node": "KR:act:001556:20261002#114",
+       "line": 1598
+      },
+      {
+       "article": "제114조의2",
+       "title": "장부ㆍ서류 등의 보관 금지",
+       "node": "KR:act:001556:20261002#114_2",
+       "line": 1611
+      },
+      {
+       "article": "제115조",
+       "title": "관세조사의 결과 통지",
+       "node": "KR:act:001556:20261002#115",
+       "line": 1627
+      },
+      {
+       "article": "제116조",
+       "title": "비밀유지",
+       "node": "KR:act:001556:20261002#116",
+       "line": 1631
+      },
+      {
+       "article": "제116조의2",
+       "title": "고액ㆍ상습체납자 등의 명단 공개",
+       "node": "KR:act:001556:20261002#116_2",
+       "line": 1661
+      },
+      {
+       "article": "제116조의3",
+       "title": "납세증명서의 제출 및 발급",
+       "node": "KR:act:001556:20261002#116_3",
+       "line": 1678
+      },
+      {
+       "article": "제116조의4",
+       "title": "고액ㆍ상습체납자의 감치",
+       "node": "KR:act:001556:20261002#116_4",
+       "line": 1688
+      },
+      {
+       "article": "제116조의5",
+       "title": "출국금지 요청 등",
+       "node": "KR:act:001556:20261002#116_5",
+       "line": 1710
+      },
+      {
+       "article": "제116조의6",
+       "title": "납세자 본인에 관한 과세정보의 전송 요구",
+       "node": "KR:act:001556:20261002#116_6",
+       "line": 1725
+      },
+      {
+       "article": "제117조",
+       "title": "정보의 제공",
+       "node": "KR:act:001556:20261002#117",
+       "line": 1760
+      },
+      {
+       "article": "제118조",
+       "title": "과세전적부심사",
+       "node": "KR:act:001556:20261002#118",
+       "line": 1764
+      },
+      {
+       "article": "제118조의2",
+       "title": "관세청장의 납세자 권리보호",
+       "node": "KR:act:001556:20261002#118_2",
+       "line": 1793
+      },
+      {
+       "article": "제118조의3",
+       "title": "납세자의 협력의무",
+       "node": "KR:act:001556:20261002#118_3",
+       "line": 1808
+      },
+      {
+       "article": "제118조의4",
+       "title": "납세자보호위원회",
+       "node": "KR:act:001556:20261002#118_4",
+       "line": 1812
+      },
+      {
+       "article": "제118조의5",
+       "title": "납세자보호위원회에 대한 납세자의 심의 요청 및 결과 통지 등",
+       "node": "KR:act:001556:20261002#118_5",
+       "line": 1857
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "heading": "제2절 심사와 심판",
+     "line": 1875,
+     "articles": [
+      {
+       "article": "제119조",
+       "title": "불복의 신청",
+       "node": "KR:act:001556:20261002#119",
+       "line": 1877
+      },
+      {
+       "article": "제120조",
+       "title": "「행정소송법」 등과의 관계",
+       "node": "KR:act:001556:20261002#120",
+       "line": 1903
+      },
+      {
+       "article": "제121조",
+       "title": "심사청구기간",
+       "node": "KR:act:001556:20261002#121",
+       "line": 1920
+      },
+      {
+       "article": "제122조",
+       "title": "심사청구절차",
+       "node": "KR:act:001556:20261002#122",
+       "line": 1930
+      },
+      {
+       "article": "제123조",
+       "title": "심사청구서의 보정",
+       "node": "KR:act:001556:20261002#123",
+       "line": 1942
+      },
+      {
+       "article": "제124조",
+       "title": null,
+       "node": "KR:act:001556:20261002#124",
+       "line": 1950
+      },
+      {
+       "article": "제125조",
+       "title": "심사청구 등이 집행에 미치는 효력",
+       "node": "KR:act:001556:20261002#125",
+       "line": 1954
+      },
+      {
+       "article": "제126조",
+       "title": "대리인",
+       "node": "KR:act:001556:20261002#126",
+       "line": 1960
+      },
+      {
+       "article": "제127조",
+       "title": "결정절차",
+       "node": "KR:act:001556:20261002#127",
+       "line": 1972
+      },
+      {
+       "article": "제128조",
+       "title": "결정",
+       "node": "KR:act:001556:20261002#128",
+       "line": 1980
+      },
+      {
+       "article": "제128조의2",
+       "title": "불고불리ㆍ불이익변경 금지",
+       "node": "KR:act:001556:20261002#128_2",
+       "line": 2003
+      },
+      {
+       "article": "제129조",
+       "title": "불복방법의 통지",
+       "node": "KR:act:001556:20261002#129",
+       "line": 2009
+      },
+      {
+       "article": "제129조의2",
+       "title": "정보통신망을 이용한 불복청구",
+       "node": "KR:act:001556:20261002#129_2",
+       "line": 2021
+      },
+      {
+       "article": "제130조",
+       "title": "서류의 열람 및 의견 진술",
+       "node": "KR:act:001556:20261002#130",
+       "line": 2027
+      },
+      {
+       "article": "제131조",
+       "title": "심판청구",
+       "node": "KR:act:001556:20261002#131",
+       "line": 2031
+      },
+      {
+       "article": "제132조",
+       "title": "이의신청",
+       "node": "KR:act:001556:20261002#132",
+       "line": 2038
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "heading": "제6장 운송수단",
+     "line": 2052,
+     "articles": []
+    },
+    {
+     "level": 3,
+     "heading": "제1절 국제항 <개정 2020.12.22>",
+     "line": 2054,
+     "articles": [
+      {
+       "article": "제133조",
+       "title": "국제항의 지정 등",
+       "node": "KR:act:001556:20261002#133",
+       "line": 2056
+      },
+      {
+       "article": "제134조",
+       "title": "국제항 등에의 출입",
+       "node": "KR:act:001556:20261002#134",
+       "line": 2064
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "heading": "제2절 선박과 항공기",
+     "line": 2074,
+     "articles": []
+    },
+    {
+     "level": 4,
+     "heading": "제1관 입출항절차",
+     "line": 2076,
+     "articles": [
+      {
+       "article": "제135조",
+       "title": "입항절차",
+       "node": "KR:act:001556:20261002#135",
+       "line": 2078
+      },
+      {
+       "article": "제136조",
+       "title": "출항절차",
+       "node": "KR:act:001556:20261002#136",
+       "line": 2084
+      },
+      {
+       "article": "제137조",
+       "title": "간이 입출항절차",
+       "node": "KR:act:001556:20261002#137",
+       "line": 2096
+      },
+      {
+       "article": "제137조의2",
+       "title": "승객예약자료의 요청",
+       "node": "KR:act:001556:20261002#137_2",
+       "line": 2102
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "heading": "제2관 재해나 그 밖의 부득이한 사유로 인한 면책 등 <개정 2010.12.30>",
+     "line": 2128,
+     "articles": [
+      {
+       "article": "제138조",
+       "title": "재해나 그 밖의 부득이한 사유로 인한 면책",
+       "node": "KR:act:001556:20261002#138",
+       "line": 2130
+      },
+      {
+       "article": "제139조",
+       "title": "임시 외국 정박 또는 착륙의 보고",
+       "node": "KR:act:001556:20261002#139",
+       "line": 2140
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "heading": "제3관 물품의 하역",
+     "line": 2144,
+     "articles": [
+      {
+       "article": "제140조",
+       "title": "물품의 하역",
+       "node": "KR:act:001556:20261002#140",
+       "line": 2146
+      },
+      {
+       "article": "제141조",
+       "title": "외국물품의 일시양륙 등",
+       "node": "KR:act:001556:20261002#141",
+       "line": 2162
+      },
+      {
+       "article": "제142조",
+       "title": "항외 하역",
+       "node": "KR:act:001556:20261002#142",
+       "line": 2170
+      },
+      {
+       "article": "제143조",
+       "title": "선박용품 및 항공기용품 등의 하역 등",
+       "node": "KR:act:001556:20261002#143",
+       "line": 2180
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "heading": "제4관 국제무역선의 국내운항선으로의 전환 등 <개정 2020.12.22>",
+     "line": 2204,
+     "articles": [
+      {
+       "article": "제144조",
+       "title": "국제무역선의 국내운항선으로의 전환 등",
+       "node": "KR:act:001556:20261002#144",
+       "line": 2206
+      },
+      {
+       "article": "제145조",
+       "title": "선장 등의 직무대행자",
+       "node": "KR:act:001556:20261002#145",
+       "line": 2210
+      },
+      {
+       "article": "제146조",
+       "title": "그 밖의 선박 또는 항공기",
+       "node": "KR:act:001556:20261002#146",
+       "line": 2214
+      },
+      {
+       "article": "제147조",
+       "title": "국경하천을 운항하는 선박",
+       "node": "KR:act:001556:20261002#147",
+       "line": 2223
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "heading": "제3절 차량 <개정 2010.12.30>",
+     "line": 2227,
+     "articles": [
+      {
+       "article": "제148조",
+       "title": "관세통로",
+       "node": "KR:act:001556:20261002#148",
+       "line": 2229
+      },
+      {
+       "article": "제149조",
+       "title": "국경출입차량의 도착절차",
+       "node": "KR:act:001556:20261002#149",
+       "line": 2239
+      },
+      {
+       "article": "제150조",
+       "title": "국경출입차량의 출발절차",
+       "node": "KR:act:001556:20261002#150",
+       "line": 2249
+      },
+      {
+       "article": "제151조",
+       "title": "물품의 하역 등",
+       "node": "KR:act:001556:20261002#151",
+       "line": 2259
+      },
+      {
+       "article": "제151조의2",
+       "title": "국경출입차량의 국내운행차량으로의 전환 등",
+       "node": "KR:act:001556:20261002#151_2",
+       "line": 2265
+      },
+      {
+       "article": "제151조의3",
+       "title": "통관역장 등의 직무대행자",
+       "node": "KR:act:001556:20261002#151_3",
+       "line": 2269
+      },
+      {
+       "article": "제152조",
+       "title": "도로차량의 국경출입",
+       "node": "KR:act:001556:20261002#152",
+       "line": 2273
+      },
+      {
+       "article": "제153조",
+       "title": null,
+       "node": "KR:act:001556:20261002#153",
+       "line": 2281
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "heading": "제7장 보세구역",
+     "line": 2285,
+     "articles": []
+    },
+    {
+     "level": 3,
+     "heading": "제1절 통칙 <개정 2010.12.30>",
+     "line": 2287,
+     "articles": [
+      {
+       "article": "제154조",
+       "title": "보세구역의 종류",
+       "node": "KR:act:001556:20261002#154",
+       "line": 2289
+      },
+      {
+       "article": "제155조",
+       "title": "물품의 장치",
+       "node": "KR:act:001556:20261002#155",
+       "line": 2293
+      },
+      {
+       "article": "제156조",
+       "title": "보세구역 외 장치의 허가",
+       "node": "KR:act:001556:20261002#156",
+       "line": 2306
+      },
+      {
+       "article": "제157조",
+       "title": "물품의 반입ㆍ반출",
+       "node": "KR:act:001556:20261002#157",
+       "line": 2314
+      },
+      {
+       "article": "제157조의2",
+       "title": "수입신고수리물품의 반출",
+       "node": "KR:act:001556:20261002#157_2",
+       "line": 2322
+      },
+      {
+       "article": "제158조",
+       "title": "보수작업",
+       "node": "KR:act:001556:20261002#158",
+       "line": 2326
+      },
+      {
+       "article": "제159조",
+       "title": "해체ㆍ절단 등의 작업",
+       "node": "KR:act:001556:20261002#159",
+       "line": 2342
+      },
+      {
+       "article": "제160조",
+       "title": "장치물품의 폐기",
+       "node": "KR:act:001556:20261002#160",
+       "line": 2356
+      },
+      {
+       "article": "제161조",
+       "title": "견본품 반출",
+       "node": "KR:act:001556:20261002#161",
+       "line": 2376
+      },
+      {
+       "article": "제162조",
+       "title": "물품취급자에 대한 단속",
+       "node": "KR:act:001556:20261002#162",
+       "line": 2391
+      },
+      {
+       "article": "제163조",
+       "title": "세관공무원의 파견",
+       "node": "KR:act:001556:20261002#163",
+       "line": 2398
+      },
+      {
+       "article": "제164조",
+       "title": "보세구역의 자율관리",
+       "node": "KR:act:001556:20261002#164",
+       "line": 2402
+      },
+      {
+       "article": "제165조",
+       "title": "보세사의 자격 등",
+       "node": "KR:act:001556:20261002#165",
+       "line": 2416
+      },
+      {
+       "article": "제165조의2",
+       "title": "보세사의 명의대여 등의 금지",
+       "node": "KR:act:001556:20261002#165_2",
+       "line": 2450
+      },
+      {
+       "article": "제165조의3",
+       "title": "보세사의 의무",
+       "node": "KR:act:001556:20261002#165_3",
+       "line": 2458
+      },
+      {
+       "article": "제165조의4",
+       "title": "금품 제공 등의 금지",
+       "node": "KR:act:001556:20261002#165_4",
+       "line": 2466
+      },
+      {
+       "article": "제165조의5",
+       "title": "보세사징계위원회",
+       "node": "KR:act:001556:20261002#165_5",
+       "line": 2473
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "heading": "제2절 지정보세구역",
+     "line": 2479,
+     "articles": []
+    },
+    {
+     "level": 4,
+     "heading": "제1관 통칙 <개정 2010.12.30>",
+     "line": 2481,
+     "articles": [
+      {
+       "article": "제166조",
+       "title": "지정보세구역의 지정",
+       "node": "KR:act:001556:20261002#166",
+       "line": 2483
+      },
+      {
+       "article": "제167조",
+       "title": "지정보세구역 지정의 취소",
+       "node": "KR:act:001556:20261002#167",
+       "line": 2493
+      },
+      {
+       "article": "제168조",
+       "title": "지정보세구역의 처분",
+       "node": "KR:act:001556:20261002#168",
+       "line": 2497
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "heading": "제2관 지정장치장",
+     "line": 2507,
+     "articles": [
+      {
+       "article": "제169조",
+       "title": "지정장치장",
+       "node": "KR:act:001556:20261002#169",
+       "line": 2509
+      },
+      {
+       "article": "제170조",
+       "title": "장치기간",
+       "node": "KR:act:001556:20261002#170",
+       "line": 2513
+      },
+      {
+       "article": "제171조",
+       "title": null,
+       "node": "KR:act:001556:20261002#171",
+       "line": 2517
+      },
+      {
+       "article": "제172조",
+       "title": "물품에 대한 보관책임",
+       "node": "KR:act:001556:20261002#172",
+       "line": 2521
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "heading": "제3관 세관검사장",
+     "line": 2535,
+     "articles": [
+      {
+       "article": "제173조",
+       "title": "세관검사장",
+       "node": "KR:act:001556:20261002#173",
+       "line": 2537
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "heading": "제3절 특허보세구역",
+     "line": 2545,
+     "articles": []
+    },
+    {
+     "level": 4,
+     "heading": "제1관 통칙 <개정 2010.12.30>",
+     "line": 2547,
+     "articles": [
+      {
+       "article": "제174조",
+       "title": "특허보세구역의 설치ㆍ운영에 관한 특허",
+       "node": "KR:act:001556:20261002#174",
+       "line": 2549
+      },
+      {
+       "article": "제175조",
+       "title": "운영인의 결격사유",
+       "node": "KR:act:001556:20261002#175",
+       "line": 2557
+      },
+      {
+       "article": "제176조",
+       "title": "특허기간",
+       "node": "KR:act:001556:20261002#176",
+       "line": 2572
+      },
+      {
+       "article": "제176조의2",
+       "title": "특허보세구역의 특례",
+       "node": "KR:act:001556:20261002#176_2",
+       "line": 2581
+      },
+      {
+       "article": "제176조의3",
+       "title": "보세판매장 특허심사위원회",
+       "node": "KR:act:001556:20261002#176_3",
+       "line": 2602
+      },
+      {
+       "article": "제176조의4",
+       "title": "보세판매장 제도운영위원회",
+       "node": "KR:act:001556:20261002#176_4",
+       "line": 2612
+      },
+      {
+       "article": "제177조",
+       "title": "장치기간",
+       "node": "KR:act:001556:20261002#177",
+       "line": 2618
+      },
+      {
+       "article": "제177조의2",
+       "title": "특허보세구역 운영인의 명의대여 금지",
+       "node": "KR:act:001556:20261002#177_2",
+       "line": 2630
+      },
+      {
+       "article": "제178조",
+       "title": "반입정지 등과 특허의 취소",
+       "node": "KR:act:001556:20261002#178",
+       "line": 2634
+      },
+      {
+       "article": "제179조",
+       "title": "특허의 효력상실 및 승계",
+       "node": "KR:act:001556:20261002#179",
+       "line": 2655
+      },
+      {
+       "article": "제180조",
+       "title": "특허보세구역의 설치ㆍ운영에 관한 감독 등",
+       "node": "KR:act:001556:20261002#180",
+       "line": 2672
+      },
+      {
+       "article": "제181조",
+       "title": null,
+       "node": "KR:act:001556:20261002#181",
+       "line": 2682
+      },
+      {
+       "article": "제182조",
+       "title": "특허의 효력상실 시 조치 등",
+       "node": "KR:act:001556:20261002#182",
+       "line": 2686
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "heading": "제2관 보세창고",
+     "line": 2692,
+     "articles": [
+      {
+       "article": "제183조",
+       "title": "보세창고",
+       "node": "KR:act:001556:20261002#183",
+       "line": 2694
+      },
+      {
+       "article": "제184조",
+       "title": "장치기간이 지난 내국물품",
+       "node": "KR:act:001556:20261002#184",
+       "line": 2704
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "heading": "제3관 보세공장",
+     "line": 2710,
+     "articles": [
+      {
+       "article": "제185조",
+       "title": "보세공장",
+       "node": "KR:act:001556:20261002#185",
+       "line": 2712
+      },
+      {
+       "article": "제186조",
+       "title": "사용신고 등",
+       "node": "KR:act:001556:20261002#186",
+       "line": 2726
+      },
+      {
+       "article": "제187조",
+       "title": "보세공장 외 작업 허가",
+       "node": "KR:act:001556:20261002#187",
+       "line": 2732
+      },
+      {
+       "article": "제188조",
+       "title": "제품과세",
+       "node": "KR:act:001556:20261002#188",
+       "line": 2748
+      },
+      {
+       "article": "제189조",
+       "title": "원료과세",
+       "node": "KR:act:001556:20261002#189",
+       "line": 2752
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "heading": "제4관 보세전시장",
+     "line": 2758,
+     "articles": [
+      {
+       "article": "제190조",
+       "title": "보세전시장",
+       "node": "KR:act:001556:20261002#190",
+       "line": 2760
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "heading": "제5관 보세건설장",
+     "line": 2764,
+     "articles": [
+      {
+       "article": "제191조",
+       "title": "보세건설장",
+       "node": "KR:act:001556:20261002#191",
+       "line": 2766
+      },
+      {
+       "article": "제192조",
+       "title": "사용 전 수입신고",
+       "node": "KR:act:001556:20261002#192",
+       "line": 2770
+      },
+      {
+       "article": "제193조",
+       "title": "반입물품의 장치 제한",
+       "node": "KR:act:001556:20261002#193",
+       "line": 2774
+      },
+      {
+       "article": "제194조",
+       "title": "보세건설물품의 가동 제한",
+       "node": "KR:act:001556:20261002#194",
+       "line": 2778
+      },
+      {
+       "article": "제195조",
+       "title": "보세건설장 외 작업 허가",
+       "node": "KR:act:001556:20261002#195",
+       "line": 2782
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "heading": "제6관 보세판매장",
+     "line": 2788,
+     "articles": [
+      {
+       "article": "제196조",
+       "title": "보세판매장",
+       "node": "KR:act:001556:20261002#196",
+       "line": 2790
+      },
+      {
+       "article": "제196조의2",
+       "title": "시내보세판매장의 현장 인도 특례",
+       "node": "KR:act:001556:20261002#196_2",
+       "line": 2803
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "heading": "제4절 종합보세구역",
+     "line": 2815,
+     "articles": [
+      {
+       "article": "제197조",
+       "title": "종합보세구역의 지정 등",
+       "node": "KR:act:001556:20261002#197",
+       "line": 2817
+      },
+      {
+       "article": "제198조",
+       "title": "종합보세사업장의 설치ㆍ운영에 관한 신고 등",
+       "node": "KR:act:001556:20261002#198",
+       "line": 2825
+      },
+      {
+       "article": "제199조",
+       "title": "종합보세구역에의 물품의 반입ㆍ반출 등",
+       "node": "KR:act:001556:20261002#199",
+       "line": 2835
+      },
+      {
+       "article": "제199조의2",
+       "title": "종합보세구역의 판매물품에 대한 관세 등의 환급",
+       "node": "KR:act:001556:20261002#199_2",
+       "line": 2841
+      },
+      {
+       "article": "제200조",
+       "title": "반출입물품의 범위 등",
+       "node": "KR:act:001556:20261002#200",
+       "line": 2847
+      },
+      {
+       "article": "제201조",
+       "title": "운영인의 물품관리",
+       "node": "KR:act:001556:20261002#201",
+       "line": 2855
+      },
+      {
+       "article": "제202조",
+       "title": "설비의 유지의무 등",
+       "node": "KR:act:001556:20261002#202",
+       "line": 2875
+      },
+      {
+       "article": "제203조",
+       "title": "종합보세구역에 대한 세관의 관리 등",
+       "node": "KR:act:001556:20261002#203",
+       "line": 2883
+      },
+      {
+       "article": "제204조",
+       "title": "종합보세구역 지정의 취소 등",
+       "node": "KR:act:001556:20261002#204",
+       "line": 2891
+      },
+      {
+       "article": "제205조",
+       "title": "준용규정",
+       "node": "KR:act:001556:20261002#205",
+       "line": 2907
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "heading": "제5절 유치 및 처분",
+     "line": 2911,
+     "articles": []
+    },
+    {
+     "level": 4,
+     "heading": "제1관 유치 및 예치",
+     "line": 2913,
+     "articles": [
+      {
+       "article": "제206조",
+       "title": "유치 및 예치",
+       "node": "KR:act:001556:20261002#206",
+       "line": 2915
+      },
+      {
+       "article": "제207조",
+       "title": "유치 및 예치 물품의 보관",
+       "node": "KR:act:001556:20261002#207",
+       "line": 2933
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "heading": "제2관 장치기간경과물품의 매각 <개정 2010.12.30>",
+     "line": 2941,
+     "articles": [
+      {
+       "article": "제208조",
+       "title": "매각대상 및 매각절차",
+       "node": "KR:act:001556:20261002#208",
+       "line": 2943
+      },
+      {
+       "article": "제209조",
+       "title": "통고",
+       "node": "KR:act:001556:20261002#209",
+       "line": 2972
+      },
+      {
+       "article": "제210조",
+       "title": "매각방법",
+       "node": "KR:act:001556:20261002#210",
+       "line": 2978
+      },
+      {
+       "article": "제211조",
+       "title": "잔금처리",
+       "node": "KR:act:001556:20261002#211",
+       "line": 2997
+      },
+      {
+       "article": "제212조",
+       "title": "국고귀속",
+       "node": "KR:act:001556:20261002#212",
+       "line": 3011
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "heading": "제8장 운송 <개정 2010.12.30>",
+     "line": 3021,
+     "articles": []
+    },
+    {
+     "level": 3,
+     "heading": "제1절 보세운송",
+     "line": 3023,
+     "articles": [
+      {
+       "article": "제213조",
+       "title": "보세운송의 신고",
+       "node": "KR:act:001556:20261002#213",
+       "line": 3025
+      },
+      {
+       "article": "제214조",
+       "title": "보세운송의 신고인",
+       "node": "KR:act:001556:20261002#214",
+       "line": 3045
+      },
+      {
+       "article": "제215조",
+       "title": "보세운송 보고",
+       "node": "KR:act:001556:20261002#215",
+       "line": 3053
+      },
+      {
+       "article": "제216조",
+       "title": "보세운송통로",
+       "node": "KR:act:001556:20261002#216",
+       "line": 3057
+      },
+      {
+       "article": "제217조",
+       "title": "보세운송기간 경과 시의 징수",
+       "node": "KR:act:001556:20261002#217",
+       "line": 3065
+      },
+      {
+       "article": "제218조",
+       "title": "보세운송의 담보",
+       "node": "KR:act:001556:20261002#218",
+       "line": 3069
+      },
+      {
+       "article": "제219조",
+       "title": "조난물품의 운송",
+       "node": "KR:act:001556:20261002#219",
+       "line": 3073
+      },
+      {
+       "article": "제220조",
+       "title": "간이 보세운송",
+       "node": "KR:act:001556:20261002#220",
+       "line": 3083
+      },
+      {
+       "article": "제220조의2",
+       "title": "국제항 안에서 국제무역선을 이용한 보세운송의 특례",
+       "node": "KR:act:001556:20261002#220_2",
+       "line": 3091
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "heading": "제2절 내국운송",
+     "line": 3095,
+     "articles": [
+      {
+       "article": "제221조",
+       "title": "내국운송의 신고",
+       "node": "KR:act:001556:20261002#221",
+       "line": 3097
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "heading": "제3절 보세운송업자 등",
+     "line": 3105,
+     "articles": [
+      {
+       "article": "제222조",
+       "title": "보세운송업자등의 등록 및 보고",
+       "node": "KR:act:001556:20261002#222",
+       "line": 3107
+      },
+      {
+       "article": "제223조",
+       "title": "보세운송업자등의 등록요건",
+       "node": "KR:act:001556:20261002#223",
+       "line": 3132
+      },
+      {
+       "article": "제223조의2",
+       "title": "보세운송업자등의 명의대여 등의 금지",
+       "node": "KR:act:001556:20261002#223_2",
+       "line": 3141
+      },
+      {
+       "article": "제224조",
+       "title": "보세운송업자등의 행정제재",
+       "node": "KR:act:001556:20261002#224",
+       "line": 3145
+      },
+      {
+       "article": "제224조의2",
+       "title": "보세운송업자등의 등록의 효력상실",
+       "node": "KR:act:001556:20261002#224_2",
+       "line": 3160
+      },
+      {
+       "article": "제225조",
+       "title": "보세화물 취급 선박회사 등의 신고 및 보고",
+       "node": "KR:act:001556:20261002#225",
+       "line": 3169
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "heading": "제9장 통관 <개정 2010.12.30>",
+     "line": 3177,
+     "articles": []
+    },
+    {
+     "level": 3,
+     "heading": "제1절 통칙 <개정 2010.12.30>",
+     "line": 3179,
+     "articles": []
+    },
+    {
+     "level": 4,
+     "heading": "제1관 통관요건",
+     "line": 3181,
+     "articles": [
+      {
+       "article": "제226조",
+       "title": "허가ㆍ승인 등의 증명 및 확인",
+       "node": "KR:act:001556:20261002#226",
+       "line": 3183
+      },
+      {
+       "article": "제227조",
+       "title": "의무 이행의 요구 및 조사",
+       "node": "KR:act:001556:20261002#227",
+       "line": 3191
+      },
+      {
+       "article": "제228조",
+       "title": "통관표지",
+       "node": "KR:act:001556:20261002#228",
+       "line": 3199
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "heading": "제2관 원산지의 확인 등",
+     "line": 3203,
+     "articles": [
+      {
+       "article": "제229조",
+       "title": "원산지 확인 기준",
+       "node": "KR:act:001556:20261002#229",
+       "line": 3205
+      },
+      {
+       "article": "제230조",
+       "title": "원산지 허위표시물품 등의 통관 제한",
+       "node": "KR:act:001556:20261002#230",
+       "line": 3216
+      },
+      {
+       "article": "제230조의2",
+       "title": "품질등 허위ㆍ오인 표시물품의 통관 제한",
+       "node": "KR:act:001556:20261002#230_2",
+       "line": 3224
+      },
+      {
+       "article": "제231조",
+       "title": "환적물품 등에 대한 유치 등",
+       "node": "KR:act:001556:20261002#231",
+       "line": 3228
+      },
+      {
+       "article": "제232조",
+       "title": "원산지증명서 등",
+       "node": "KR:act:001556:20261002#232",
+       "line": 3242
+      },
+      {
+       "article": "제232조의2",
+       "title": "원산지증명서의 발급 등",
+       "node": "KR:act:001556:20261002#232_2",
+       "line": 3254
+      },
+      {
+       "article": "제232조의3",
+       "title": null,
+       "node": "KR:act:001556:20261002#232_3",
+       "line": 3266
+      },
+      {
+       "article": "제233조",
+       "title": "원산지증명서 등의 확인요청 및 조사",
+       "node": "KR:act:001556:20261002#233",
+       "line": 3270
+      },
+      {
+       "article": "제233조의2",
+       "title": "한국원산지정보원의 설립",
+       "node": "KR:act:001556:20261002#233_2",
+       "line": 3290
+      },
+      {
+       "article": "제233조의3",
+       "title": "원산지표시위반단속기관협의회",
+       "node": "KR:act:001556:20261002#233_3",
+       "line": 3313
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "heading": "제3관 통관의 제한",
+     "line": 3319,
+     "articles": [
+      {
+       "article": "제234조",
+       "title": "수출입의 금지",
+       "node": "KR:act:001556:20261002#234",
+       "line": 3321
+      },
+      {
+       "article": "제234조의2",
+       "title": "마약류 등의 수출입 제한",
+       "node": "KR:act:001556:20261002#234_2",
+       "line": 3329
+      },
+      {
+       "article": "제235조",
+       "title": "지식재산권 등의 보호",
+       "node": "KR:act:001556:20261002#235",
+       "line": 3333
+      },
+      {
+       "article": "제235조의2",
+       "title": "탁송품 등의 상표권 보호 절차 간소화",
+       "node": "KR:act:001556:20261002#235_2",
+       "line": 3374
+      },
+      {
+       "article": "제236조",
+       "title": "통관물품 및 통관절차의 제한",
+       "node": "KR:act:001556:20261002#236",
+       "line": 3381
+      },
+      {
+       "article": "제237조",
+       "title": "통관의 보류",
+       "node": "KR:act:001556:20261002#237",
+       "line": 3385
+      },
+      {
+       "article": "제238조",
+       "title": "보세구역 반입명령",
+       "node": "KR:act:001556:20261002#238",
+       "line": 3403
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "heading": "제4관 통관의 예외 적용 <개정 2010.12.30>",
+     "line": 3418,
+     "articles": [
+      {
+       "article": "제239조",
+       "title": "수입으로 보지 아니하는 소비 또는 사용",
+       "node": "KR:act:001556:20261002#239",
+       "line": 3420
+      },
+      {
+       "article": "제240조",
+       "title": "수출입의 의제",
+       "node": "KR:act:001556:20261002#240",
+       "line": 3429
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "heading": "제5관 통관 후 유통이력 관리 <신설 2009.5.27>",
+     "line": 3442,
+     "articles": [
+      {
+       "article": "제240조의2",
+       "title": "통관 후 유통이력 신고",
+       "node": "KR:act:001556:20261002#240_2",
+       "line": 3444
+      },
+      {
+       "article": "제240조의3",
+       "title": "유통이력 조사",
+       "node": "KR:act:001556:20261002#240_3",
+       "line": 3456
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "heading": "제6관 통관절차 등의 국제협력 <신설 2014.12.23>",
+     "line": 3464,
+     "articles": [
+      {
+       "article": "제240조의4",
+       "title": "무역원활화 기본계획의 수립 및 시행",
+       "node": "KR:act:001556:20261002#240_4",
+       "line": 3466
+      },
+      {
+       "article": "제240조의5",
+       "title": "상호주의에 따른 통관절차 간소화",
+       "node": "KR:act:001556:20261002#240_5",
+       "line": 3480
+      },
+      {
+       "article": "제240조의6",
+       "title": "국가 간 세관정보의 상호 교환 등",
+       "node": "KR:act:001556:20261002#240_6",
+       "line": 3484
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "heading": "제2절 수출ㆍ수입 및 반송",
+     "line": 3496,
+     "articles": []
+    },
+    {
+     "level": 4,
+     "heading": "제1관 신고 <개정 2010.12.30>",
+     "line": 3498,
+     "articles": [
+      {
+       "article": "제241조",
+       "title": "수출ㆍ수입 또는 반송의 신고",
+       "node": "KR:act:001556:20261002#241",
+       "line": 3500
+      },
+      {
+       "article": "제241조의2",
+       "title": "해외 수리 운송수단 수입신고의 특례",
+       "node": "KR:act:001556:20261002#241_2",
+       "line": 3526
+      },
+      {
+       "article": "제242조",
+       "title": "수출ㆍ수입ㆍ반송 등의 신고인",
+       "node": "KR:act:001556:20261002#242",
+       "line": 3530
+      },
+      {
+       "article": "제243조",
+       "title": "신고의 요건",
+       "node": "KR:act:001556:20261002#243",
+       "line": 3534
+      },
+      {
+       "article": "제244조",
+       "title": "입항전수입신고",
+       "node": "KR:act:001556:20261002#244",
+       "line": 3544
+      },
+      {
+       "article": "제245조",
+       "title": "신고 시의 제출서류",
+       "node": "KR:act:001556:20261002#245",
+       "line": 3558
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "heading": "제2관 물품의 검사",
+     "line": 3566,
+     "articles": [
+      {
+       "article": "제246조",
+       "title": "물품의 검사",
+       "node": "KR:act:001556:20261002#246",
+       "line": 3568
+      },
+      {
+       "article": "제246조의2",
+       "title": "물품의 검사에 따른 손실보상",
+       "node": "KR:act:001556:20261002#246_2",
+       "line": 3576
+      },
+      {
+       "article": "제246조의3",
+       "title": "물품에 대한 안전성 검사",
+       "node": "KR:act:001556:20261002#246_3",
+       "line": 3584
+      },
+      {
+       "article": "제247조",
+       "title": "검사 장소",
+       "node": "KR:act:001556:20261002#247",
+       "line": 3604
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "heading": "제3관 신고의 처리",
+     "line": 3612,
+     "articles": [
+      {
+       "article": "제248조",
+       "title": "신고의 수리",
+       "node": "KR:act:001556:20261002#248",
+       "line": 3614
+      },
+      {
+       "article": "제249조",
+       "title": "신고사항의 보완",
+       "node": "KR:act:001556:20261002#249",
+       "line": 3628
+      },
+      {
+       "article": "제250조",
+       "title": "신고의 취하 및 각하",
+       "node": "KR:act:001556:20261002#250",
+       "line": 3635
+      },
+      {
+       "article": "제251조",
+       "title": "수출신고수리물품의 적재 등",
+       "node": "KR:act:001556:20261002#251",
+       "line": 3647
+      }
+     ]
+    },
+    {
+     "level": 4,
+     "heading": "제4관 통관절차의 특례",
+     "line": 3653,
+     "articles": [
+      {
+       "article": "제252조",
+       "title": "수입신고수리전 반출",
+       "node": "KR:act:001556:20261002#252",
+       "line": 3655
+      },
+      {
+       "article": "제253조",
+       "title": "수입신고전의 물품 반출",
+       "node": "KR:act:001556:20261002#253",
+       "line": 3659
+      },
+      {
+       "article": "제254조",
+       "title": "전자상거래물품의 특별통관 등",
+       "node": "KR:act:001556:20261002#254",
+       "line": 3669
+      },
+      {
+       "article": "제254조의2",
+       "title": "탁송품의 특별통관",
+       "node": "KR:act:001556:20261002#254_2",
+       "line": 3698
+      },
+      {
+       "article": "제255조",
+       "title": null,
+       "node": "KR:act:001556:20261002#255",
+       "line": 3722
+      },
+      {
+       "article": "제255조의2",
+       "title": "수출입 안전관리 우수업체의 공인",
+       "node": "KR:act:001556:20261002#255_2",
+       "line": 3726
+      },
+      {
+       "article": "제255조의3",
+       "title": "수출입 안전관리 우수업체에 대한 혜택 등",
+       "node": "KR:act:001556:20261002#255_3",
+       "line": 3740
+      },
+      {
+       "article": "제255조의4",
+       "title": "수출입안전관리우수업체에 대한 사후관리",
+       "node": "KR:act:001556:20261002#255_4",
+       "line": 3750
+      },
+      {
+       "article": "제255조의5",
+       "title": "수출입안전관리우수업체의 공인 취소",
+       "node": "KR:act:001556:20261002#255_5",
+       "line": 3760
+      },
+      {
+       "article": "제255조의6",
+       "title": "수출입안전관리우수업체의 공인 관련 지원사업",
+       "node": "KR:act:001556:20261002#255_6",
+       "line": 3771
+      },
+      {
+       "article": "제255조의7",
+       "title": "수출입 안전관리 기준 준수도의 측정ㆍ평가",
+       "node": "KR:act:001556:20261002#255_7",
+       "line": 3775
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "heading": "제3절 우편물",
+     "line": 3781,
+     "articles": [
+      {
+       "article": "제256조",
+       "title": "통관우체국",
+       "node": "KR:act:001556:20261002#256",
+       "line": 3783
+      },
+      {
+       "article": "제256조의2",
+       "title": "우편물의 사전전자정보 제출",
+       "node": "KR:act:001556:20261002#256_2",
+       "line": 3789
+      },
+      {
+       "article": "제257조",
+       "title": "우편물의 검사",
+       "node": "KR:act:001556:20261002#257",
+       "line": 3799
+      },
+      {
+       "article": "제258조",
+       "title": "우편물통관에 대한 결정",
+       "node": "KR:act:001556:20261002#258",
+       "line": 3803
+      },
+      {
+       "article": "제259조",
+       "title": "세관장의 통지",
+       "node": "KR:act:001556:20261002#259",
+       "line": 3809
+      },
+      {
+       "article": "제260조",
+       "title": "우편물의 납세절차",
+       "node": "KR:act:001556:20261002#260",
+       "line": 3815
+      },
+      {
+       "article": "제261조",
+       "title": "우편물의 반송",
+       "node": "KR:act:001556:20261002#261",
+       "line": 3821
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "heading": "제10장 세관공무원의 자료 제출 요청 등 <개정 2010.12.30>",
+     "line": 3825,
+     "articles": []
+    },
+    {
+     "level": 3,
+     "heading": "제1절 세관장 등의 과세자료 요청 등 <개정 2010.12.30>",
+     "line": 3827,
+     "articles": [
+      {
+       "article": "제262조",
+       "title": "운송수단의 출발 중지 등",
+       "node": "KR:act:001556:20261002#262",
+       "line": 3829
+      },
+      {
+       "article": "제263조",
+       "title": "서류의 제출 또는 보고 등의 명령",
+       "node": "KR:act:001556:20261002#263",
+       "line": 3833
+      },
+      {
+       "article": "제264조",
+       "title": "과세자료의 요청",
+       "node": "KR:act:001556:20261002#264",
+       "line": 3837
+      },
+      {
+       "article": "제264조의2",
+       "title": "과세자료제출기관의 범위",
+       "node": "KR:act:001556:20261002#264_2",
+       "line": 3841
+      },
+      {
+       "article": "제264조의3",
+       "title": "과세자료의 범위",
+       "node": "KR:act:001556:20261002#264_3",
+       "line": 3853
+      },
+      {
+       "article": "제264조의4",
+       "title": "과세자료의 제출방법",
+       "node": "KR:act:001556:20261002#264_4",
+       "line": 3866
+      },
+      {
+       "article": "제264조의5",
+       "title": "과세자료의 수집에 관한 협조",
+       "node": "KR:act:001556:20261002#264_5",
+       "line": 3876
+      },
+      {
+       "article": "제264조의6",
+       "title": "과세자료의 관리 및 활용 등",
+       "node": "KR:act:001556:20261002#264_6",
+       "line": 3882
+      },
+      {
+       "article": "제264조의7",
+       "title": "과세자료제출기관의 책임 등",
+       "node": "KR:act:001556:20261002#264_7",
+       "line": 3888
+      },
+      {
+       "article": "제264조의8",
+       "title": "비밀유지의무",
+       "node": "KR:act:001556:20261002#264_8",
+       "line": 3894
+      },
+      {
+       "article": "제264조의9",
+       "title": "과세자료 비밀유지의무 위반에 대한 처벌",
+       "node": "KR:act:001556:20261002#264_9",
+       "line": 3902
+      },
+      {
+       "article": "제264조의10",
+       "title": "불법ㆍ불량ㆍ유해물품에 대한 정보 등의 제공 요청과 협조",
+       "node": "KR:act:001556:20261002#264_10",
+       "line": 3908
+      },
+      {
+       "article": "제264조의11",
+       "title": "마약류등 관련 정보의 제출 요구",
+       "node": "KR:act:001556:20261002#264_11",
+       "line": 3918
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "heading": "제2절 세관공무원의 물품검사 등",
+     "line": 3930,
+     "articles": [
+      {
+       "article": "제265조",
+       "title": "물품 또는 운송수단 등에 대한 검사 등",
+       "node": "KR:act:001556:20261002#265",
+       "line": 3932
+      },
+      {
+       "article": "제265조의2",
+       "title": "물품분석",
+       "node": "KR:act:001556:20261002#265_2",
+       "line": 3949
+      },
+      {
+       "article": "제266조",
+       "title": "장부 또는 자료의 제출 등",
+       "node": "KR:act:001556:20261002#266",
+       "line": 3957
+      },
+      {
+       "article": "제266조의2",
+       "title": "위치정보의 수집",
+       "node": "KR:act:001556:20261002#266_2",
+       "line": 3973
+      },
+      {
+       "article": "제267조",
+       "title": "무기등의 휴대 및 사용",
+       "node": "KR:act:001556:20261002#267",
+       "line": 3981
+      },
+      {
+       "article": "제267조의2",
+       "title": "운송수단에 대한 검문ㆍ검색 등의 협조 요청",
+       "node": "KR:act:001556:20261002#267_2",
+       "line": 3989
+      },
+      {
+       "article": "제268조",
+       "title": "명예세관원",
+       "node": "KR:act:001556:20261002#268",
+       "line": 3999
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "heading": "제11장 벌칙 <개정 2010.12.30>",
+     "line": 4008,
+     "articles": [
+      {
+       "article": "제268조의2",
+       "title": "전자문서 위조ㆍ변조죄 등",
+       "node": "KR:act:001556:20261002#268_2",
+       "line": 4010
+      },
+      {
+       "article": "제269조",
+       "title": "밀수출입죄",
+       "node": "KR:act:001556:20261002#269",
+       "line": 4020
+      },
+      {
+       "article": "제270조",
+       "title": "관세포탈죄 등",
+       "node": "KR:act:001556:20261002#270",
+       "line": 4034
+      },
+      {
+       "article": "제270조의2",
+       "title": "가격조작죄",
+       "node": "KR:act:001556:20261002#270_2",
+       "line": 4050
+      },
+      {
+       "article": "제271조",
+       "title": "미수범 등",
+       "node": "KR:act:001556:20261002#271",
+       "line": 4068
+      },
+      {
+       "article": "제272조",
+       "title": "밀수 전용 운반기구의 몰수",
+       "node": "KR:act:001556:20261002#272",
+       "line": 4076
+      },
+      {
+       "article": "제273조",
+       "title": "범죄에 사용된 물품의 몰수 등",
+       "node": "KR:act:001556:20261002#273",
+       "line": 4085
+      },
+      {
+       "article": "제274조",
+       "title": "밀수품의 취득죄 등",
+       "node": "KR:act:001556:20261002#274",
+       "line": 4091
+      },
+      {
+       "article": "제275조",
+       "title": "징역과 벌금의 병과",
+       "node": "KR:act:001556:20261002#275",
+       "line": 4102
+      },
+      {
+       "article": "제275조의2",
+       "title": "강제징수면탈죄 등",
+       "node": "KR:act:001556:20261002#275_2",
+       "line": 4106
+      },
+      {
+       "article": "제275조의3",
+       "title": "명의대여행위죄 등",
+       "node": "KR:act:001556:20261002#275_3",
+       "line": 4114
+      },
+      {
+       "article": "제275조의4",
+       "title": "보세사의 명의대여죄 등",
+       "node": "KR:act:001556:20261002#275_4",
+       "line": 4123
+      },
+      {
+       "article": "제276조",
+       "title": "허위신고죄 등",
+       "node": "KR:act:001556:20261002#276",
+       "line": 4131
+      },
+      {
+       "article": "제277조",
+       "title": "과태료",
+       "node": "KR:act:001556:20261002#277",
+       "line": 4167
+      },
+      {
+       "article": "제277조의2",
+       "title": "금품 수수 및 공여",
+       "node": "KR:act:001556:20261002#277_2",
+       "line": 4217
+      },
+      {
+       "article": "제277조의3",
+       "title": "비밀유지 의무 위반에 대한 과태료",
+       "node": "KR:act:001556:20261002#277_3",
+       "line": 4229
+      },
+      {
+       "article": "제278조",
+       "title": "「형법」 적용의 일부 배제",
+       "node": "KR:act:001556:20261002#278",
+       "line": 4235
+      },
+      {
+       "article": "제279조",
+       "title": "양벌 규정",
+       "node": "KR:act:001556:20261002#279",
+       "line": 4239
+      },
+      {
+       "article": "제280조",
+       "title": null,
+       "node": "KR:act:001556:20261002#280",
+       "line": 4251
+      },
+      {
+       "article": "제281조",
+       "title": null,
+       "node": "KR:act:001556:20261002#281",
+       "line": 4255
+      },
+      {
+       "article": "제282조",
+       "title": "몰수ㆍ추징",
+       "node": "KR:act:001556:20261002#282",
+       "line": 4259
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "heading": "제12장 조사와 처분",
+     "line": 4274,
+     "articles": []
+    },
+    {
+     "level": 3,
+     "heading": "제1절 통칙 <개정 2010.12.30>",
+     "line": 4276,
+     "articles": [
+      {
+       "article": "제283조",
+       "title": "관세범",
+       "node": "KR:act:001556:20261002#283",
+       "line": 4278
+      },
+      {
+       "article": "제284조",
+       "title": "공소의 요건",
+       "node": "KR:act:001556:20261002#284",
+       "line": 4284
+      },
+      {
+       "article": "제284조의2",
+       "title": "관세범칙조사심의위원회",
+       "node": "KR:act:001556:20261002#284_2",
+       "line": 4290
+      },
+      {
+       "article": "제285조",
+       "title": "관세범에 관한 서류",
+       "node": "KR:act:001556:20261002#285",
+       "line": 4302
+      },
+      {
+       "article": "제286조",
+       "title": "조사처분에 관한 서류",
+       "node": "KR:act:001556:20261002#286",
+       "line": 4306
+      },
+      {
+       "article": "제287조",
+       "title": "조서의 서명",
+       "node": "KR:act:001556:20261002#287",
+       "line": 4314
+      },
+      {
+       "article": "제288조",
+       "title": "서류의 송달",
+       "node": "KR:act:001556:20261002#288",
+       "line": 4320
+      },
+      {
+       "article": "제289조",
+       "title": "서류송달 시의 수령증",
+       "node": "KR:act:001556:20261002#289",
+       "line": 4324
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "heading": "제2절 조사 <개정 2010.12.30>",
+     "line": 4328,
+     "articles": [
+      {
+       "article": "제290조",
+       "title": "관세범의 조사",
+       "node": "KR:act:001556:20261002#290",
+       "line": 4330
+      },
+      {
+       "article": "제291조",
+       "title": "조사",
+       "node": "KR:act:001556:20261002#291",
+       "line": 4334
+      },
+      {
+       "article": "제292조",
+       "title": "조서 작성",
+       "node": "KR:act:001556:20261002#292",
+       "line": 4338
+      },
+      {
+       "article": "제293조",
+       "title": "조서의 대용",
+       "node": "KR:act:001556:20261002#293",
+       "line": 4352
+      },
+      {
+       "article": "제294조",
+       "title": "출석 요구",
+       "node": "KR:act:001556:20261002#294",
+       "line": 4358
+      },
+      {
+       "article": "제295조",
+       "title": "사법경찰권",
+       "node": "KR:act:001556:20261002#295",
+       "line": 4366
+      },
+      {
+       "article": "제296조",
+       "title": "수색ㆍ압수영장",
+       "node": "KR:act:001556:20261002#296",
+       "line": 4370
+      },
+      {
+       "article": "제297조",
+       "title": "현행범의 체포",
+       "node": "KR:act:001556:20261002#297",
+       "line": 4376
+      },
+      {
+       "article": "제298조",
+       "title": "현행범의 인도",
+       "node": "KR:act:001556:20261002#298",
+       "line": 4380
+      },
+      {
+       "article": "제299조",
+       "title": "압수물품의 국고귀속",
+       "node": "KR:act:001556:20261002#299",
+       "line": 4386
+      },
+      {
+       "article": "제300조",
+       "title": "검증수색",
+       "node": "KR:act:001556:20261002#300",
+       "line": 4392
+      },
+      {
+       "article": "제301조",
+       "title": "신변 수색 등",
+       "node": "KR:act:001556:20261002#301",
+       "line": 4396
+      },
+      {
+       "article": "제302조",
+       "title": "참여",
+       "node": "KR:act:001556:20261002#302",
+       "line": 4402
+      },
+      {
+       "article": "제303조",
+       "title": "압수와 보관",
+       "node": "KR:act:001556:20261002#303",
+       "line": 4412
+      },
+      {
+       "article": "제304조",
+       "title": "압수물품의 폐기",
+       "node": "KR:act:001556:20261002#304",
+       "line": 4427
+      },
+      {
+       "article": "제305조",
+       "title": "압수조서 등의 작성",
+       "node": "KR:act:001556:20261002#305",
+       "line": 4438
+      },
+      {
+       "article": "제306조",
+       "title": "야간집행의 제한",
+       "node": "KR:act:001556:20261002#306",
+       "line": 4446
+      },
+      {
+       "article": "제307조",
+       "title": "조사 중 출입금지",
+       "node": "KR:act:001556:20261002#307",
+       "line": 4452
+      },
+      {
+       "article": "제308조",
+       "title": "신분 증명",
+       "node": "KR:act:001556:20261002#308",
+       "line": 4456
+      },
+      {
+       "article": "제309조",
+       "title": "경찰관의 원조",
+       "node": "KR:act:001556:20261002#309",
+       "line": 4462
+      },
+      {
+       "article": "제310조",
+       "title": "조사 결과의 보고",
+       "node": "KR:act:001556:20261002#310",
+       "line": 4466
+      }
+     ]
+    },
+    {
+     "level": 3,
+     "heading": "제3절 처분 <개정 2010.12.30>",
+     "line": 4472,
+     "articles": [
+      {
+       "article": "제311조",
+       "title": "통고처분",
+       "node": "KR:act:001556:20261002#311",
+       "line": 4474
+      },
+      {
+       "article": "제312조",
+       "title": "즉시 고발",
+       "node": "KR:act:001556:20261002#312",
+       "line": 4501
+      },
+      {
+       "article": "제313조",
+       "title": "압수물품의 반환",
+       "node": "KR:act:001556:20261002#313",
+       "line": 4505
+      },
+      {
+       "article": "제314조",
+       "title": "통고서의 작성",
+       "node": "KR:act:001556:20261002#314",
+       "line": 4515
+      },
+      {
+       "article": "제315조",
+       "title": "통고서의 송달",
+       "node": "KR:act:001556:20261002#315",
+       "line": 4528
+      },
+      {
+       "article": "제316조",
+       "title": "통고의 불이행과 고발",
+       "node": "KR:act:001556:20261002#316",
+       "line": 4532
+      },
+      {
+       "article": "제317조",
+       "title": "일사부재리",
+       "node": "KR:act:001556:20261002#317",
+       "line": 4536
+      },
+      {
+       "article": "제318조",
+       "title": "무자력 고발",
+       "node": "KR:act:001556:20261002#318",
+       "line": 4540
+      },
+      {
+       "article": "제319조",
+       "title": "준용",
+       "node": "KR:act:001556:20261002#319",
+       "line": 4547
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "heading": "제13장 보칙 <개정 2010.12.30>",
+     "line": 4551,
+     "articles": [
+      {
+       "article": "제320조",
+       "title": "가산세의 세목",
+       "node": "KR:act:001556:20261002#320",
+       "line": 4553
+      },
+      {
+       "article": "제321조",
+       "title": "세관의 업무시간ㆍ물품취급시간",
+       "node": "KR:act:001556:20261002#321",
+       "line": 4557
+      },
+      {
+       "article": "제322조",
+       "title": "통계 및 증명서의 작성 및 교부 등",
+       "node": "KR:act:001556:20261002#322",
+       "line": 4568
+      },
+      {
+       "article": "제322조의2",
+       "title": "연구개발사업의 추진",
+       "node": "KR:act:001556:20261002#322_2",
+       "line": 4605
+      },
+      {
+       "article": "제323조",
+       "title": "세관설비의 사용",
+       "node": "KR:act:001556:20261002#323",
+       "line": 4623
+      },
+      {
+       "article": "제324조",
+       "title": "포상",
+       "node": "KR:act:001556:20261002#324",
+       "line": 4627
+      },
+      {
+       "article": "제325조",
+       "title": "편의 제공",
+       "node": "KR:act:001556:20261002#325",
+       "line": 4646
+      },
+      {
+       "article": "제326조",
+       "title": "몰수품 등의 처분",
+       "node": "KR:act:001556:20261002#326",
+       "line": 4650
+      },
+      {
+       "article": "제326조의2",
+       "title": "사업에 관한 허가 등의 제한",
+       "node": "KR:act:001556:20261002#326_2",
+       "line": 4666
+      },
+      {
+       "article": "제327조",
+       "title": "국가관세종합정보시스템의 구축 및 운영",
+       "node": "KR:act:001556:20261002#327",
+       "line": 4678
+      },
+      {
+       "article": "제327조의2",
+       "title": "한국관세정보원의 설립",
+       "node": "KR:act:001556:20261002#327_2",
+       "line": 4696
+      },
+      {
+       "article": "제327조의3",
+       "title": "전자문서중계사업자의 지정 등",
+       "node": "KR:act:001556:20261002#327_3",
+       "line": 4741
+      },
+      {
+       "article": "제327조의4",
+       "title": "전자문서 등 관련 정보에 관한 보안",
+       "node": "KR:act:001556:20261002#327_4",
+       "line": 4772
+      },
+      {
+       "article": "제327조의5",
+       "title": "전자문서의 표준",
+       "node": "KR:act:001556:20261002#327_5",
+       "line": 4782
+      },
+      {
+       "article": "제328조",
+       "title": "청문",
+       "node": "KR:act:001556:20261002#328",
+       "line": 4786
+      },
+      {
+       "article": "제329조",
+       "title": "권한 또는 업무의 위임ㆍ위탁",
+       "node": "KR:act:001556:20261002#329",
+       "line": 4802
+      },
+      {
+       "article": "제330조",
+       "title": "벌칙 적용에서 공무원 의제",
+       "node": "KR:act:001556:20261002#330",
+       "line": 4830
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "law_name": "자유무역협정의 이행을 위한 관세법의 특례에 관한 법률",
+   "node": "KR:act:010097:20260102",
+   "file": "src/legalize/asof/자유무역협정의 이행을 위한 관세법의 특례에 관한 법률/법률.md",
+   "ef_yd_from": "upstream/requests/oke-lawpro-taxcus.jsonl (mst=276141, mst)",
+   "article_count": 47,
+   "parts": [
+    {
+     "level": 2,
+     "heading": "제1장 총칙",
+     "line": 20,
+     "articles": [
+      {
+       "article": "제1조",
+       "title": "목적",
+       "node": "KR:act:010097:20260102#1",
+       "line": 22
+      },
+      {
+       "article": "제2조",
+       "title": "정의",
+       "node": "KR:act:010097:20260102#2",
+       "line": 26
+      },
+      {
+       "article": "제3조",
+       "title": "다른 법률과의 관계",
+       "node": "KR:act:010097:20260102#3",
+       "line": 39
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "heading": "제2장 협정관세의 적용",
+     "line": 45,
+     "articles": [
+      {
+       "article": "제4조",
+       "title": "협정관세",
+       "node": "KR:act:010097:20260102#4",
+       "line": 47
+      },
+      {
+       "article": "제5조",
+       "title": "세율 적용의 우선순위",
+       "node": "KR:act:010097:20260102#5",
+       "line": 53
+      },
+      {
+       "article": "제6조",
+       "title": "협정관세의 적용요건",
+       "node": "KR:act:010097:20260102#6",
+       "line": 59
+      },
+      {
+       "article": "제7조",
+       "title": "원산지결정기준",
+       "node": "KR:act:010097:20260102#7",
+       "line": 67
+      },
+      {
+       "article": "제8조",
+       "title": "협정관세의 적용신청 등",
+       "node": "KR:act:010097:20260102#8",
+       "line": 84
+      },
+      {
+       "article": "제9조",
+       "title": "협정관세 사후적용의 신청",
+       "node": "KR:act:010097:20260102#9",
+       "line": 94
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "heading": "제3장 원산지증명",
+     "line": 113,
+     "articles": [
+      {
+       "article": "제10조",
+       "title": "원산지증명",
+       "node": "KR:act:010097:20260102#10",
+       "line": 115
+      },
+      {
+       "article": "제11조",
+       "title": "원산지증명서 작성ㆍ발급 등",
+       "node": "KR:act:010097:20260102#11",
+       "line": 121
+      },
+      {
+       "article": "제12조",
+       "title": "원산지인증수출자 인증",
+       "node": "KR:act:010097:20260102#12",
+       "line": 134
+      },
+      {
+       "article": "제13조",
+       "title": "중소기업 등의 원산지증명 지원",
+       "node": "KR:act:010097:20260102#13",
+       "line": 147
+      },
+      {
+       "article": "제14조",
+       "title": "원산지증빙서류의 수정 통보",
+       "node": "KR:act:010097:20260102#14",
+       "line": 161
+      },
+      {
+       "article": "제15조",
+       "title": "원산지증빙서류 등의 보관",
+       "node": "KR:act:010097:20260102#15",
+       "line": 171
+      },
+      {
+       "article": "제16조",
+       "title": "원산지증빙서류 등의 제출",
+       "node": "KR:act:010097:20260102#16",
+       "line": 175
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "heading": "제4장 원산지 조사",
+     "line": 185,
+     "articles": [
+      {
+       "article": "제17조",
+       "title": "원산지에 관한 조사",
+       "node": "KR:act:010097:20260102#17",
+       "line": 187
+      },
+      {
+       "article": "제18조",
+       "title": "체약상대국의 요청에 따른 원산지 조사",
+       "node": "KR:act:010097:20260102#18",
+       "line": 212
+      },
+      {
+       "article": "제19조",
+       "title": "체약상대국에 대한 원산지 확인 요청",
+       "node": "KR:act:010097:20260102#19",
+       "line": 222
+      },
+      {
+       "article": "제20조",
+       "title": "원산지에 관한 체약상대국의 조사",
+       "node": "KR:act:010097:20260102#20",
+       "line": 230
+      },
+      {
+       "article": "제21조",
+       "title": "원산지 조사 기간 중 협정관세의 적용 보류",
+       "node": "KR:act:010097:20260102#21",
+       "line": 236
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "heading": "제5장 무역피해 구제를 위한 관세조치",
+     "line": 246,
+     "articles": [
+      {
+       "article": "제22조",
+       "title": "긴급관세조치",
+       "node": "KR:act:010097:20260102#22",
+       "line": 248
+      },
+      {
+       "article": "제23조",
+       "title": "잠정긴급관세조치",
+       "node": "KR:act:010097:20260102#23",
+       "line": 260
+      },
+      {
+       "article": "제24조",
+       "title": "특정 농림축산물에 대한 특별긴급관세조치",
+       "node": "KR:act:010097:20260102#24",
+       "line": 268
+      },
+      {
+       "article": "제25조",
+       "title": "「관세법」의 긴급관세 부과특례 등",
+       "node": "KR:act:010097:20260102#25",
+       "line": 274
+      },
+      {
+       "article": "제26조",
+       "title": "체약상대국의 조치에 대한 대항조치",
+       "node": "KR:act:010097:20260102#26",
+       "line": 280
+      },
+      {
+       "article": "제27조",
+       "title": "덤핑방지관세 협의 등",
+       "node": "KR:act:010097:20260102#27",
+       "line": 291
+      },
+      {
+       "article": "제28조",
+       "title": "상계관세 협의 등",
+       "node": "KR:act:010097:20260102#28",
+       "line": 297
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "heading": "제6장 통관특례 및 관세상호협력",
+     "line": 303,
+     "articles": [
+      {
+       "article": "제29조",
+       "title": "통관 절차의 특례",
+       "node": "KR:act:010097:20260102#29",
+       "line": 305
+      },
+      {
+       "article": "제30조",
+       "title": "일시수입물품 등에 대한 관세의 면제",
+       "node": "KR:act:010097:20260102#30",
+       "line": 309
+      },
+      {
+       "article": "제31조",
+       "title": "원산지 등에 대한 사전심사",
+       "node": "KR:act:010097:20260102#31",
+       "line": 326
+      },
+      {
+       "article": "제32조",
+       "title": "사전심사서 내용의 변경",
+       "node": "KR:act:010097:20260102#32",
+       "line": 340
+      },
+      {
+       "article": "제33조",
+       "title": "상호협력",
+       "node": "KR:act:010097:20260102#33",
+       "line": 350
+      },
+      {
+       "article": "제34조",
+       "title": "관세상호협의의 신청 등",
+       "node": "KR:act:010097:20260102#34",
+       "line": 371
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "heading": "제7장 협정관세의 적용제한",
+     "line": 385,
+     "articles": [
+      {
+       "article": "제35조",
+       "title": "협정관세의 적용제한",
+       "node": "KR:act:010097:20260102#35",
+       "line": 387
+      },
+      {
+       "article": "제35조의2",
+       "title": "보정이자",
+       "node": "KR:act:010097:20260102#35_2",
+       "line": 404
+      },
+      {
+       "article": "제36조",
+       "title": "가산세",
+       "node": "KR:act:010097:20260102#36",
+       "line": 415
+      },
+      {
+       "article": "제37조",
+       "title": "협정관세 적용제한자의 지정 및 지정해제",
+       "node": "KR:act:010097:20260102#37",
+       "line": 439
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "heading": "제8장 보칙",
+     "line": 451,
+     "articles": [
+      {
+       "article": "제38조",
+       "title": "비밀유지 의무",
+       "node": "KR:act:010097:20260102#38",
+       "line": 453
+      },
+      {
+       "article": "제39조",
+       "title": "불복의 신청",
+       "node": "KR:act:010097:20260102#39",
+       "line": 464
+      },
+      {
+       "article": "제40조",
+       "title": "불복 증거서류 및 증거물의 제출 등",
+       "node": "KR:act:010097:20260102#40",
+       "line": 471
+      },
+      {
+       "article": "제41조",
+       "title": "관계 자료의 제출요청",
+       "node": "KR:act:010097:20260102#41",
+       "line": 477
+      },
+      {
+       "article": "제42조",
+       "title": "권한의 위임",
+       "node": "KR:act:010097:20260102#42",
+       "line": 483
+      },
+      {
+       "article": "제43조",
+       "title": "협정의 시행",
+       "node": "KR:act:010097:20260102#43",
+       "line": 487
+      }
+     ]
+    },
+    {
+     "level": 2,
+     "heading": "제9장 벌칙",
+     "line": 491,
+     "articles": [
+      {
+       "article": "제44조",
+       "title": "벌칙",
+       "node": "KR:act:010097:20260102#44",
+       "line": 493
+      },
+      {
+       "article": "제45조",
+       "title": "양벌규정",
+       "node": "KR:act:010097:20260102#45",
+       "line": 512
+      },
+      {
+       "article": "제46조",
+       "title": "과태료",
+       "node": "KR:act:010097:20260102#46",
+       "line": 516
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "law_name": "수출용 원재료에 대한 관세 등 환급에 관한 특례법",
+   "node": "KR:act:000592:20260102",
+   "file": "src/legalize/asof/수출용 원재료에 대한 관세 등 환급에 관한 특례법/법률.md",
+   "ef_yd_from": "upstream/requests/oke-lawpro-taxcus.jsonl (mst=276131, mst)",
+   "article_count": 29,
+   "parts": [
+    {
+     "level": null,
+     "heading": null,
+     "line": null,
+     "articles": [
+      {
+       "article": "제1조",
+       "title": "목적",
+       "node": "KR:act:000592:20260102#1",
+       "line": 20
+      },
+      {
+       "article": "제2조",
+       "title": "정의",
+       "node": "KR:act:000592:20260102#2",
+       "line": 24
+      },
+      {
+       "article": "제3조",
+       "title": "환급대상 원재료",
+       "node": "KR:act:000592:20260102#3",
+       "line": 35
+      },
+      {
+       "article": "제4조",
+       "title": "환급대상 수출등",
+       "node": "KR:act:000592:20260102#4",
+       "line": 47
+      },
+      {
+       "article": "제5조",
+       "title": "수출용원재료에 대한 관세등의 징수",
+       "node": "KR:act:000592:20260102#5",
+       "line": 56
+      },
+      {
+       "article": "제6조",
+       "title": "관세등의 일괄납부 등",
+       "node": "KR:act:000592:20260102#6",
+       "line": 66
+      },
+      {
+       "article": "제7조",
+       "title": "수출용원재료에 대한 관세등과 환급액의 정산",
+       "node": "KR:act:000592:20260102#7",
+       "line": 88
+      },
+      {
+       "article": "제8조",
+       "title": "직권정산",
+       "node": "KR:act:000592:20260102#8",
+       "line": 100
+      },
+      {
+       "article": "제9조",
+       "title": "관세등의 환급",
+       "node": "KR:act:000592:20260102#9",
+       "line": 110
+      },
+      {
+       "article": "제10조",
+       "title": "환급금의 산출 등",
+       "node": "KR:act:000592:20260102#10",
+       "line": 116
+      },
+      {
+       "article": "제10조의2",
+       "title": "소요량 사전심사의 신청 등",
+       "node": "KR:act:000592:20260102#10_2",
+       "line": 132
+      },
+      {
+       "article": "제11조",
+       "title": "평균세액증명",
+       "node": "KR:act:000592:20260102#11",
+       "line": 146
+      },
+      {
+       "article": "제12조",
+       "title": "기초원재료납세증명 등",
+       "node": "KR:act:000592:20260102#12",
+       "line": 157
+      },
+      {
+       "article": "제13조",
+       "title": "정액환급률표",
+       "node": "KR:act:000592:20260102#13",
+       "line": 168
+      },
+      {
+       "article": "제14조",
+       "title": "환급신청",
+       "node": "KR:act:000592:20260102#14",
+       "line": 178
+      },
+      {
+       "article": "제15조",
+       "title": "전산처리설비의 이용",
+       "node": "KR:act:000592:20260102#15",
+       "line": 190
+      },
+      {
+       "article": "제16조",
+       "title": "환급금의 지급",
+       "node": "KR:act:000592:20260102#16",
+       "line": 200
+      },
+      {
+       "article": "제17조",
+       "title": "환급의 제한",
+       "node": "KR:act:000592:20260102#17",
+       "line": 219
+      },
+      {
+       "article": "제18조",
+       "title": "용도 외 사용 시 관세등의 징수",
+       "node": "KR:act:000592:20260102#18",
+       "line": 225
+      },
+      {
+       "article": "제19조",
+       "title": "환급을 갈음하는 관세등의 세율 인하",
+       "node": "KR:act:000592:20260102#19",
+       "line": 231
+      },
+      {
+       "article": "제20조",
+       "title": "서류의 보관 및 제출 등",
+       "node": "KR:act:000592:20260102#20",
+       "line": 239
+      },
+      {
+       "article": "제21조",
+       "title": "과다환급금의 징수 등",
+       "node": "KR:act:000592:20260102#21",
+       "line": 247
+      },
+      {
+       "article": "제22조",
+       "title": "과소환급금의 환급",
+       "node": "KR:act:000592:20260102#22",
+       "line": 271
+      },
+      {
+       "article": "제23조",
+       "title": "벌칙",
+       "node": "KR:act:000592:20260102#23",
+       "line": 277
+      },
+      {
+       "article": "제23조의2",
+       "title": "미수범 등",
+       "node": "KR:act:000592:20260102#23_2",
+       "line": 293
+      },
+      {
+       "article": "제23조의3",
+       "title": "징역과 벌금의 병과",
+       "node": "KR:act:000592:20260102#23_3",
+       "line": 301
+      },
+      {
+       "article": "제23조의4",
+       "title": "「형법」 적용의 일부 배제",
+       "node": "KR:act:000592:20260102#23_4",
+       "line": 305
+      },
+      {
+       "article": "제23조의5",
+       "title": "양벌규정",
+       "node": "KR:act:000592:20260102#23_5",
+       "line": 309
+      },
+      {
+       "article": "제24조",
+       "title": "조사와 처분",
+       "node": "KR:act:000592:20260102#24",
+       "line": 313
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "concepts": [
+  {
+   "tax": "관세",
+   "track": null,
+   "nodes": [
+    {
+     "concept": "납세의무자",
+     "node": "KR:act:001556:20261002#19-1",
+     "law_name": "관세법",
+     "article": "제19조",
+     "title": "납세의무자",
+     "quote": "다음 각 호의 어느 하나에 해당하는 자는 관세의 납세의무자가 된다.",
+     "file": "src/legalize/asof/관세법/법률.md",
+     "line": 215,
+     "lean": null
+    },
+    {
+     "concept": "과세대상",
+     "node": "KR:act:001556:20261002#14",
+     "law_name": "관세법",
+     "article": "제14조",
+     "title": "과세물건",
+     "quote": "수입물품에는 관세를 부과한다.",
+     "file": "src/legalize/asof/관세법/법률.md",
+     "line": 180,
+     "lean": null
+    },
+    {
+     "concept": "과세표준",
+     "node": "KR:act:001556:20261002#15",
+     "law_name": "관세법",
+     "article": "제15조",
+     "title": "과세표준",
+     "quote": "관세의 과세표준은 수입물품의 가격 또는 수량으로 한다.",
+     "file": "src/legalize/asof/관세법/법률.md",
+     "line": 184,
+     "lean": null
+    },
+    {
+     "concept": "세율",
+     "node": "KR:act:001556:20261002#49",
+     "law_name": "관세법",
+     "article": "제49조",
+     "title": "세율의 종류",
+     "quote": "제14조에 따라 수입물품에 부과되는 관세의 세율은 다음 각 호와 같다.",
+     "file": "src/legalize/asof/관세법/법률.md",
+     "line": 779,
+     "lean": null
+    },
+    {
+     "concept": "산출세액",
+     "node": null,
+     "why": "관세법 법률.md 본문에 「산출세액」 낱말 0건"
+    },
+    {
+     "concept": "공제·감면",
+     "node": "KR:act:001556:20261002#88-1",
+     "law_name": "관세법",
+     "article": "제88조",
+     "title": "외교관용 물품 등의 면세",
+     "quote": "다음 각 호의 어느 하나에 해당하는 물품이 수입될 때에는 그 관세를 면제한다.",
+     "file": "src/legalize/asof/관세법/법률.md",
+     "line": 1222,
+     "lean": null
+    },
+    {
+     "concept": "신고·납부 기한",
+     "node": "KR:act:001556:20261002#9-1",
+     "law_name": "관세법",
+     "article": "제9조",
+     "title": "관세의 납부기한 등",
+     "quote": "관세의 납부기한은 이 법에서 달리 규정하는 경우를 제외하고는 다음 각 호의 구분에 따른다.",
+     "file": "src/legalize/asof/관세법/법률.md",
+     "line": 125,
+     "lean": null
+    },
+    {
+     "concept": "가산세",
+     "node": "KR:act:001556:20261002#42-1",
+     "law_name": "관세법",
+     "article": "제42조",
+     "title": "가산세",
+     "quote": "세관장은 납세의무자가 제9조에 따른 납부기한(이하 이 조에서 \"법정납부기한\"이라 한다)까지 납부하지 아니한 관세액(이하 이 조에서 \"미납부세액\"이라",
+     "file": "src/legalize/asof/관세법/법률.md",
+     "line": 640,
+     "lean": null
+    }
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "from": "과세대상",
+   "to": "과세표준",
+   "from_node": "KR:act:001556:20261002#14",
+   "to_node": "KR:act:001556:20261002#15",
+   "evidence_node": "KR:act:001556:20261002#15",
+   "evidence_quote": "관세의 과세표준은 수입물품의 가격 또는 수량으로 한다.",
+   "file": "src/legalize/asof/관세법/법률.md",
+   "line": 184,
+   "quote_names_both": true,
+   "evidence_in": "to",
+   "tax": "관세",
+   "track": null
+  },
+  {
+   "from": "신고·납부 기한",
+   "to": "가산세",
+   "from_node": "KR:act:001556:20261002#9-1",
+   "to_node": "KR:act:001556:20261002#42-1",
+   "evidence_node": "KR:act:001556:20261002#42-1",
+   "evidence_quote": "제9조에 따른 납부기한(이하 이 조에서 \"법정납부기한\"이라 한다)까지 납부하지 아니한",
+   "file": "src/legalize/asof/관세법/법률.md",
+   "line": 640,
+   "quote_names_both": true,
+   "evidence_in": "other",
+   "picked": "hand",
+   "tax": "관세",
+   "track": null
+  }
+ ],
+ "sources": [
+  {
+   "path": "domains/tax/t1_spec.json",
+   "root": "repo",
+   "sha256": "ad103951c4f3fd07661d167bf3cbcb9292fb4b1cb1be153de86b1e296d9dbbf6"
+  },
+  {
+   "path": "src/lawgokr/031_byeol_관세사법령_1.json",
+   "root": "run",
+   "sha256": "b9ffedd7415d771735b5c3cfc44379adf60bdbfe2246e02a7ae4595d7e8faaf9"
+  },
+  {
+   "path": "src/legalize/asof/개별소비세법/법률.md",
+   "root": "run",
+   "sha256": "3fc3e85096ecc42ded71b590ea96f9d2cee93c3eb28a7f7a2c2276f460e5497b"
+  },
+  {
+   "path": "src/legalize/asof/관세법/법률.md",
+   "root": "run",
+   "sha256": "7ecbb0e5d859f20192532927e67aa1383a9e57cb4745c6de49400ee0b853a581"
+  },
+  {
+   "path": "src/legalize/asof/부가가치세법/법률.md",
+   "root": "run",
+   "sha256": "a26244641888032e128fcceeda36151b098432dadca20aeadb6cbc99ddec71f0"
+  },
+  {
+   "path": "src/legalize/asof/수출용 원재료에 대한 관세 등 환급에 관한 특례법/법률.md",
+   "root": "run",
+   "sha256": "7abb6230b0be8426a33f9e4fdcb2f02cf62a1710c45cf40790fb6af9f92da27f"
+  },
+  {
+   "path": "src/legalize/asof/자유무역협정의 이행을 위한 관세법의 특례에 관한 법률/법률.md",
+   "root": "run",
+   "sha256": "659748ddf017358d51bd76e54f0ff8b4a6d76c2daba6287c90267f7f23383755"
+  },
+  {
+   "path": "src/legalize/asof/주세법/법률.md",
+   "root": "run",
+   "sha256": "eca23c5b968cd28355fe11f107060071124da3bbba59569eff5b20b31032024f"
+  },
+  {
+   "path": "src/web/exa_customs_2027.txt",
+   "root": "run",
+   "sha256": "945df2098d2f3fadfc583bf31febe900eaf93182cb223b3b598b38890e3ce89f"
+  },
+  {
+   "path": "src/web/exa_customs_qnet.txt",
+   "root": "run",
+   "sha256": "809a0dac58ccc1975651d2428f735ce527f00495572ecbf7ab40eecc61292cd2"
+  },
+  {
+   "path": "src/web/exa_semusa_2027.txt",
+   "root": "run",
+   "sha256": "e438e0e76f7c9192c641d89ecb6a7b284dbcea1795ed07e24f7a1926d571ee97"
+  },
+  {
+   "path": "src/web/qnet_3.html",
+   "root": "run",
+   "sha256": "afd2ba5a93ba27a6293f47db8f36096332ac495e837e862698a4071c302baa3b"
+  },
+  {
+   "path": "src/web/qnet_crf002_g22.html",
+   "root": "run",
+   "sha256": "9aba17a43ebff149b03ba464dcd83775cae371c25f2bc547441b78ff1a7c35a7"
+  },
+  {
+   "path": "src/web/qnet_crf002_g24.html",
+   "root": "run",
+   "sha256": "21a4cc57a0f0186474e237a54d5c1e23abd5c2e1f1a13a48aa4790496772ae10"
+  },
+  {
+   "path": "src/web/qnet_customs_2026_notice.pdf",
+   "root": "run",
+   "sha256": "89d1a0dda285c9bd4b3c61fac44b1370c7bb05e965f83a2d1d8c62150bf5ffd6"
+  },
+  {
+   "path": "src/web/qnet_customs_2026_notice_p1-3_raw.txt",
+   "root": "run",
+   "sha256": "1a62f138375f0f844b71d376c060d49c9a658e84c50c3d012aa079b3e16d2c6b"
+  },
+  {
+   "path": "src/web/qnet_list_g24.html",
+   "root": "run",
+   "sha256": "c2ac46ece66d6c5841c4938cdd80501a40daf7444717411f5c1637223829e9b5"
+  },
+  {
+   "path": "src/web/qnet_notice_5252135.html",
+   "root": "run",
+   "sha256": "9768303915a8d63dacccd16803c73b54ded81b3fcdf0dbb0c5f7fdd89fa41213"
+  },
+  {
+   "path": "src/web/qnet_notice_5282729.html",
+   "root": "run",
+   "sha256": "770a4220beccd40a01181c6ed5f1ca3ab4ebdbd8a6eb6c937d3299d5dcf6641b"
+  },
+  {
+   "path": "src/web/qnet_semusa_2026_notice.pdf",
+   "root": "run",
+   "sha256": "1428b2755a64a12d7671e043f9b5e96c651a61b516e5a22483a2d6d0e1605965"
+  },
+  {
+   "path": "src/web/qnet_semusa_2026_notice_p1-3_raw.txt",
+   "root": "run",
+   "sha256": "6765dafb2d51c5e4b866e2f187a165ebeb6a53fdc4fd52122dc9c001ede8bad5"
+  },
+  {
+   "path": "upstream/requests/oke-lawpro-taxcus.jsonl",
+   "root": "repo",
+   "sha256": "2628bf105ffd80c5d6a4788fd8b0913bd39d48544a9fd19df2178e98e96aff98"
+  }
+ ],
+ "sources_root": {
+  "run": "swarm 실행 폴더(20261211-0010-lawpro-taxcus) 기준 상대 경로",
+  "repo": "law-atlas-pro 저장소 기준 상대 경로"
+ },
+ "node_check": {
+  "checked": 662,
+  "missing": 0,
+  "missing_list": []
+ }
+}

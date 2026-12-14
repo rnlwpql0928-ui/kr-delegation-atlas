@@ -1,0 +1,132 @@
+/* kr-delegation-atlas — 디자인 토큰 한 벌.
+   원본 사본 출처: kr-law-atlas site/assets/tokens.css
+   원본 SHA-256: 5f0927ef1329d98701dd00c5c1571342b8c69317d108eee03053dfce8ab46d07
+   확장 토큰(--c-exam, --c-range, --c-unverified)은 --c-bg(#f6f5f1) 및 --c-surface(#ffffff) 위에서
+   WCAG 4.5:1 이상 명도 대비를 검증하고 비색상 모양 단서(◆, ▲, ●/○, 테두리 무늬)와 함께 쓴다. */
+
+:root {
+  color-scheme: light;
+
+  /* 바탕·면 */
+  --c-bg: #f6f5f1;
+  --c-surface: #ffffff;
+  --c-surface-2: #efede7;
+  --c-surface-sunk: #f2f1ec;
+
+  /* 글 (모두 --c-bg·--c-surface 위에서 4.5:1 이상) */
+  --c-ink: #1b1d21;
+  --c-ink-2: #454a52;
+  --c-ink-3: #636871;
+
+  /* 선 */
+  --c-line: #dcd9d0;
+  --c-line-strong: #b7b3a8;
+
+  /* 강조 (선택·링크) */
+  --c-accent: #1a56c4;
+  --c-accent-ink: #ffffff;
+  --c-accent-soft: #e4ecfa;
+
+  /* 가로로 넘친 틀 가장자리 그늘 */
+  --c-scroll-shade: rgba(27, 29, 33, 0.14);
+
+  /* 선 종류 — 색은 무늬·굵기와 함께 쓴다 */
+  --c-k-ref: #59606b;
+  --c-k-deleg: #1f7a4d;
+  --c-k-notice: #9a620a;
+  --c-k-ext: #7a4fa6;
+  --c-k-case: #1b1d21;
+
+  /* 상태 */
+  --c-review: #b8400e;
+  --c-review-soft: #fbeee6;
+  --c-struct: #636871;
+
+  /* 학습 지도 확장 토큰 (docs/05_학습지도.md §7)
+     --c-exam(#8a1f41): vs bg 8.18:1, vs surface 8.92:1, vs --c-exam-soft 7.89:1
+     --c-range(#0e5e68): vs bg 6.83:1, vs surface 7.45:1, vs --c-range-soft 6.48:1
+     --c-unverified(#636871): vs bg 5.13:1, vs surface 5.60:1 */
+  --c-exam: #8a1f41;
+  --c-exam-soft: #faeef2;
+  --c-range: #0e5e68;
+  --c-range-soft: #e3f2f4;
+  --c-unverified: #636871;
+
+  /* 막대 */
+  --c-tick: #949086;
+  --c-tick-lean: #4f555e;
+  --c-tick-hit: #1a56c4;
+  --c-tick-sel: #1b1d21;
+
+  /* 글꼴 (바깥 글꼴 없음, 시스템 글꼴만) */
+  --font-sans: system-ui, -apple-system, "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", "Noto Sans KR", "Noto Sans CJK KR", sans-serif;
+  --font-mono: ui-monospace, "Cascadia Mono", "D2Coding", "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+
+  /* 크기 */
+  --fs-1: 12px;
+  --fs-2: 13px;
+  --fs-3: 14px;
+  --fs-4: 16px;
+  --fs-5: 20px;
+  --fs-6: 26px;
+  --lh-tight: 1.3;
+  --lh-body: 1.65;
+  --fw-regular: 400;
+  --fw-bold: 650;
+
+  /* 간격 (4px 눈금) */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 24px;
+  --sp-6: 32px;
+  --sp-7: 48px;
+
+  /* 반경 */
+  --r-1: 4px;
+  --r-2: 8px;
+  --r-3: 12px;
+  --r-pill: 999px;
+
+  /* 선 굵기 */
+  --st-1: 1px;
+  --st-2: 1.5px;
+  --st-3: 2.5px;
+  --st-4: 3.5px;
+
+  /* 무늬 (SVG stroke-dasharray) */
+  --dash-notice: 6 4;
+  --dash-ext: 1.5 3.5;
+  --dash-stub: 3 3;
+
+  /* 그림자 */
+  --sh-1: 0 1px 2px rgba(27, 29, 33, 0.06), 0 0 0 1px rgba(27, 29, 33, 0.02);
+  --sh-2: 0 6px 24px rgba(27, 29, 33, 0.10), 0 1px 3px rgba(27, 29, 33, 0.06);
+
+  /* 배치 */
+  --page-max: 1600px;
+  --col-w: 268px;
+  --col-w-stub: 196px;
+  --col-w-wide: 520px;
+  --col-w-empty: 44px;
+  --col-gap: 20px;
+  --mm-label-w: 62px;
+  --mm-min: 3px;
+  --mm-max: 26px;
+  --mm-gap: 1px;
+  --mm-per-row: 50;
+
+  /* 흐림·움직임·초점 */
+  --o-dim: 0.22;
+  --t-fast: 120ms;
+  --t-med: 200ms;
+  --focus-ring: 0 0 0 2px var(--c-bg), 0 0 0 4px var(--c-accent);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --t-fast: 0ms;
+    --t-med: 0ms;
+  }
+}

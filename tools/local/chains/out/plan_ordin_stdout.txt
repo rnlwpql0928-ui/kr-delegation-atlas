@@ -1,0 +1,2 @@
+{"already_have":0,"by_class":{"matter":899,"numeric_range":765,"other":314},"chains_used":385,"problems":[],"remaining_jobs":1978,"unique_seqs":1978}
+remaining=1978

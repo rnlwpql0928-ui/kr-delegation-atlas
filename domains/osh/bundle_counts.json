@@ -1,0 +1,117 @@
+{
+  "schema": "law-atlas-pro.osh.bundle-counts.v1",
+  "totals": {
+    "files": 5,
+    "articles_total": 1265,
+    "articles_live": 1242,
+    "articles_deleted": 23,
+    "byeolpyo_count": 90
+  },
+  "records": [
+    {
+      "key": "산업안전보건법/285379_20261208.html",
+      "doc_id": "KR:act:001766:20261208",
+      "kind": "act",
+      "law_id": "001766",
+      "mst": "285379",
+      "ef_yd": "20261208",
+      "title": "산업안전보건법",
+      "source_sha256": "928d423bd5551c9e77e3b38d8357dc056764170e883ce1b1d3206506423a66c2",
+      "articles_total": 184,
+      "articles_live": 184,
+      "articles_deleted": 0,
+      "byeolpyo_count": 0,
+      "delegation_lines": {
+        "대통령령": 101,
+        "고용노동부령": 209,
+        "고시": 16,
+        "조례": 0,
+        "별표": 0
+      }
+    },
+    {
+      "key": "산업안전보건법시행령/292361_20261208.html",
+      "doc_id": "KR:decree:003786:20261208",
+      "kind": "decree",
+      "law_id": "003786",
+      "mst": "292361",
+      "ef_yd": "20261208",
+      "title": "산업안전보건법 시행령",
+      "source_sha256": "957b4f996b230607444681fd31c89a1429975e49cfd6621ecea3d0e1db124d33",
+      "articles_total": 125,
+      "articles_live": 125,
+      "articles_deleted": 0,
+      "byeolpyo_count": 35,
+      "delegation_lines": {
+        "대통령령": 72,
+        "고용노동부령": 34,
+        "고시": 18,
+        "조례": 0,
+        "별표": 62
+      }
+    },
+    {
+      "key": "산업안전보건법시행규칙/292611_20261208.html",
+      "doc_id": "KR:rule:007364:20261208",
+      "kind": "rule",
+      "law_id": "007364",
+      "mst": "292611",
+      "ef_yd": "20261208",
+      "title": "산업안전보건법 시행규칙",
+      "source_sha256": "a9b1413fc97874edc2337496bec781f0d5f64a2c18bfb822b0639bd4282969b0",
+      "articles_total": 252,
+      "articles_live": 252,
+      "articles_deleted": 0,
+      "byeolpyo_count": 27,
+      "delegation_lines": {
+        "대통령령": 0,
+        "고용노동부령": 56,
+        "고시": 67,
+        "조례": 0,
+        "별표": 106
+      }
+    },
+    {
+      "key": "산업안전보건기준에관한규칙/273603_20260302.html",
+      "doc_id": "KR:rule:007363:20260302",
+      "kind": "rule",
+      "law_id": "007363",
+      "mst": "273603",
+      "ef_yd": "20260302",
+      "title": "산업안전보건기준에 관한 규칙",
+      "source_sha256": "d39b74d7b8815096393d9259c8877eaeac70f187adf7a6e51d091a24ef9a783e",
+      "articles_total": 690,
+      "articles_live": 669,
+      "articles_deleted": 21,
+      "byeolpyo_count": 18,
+      "delegation_lines": {
+        "대통령령": 0,
+        "고용노동부령": 3,
+        "고시": 9,
+        "조례": 0,
+        "별표": 61
+      }
+    },
+    {
+      "key": "유해위험작업취업제한규칙/285435_20260407.html",
+      "doc_id": "KR:rule:007844:20260407",
+      "kind": "rule",
+      "law_id": "007844",
+      "mst": "285435",
+      "ef_yd": "20260407",
+      "title": "유해ㆍ위험작업의 취업 제한에 관한 규칙",
+      "source_sha256": "673a86d9aac4ce07a5a606d3da3dad02bf1c28b73b893067a72e9af79f3d6fb5",
+      "articles_total": 14,
+      "articles_live": 12,
+      "articles_deleted": 2,
+      "byeolpyo_count": 10,
+      "delegation_lines": {
+        "대통령령": 0,
+        "고용노동부령": 0,
+        "고시": 0,
+        "조례": 0,
+        "별표": 6
+      }
+    }
+  ]
+}

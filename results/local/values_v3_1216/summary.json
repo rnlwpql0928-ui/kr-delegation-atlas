@@ -1,0 +1,222 @@
+{
+  "bodies_in_work_in": 1216,
+  "docs_parsed": 1209,
+  "docs_failed": 7,
+  "family_docs": {
+    "Parking": 316,
+    "Tax": 484,
+    "Zoning": 160
+  },
+  "chains": {
+    "001649_103_20_1": {
+      "law_name": "지방세법",
+      "article": "103_20",
+      "id_source": "chains.csv",
+      "upper_node_id": "KR:act:001649:20260701#103_20-2",
+      "csv_upper_node_id": "KR:act:001649:20260701#103_20-2",
+      "linked_total": 156,
+      "linked_present": 156,
+      "ordinances_seen": 156,
+      "ordinances_with_values": 0,
+      "values": 0,
+      "absent": {
+        "value_absent": 156
+      }
+    },
+    "001649_103_3_1": {
+      "law_name": "지방세법",
+      "article": "103_3",
+      "id_source": "chains.csv",
+      "upper_node_id": "KR:act:001649:20260701#103_3-4",
+      "csv_upper_node_id": "KR:act:001649:20260701#103_3-4",
+      "linked_total": 156,
+      "linked_present": 156,
+      "ordinances_seen": 156,
+      "ordinances_with_values": 0,
+      "values": 0,
+      "absent": {
+        "value_absent": 156
+      }
+    },
+    "001649_111_1": {
+      "law_name": "지방세법",
+      "article": "111",
+      "id_source": "chains.csv",
+      "upper_node_id": "KR:act:001649:20260701#111-3",
+      "csv_upper_node_id": "KR:act:001649:20260701#111-3",
+      "linked_total": 172,
+      "linked_present": 172,
+      "ordinances_seen": 183,
+      "ordinances_with_values": 17,
+      "values": 18,
+      "absent": {
+        "parse_failed": 1,
+        "value_absent": 165
+      }
+    },
+    "001649_146_1": {
+      "law_name": "지방세법",
+      "article": "146",
+      "id_source": "chains.csv",
+      "upper_node_id": "KR:act:001649:20260701#146-5",
+      "csv_upper_node_id": "KR:act:001649:20260701#146-5",
+      "linked_total": 14,
+      "linked_present": 14,
+      "ordinances_seen": 14,
+      "ordinances_with_values": 5,
+      "values": 8,
+      "absent": {
+        "value_absent": 9
+      }
+    },
+    "001649_14_1": {
+      "law_name": "지방세법",
+      "article": "14",
+      "id_source": "chains.csv",
+      "upper_node_id": "KR:act:001649:20260701#14-0",
+      "csv_upper_node_id": "KR:act:001649:20260701#14-0",
+      "linked_total": 14,
+      "linked_present": 14,
+      "ordinances_seen": 14,
+      "ordinances_with_values": 0,
+      "values": 0,
+      "absent": {
+        "value_absent": 14
+      }
+    },
+    "001649_151_1": {
+      "law_name": "지방세법",
+      "article": "151",
+      "id_source": "chains.csv",
+      "upper_node_id": "KR:act:001649:20260701#151-2",
+      "csv_upper_node_id": "KR:act:001649:20260701#151-2",
+      "linked_total": 256,
+      "linked_present": 256,
+      "ordinances_seen": 256,
+      "ordinances_with_values": 0,
+      "values": 0,
+      "absent": {
+        "value_absent": 256
+      }
+    },
+    "001649_28_1": {
+      "law_name": "지방세법",
+      "article": "28",
+      "id_source": "chains.csv",
+      "upper_node_id": "KR:act:001649:20260701#28-6",
+      "csv_upper_node_id": "KR:act:001649:20260701#28-6",
+      "linked_total": 80,
+      "linked_present": 80,
+      "ordinances_seen": 80,
+      "ordinances_with_values": 0,
+      "values": 0,
+      "absent": {
+        "parse_failed": 1,
+        "value_absent": 79
+      }
+    },
+    "001649_81_1": {
+      "law_name": "지방세법",
+      "article": "81",
+      "id_source": "chains.csv",
+      "upper_node_id": "KR:act:001649:20260701#81-2",
+      "csv_upper_node_id": "KR:act:001649:20260701#81-2",
+      "linked_total": 197,
+      "linked_present": 197,
+      "ordinances_seen": 197,
+      "ordinances_with_values": 29,
+      "values": 29,
+      "absent": {
+        "value_absent": 168
+      }
+    },
+    "001649_84_3_1": {
+      "law_name": "지방세법",
+      "article": "84_3",
+      "id_source": "chains.csv",
+      "upper_node_id": "KR:act:001649:20260701#84_3-2",
+      "csv_upper_node_id": "KR:act:001649:20260701#84_3-2",
+      "linked_total": 195,
+      "linked_present": 195,
+      "ordinances_seen": 195,
+      "ordinances_with_values": 7,
+      "values": 7,
+      "absent": {
+        "value_absent": 188
+      }
+    },
+    "001649_92_1": {
+      "law_name": "지방세법",
+      "article": "92",
+      "id_source": "chains.csv",
+      "upper_node_id": "KR:act:001649:20260701#92-2",
+      "csv_upper_node_id": "KR:act:001649:20260701#92-2",
+      "linked_total": 155,
+      "linked_present": 155,
+      "ordinances_seen": 155,
+      "ordinances_with_values": 0,
+      "values": 0,
+      "absent": {
+        "value_absent": 155
+      }
+    },
+    "001814_9_2": {
+      "law_name": "주차장법",
+      "article": "9",
+      "id_source": "chains.csv",
+      "upper_node_id": "KR:act:001814:20260828#9-3",
+      "csv_upper_node_id": "KR:act:001814:20260828#9-3",
+      "linked_total": 237,
+      "linked_present": 237,
+      "ordinances_seen": 316,
+      "ordinances_with_values": 151,
+      "values": 206,
+      "absent": {
+        "article_not_found": 78,
+        "parse_failed": 1,
+        "value_absent": 37,
+        "value_in_byeolpyo": 49
+      }
+    },
+    "009419_84_1": {
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "84",
+      "id_source": "chains.csv",
+      "upper_node_id": "KR:decree:009419:20261203#84-1",
+      "csv_upper_node_id": "KR:decree:009419:20261203#84-1",
+      "linked_total": 160,
+      "linked_present": 160,
+      "ordinances_seen": 160,
+      "ordinances_with_values": 145,
+      "values": 2937,
+      "absent": {
+        "article_not_found": 1,
+        "parse_failed": 1,
+        "value_absent": 3,
+        "value_in_byeolpyo": 10
+      }
+    },
+    "009419_85_1": {
+      "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+      "article": "85",
+      "id_source": "chains.csv",
+      "upper_node_id": "KR:decree:009419:20261203#85-1",
+      "csv_upper_node_id": "KR:decree:009419:20261203#85-1",
+      "linked_total": 160,
+      "linked_present": 160,
+      "ordinances_seen": 160,
+      "ordinances_with_values": 128,
+      "values": 2595,
+      "absent": {
+        "article_not_found": 1,
+        "parse_failed": 1,
+        "value_absent": 8,
+        "value_in_byeolpyo": 22
+      }
+    }
+  },
+  "values_total": 5800,
+  "absent_total": 1560,
+  "review_total": 12,
+  "tax_values_other_article": 163
+}

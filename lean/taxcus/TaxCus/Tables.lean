@@ -1,0 +1,24 @@
+/- 생성: tools/taxcus/tables (손으로 고치지 않음) -/
+import TaxCus.Tables.IncomeTax55
+import TaxCus.Tables.CorpTax55_1
+import TaxCus.Tables.CorpTax55_2
+import TaxCus.Tables.InheritTax26
+import TaxCus.Tables.CompRE9_1
+import TaxCus.Tables.CompRE9_2
+import TaxCus.Tables.CompRE14_1
+import TaxCus.Tables.CompRE14_4
+import TaxCus.Tables.LocalIncome92
+import TaxCus.Tables.LocalCorp103_20_1
+import TaxCus.Tables.LocalCorp103_20_2
+import TaxCus.Tables.PropTax111_LandGen
+import TaxCus.Tables.PropTax111_LandSep
+import TaxCus.Tables.PropTax111_House
+import TaxCus.Tables.EarnedDed47
+import TaxCus.Tables.CorpEntertain25
+import TaxCus.Tables.IncomeEntertain35
+import TaxCus.Tables.NtbReward65_4_1
+import TaxCus.Tables.NtbReward65_4_6
+import TaxCus.Tables.NtbReward65_4_17
+import TaxCus.Tables.NtbReward65_4_19
+import TaxCus.Tables.CustomsReward277
+import TaxCus.Tables.Pairs

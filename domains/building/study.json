@@ -1,0 +1,1088 @@
+{
+ "schema": "law-atlas-pro.study.v1",
+ "domain": "building",
+ "exams": [
+  {
+   "exam": "건축사 자격시험(2026년도 제2회)",
+   "subject": "해당 없음 — 시험과목은 대지계획·건축설계 1·건축설계 2이며 「건축법규」 필기 과목 없음",
+   "issuer": "국토교통부·대한건축사협회(국토교통부공고 제2026-803호)",
+   "source": {
+    "url": "https://www.kira.or.kr/bbs/download.do?dFlag=1&fId=17547543",
+    "file": "src/exam/kira_architect_2026_2nd_plan.pdf",
+    "sha256": "ccd3e9036b4146e63835747fa1b4ff0316d815ed93f2b4c7b243df124e724153",
+    "retrieved": "2026-12-11"
+   },
+   "scope_items": []
+  },
+  {
+   "exam": "건축기사 필기(적용기간 2025.1.1.~2029.12.31.)",
+   "subject": "건축관계법규",
+   "issuer": "한국산업인력공단(Q-net) 출제기준",
+   "source": {
+    "url": "https://www.q-net.or.kr/cst006.do?artlSeq=5213400&brdId=Q006&code=1202&gId=&gSite=Q&id=cst00602",
+    "file": "src/exam/qnet_archi_engineer_standard_2025-2029.hwp",
+    "sha256": "ce75e9055b19b1f61b2ceff566f799f1a9479d9d09cd04861cb74e0f7d5ee7eb",
+    "retrieved": "2026-12-11",
+    "extract": {
+     "file": "src/exam/qnet_archi_engineer_standard_2025-2029.txt",
+     "sha256": "23b2d251a66dc7ef3e3d357b14f61d4f88cd279c04ebae3a5271c59e8d2fb8fb",
+     "how": "data-harvest hwp_legacy.extract(BodyText) 전문, 세부항목은 619~771줄"
+    }
+   },
+   "scope_items": [
+    {
+     "label": "건축법 — 총칙",
+     "laws": [
+      {
+       "law_name": "건축법",
+       "articles": null,
+       "annex": null,
+       "chapter": "총칙",
+       "node_ids": [
+        "KR:act:001823:20261112"
+       ]
+      }
+     ],
+     "quote": "총칙"
+    },
+    {
+     "label": "건축법 — 건축물의 건축",
+     "laws": [
+      {
+       "law_name": "건축법",
+       "articles": null,
+       "annex": null,
+       "chapter": "건축물의 건축",
+       "node_ids": [
+        "KR:act:001823:20261112"
+       ]
+      }
+     ],
+     "quote": "건축물의 건축"
+    },
+    {
+     "label": "건축법 — 건축물의 유지와 관리",
+     "laws": [
+      {
+       "law_name": "건축법",
+       "articles": null,
+       "annex": null,
+       "chapter": "건축물의 유지와 관리",
+       "node_ids": [
+        "KR:act:001823:20261112"
+       ]
+      }
+     ],
+     "quote": "건축물의 유지와 관리"
+    },
+    {
+     "label": "건축법 — 건축물의 대지와 도로",
+     "laws": [
+      {
+       "law_name": "건축법",
+       "articles": null,
+       "annex": null,
+       "chapter": "건축물의 대지와 도로",
+       "node_ids": [
+        "KR:act:001823:20261112"
+       ]
+      }
+     ],
+     "quote": "건축물의 대지와 도로"
+    },
+    {
+     "label": "건축법 — 건축물의 구조 및 재료 등",
+     "laws": [
+      {
+       "law_name": "건축법",
+       "articles": null,
+       "annex": null,
+       "chapter": "건축물의 구조 및 재료 등",
+       "node_ids": [
+        "KR:act:001823:20261112"
+       ]
+      }
+     ],
+     "quote": "건축물의 구조 및 재료 등"
+    },
+    {
+     "label": "건축법 — 지역 및 지구의 건축물",
+     "laws": [
+      {
+       "law_name": "건축법",
+       "articles": null,
+       "annex": null,
+       "chapter": "지역 및 지구의 건축물",
+       "node_ids": [
+        "KR:act:001823:20261112"
+       ]
+      }
+     ],
+     "quote": "지역 및 지구의 건축물"
+    },
+    {
+     "label": "건축법 — 건축설비",
+     "laws": [
+      {
+       "law_name": "건축법",
+       "articles": null,
+       "annex": null,
+       "chapter": "건축설비",
+       "node_ids": [
+        "KR:act:001823:20261112"
+       ]
+      }
+     ],
+     "quote": "건축설비"
+    },
+    {
+     "label": "건축법 — 특별건축구역 등",
+     "laws": [
+      {
+       "law_name": "건축법",
+       "articles": null,
+       "annex": null,
+       "chapter": "특별건축구역 등",
+       "node_ids": [
+        "KR:act:001823:20261112"
+       ]
+      }
+     ],
+     "quote": "특별건축구역 등"
+    },
+    {
+     "label": "건축법 — 보칙",
+     "laws": [
+      {
+       "law_name": "건축법",
+       "articles": null,
+       "annex": null,
+       "chapter": "보칙",
+       "node_ids": [
+        "KR:act:001823:20261112"
+       ]
+      }
+     ],
+     "quote": "보칙"
+    },
+    {
+     "label": "건축법 시행령 — 총칙",
+     "laws": [
+      {
+       "law_name": "건축법 시행령",
+       "articles": null,
+       "annex": null,
+       "chapter": "총칙",
+       "node_ids": [
+        "KR:decree:002118:20261112"
+       ]
+      }
+     ],
+     "quote": "총칙"
+    },
+    {
+     "label": "건축법 시행령 — 건축물의 건축",
+     "laws": [
+      {
+       "law_name": "건축법 시행령",
+       "articles": null,
+       "annex": null,
+       "chapter": "건축물의 건축",
+       "node_ids": [
+        "KR:decree:002118:20261112"
+       ]
+      }
+     ],
+     "quote": "건축물의 건축"
+    },
+    {
+     "label": "건축법 시행령 — 건축물의 유지와 관리",
+     "laws": [
+      {
+       "law_name": "건축법 시행령",
+       "articles": null,
+       "annex": null,
+       "chapter": "건축물의 유지와 관리",
+       "node_ids": [
+        "KR:decree:002118:20261112"
+       ]
+      }
+     ],
+     "quote": "건축물의 유지와 관리"
+    },
+    {
+     "label": "건축법 시행령 — 건축물의 대지 및 도로",
+     "laws": [
+      {
+       "law_name": "건축법 시행령",
+       "articles": null,
+       "annex": null,
+       "chapter": "건축물의 대지 및 도로",
+       "node_ids": [
+        "KR:decree:002118:20261112"
+       ]
+      }
+     ],
+     "quote": "건축물의 대지 및 도로"
+    },
+    {
+     "label": "건축법 시행령 — 건축물의 구조 및 재료 등",
+     "laws": [
+      {
+       "law_name": "건축법 시행령",
+       "articles": null,
+       "annex": null,
+       "chapter": "건축물의 구조 및 재료 등",
+       "node_ids": [
+        "KR:decree:002118:20261112"
+       ]
+      }
+     ],
+     "quote": "건축물의 구조 및 재료 등"
+    },
+    {
+     "label": "건축법 시행령 — 지역 및 지구의 건축물",
+     "laws": [
+      {
+       "law_name": "건축법 시행령",
+       "articles": null,
+       "annex": null,
+       "chapter": "지역 및 지구의 건축물",
+       "node_ids": [
+        "KR:decree:002118:20261112"
+       ]
+      }
+     ],
+     "quote": "지역 및 지구의 건축물"
+    },
+    {
+     "label": "건축법 시행령 — 건축물의 설비 등",
+     "laws": [
+      {
+       "law_name": "건축법 시행령",
+       "articles": null,
+       "annex": null,
+       "chapter": "건축물의 설비 등",
+       "node_ids": [
+        "KR:decree:002118:20261112"
+       ]
+      }
+     ],
+     "quote": "건축물의 설비 등"
+    },
+    {
+     "label": "건축법 시행령 — 특별건축구역",
+     "laws": [
+      {
+       "law_name": "건축법 시행령",
+       "articles": null,
+       "annex": null,
+       "chapter": "특별건축구역",
+       "node_ids": [
+        "KR:decree:002118:20261112"
+       ]
+      }
+     ],
+     "quote": "특별건축구역"
+    },
+    {
+     "label": "건축법 시행령 — 보칙",
+     "laws": [
+      {
+       "law_name": "건축법 시행령",
+       "articles": null,
+       "annex": null,
+       "chapter": "보칙",
+       "node_ids": [
+        "KR:decree:002118:20261112"
+       ]
+      }
+     ],
+     "quote": "보칙"
+    },
+    {
+     "label": "건축법 시행규칙 — 총칙",
+     "laws": [
+      {
+       "law_name": "건축법 시행규칙",
+       "articles": null,
+       "annex": null,
+       "chapter": "총칙",
+       "node_ids": [
+        "KR:rule:006191:20260227"
+       ]
+      }
+     ],
+     "quote": "총칙"
+    },
+    {
+     "label": "건축법 시행규칙 — 건축물의 건축",
+     "laws": [
+      {
+       "law_name": "건축법 시행규칙",
+       "articles": null,
+       "annex": null,
+       "chapter": "건축물의 건축",
+       "node_ids": [
+        "KR:rule:006191:20260227"
+       ]
+      }
+     ],
+     "quote": "건축물의 건축"
+    },
+    {
+     "label": "건축법 시행규칙 — 건축물의 유지와 관리",
+     "laws": [
+      {
+       "law_name": "건축법 시행규칙",
+       "articles": null,
+       "annex": null,
+       "chapter": "건축물의 유지와 관리",
+       "node_ids": [
+        "KR:rule:006191:20260227"
+       ]
+      }
+     ],
+     "quote": "건축물의 유지와 관리"
+    },
+    {
+     "label": "건축법 시행규칙 — 건축물의 대지와 도로",
+     "laws": [
+      {
+       "law_name": "건축법 시행규칙",
+       "articles": null,
+       "annex": null,
+       "chapter": "건축물의 대지와 도로",
+       "node_ids": [
+        "KR:rule:006191:20260227"
+       ]
+      }
+     ],
+     "quote": "건축물의 대지와 도로"
+    },
+    {
+     "label": "건축법 시행규칙 — 건축물의 구조 및 재료 등",
+     "laws": [
+      {
+       "law_name": "건축법 시행규칙",
+       "articles": null,
+       "annex": null,
+       "chapter": "건축물의 구조 및 재료 등",
+       "node_ids": [
+        "KR:rule:006191:20260227"
+       ]
+      }
+     ],
+     "quote": "건축물의 구조 및 재료 등"
+    },
+    {
+     "label": "건축법 시행규칙 — 지역 및 지구의 건축물",
+     "laws": [
+      {
+       "law_name": "건축법 시행규칙",
+       "articles": null,
+       "annex": null,
+       "chapter": "지역 및 지구의 건축물",
+       "node_ids": [
+        "KR:rule:006191:20260227"
+       ]
+      }
+     ],
+     "quote": "지역 및 지구의 건축물"
+    },
+    {
+     "label": "건축법 시행규칙 — 건축설비",
+     "laws": [
+      {
+       "law_name": "건축법 시행규칙",
+       "articles": null,
+       "annex": null,
+       "chapter": "건축설비",
+       "node_ids": [
+        "KR:rule:006191:20260227"
+       ]
+      }
+     ],
+     "quote": "건축설비"
+    },
+    {
+     "label": "건축법 시행규칙 — 특별건축구역 등",
+     "laws": [
+      {
+       "law_name": "건축법 시행규칙",
+       "articles": null,
+       "annex": null,
+       "chapter": "특별건축구역 등",
+       "node_ids": [
+        "KR:rule:006191:20260227"
+       ]
+      }
+     ],
+     "quote": "특별건축구역 등"
+    },
+    {
+     "label": "건축법 시행규칙 — 보칙",
+     "laws": [
+      {
+       "law_name": "건축법 시행규칙",
+       "articles": null,
+       "annex": null,
+       "chapter": "보칙",
+       "node_ids": [
+        "KR:rule:006191:20260227"
+       ]
+      }
+     ],
+     "quote": "보칙"
+    },
+    {
+     "label": "건축물의 설비기준 등에 관한 규칙",
+     "laws": [
+      {
+       "law_name": "건축물의 설비기준 등에 관한 규칙",
+       "articles": null,
+       "annex": null,
+       "chapter": null,
+       "node_ids": [
+        "KR:rule:006188:20260824"
+       ]
+      }
+     ],
+     "quote": "건축물의 설비기준 등에 관한 규칙"
+    },
+    {
+     "label": "건축물의 피난ㆍ방화구조 등의 기준에 관한 규칙",
+     "laws": [
+      {
+       "law_name": "건축물의 피난ㆍ방화구조 등의 기준에 관한 규칙",
+       "articles": null,
+       "annex": null,
+       "chapter": null,
+       "node_ids": [
+        "KR:rule:006189:20261006"
+       ]
+      }
+     ],
+     "quote": "건축물의 피난ㆍ방화구조등의 기준에 관한규칙"
+    },
+    {
+     "label": "주차장법 — 총칙",
+     "laws": [
+      {
+       "law_name": "주차장법",
+       "articles": null,
+       "annex": null,
+       "chapter": "총칙",
+       "node_ids": []
+      }
+     ],
+     "quote": "총칙"
+    },
+    {
+     "label": "주차장법 — 노상주차장",
+     "laws": [
+      {
+       "law_name": "주차장법",
+       "articles": null,
+       "annex": null,
+       "chapter": "노상주차장",
+       "node_ids": []
+      }
+     ],
+     "quote": "노상주차장"
+    },
+    {
+     "label": "주차장법 — 노외주차장",
+     "laws": [
+      {
+       "law_name": "주차장법",
+       "articles": null,
+       "annex": null,
+       "chapter": "노외주차장",
+       "node_ids": []
+      }
+     ],
+     "quote": "노외주차장"
+    },
+    {
+     "label": "주차장법 — 부설주차장",
+     "laws": [
+      {
+       "law_name": "주차장법",
+       "articles": null,
+       "annex": null,
+       "chapter": "부설주차장",
+       "node_ids": []
+      }
+     ],
+     "quote": "부설주차장"
+    },
+    {
+     "label": "주차장법 — 기계식주차장",
+     "laws": [
+      {
+       "law_name": "주차장법",
+       "articles": null,
+       "annex": null,
+       "chapter": "기계식주차장",
+       "node_ids": []
+      }
+     ],
+     "quote": "기계식주차장"
+    },
+    {
+     "label": "주차장법 — 보칙",
+     "laws": [
+      {
+       "law_name": "주차장법",
+       "articles": null,
+       "annex": null,
+       "chapter": "보칙",
+       "node_ids": []
+      }
+     ],
+     "quote": "보칙"
+    },
+    {
+     "label": "주차장법 시행령 — 총칙",
+     "laws": [
+      {
+       "law_name": "주차장법 시행령",
+       "articles": null,
+       "annex": null,
+       "chapter": "총칙",
+       "node_ids": [
+        "KR:decree:004946:20260828"
+       ]
+      }
+     ],
+     "quote": "총칙"
+    },
+    {
+     "label": "주차장법 시행령 — 노상주차장",
+     "laws": [
+      {
+       "law_name": "주차장법 시행령",
+       "articles": null,
+       "annex": null,
+       "chapter": "노상주차장",
+       "node_ids": [
+        "KR:decree:004946:20260828"
+       ]
+      }
+     ],
+     "quote": "노상주차장"
+    },
+    {
+     "label": "주차장법 시행령 — 노외주차장",
+     "laws": [
+      {
+       "law_name": "주차장법 시행령",
+       "articles": null,
+       "annex": null,
+       "chapter": "노외주차장",
+       "node_ids": [
+        "KR:decree:004946:20260828"
+       ]
+      }
+     ],
+     "quote": "노외주차장"
+    },
+    {
+     "label": "주차장법 시행령 — 부설주차장",
+     "laws": [
+      {
+       "law_name": "주차장법 시행령",
+       "articles": null,
+       "annex": null,
+       "chapter": "부설주차장",
+       "node_ids": [
+        "KR:decree:004946:20260828"
+       ]
+      }
+     ],
+     "quote": "부설주차장"
+    },
+    {
+     "label": "주차장법 시행령 — 기계식주차장",
+     "laws": [
+      {
+       "law_name": "주차장법 시행령",
+       "articles": null,
+       "annex": null,
+       "chapter": "기계식주차장",
+       "node_ids": [
+        "KR:decree:004946:20260828"
+       ]
+      }
+     ],
+     "quote": "기계식주차장"
+    },
+    {
+     "label": "주차장법 시행령 — 보칙",
+     "laws": [
+      {
+       "law_name": "주차장법 시행령",
+       "articles": null,
+       "annex": null,
+       "chapter": "보칙",
+       "node_ids": [
+        "KR:decree:004946:20260828"
+       ]
+      }
+     ],
+     "quote": "보칙"
+    },
+    {
+     "label": "주차장법 시행규칙 — 총칙",
+     "laws": [
+      {
+       "law_name": "주차장법 시행규칙",
+       "articles": null,
+       "annex": null,
+       "chapter": "총칙",
+       "node_ids": []
+      }
+     ],
+     "quote": "총칙"
+    },
+    {
+     "label": "주차장법 시행규칙 — 노상주차장",
+     "laws": [
+      {
+       "law_name": "주차장법 시행규칙",
+       "articles": null,
+       "annex": null,
+       "chapter": "노상주차장",
+       "node_ids": []
+      }
+     ],
+     "quote": "노상주차장"
+    },
+    {
+     "label": "주차장법 시행규칙 — 노외주차장",
+     "laws": [
+      {
+       "law_name": "주차장법 시행규칙",
+       "articles": null,
+       "annex": null,
+       "chapter": "노외주차장",
+       "node_ids": []
+      }
+     ],
+     "quote": "노외주차장"
+    },
+    {
+     "label": "주차장법 시행규칙 — 부설주차장",
+     "laws": [
+      {
+       "law_name": "주차장법 시행규칙",
+       "articles": null,
+       "annex": null,
+       "chapter": "부설주차장",
+       "node_ids": []
+      }
+     ],
+     "quote": "부설주차장"
+    },
+    {
+     "label": "주차장법 시행규칙 — 기계식주차장",
+     "laws": [
+      {
+       "law_name": "주차장법 시행규칙",
+       "articles": null,
+       "annex": null,
+       "chapter": "기계식주차장",
+       "node_ids": []
+      }
+     ],
+     "quote": "기계식주차장"
+    },
+    {
+     "label": "주차장법 시행규칙 — 보칙",
+     "laws": [
+      {
+       "law_name": "주차장법 시행규칙",
+       "articles": null,
+       "annex": null,
+       "chapter": "보칙",
+       "node_ids": []
+      }
+     ],
+     "quote": "보칙"
+    },
+    {
+     "label": "국토의 계획 및 이용에 관한 법률 — 총칙",
+     "laws": [
+      {
+       "law_name": "국토의 계획 및 이용에 관한 법률",
+       "articles": null,
+       "annex": null,
+       "chapter": "총칙",
+       "node_ids": []
+      }
+     ],
+     "quote": "총칙"
+    },
+    {
+     "label": "국토의 계획 및 이용에 관한 법률 — 광역도시계획",
+     "laws": [
+      {
+       "law_name": "국토의 계획 및 이용에 관한 법률",
+       "articles": null,
+       "annex": null,
+       "chapter": "광역도시계획",
+       "node_ids": []
+      }
+     ],
+     "quote": "광역도시계획"
+    },
+    {
+     "label": "국토의 계획 및 이용에 관한 법률 — 도시ㆍ군 기본계획",
+     "laws": [
+      {
+       "law_name": "국토의 계획 및 이용에 관한 법률",
+       "articles": null,
+       "annex": null,
+       "chapter": "도시ㆍ군 기본계획",
+       "node_ids": []
+      }
+     ],
+     "quote": "도시ㆍ군 기본계획"
+    },
+    {
+     "label": "국토의 계획 및 이용에 관한 법률 — 도시ㆍ군 관리계획",
+     "laws": [
+      {
+       "law_name": "국토의 계획 및 이용에 관한 법률",
+       "articles": null,
+       "annex": null,
+       "chapter": "도시ㆍ군 관리계획",
+       "node_ids": []
+      }
+     ],
+     "quote": "도시ㆍ군 관리계획"
+    },
+    {
+     "label": "국토의 계획 및 이용에 관한 법률 — 개발행위의 허가 등",
+     "laws": [
+      {
+       "law_name": "국토의 계획 및 이용에 관한 법률",
+       "articles": null,
+       "annex": null,
+       "chapter": "개발행위의 허가 등",
+       "node_ids": []
+      }
+     ],
+     "quote": "개발행위의 허가 등"
+    },
+    {
+     "label": "국토의 계획 및 이용에 관한 법률 — 용도지역ㆍ용도지구 및 용도구역에서의 행위제한",
+     "laws": [
+      {
+       "law_name": "국토의 계획 및 이용에 관한 법률",
+       "articles": null,
+       "annex": null,
+       "chapter": "용도지역ㆍ용도지구 및 용도구역에서의 행위제한",
+       "node_ids": []
+      }
+     ],
+     "quote": "용도지역ㆍ용도지구 및 용도구역에서의 행위제한"
+    },
+    {
+     "label": "국토의 계획 및 이용에 관한 법률 — 도시ㆍ군 계획시설 사업의 시행",
+     "laws": [
+      {
+       "law_name": "국토의 계획 및 이용에 관한 법률",
+       "articles": null,
+       "annex": null,
+       "chapter": "도시ㆍ군 계획시설 사업의 시행",
+       "node_ids": []
+      }
+     ],
+     "quote": "도시ㆍ군 계획시설 사업의 시행"
+    },
+    {
+     "label": "국토의 계획 및 이용에 관한 법률 — 도시계획위원회",
+     "laws": [
+      {
+       "law_name": "국토의 계획 및 이용에 관한 법률",
+       "articles": null,
+       "annex": null,
+       "chapter": "도시계획위원회",
+       "node_ids": []
+      }
+     ],
+     "quote": "도시계획위원회"
+    },
+    {
+     "label": "국토의 계획 및 이용에 관한 법률 시행령 — 총칙",
+     "laws": [
+      {
+       "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+       "articles": null,
+       "annex": null,
+       "chapter": "총칙",
+       "node_ids": []
+      }
+     ],
+     "quote": "총칙"
+    },
+    {
+     "label": "국토의 계획 및 이용에 관한 법률 시행령 — 광역도시계획",
+     "laws": [
+      {
+       "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+       "articles": null,
+       "annex": null,
+       "chapter": "광역도시계획",
+       "node_ids": []
+      }
+     ],
+     "quote": "광역도시계획"
+    },
+    {
+     "label": "국토의 계획 및 이용에 관한 법률 시행령 — 도시ㆍ군 기본계획",
+     "laws": [
+      {
+       "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+       "articles": null,
+       "annex": null,
+       "chapter": "도시ㆍ군 기본계획",
+       "node_ids": []
+      }
+     ],
+     "quote": "도시ㆍ군 기본계획"
+    },
+    {
+     "label": "국토의 계획 및 이용에 관한 법률 시행령 — 도시ㆍ군 관리계획",
+     "laws": [
+      {
+       "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+       "articles": null,
+       "annex": null,
+       "chapter": "도시ㆍ군 관리계획",
+       "node_ids": []
+      }
+     ],
+     "quote": "도시ㆍ군 관리계획"
+    },
+    {
+     "label": "국토의 계획 및 이용에 관한 법률 시행령 — 개발행위의 허가 등",
+     "laws": [
+      {
+       "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+       "articles": null,
+       "annex": null,
+       "chapter": "개발행위의 허가 등",
+       "node_ids": []
+      }
+     ],
+     "quote": "개발행위의 허가 등"
+    },
+    {
+     "label": "국토의 계획 및 이용에 관한 법률 시행령 — 용도지역ㆍ용도지구 및 용도구역에서의 행위제한",
+     "laws": [
+      {
+       "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+       "articles": null,
+       "annex": null,
+       "chapter": "용도지역ㆍ용도지구 및 용도구역에서의 행위제한",
+       "node_ids": []
+      }
+     ],
+     "quote": "용도지역ㆍ용도지구 및 용도구역에서의 행위제한"
+    },
+    {
+     "label": "국토의 계획 및 이용에 관한 법률 시행령 — 도시ㆍ군 계획시설 사업의 시행",
+     "laws": [
+      {
+       "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+       "articles": null,
+       "annex": null,
+       "chapter": "도시ㆍ군 계획시설 사업의 시행",
+       "node_ids": []
+      }
+     ],
+     "quote": "도시ㆍ군 계획시설 사업의 시행"
+    },
+    {
+     "label": "국토의 계획 및 이용에 관한 법률 시행령 — 도시계획위원회",
+     "laws": [
+      {
+       "law_name": "국토의 계획 및 이용에 관한 법률 시행령",
+       "articles": null,
+       "annex": null,
+       "chapter": "도시계획위원회",
+       "node_ids": []
+      }
+     ],
+     "quote": "도시계획위원회"
+    },
+    {
+     "label": "국토의 계획 및 이용에 관한 법률 시행규칙 — 총칙",
+     "laws": [
+      {
+       "law_name": "국토의 계획 및 이용에 관한 법률 시행규칙",
+       "articles": null,
+       "annex": null,
+       "chapter": "총칙",
+       "node_ids": []
+      }
+     ],
+     "quote": "총칙"
+    },
+    {
+     "label": "국토의 계획 및 이용에 관한 법률 시행규칙 — 광역도시계획",
+     "laws": [
+      {
+       "law_name": "국토의 계획 및 이용에 관한 법률 시행규칙",
+       "articles": null,
+       "annex": null,
+       "chapter": "광역도시계획",
+       "node_ids": []
+      }
+     ],
+     "quote": "광역도시계획"
+    },
+    {
+     "label": "국토의 계획 및 이용에 관한 법률 시행규칙 — 도시ㆍ군 기본계획",
+     "laws": [
+      {
+       "law_name": "국토의 계획 및 이용에 관한 법률 시행규칙",
+       "articles": null,
+       "annex": null,
+       "chapter": "도시ㆍ군 기본계획",
+       "node_ids": []
+      }
+     ],
+     "quote": "도시ㆍ군 기본계획"
+    },
+    {
+     "label": "국토의 계획 및 이용에 관한 법률 시행규칙 — 도시ㆍ군 관리계획",
+     "laws": [
+      {
+       "law_name": "국토의 계획 및 이용에 관한 법률 시행규칙",
+       "articles": null,
+       "annex": null,
+       "chapter": "도시ㆍ군 관리계획",
+       "node_ids": []
+      }
+     ],
+     "quote": "도시ㆍ군 관리계획"
+    },
+    {
+     "label": "국토의 계획 및 이용에 관한 법률 시행규칙 — 개발행위의 허가 등",
+     "laws": [
+      {
+       "law_name": "국토의 계획 및 이용에 관한 법률 시행규칙",
+       "articles": null,
+       "annex": null,
+       "chapter": "개발행위의 허가 등",
+       "node_ids": []
+      }
+     ],
+     "quote": "개발행위의 허가 등"
+    },
+    {
+     "label": "국토의 계획 및 이용에 관한 법률 시행규칙 — 용도지역ㆍ용도지구 및 용도구역에서의 행위제한",
+     "laws": [
+      {
+       "law_name": "국토의 계획 및 이용에 관한 법률 시행규칙",
+       "articles": null,
+       "annex": null,
+       "chapter": "용도지역ㆍ용도지구 및 용도구역에서의 행위제한",
+       "node_ids": []
+      }
+     ],
+     "quote": "용도지역ㆍ용도지구 및 용도구역에서의 행위제한"
+    },
+    {
+     "label": "국토의 계획 및 이용에 관한 법률 시행규칙 — 도시ㆍ군 계획시설 사업의 시행",
+     "laws": [
+      {
+       "law_name": "국토의 계획 및 이용에 관한 법률 시행규칙",
+       "articles": null,
+       "annex": null,
+       "chapter": "도시ㆍ군 계획시설 사업의 시행",
+       "node_ids": []
+      }
+     ],
+     "quote": "도시ㆍ군 계획시설 사업의 시행"
+    },
+    {
+     "label": "국토의 계획 및 이용에 관한 법률 시행규칙 — 도시계획위원회",
+     "laws": [
+      {
+       "law_name": "국토의 계획 및 이용에 관한 법률 시행규칙",
+       "articles": null,
+       "annex": null,
+       "chapter": "도시계획위원회",
+       "node_ids": []
+      }
+     ],
+     "quote": "도시계획위원회"
+    }
+   ],
+   "subject_items": 20,
+   "note": "출제기준 세부항목이 법령의 장(章) 단위라 조문 번호는 적지 않았다(articles null). 장 이름은 출제기준 원문 그대로."
+  }
+ ],
+ "concepts": [
+  {
+   "id": "c.bldg_use_class",
+   "label": "건축법 시행령 별표 1 용도별 건축물의 종류",
+   "anchors": [
+    "KR:decree:002118:20261112#3_5",
+    "KR:decree:002118:20261112#byeolpyo-1"
+   ]
+  },
+  {
+   "id": "c.area_floor_calc",
+   "label": "면적·높이·층수 등의 산정방법(건축법 시행령 제119조)",
+   "anchors": [
+    "KR:decree:002118:20261112#119"
+   ]
+  },
+  {
+   "id": "c.specific_fire_object",
+   "label": "특정소방대상물(소방시설법 시행령 별표 2)",
+   "anchors": [
+    "KR:decree:009694:20261002#5",
+    "KR:decree:009694:20261002#byeolpyo-2"
+   ]
+  },
+  {
+   "id": "c.install_duty",
+   "label": "특정소방대상물에 설치·관리해야 하는 소방시설(시행령 제11조·별표 4)",
+   "anchors": [
+    "KR:decree:009694:20261002#11",
+    "KR:decree:009694:20261002#byeolpyo-4"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "from": "c.bldg_use_class",
+   "to": "c.specific_fire_object",
+   "kind": "classifies",
+   "evidence": "소방시설법 제2조제2항; 같은 법 시행령 제5조·별표 2; 건축법 시행령 제3조의5·별표 1"
+  },
+  {
+   "from": "c.area_floor_calc",
+   "to": "c.install_duty",
+   "kind": "depends_on",
+   "evidence": "소방시설법 제2조제2항; 건축법 시행령 제119조 → 소방시설법 시행령 별표 4 중 연면적·층수 문턱"
+  }
+ ],
+ "evidence_check": {
+  "checked": [
+   "소방시설법 시행령 별표 2·4·7 본문(원문 PDF 글과 대조: 수용인원·연면적·층수 문턱이 별표 4에 있음)",
+   "건축법 시행령 제119조 있음(법제처 verify_citations, 조문 제목 「면적 등의 산정방법」)"
+  ],
+  "not_checked": [
+   "소방시설법 제2조제1항제6호·제2조제2항·제12조제1항, 같은 법 시행령 제5조·제11조, 건축법 시행령 제3조의5의 조문 글(기초 칸 사본 요청 중)"
+  ],
+  "checked_on": "2026-12-11"
+ }
+}

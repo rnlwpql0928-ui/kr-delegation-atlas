@@ -1,0 +1,9 @@
+name = "BldFire"
+defaultTargets = ["BldFire"]
+
+[[require]]
+name = "LawKr"
+path = "../common"
+
+[[lean_lib]]
+name = "BldFire"

@@ -1,0 +1,39 @@
+{
+  "schema": "law-atlas-pro.taxcus.t3.summary.v3",
+  "scanner_version": "v3.4",
+  "cases": 20,
+  "caught_on_old": 20,
+  "cleared_on_new": 20,
+  "caught_old_and_cleared_new": 20,
+  "by_detected_kind": {
+    "danglingRef": 13,
+    "wrongLevel": 1,
+    "refToInactive": 6
+  },
+  "near_miss_controls": {
+    "cases": 3,
+    "false_positives": 0,
+    "all_rc_zero": true,
+    "items": [
+      {
+        "id": "nm-01-historical-deleted",
+        "rc": 0,
+        "false_positives": 0
+      },
+      {
+        "id": "nm-02-treaty-daterange-circled",
+        "rc": 0,
+        "false_positives": 0
+      },
+      {
+        "id": "nm-03-parallel-ext-and-excl-deleg",
+        "rc": 0,
+        "false_positives": 0
+      }
+    ]
+  },
+  "selection_rule": "Branch A (T!=F, T commit date strictly prior to F fix date, excluding same-day concurrent edits) verified real defects where old cited token is absent or deleted in T@prior and new cited token exists in T@prior.",
+  "candidate_rule": "kind in {danglingRef, refToInactive, wrongLevel}, line within +/-2 of modified line, caught on old version (F@parent + T@prior) and cleared on amended version (F@fix + T@prior); plus 3 near-miss FP controls run with exact same taxcus-scan scan binary.",
+  "method": "machine",
+  "reviewed": true
+}
