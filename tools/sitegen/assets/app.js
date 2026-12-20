@@ -84,13 +84,19 @@
     if (status) {
       status.setAttribute("data-active-domain", domain);
       status.setAttribute("data-active-method", method);
-      if (domain === "all" && method === "all") {
+      if (domain === "all" && method === "all" && region === "all") {
         status.textContent = "전체 표시 중 (" + visibleCount + "건)";
       } else {
         var parts = [];
-        if (domain !== "all") parts.push("분야=" + domain);
-        if (method !== "all") parts.push("방법=" + method);
-        status.textContent = "필터 적용: " + parts.join(" · ") + " (" + visibleCount + "건)";
+        var selected = qsa('[data-filter-domain][aria-pressed="true"], [data-filter-method][aria-pressed="true"]');
+        selected.forEach(function (button) {
+          if ((button.dataset.filterDomain || button.dataset.filterMethod) !== "all") {
+            parts.push(button.textContent.trim());
+          }
+        });
+        var regionMenu = qs("#region-select");
+        if (region !== "all" && regionMenu) parts.push(regionMenu.selectedOptions[0].textContent);
+        status.textContent = parts.join(" · ") + " (" + visibleCount + "건)";
       }
     }
   }
@@ -515,6 +521,8 @@
   }
 
   document.addEventListener("DOMContentLoaded", function () {
+    var status = qs("#filter-status");
+    if (status) status.setAttribute("role", "status");
     initDomainFilters();
     initMethodFilters();
     initExamOverlay();

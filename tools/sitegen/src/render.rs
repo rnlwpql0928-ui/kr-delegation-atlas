@@ -370,12 +370,13 @@ fn render_index_html(data: &AtlasData) -> Result<String, PlateError> {
 
     body.push_str(&format!(
         "<header class=\"page-head\">\n\
-<span class=\"eyebrow\">SWISS DELEGATION WORKSPACE · 8 DOMAINS · LEAN 4.35</span>\n\
+<span class=\"eyebrow\">전문 분야 8개 · Lean 4.35</span>\n\
 <h1>{}</h1>\n\
 <p class=\"lead\">{}</p>\n\
+<nav class=\"atlas-jump\" aria-label=\"학습 바로가기\"><a href=\"#sec-domains\">분야별로 보기</a><a href=\"#study-filter\">시험 범위 선택</a><a href=\"#sec-map\">법령 관계 보기</a><a href=\"#inspector\">조문과 증명</a></nav>\n\
 </header>\n",
-        escape_html(SITE_NAME),
-        escape_html(SITE_DESC)
+        "법령 학습 지도",
+        "법률에서 조례까지, 분야별로 기준이 어떻게 이어지는지 살펴보세요."
     ));
     body.push_str(&render_s1_delegation_map_svg(data));
     body.push_str(&render_domain_bars_svg(data)?);
@@ -424,7 +425,7 @@ fn render_index_html(data: &AtlasData) -> Result<String, PlateError> {
         format_usize(total_model),
     ));
 
-    body.push_str("<section class=\"controls-panel\" aria-label=\"분야 및 시험 범위 필터\">\n");
+    body.push_str("<section class=\"controls-panel\" id=\"study-filter\" aria-label=\"분야 및 시험 범위 필터\">\n");
     body.push_str("<div class=\"control-row\">\n<span class=\"control-label\">분야</span>\n<div class=\"filter-group\" role=\"group\" aria-label=\"분야 필터\">\n");
     body.push_str("<button class=\"btn\" type=\"button\" data-filter-domain=\"all\" aria-pressed=\"true\">전체</button>\n");
     for d in &data.domains {
@@ -2395,7 +2396,7 @@ fn render_s1_delegation_map_svg(data: &AtlasData) -> String {
     let mut svg = String::with_capacity(6_000);
     svg.push_str("<figure class=\"s1-plate\" aria-labelledby=\"pro-plate-map\">\n");
     svg.push_str(&format!(
-        "<div class=\"s1-plate-head\"><div><span class=\"eyebrow\">PLATE 01 · 5-TIER STATUTORY DELEGATION ARCHITECTURE</span><figcaption id=\"pro-plate-map\">법률에서 시행령·별표·지자체 조례 수치·Lean 4.35 커널 검증까지 이어지는 위임 사슬 지도</figcaption></div><div class=\"s1-plate-kpis\"><span><strong class=\"num\">{}</strong> 중앙 법령</span><span><strong class=\"num\">{}</strong> L5 경계</span><span><strong class=\"num\">{}</strong> 지자체 수치</span><span><strong class=\"num\">{}</strong> Lean 정리</span></div></div>\n",
+        "<div class=\"s1-plate-head\"><div><span class=\"eyebrow\">01 · 위임 경로</span><figcaption id=\"pro-plate-map\">법률의 기준이 조례로 이어지는 다섯 단계</figcaption></div><div class=\"s1-plate-kpis\"><span><strong class=\"num\">{}</strong> 중앙 법령</span><span><strong class=\"num\">{}</strong> L5 경계</span><span><strong class=\"num\">{}</strong> 지자체 수치</span><span><strong class=\"num\">{}</strong> Lean 정리</span></div></div>\n",
         format_usize(total_statutes),
         format_usize(data.chains.len()),
         format_usize(total_values),
@@ -2597,7 +2598,7 @@ fn render_domain_bars_svg(data: &AtlasData) -> Result<String, PlateError> {
     }
     let mut svg = String::with_capacity(8_000);
     svg.push_str("<figure class=\"s1-plate\" aria-labelledby=\"pro-plate-bars\">\n");
-    svg.push_str("<div class=\"s1-plate-head\"><div><span class=\"eyebrow\">PLATE 02 · 8-DOMAIN SWISS MULTI-PANEL LEDGER</span><figcaption id=\"pro-plate-bars\">8개 전문 분야별 수록 법령 · Lean 4.35 정리 · 불일치 후보 분포</figcaption></div></div>\n");
+    svg.push_str("<div class=\"s1-plate-head\"><div><span class=\"eyebrow\">02 · 분야별 비교</span><figcaption id=\"pro-plate-bars\">8개 전문 분야별 수록 법령 · Lean 4.35 정리 · 불일치 후보 분포</figcaption></div></div>\n");
     svg.push_str("<svg class=\"s1-svg s1-svg--wide\" viewBox=\"0 0 1120 356\" role=\"img\" aria-label=\"8개 분야별 법령, 위임 사슬, Lean 정리 다중 패널 막대 차트\">\n");
     svg.push_str("<rect x=\"0\" y=\"0\" width=\"1120\" height=\"356\" fill=\"#F4F3EF\"/>\n");
     svg.push_str(
